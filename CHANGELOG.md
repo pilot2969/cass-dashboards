@@ -1,5 +1,14 @@
 # Changelog
 
+### v4.41 — M leg refreshed to 2026-11-23; the cost-of-base spike has fully unwound
+- `build_m_flow.py --fetch` run against FRED on 2026-11-29. The M index now reads **96.6** for week 2026-W48 (obs 11-23), against **108.4** as of 11-09 — a 12-point gap that was fourteen days of unpublished movement, not a correction.
+- **The spike is over, on the tape.** Peak 126.5 on 2026-10-05; four-week delta **−26.0**, one-week −3.3, twelve-week −1.0. Brent 135.51 (10-02) → 91.80 (11-24), −32%; retail gasoline 4.354 → **3.642**; diesel 6.199 → **5.695**. The index is back to June levels (2026-06-15 read 94.9) and remains far above its July trough of 80.4.
+- **What this does to the desk's own text:** M's mechanism line — "cost is the transmission belt, arriving in household budgets before it arrives in any statistic" — was written when the belt was tightening. It is now loosening, and a loosening belt is the cheapest available real-world excuse for the "consumer is fine" render that the observation log already carries four instances of. The two facts are recorded together on purpose: a falling M is evidence *for* the household-solvency claim the wire has been mocking, and evidence *against* nothing, because M never claimed prices could not fall.
+- No other reading moved. E 11.8 and G 4.5 unchanged; no composite is derived from M.
+- Staleness fixes in the same run: `outage_panel.json` re-derived (window still ends 2026-11-13 — see below), `flow_panel.json` and the register rebuilt from `/space`.
+
+**Outage panel — still STALE at 16 days, and that is the honest reading.** No provider-level event with a vendor-stated cause was coded between 11-14 and 11-29, and the wires were re-read to check rather than assumed: the 11-16 Chase item is closed EXCLUDE-SCOPE (own-premises software defect), Gmail/Marriott/Schwab are demand echoes or sub-threshold, NSA Net is a separate (non-vendor) layer, and the 11-19 Chase item is a breach, not an outage. One null worth keeping: GTA VI's global rollout from 11-18 — flagged in the 11-18 wire as the quarter's largest voluntary load test against a Cloudflare 5xx window — produced **no** provider event. The gate stays advisory and the panel keeps printing STALE.
+
 ### v4.37 — section 2.5 (digital substrate) promoted to the live board
 - The substrate tracker approved at 12:36 today is now on the live board: frequency (8 / 13 / 19 events by year), severity (median 16h25m → 5h45m, flat tail), composition (power and cooling 1 → 5), legibility (2 of 60 deliberate attack, rendered as a floor with the dwell caveat). No dial, no composite, no input to M, G, E or T.
 - `build_outage.py` generates `outage_panel.json` from `outage_ledger.csv`; every figure on the panel is computed, so a hand-typed number cannot drift from the source.
