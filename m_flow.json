@@ -1,32 +1,32 @@
 {
  "leg": "M",
  "label": "cost of the base",
- "generated": "2026-11-29 16:54Z",
+ "generated": "2026-11-29 17:02Z",
  "source": {
-  "cache_fetched": "2026-11-11T17:31Z",
+  "cache_fetched": "2026-11-29T17:02Z",
   "series": {
    "brent": {
     "id": "DCOILBRENTEU",
-    "rows": 9122,
+    "rows": 9137,
     "last": [
-     "2026-11-03",
-     107.03
+     "2026-11-24",
+     91.8
     ]
    },
    "gas": {
     "id": "GASREGW",
-    "rows": 1885,
+    "rows": 1887,
     "last": [
-     "2026-11-09",
-     3.995
+     "2026-11-23",
+     3.642
     ]
    },
    "diesel": {
     "id": "GASDESW",
-    "rows": 1704,
+    "rows": 1706,
     "last": [
-     "2026-11-09",
-     6.127
+     "2026-11-23",
+     5.695
     ]
    }
   },
@@ -56,18 +56,18 @@
   "formula": "100 x (0.5 x Brent/Brent_base + 0.3 x gasoline/gasoline_base + 0.2 x diesel/diesel_base)"
  },
  "latest": {
-  "week": "2026-W46",
-  "date": "2026-11-09",
-  "brent": 107.03,
-  "brent_date": "2026-11-03",
-  "gas": 3.995,
-  "diesel": 6.127,
-  "index": 108.4
+  "week": "2026-W48",
+  "date": "2026-11-23",
+  "brent": 92.76,
+  "brent_date": "2026-11-20",
+  "gas": 3.642,
+  "diesel": 5.695,
+  "index": 96.6
  },
  "deltas": {
-  "week": -8.7,
-  "four_week": -14.9,
-  "twelve_week": 10.3
+  "week": -3.3,
+  "four_week": -26.0,
+  "twelve_week": -1.0
  },
  "peak": {
   "week": "2026-W41",
@@ -325,11 +325,29 @@
   {
    "week": "2026-W46",
    "date": "2026-11-09",
-   "brent": 107.03,
-   "brent_date": "2026-11-03",
+   "brent": 97.83,
+   "brent_date": "2026-11-06",
    "gas": 3.995,
    "diesel": 6.127,
-   "index": 108.4
+   "index": 103.4
+  },
+  {
+   "week": "2026-W47",
+   "date": "2026-11-16",
+   "brent": 95.17,
+   "brent_date": "2026-11-13",
+   "gas": 3.805,
+   "diesel": 5.937,
+   "index": 99.9
+  },
+  {
+   "week": "2026-W48",
+   "date": "2026-11-23",
+   "brent": 92.76,
+   "brent_date": "2026-11-20",
+   "gas": 3.642,
+   "diesel": 5.695,
+   "index": 96.6
   }
  ],
  "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with."
