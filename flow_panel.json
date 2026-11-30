@@ -59,8 +59,8 @@
     },
     {
      "month": "2026-11",
-     "raw": 4,
-     "per_100_journal": 11.4,
+     "raw": 5,
+     "per_100_journal": 14.3,
      "journal": 35,
      "ledger": 95,
      "days_covered": 29
@@ -81,7 +81,7 @@
    },
    "headline": "Raw series peaks in 2026-09 (9 events); the controlled series peaks in 2026-07 (38.9 per 100 journal). Only 2026-07 outruns the recording rate \u2014 the rest of the raw movement is the desk going to work.",
    "disclosers": [
-    "Raw = unique dated events after declared dedupe (33 objects, 2 pairs merged, 1 undated excluded = 30 dated events).",
+    "Raw = unique dated events after declared dedupe (34 objects, 2 pairs merged, 1 undated excluded = 31 dated events).",
     "The control denominator is ENDOGENOUS: journal volume is this machine's attention, which reacts to the events it records. Neither number is the true one; the pair is the reading.",
     "Cannot measure capacity, only recorded events. Statutory authority created and never exercised produces no row.",
     "Left edge (2026-05-07) is a backfill artifact, not a quiet spring.",
@@ -100,7 +100,7 @@
     },
     {
      "type": "surveillance_expansion",
-     "n": 7
+     "n": 8
     },
     {
      "type": "rhetoric_escalation",
@@ -115,16 +115,16 @@
      "n": 2
     }
    ],
-   "headline": "Kinetic episodic acts are 4 of 30. Capacity accumulates through instrument, not through visible coercion: 19 of 30 events are policy or surveillance.",
+   "headline": "Kinetic episodic acts are 4 of 31. Capacity accumulates through instrument, not through visible coercion: 20 of 31 events are policy or surveillance.",
    "disclosers": [
     "Robust to the recording-rate problem: a tenfold writing lift does not change which category a written event lands in.",
     "Taxonomy is the collection's own; if it is wrong, this chart is wrong.",
-    "nspm7_alignment is true on 26 of 30 dated events."
+    "nspm7_alignment is true on 27 of 31 dated events."
    ]
   }
  ],
  "integrity": {
-  "objects": 33,
+  "objects": 34,
   "merged_pairs": [
    {
     "kept": "policy_shift-2026-07-13-national--",
@@ -143,7 +143,7 @@
     "date_raw": "2025-2026"
    }
   ],
-  "unique_dated": 30,
+  "unique_dated": 31,
   "same_date_review": [
    {
     "date": "2026-07-08",

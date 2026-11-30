@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-11-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-11-30T14:37 ET"
+  "generated_stamped": "2026-11-30T14:38 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -7845,7 +7845,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
    "basename": "2026-11-30-ai-ci-death-band-10",
-   "confidence": 18
+   "confidence": 18,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Pre-listed sector set with an incident-count threshold of 10; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
   },
   {
    "date_made": "2026-11-30",
@@ -7898,7 +7900,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
    "basename": "2026-11-30-ai-ci-death-band-100",
-   "confidence": 4
+   "confidence": 4,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Pre-listed sector set with an incident-count threshold of 100; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
   },
   {
    "date_made": "2026-11-30",
@@ -7951,7 +7955,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
    "basename": "2026-11-30-ai-ci-death-band-1000",
-   "confidence": 100
+   "confidence": 100,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Pre-listed sector set with an incident-count threshold of 1000; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
   },
   {
    "date_made": "2026-11-30",
@@ -8009,7 +8015,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30. Estimated after reviewing the Soares/MIRI claim set and the 2026 agent-escape record.",
    "basename": "2026-11-30-ai-ci-death-band-any",
-   "confidence": 50
+   "confidence": 50,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Pre-listed sector set; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
   },
   {
    "date_made": "2026-11-30",
@@ -8063,7 +8071,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30, from the Soares interview (YouTube RYn8d5hmKgw) and its 6-18 month claim at 0:35:25-0:38:47.",
    "basename": "2026-11-30-no-recursive-self-improvement-through-2028",
-   "confidence": 80
+   "confidence": 80,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Soares' own 6-18 month claim from a takeoff onset, carried to 2028-12-31 in pacing form; the date is the claim's own clock. Origin: conversation 58n1fn, 2026-11-30."
   },
   {
    "date_made": "2026-11-30",
@@ -8118,7 +8128,9 @@
    "anchor_grade": "E",
    "anchor_source": "Origin: conversation 58n1fn, 2026-11-30, after reviewing the Soares interview and the Hugging Face technical timeline.",
    "basename": "2026-11-30-over-obedience-not-convergence",
-   "confidence": 85
+   "confidence": 85,
+   "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
+   "window_basis": "Falsifier-shaped: fails on the first investigated death attributed to over-obedience rather than convergence; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
   }
  ],
  "mget_ledger": [
@@ -18787,7 +18799,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-11-30 19:37Z",
+  "generated": "2026-11-30 19:38Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
