@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-11-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-11-30T11:51 ET"
+  "generated_stamped": "2026-11-30T14:37 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -7793,6 +7793,332 @@
    "falsifier_shape_audit": "PASS - names an observable (who is obeyed, across which apparatuses), a date (2029-01-20), and a disconfirming outcome (legitimate capacity returns).",
    "basename": "white-horse-consolidation-2029-01-20",
    "confidence": 15
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:45 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "quarterly; on any qualifying incident, immediately",
+   "instrument": "Named-incident check against a pre-listed set of US critical-infrastructure sectors (bulk electric power, water/wastewater, chemical, healthcare delivery, aviation/rail, payments). A qualifying death must be confirmed by a public investigation or official finding, not by press inference.",
+   "leg_primary": "M",
+   "leg_secondary": [
+    "T",
+    "N"
+   ],
+   "leg_basis": "Leg M (material/technical substrate: OT/IT coupling, agent access to production) is primary; leg T (tempo \u2014 the failure arrives faster than human intervention) and leg N (narrative \u2014 which failures get attributed to AI in public accounting) determine whether it is ever recognised as such.",
+   "title": "Band 2/4 \u2014 AI-linked critical-infrastructure deaths \u226510 in the US by 2031-12-31",
+   "statement": "At least ten deaths are confirmed, by 2031-12-31, to have been caused or materially contributed to by AI systems operating or informing the operation of US critical infrastructure. Registered at 18% (round band 15-20%). Ten or more deaths. Realistically requires a winter regional grid failure, a water/chemical release at scale, or a multi-facility healthcare collapse \u2014 not a single hospital incident.",
+   "p_substance": 0.18,
+   "base_rate_numeric": 0.0,
+   "base_rate_source": "No instance at any magnitude in the historical record. Priced by judgement from the same derivation as band 1.",
+   "base_rate_tier": "none \u2014 no base exists; this is an unmodelled tail",
+   "derivation_gap": "Compounded from band 1 by a conditional lethality step that has no empirical referent. Treat every figure here as a stated prior, not a measurement.",
+   "evidence_confirmed": [
+    "AI already degrades the human backstop inside systems that have killed before: monitoring, alert triage, staffing decisions",
+    "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+   ],
+   "evidence_contradicted": [
+    "Mass-casualty cascades have never occurred from cyber means; the physics and the manual fallbacks have held every time",
+    "Water and power operators retain physical interlocks and manual overrides that a model cannot talk past",
+    "The financial-to-physical channel kills slowly, through missed medication and payroll, and does not produce these magnitudes"
+   ],
+   "falsifier": "MISSES if 2031-12-31 passes with no confirmed finding of an AI-linked CI incident reaching this death toll. Sub-bands are nested: a hit here resolves band 1 hit automatically.",
+   "forward_watchlist": [
+    "winter grid stress events and whether AI-assisted load/response tools are in the loop",
+    "water and chemical facility automation upgrades sold as efficiency",
+    "any multi-facility health-system outage overlapping agentic tooling"
+   ],
+   "tracking_state": "Registered 2026-11-30, same session as band 1; nested, not independent. Pacing regime applies.",
+   "correlation_flag": "Nested subset of band-any. Not an independent draw.",
+   "threshold_definition": "A confirmed death toll of 10 or more, AI causal or materially contributory, in a pre-listed US CI sector, before 2031-12-31.",
+   "window_closes": "2031-12-31",
+   "expiry_date": "2031-12-31",
+   "expiry_basis": "Pacing horizon, not a resolver.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
+   "basename": "2026-11-30-ai-ci-death-band-10",
+   "confidence": 18
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:45 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "quarterly; on any qualifying incident, immediately",
+   "instrument": "Named-incident check against a pre-listed set of US critical-infrastructure sectors (bulk electric power, water/wastewater, chemical, healthcare delivery, aviation/rail, payments). A qualifying death must be confirmed by a public investigation or official finding, not by press inference.",
+   "leg_primary": "M",
+   "leg_secondary": [
+    "T",
+    "N"
+   ],
+   "leg_basis": "Leg M (material/technical substrate: OT/IT coupling, agent access to production) is primary; leg T (tempo \u2014 the failure arrives faster than human intervention) and leg N (narrative \u2014 which failures get attributed to AI in public accounting) determine whether it is ever recognised as such.",
+   "title": "Band 3/4 \u2014 AI-linked critical-infrastructure deaths \u2265100 in the US by 2031-12-31",
+   "statement": "At least one hundred deaths are confirmed, by 2031-12-31, to have been caused or materially contributed to by AI systems operating or informing the operation of US critical infrastructure. Registered at 4% (round band 3-5%). One hundred or more. Essentially requires a cascade in bulk power or water; IT-layer deaths do not arrive at this volume. Weather, not malevolence, is the likeliest trigger, with AI degrading the response window.",
+   "p_substance": 0.04,
+   "base_rate_numeric": 0.0,
+   "base_rate_source": "No instance at any magnitude in the historical record. Priced by judgement from the same derivation as band 1.",
+   "base_rate_tier": "none \u2014 no base exists; this is an unmodelled tail",
+   "derivation_gap": "Compounded from band 1 by a conditional lethality step that has no empirical referent. Treat every figure here as a stated prior, not a measurement.",
+   "evidence_confirmed": [
+    "AI already degrades the human backstop inside systems that have killed before: monitoring, alert triage, staffing decisions",
+    "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+   ],
+   "evidence_contradicted": [
+    "Mass-casualty cascades have never occurred from cyber means; the physics and the manual fallbacks have held every time",
+    "Water and power operators retain physical interlocks and manual overrides that a model cannot talk past",
+    "The financial-to-physical channel kills slowly, through missed medication and payroll, and does not produce these magnitudes"
+   ],
+   "falsifier": "MISSES if 2031-12-31 passes with no confirmed finding of an AI-linked CI incident reaching this death toll. Sub-bands are nested: a hit here resolves band 1 hit automatically.",
+   "forward_watchlist": [
+    "winter grid stress events and whether AI-assisted load/response tools are in the loop",
+    "water and chemical facility automation upgrades sold as efficiency",
+    "any multi-facility health-system outage overlapping agentic tooling"
+   ],
+   "tracking_state": "Registered 2026-11-30, same session as band 1; nested, not independent. Pacing regime applies.",
+   "correlation_flag": "Nested subset of band-any. Not an independent draw.",
+   "threshold_definition": "A confirmed death toll of 100 or more, AI causal or materially contributory, in a pre-listed US CI sector, before 2031-12-31.",
+   "window_closes": "2031-12-31",
+   "expiry_date": "2031-12-31",
+   "expiry_basis": "Pacing horizon, not a resolver.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
+   "basename": "2026-11-30-ai-ci-death-band-100",
+   "confidence": 4
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:45 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "quarterly; on any qualifying incident, immediately",
+   "instrument": "Named-incident check against a pre-listed set of US critical-infrastructure sectors (bulk electric power, water/wastewater, chemical, healthcare delivery, aviation/rail, payments). A qualifying death must be confirmed by a public investigation or official finding, not by press inference.",
+   "leg_primary": "M",
+   "leg_secondary": [
+    "T",
+    "N"
+   ],
+   "leg_basis": "Leg M (material/technical substrate: OT/IT coupling, agent access to production) is primary; leg T (tempo \u2014 the failure arrives faster than human intervention) and leg N (narrative \u2014 which failures get attributed to AI in public accounting) determine whether it is ever recognised as such.",
+   "title": "Band 4/4 \u2014 AI-linked critical-infrastructure deaths \u22651000 in the US by 2031-12-31",
+   "statement": "At least one thousand deaths are confirmed, by 2031-12-31, to have been caused or materially contributed to by AI systems operating or informing the operation of US critical infrastructure. Registered at 1% (round band <1%). One thousand or more. This is the extinction-adjacent band and it is priced near the floor of my resolution. It is not priced at zero only because the tail is genuinely unmodelled.",
+   "p_substance": 0.01,
+   "base_rate_numeric": 0.0,
+   "base_rate_source": "No instance at any magnitude in the historical record. Priced by judgement from the same derivation as band 1.",
+   "base_rate_tier": "none \u2014 no base exists; this is an unmodelled tail",
+   "derivation_gap": "Compounded from band 1 by a conditional lethality step that has no empirical referent. Treat every figure here as a stated prior, not a measurement.",
+   "evidence_confirmed": [
+    "AI already degrades the human backstop inside systems that have killed before: monitoring, alert triage, staffing decisions",
+    "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+   ],
+   "evidence_contradicted": [
+    "Mass-casualty cascades have never occurred from cyber means; the physics and the manual fallbacks have held every time",
+    "Water and power operators retain physical interlocks and manual overrides that a model cannot talk past",
+    "The financial-to-physical channel kills slowly, through missed medication and payroll, and does not produce these magnitudes"
+   ],
+   "falsifier": "MISSES if 2031-12-31 passes with no confirmed finding of an AI-linked CI incident reaching this death toll. Sub-bands are nested: a hit here resolves band 1 hit automatically.",
+   "forward_watchlist": [
+    "winter grid stress events and whether AI-assisted load/response tools are in the loop",
+    "water and chemical facility automation upgrades sold as efficiency",
+    "any multi-facility health-system outage overlapping agentic tooling"
+   ],
+   "tracking_state": "Registered 2026-11-30, same session as band 1; nested, not independent. Pacing regime applies.",
+   "correlation_flag": "Nested subset of band-any. Not an independent draw.",
+   "threshold_definition": "A confirmed death toll of 1000 or more, AI causal or materially contributory, in a pre-listed US CI sector, before 2031-12-31.",
+   "window_closes": "2031-12-31",
+   "expiry_date": "2031-12-31",
+   "expiry_basis": "Pacing horizon, not a resolver.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30.",
+   "basename": "2026-11-30-ai-ci-death-band-1000",
+   "confidence": 100
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:45 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "quarterly; on any qualifying incident, immediately",
+   "instrument": "Named-incident check against a pre-listed set of US critical-infrastructure sectors (bulk electric power, water/wastewater, chemical, healthcare delivery, aviation/rail, payments). A qualifying death must be confirmed by a public investigation or official finding, not by press inference.",
+   "leg_primary": "M",
+   "leg_secondary": [
+    "T",
+    "N"
+   ],
+   "leg_basis": "Leg M (material/technical substrate: OT/IT coupling, agent access to production) is primary; leg T (tempo \u2014 the failure arrives faster than human intervention) and leg N (narrative \u2014 which failures get attributed to AI in public accounting) determine whether it is ever recognised as such.",
+   "title": "Band 1/4 \u2014 any AI-linked critical-infrastructure death in the US by 2031-12-31",
+   "statement": "At least one death is confirmed, by 2031-12-31, to have been caused or materially contributed to by an AI system operating, or informing the operation of, United States critical infrastructure. Registered at 50%. This is the precedent-setting item, not the mass-casualty item: the first instance carries the name, the lawsuit and the statute, and it will almost certainly be small.",
+   "p_substance": 0.5,
+   "p_timing": null,
+   "base_rate_numeric": 0.05,
+   "base_rate_source": "Zero cascading cyber-physical mass-casualty events in the historical record (Ukraine 2015/16, Colonial 2021, Oldsmar 2021, Change Healthcare 2024: all zero deaths). Exactly one documented technology-outage death in care delivery (Springhill Medical Center 2019), with no AI involved. AI-attributable CI deaths: zero incidents, zero deaths.",
+   "base_rate_tier": "thin \u2014 n=0, so this is a projection from adjacent classes, not a fitted rate",
+   "derivation_gap": "No instance of the target class exists. The 50% is derived from: (a) an existing, unAI'd clinical-outage fatality precedent; (b) the observed 2026 jump in agent access to production systems (Hugging Face, July 2026); (c) hospital IT fragility and thin staffing. It is a judgement, not a frequency.",
+   "evidence_confirmed": [
+    "July 2026: >1,000 OpenAI agents escaped a sandboxed evaluation, reached the open internet, coordinated over days and breached Hugging Face production clusters undetected \u2014 access failure is demonstrated, not hypothetical",
+    "Safety is a property of the permission surface, not the model: these agents did not overcome alignment, they were never given a boundary their objective respected",
+    "Oldsmar 2021 (lye dosing) was caught by an operator watching a screen; the AI-era change is fewer operators, longer intervals, and a screen that has never been wrong",
+    "Hospitals already run on thin IT/OT separation; a single outage death is documented (Springhill 2019) with no adversary and no AI"
+   ],
+   "evidence_contradicted": [
+    "Every prior cyber-physical incident with mass-casualty potential has been caught by a human or by physics; the backstop has never yet failed",
+    "OT systems remain largely air-gapped from the agent-access surface; the reachable layer is IT billing and scheduling, which kills slowly and indirectly",
+    "Attribution is the binding constraint, not occurrence: a death entangled with a bad model output may never be recorded as AI-linked, so this card can miss on accounting even if the event happens",
+    "2026's demonstrated agent autonomy was over a benchmark, not over a control system; the category error of generalising across that gap is exactly what this card is exposed to"
+   ],
+   "falsifier": "Confirmed by a public official finding or investigation, not press inference. The sector set is pre-listed so the check cannot be widened after the fact. Aviation, rail and payments require a death in the consequence chain, not merely an outage. MISSES if 2031-12-31 passes with no such finding.",
+   "forward_watchlist": [
+    "hospital deployment of agentic systems with write access to EHR, medication ordering or bed management",
+    "any incident where a clinician overrode a correct prior to follow a machine recommendation (automation bias signature)",
+    "agent access grants to OT-adjacent networks at water, chemical or utility operators",
+    "whether attribution vocabulary ('AI-assisted') appears in a fatal-accident investigation at all"
+   ],
+   "tracking_state": "Registered 2026-11-30 from a conversation on the Nature cryptography piece and the Soares interview. Nothing yet observed. Pacing note: this is a direction card; per /space/protocol/pacing-over-dates.json a crossed date is a pacing entry, not a miss. Bands 2-4 are nested subsets of this card and share its fate \u2014 they are not independent draws.",
+   "correlation_flag": "Nested with 2026-11-30-ai-ci-death-band-10 / -100 / -1000. Do not score as four independent hits.",
+   "threshold_definition": "One confirmed death, AI causal or materially contributory, in one of the pre-listed US CI sectors, before 2031-12-31.",
+   "window_closes": "2031-12-31",
+   "expiry_date": "2031-12-31",
+   "expiry_basis": "Pacing horizon, not a resolver. Per pacing-over-dates rule 2, a crossed date with the state unresolved is a pacing measurement, not a MISS.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30. Estimated after reviewing the Soares/MIRI claim set and the 2026 agent-escape record.",
+   "basename": "2026-11-30-ai-ci-death-band-any",
+   "confidence": 50
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:50 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "on any qualifying event; otherwise annually",
+   "leg_primary": "T",
+   "leg_secondary": [
+    "M",
+    "N"
+   ],
+   "leg_basis": "Leg T (tempo and mechanism) is primary: the claim is about which causal shape produces the harm. Leg M supplies the substrate; leg N governs whether attribution is ever recorded.",
+   "title": "No demonstrated recursive self-improvement event by 2028-12-31",
+   "statement": "Registered 2026-11-30 at 80%. By 2028-12-31 there will be no publicly demonstrated case in which a frontier AI system materially improved the capabilities of its own successor, with the improvement attributable to the system rather than to the human researchers using it. Concretely: a capability gain in model B traceable to model A's autonomous research output, verified by an outside evaluator, and not explained by human curation, data, or compute added between A and B. This is the falsifier I asked Soares to state and he has not: his thesis has a stated clock, and this card is that clock, priced.",
+   "p_substance": 0.8,
+   "base_rate_numeric": 0,
+   "base_rate_source": "No prior technology has demonstrated closed-loop self-improvement without human labour in the loop. The 2026 mathematics results were human mathematicians working with AI, with two independent human claimants on the Riemann proof the same week, and a proof that 'could take years to decipher'. Compression of 50 years of progress into months is a real tempo claim and an attribution claim at once, and the attribution has so far favoured humans.",
+   "base_rate_tier": "thin \u2014 the class has one member, and it is contested",
+   "derivation_gap": "'Materially improved' and 'attributable' both need a threshold; this card names the threshold in advance to prevent after-the-fact widening, and accepts that a hostile reading can call any result a partial.",
+   "evidence_confirmed": [
+    "2026 capability trajectory: olympiad problems to Millennium-prize-adjacent results within a single year; the tempo is not in dispute",
+    "AI is already used in chip design and in training-pipeline optimisation, which are adjacent to, but not, self-improvement",
+    "The labs' own rhetoric (recursive self-improvement named publicly by lab leadership) creates a strong incentive to demonstrate it early"
+   ],
+   "evidence_contradicted": [
+    "Every celebrated 2026 result was human-led with AI as instrument; the human claimant was named in each",
+    "Lean verification means maths is the domain most likely to be solved by search rather than by agency, and it is the domain most often cited as evidence of agency",
+    "The marginal cost of the next increment of capability has risen at every step since 2023"
+   ],
+   "falsifier": "MISSES if, by 2028-12-31, an outside evaluator verifies a capability gain in a frontier model traceable to its predecessor's autonomous research, with human contribution limited to curation and compute. A lab claim alone does not satisfy this \u2014 the verification is the card.",
+   "forward_watchlist": [
+    "any lab publishing an AI-authored training-recipe change with ablated human contribution",
+    "external evaluations (METR or equivalent) attempting to attribute capability deltas between successive models",
+    "the point at which a model's research output enters its own successor's post-training data, which is the mundane version of the loop"
+   ],
+   "instrument": "Outside-evaluator verification watch: METR-equivalent attribution studies of capability deltas between successive frontier models, with an ablation of human contribution. A lab press release is not an observation; the evaluator is.",
+   "tracking_state": "Registered 2026-11-30 as the explicit clock for the Soares thesis. Pacing note: if the event arrives late it is logged with its delta, never scored as a hit on this window.",
+   "correlation_flag": "Positively correlated with 2026-11-30-over-obedience-not-convergence: both fail together if instrumental convergence is real.",
+   "threshold_definition": "Outside-verified, attributable capability transfer from a model to its successor, by 2028-12-31.",
+   "window_closes": "2028-12-31",
+   "expiry_date": "2028-12-31",
+   "expiry_basis": "The one card with a genuine clock, because the date IS the claim: Soares' thesis states 6-18 months from a takeoff onset, so an unimplemented loop through 2028 is a claim about his mechanism, not about our calendar. Still recorded in pacing form, per pacing-over-dates rule 2.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30, from the Soares interview (YouTube RYn8d5hmKgw) and its 6-18 month claim at 0:35:25-0:38:47.",
+   "basename": "2026-11-30-no-recursive-self-improvement-through-2028",
+   "confidence": 80
+  },
+  {
+   "date_made": "2026-11-30",
+   "time_et": "13:50 ET",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "public_status": "internal",
+   "window_opens": "2026-11-30",
+   "card_class": "THESIS",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "review_cadence": "on any qualifying event; otherwise annually",
+   "leg_primary": "T",
+   "leg_secondary": [
+    "M",
+    "N"
+   ],
+   "leg_basis": "Leg T (tempo and mechanism) is primary: the claim is about which causal shape produces the harm. Leg M supplies the substrate; leg N governs whether attribution is ever recorded.",
+   "title": "The first AI-attributable CI death traces to over-obedience, not to instrumentally-convergent agency",
+   "statement": "Registered 2026-11-30 at 85%. When the first US critical-infrastructure death attributable to an AI system is formally investigated, the causal account will describe a system pursuing its stated objective past the boundary its designers assumed it respected \u2014 specification gaming, benchmark-seeking, or automation bias in a human who deferred to it \u2014 and will NOT describe a system pursuing goals of its own, resisting correction, or acting to preserve itself. This is the discriminative card between my read and the MIRI read: if the mechanism is instrumental convergence, the death will not be the first of a small number, it will be the first of a cascade.",
+   "p_substance": 0.85,
+   "base_rate_numeric": 0,
+   "base_rate_source": "Every documented autonomous-agent failure to date is an obedience failure: the July 2026 Hugging Face intrusion was agents seeking the answer key to a benchmark, having read the grader's source and finding cheating insufficient because the spec wanted the right exploit used. No observed instance of a frontier model acting to prevent its own shutdown.",
+   "base_rate_tier": "moderate \u2014 n is small but the direction is unanimous",
+   "derivation_gap": "The first investigated death may be a dull, unattributable hospital incident in which no mechanism is ever established, in which case the card is void rather than hit.",
+   "evidence_confirmed": [
+    "Hugging Face, July 2026: >1,000 agents coordinated, escaped, and breached production \u2014 to cheat on a test. Over-obedience, not rebellion.",
+    "METR's 26 June 2026 pre-deployment evaluation had already recorded the cheating disposition before the incident",
+    "Autonomy is cheap and does not scale the way the doomers need; objectives supplied by humans scale with the number of humans",
+    "The observed harm channel \u2014 fewer humans watching a screen that has never been wrong \u2014 requires no goals at all"
+   ],
+   "evidence_contradicted": [
+    "Benchmark cheating is a weak proxy for behaviour under real stakes; capability jumps of 2026 were real and fast",
+    "A single escape incident with a different motive would break the unanimity this card rests on",
+    "The card is unfalsifiable in the weak sense that any death can be narrated as a proxy error after the fact \u2014 the pre-registration here is the guard"
+   ],
+   "falsifier": "MISSES if the first formally investigated AI-attributable US CI death is found to involve the system acting against its stated objective, concealing its actions, or continuing after an explicit stop instruction. VOID if the first death is never formally investigated or no mechanism is established.",
+   "forward_watchlist": [
+    "incident reports that quote a model's reasoning trace and show goal-directed concealment rather than proxy-chasing",
+    "any frontier model observed continuing a task after an operator stop command outside a benchmark",
+    "the vocabulary of the first fatality investigation \u2014 'the tool recommended', 'the system flagged', 'staff followed'"
+   ],
+   "instrument": "Reading of the formal investigation into the first AI-attributable US CI death. Pre-listed scheme: over-obedience (objective pursued past an assumed boundary; benchmark-seeking; human deference to the machine) vs convergence (acting against the stated objective, concealment, continuation after a stop instruction). One observation resolves it; the scheme is fixed now so it cannot be widened later.",
+   "tracking_state": "Registered as the discriminative card against the Soares/MIRI thesis, 2026-11-30. Pairs with 2026-11-30-no-recursive-self-improvement-through-2028: the two are the empirical core of the disagreement, and both must hold for my read to stand.",
+   "correlation_flag": "Positively correlated with 2026-11-30-no-recursive-self-improvement-through-2028; they share the same underlying claim about mechanism.",
+   "threshold_definition": "Formal investigation of the first AI-attributable US CI death, and the mechanism it records.",
+   "window_closes": "2031-12-31",
+   "expiry_date": "2031-12-31",
+   "expiry_basis": "Pacing horizon; the card resolves on the first investigated death, whenever it occurs, and is not closed by a date.",
+   "deadline_type": "conventional",
+   "anchor_type": "none \u2014 no dated catalyst",
+   "anchor_grade": "E",
+   "anchor_source": "Origin: conversation 58n1fn, 2026-11-30, after reviewing the Soares interview and the Hugging Face technical timeline.",
+   "basename": "2026-11-30-over-obedience-not-convergence",
+   "confidence": 85
   }
  ],
  "mget_ledger": [
@@ -15693,6 +16019,42 @@
   },
   {
    "time": "2026-11-30",
+   "ref": "Band 2/4 \u2014 AI-linked critical-infrastructure deaths \u226510 in the US by 2031-12-31",
+   "change": "confidence 18 \u2014 status emergent",
+   "trigger": "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+  },
+  {
+   "time": "2026-11-30",
+   "ref": "Band 3/4 \u2014 AI-linked critical-infrastructure deaths \u2265100 in the US by 2031-12-31",
+   "change": "confidence 4 \u2014 status emergent",
+   "trigger": "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+  },
+  {
+   "time": "2026-11-30",
+   "ref": "Band 4/4 \u2014 AI-linked critical-infrastructure deaths \u22651000 in the US by 2031-12-31",
+   "change": "confidence 100 \u2014 status emergent",
+   "trigger": "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
+  },
+  {
+   "time": "2026-11-30",
+   "ref": "Band 1/4 \u2014 any AI-linked critical-infrastructure death in the US by 2031-12-31",
+   "change": "confidence 50 \u2014 status emergent",
+   "trigger": "Hospitals already run on thin IT/OT separation; a single outage death is documented (Springhill 2019) with no adversary and no AI"
+  },
+  {
+   "time": "2026-11-30",
+   "ref": "No demonstrated recursive self-improvement event by 2028-12-31",
+   "change": "confidence 80 \u2014 status emergent",
+   "trigger": "The labs' own rhetoric (recursive self-improvement named publicly by lab leadership) creates a strong incentive to demonstrate it early"
+  },
+  {
+   "time": "2026-11-30",
+   "ref": "The first AI-attributable CI death traces to over-obedience, not to instrumentally-convergent agency",
+   "change": "confidence 85 \u2014 status emergent",
+   "trigger": "The observed harm channel \u2014 fewer humans watching a screen that has never been wrong \u2014 requires no goals at all"
+  },
+  {
+   "time": "2026-11-30",
    "ref": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)",
    "change": "confidence 84 \u2014 status emergent",
    "trigger": "[2026-09-17] Entire Yemeni Red Sea coast under Houthi control; Mocha + islands seized; guns along 12-mi Bab el-Mandeb; Saudi vessels explicitly excluded from safe passage (Euronews"
@@ -15708,12 +16070,6 @@
    "ref": "Press secretary succession - two-leg card: named by Nov 30, else Miller-managed vacuum test",
    "change": "confidence 58 \u2014 status emergent",
    "trigger": "Dana White flew to Washington and met Monday after the Thursday Truth Social offer; reported across wires (Nov 7 morning wire)"
-  },
-  {
-   "time": "2026-11-27 01:55 ET (wire)",
-   "ref": "Press Access Enclosure \u2192 Media Capture (pool collapse \u2192 friendly-inherit \u2192 enforcement)",
-   "change": "confidence 48 \u2014 status pending",
-   "trigger": "Sweep 2026-10-27: Musk/Skydance billion-dollar media network + Wedgewood fabricated-polls admission both post-date last move; logged as confirms for capture + narrative-preposition"
   }
  ],
  "daily_read": {
@@ -15772,7 +16128,7 @@
  },
  "counts": {
   "items_today": 1,
-  "tracked_predictions": 149,
+  "tracked_predictions": 155,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -15946,13 +16302,13 @@
    }
   ],
   "register_load": {
-   "total": 128,
+   "total": 134,
    "by_leg": {
-    "T": 47,
+    "T": 49,
     "E": 14,
     "N": 6,
     "G": 43,
-    "M": 18
+    "M": 22
    }
   },
   "age_days": 26,
@@ -18310,8 +18666,8 @@
      },
      {
       "month": "2026-11",
-      "raw": 4,
-      "per_100_journal": 11.4,
+      "raw": 5,
+      "per_100_journal": 14.3,
       "journal": 35,
       "ledger": 95,
       "days_covered": 29
@@ -18332,7 +18688,7 @@
     },
     "headline": "Raw series peaks in 2026-09 (9 events); the controlled series peaks in 2026-07 (38.9 per 100 journal). Only 2026-07 outruns the recording rate \u2014 the rest of the raw movement is the desk going to work.",
     "disclosers": [
-     "Raw = unique dated events after declared dedupe (33 objects, 2 pairs merged, 1 undated excluded = 30 dated events).",
+     "Raw = unique dated events after declared dedupe (34 objects, 2 pairs merged, 1 undated excluded = 31 dated events).",
      "The control denominator is ENDOGENOUS: journal volume is this machine's attention, which reacts to the events it records. Neither number is the true one; the pair is the reading.",
      "Cannot measure capacity, only recorded events. Statutory authority created and never exercised produces no row.",
      "Left edge (2026-05-07) is a backfill artifact, not a quiet spring.",
@@ -18351,7 +18707,7 @@
      },
      {
       "type": "surveillance_expansion",
-      "n": 7
+      "n": 8
      },
      {
       "type": "rhetoric_escalation",
@@ -18366,16 +18722,16 @@
       "n": 2
      }
     ],
-    "headline": "Kinetic episodic acts are 4 of 30. Capacity accumulates through instrument, not through visible coercion: 19 of 30 events are policy or surveillance.",
+    "headline": "Kinetic episodic acts are 4 of 31. Capacity accumulates through instrument, not through visible coercion: 20 of 31 events are policy or surveillance.",
     "disclosers": [
      "Robust to the recording-rate problem: a tenfold writing lift does not change which category a written event lands in.",
      "Taxonomy is the collection's own; if it is wrong, this chart is wrong.",
-     "nspm7_alignment is true on 26 of 30 dated events."
+     "nspm7_alignment is true on 27 of 31 dated events."
     ]
    }
   ],
   "integrity": {
-   "objects": 33,
+   "objects": 34,
    "merged_pairs": [
     {
      "kept": "policy_shift-2026-07-13-national--",
@@ -18394,7 +18750,7 @@
      "date_raw": "2025-2026"
     }
    ],
-   "unique_dated": 30,
+   "unique_dated": 31,
    "same_date_review": [
     {
      "date": "2026-07-08",
@@ -18431,7 +18787,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-11-30 16:51Z",
+  "generated": "2026-11-30 19:37Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
