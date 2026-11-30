@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-11-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-11-30T11:50 ET"
+  "generated_stamped": "2026-11-30T11:51 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -3073,7 +3073,7 @@
    "date_made": "2026-10-27",
    "time_et": "00:45",
    "statement": "Russia's wartime relationship with North Korea will contract materially by end-2027 \u2014 either the war ends in a settlement, or Russian demand for NK munitions/labor/troops falls by a third or more, or both. That contraction will NOT produce Korean unification, and will NOT produce a regime-threatening crisis, within the window. Instead the dominant observable response will be increased North Korean dependence on China, measured by trade share, high-level exchange frequency, and Chinese diplomatic shielding. Rationale: (1) NK is nuclear-armed and no nuclear-armed state has dissolved under economic pressure \u2014 the GDR analogue fails on the single decisive variable; (2) both governments have abolished unification as operative policy, NK constitutionally and Seoul doctrinally, so no political vehicle exists on either side; (3) the patron swap is already observably underway \u2014 Kim's Oct 24 2026 Dandong crossing over a new bridge, six days before the Russian ceasefire took effect, framed by the FT as reassurance against over-reliance on Moscow; (4) base rate for patron-withdrawal-to-unification across modern partitions is roughly one case (Germany) out of many, and that case was an unarmed state.",
-   "confidence": 74,
+   "confidence": 72,
    "status": "emergent",
    "card_class": "EVENT",
    "resolution": "unresolved",
@@ -5782,7 +5782,7 @@
    "leg_basis": "procedural disclosure",
    "deadline_type": "conventional",
    "basename": "2026-12-03-huang-senate-public-testimony",
-   "confidence": 72,
+   "confidence": 62,
    "tracking_state": "Two days out. Public Senate session scheduled with a title and a sole witness; House closed panels 1 Dec. Not yet an appearance; confirmer tests the appearance, not the scheduling."
   },
   {
@@ -7796,6 +7796,20 @@
   }
  ],
  "mget_ledger": [
+  {
+   "date": "2026-11-30",
+   "time_et": "11:55",
+   "track": "Article I oversight / the strategic firm as protected substrate",
+   "mget_legs_tested": [
+    "E: ownership of the substrate \u2014 a public strategic function administered inside a private firm",
+    "G: can institutions still produce decisions anyone accepts"
+   ],
+   "verdict": "confirms",
+   "reasoning": "Nvidia's CEO testifies behind closed doors to three House committees on 1 December and in public to Senate Banking on 3 December, at a hearing titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls', as the sole witness. He returns to the job after disclosing an affair with a woman reported to be under counterintelligence investigation; the firm faces a California subpoena over whether chips reached China; Gigabyte has traced banned Nvidia chips found in China to a Malaysian customer. The President's framing \u2014 'we want to protect our geniuses' \u2014 and the White House's dismissal of the affair's security risk are the operative facts.\n\nThis is an E-leg event, not a scandal event. The question enclosure asks is not whether private ownership exists but whether a PUBLIC FUNCTION has been converted into a closed holding whose continuity is protected by the state that is supposed to oversee it. Export control is a sovereign function. It is now administered substantially through the compliance apparatus of the firm being controlled, and the firm's leadership has been designated an asset whose failure cannot be allowed. Oversight has become management: the hearing examines the firm, and the executive's stated instinct is to shield the person.\n\nThe G reading is narrower and cuts the other way: the Senate is in fact holding a public hearing with a transcript, and a state subpoena is live. Institutions are still producing a forum. What has changed is the expected outcome \u2014 the forum is priced for continuity, not for consequence. That is a confirm on E and a strain, not a break, on G: the decision capacity exists and its direction is being set outside the chamber.",
+   "forward_signal": "1) Whether the 3 December hearing is public with a transcript inside five days, and whether the questions reach the Alice Huang counterintelligence question or stop at export-control procedure. 2) What the California subpoena produces, and whether it lands before the hearing. 3) Any tightening of the Singapore/Malaysia transshipment route \u2014 the step from testimony to machinery. 4) Whether Nvidia's board's reinstatement of Huang survives the testimony; a board that reverses under congressional pressure prices the protection differently from one that does not. 5) The counter-case: a strategic firm punished structurally rather than administratively. None observed in this cycle.",
+   "confidence_moves": "None today. Same-day self-assessment ban (P22-T): evidence logged unscored. Card 2026-12-03-huang-senate-public-testimony carries the scheduling facts only; no score change.",
+   "basename": "2026-11-30-huang-substrate-oversight"
+  },
   {
    "date": "2026-11-27",
    "time_et": "01:40",
@@ -15679,12 +15693,6 @@
   },
   {
    "time": "2026-11-30",
-   "ref": "Huang appears before Senate Banking on 3 December, in public",
-   "change": "confidence 72 \u2014 status pending",
-   "trigger": "2026-11-30: Nvidia faces California subpoena over whether chips reached China; Gigabyte traces banned Nvidia chips found in China to a Malaysian customer (Reuters) \u2014 the export-con"
-  },
-  {
-   "time": "2026-11-30",
    "ref": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)",
    "change": "confidence 84 \u2014 status emergent",
    "trigger": "[2026-09-17] Entire Yemeni Red Sea coast under Houthi control; Mocha + islands seized; guns along 12-mi Bab el-Mandeb; Saudi vessels explicitly excluded from safe passage (Euronews"
@@ -15694,12 +15702,6 @@
    "ref": "Iran escalation Node 1: a new named operational phase opens before the 120th Congress is seated \u2014 by any party",
    "change": "confidence 56 \u2014 status pending",
    "trigger": "2026-11-30: second IRGC mine-laying USV destroyed by US aircraft in Hormuz (CENTCOM, 29 Nov), one week after CENTCOM said routes were cleared; rial past 3,000,000/USD, 88.7% YoY in"
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "Korea \u2014 Russia's contraction produces a patron swap, not unification (and not regime collapse)",
-   "change": "confidence 74 \u2014 status emergent",
-   "trigger": "2026-11-30: Kim Jong Un accepts Xi's invitation for his first state visit to China \u2014 second Xi meeting this year \u2014 announced days before an expected Xi-Trump summit and after Kim d"
   },
   {
    "time": "2026-11-27 13:45 ET (afternoon wire, evidence only)",
@@ -15769,7 +15771,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 149,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -18311,7 +18313,7 @@
       "raw": 4,
       "per_100_journal": 11.4,
       "journal": 35,
-      "ledger": 94,
+      "ledger": 95,
       "days_covered": 29
      }
     ],
@@ -18429,7 +18431,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-11-30 16:50Z",
+  "generated": "2026-11-30 16:51Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
