@@ -1,5 +1,12 @@
 # Changelog
 
+### v4.43 — the data dictionary can no longer take the board down
+- **Regression, cause, and it was mine.** The seven v4.42 dictionary entries were appended to the `DICT` literal with trailing double commas on six of them and no comma at all on the seventh. Both are legal JavaScript — `[a],,[b]` is an array elision and `[a][b]` is an index expression — so the page parsed, `DICT` gained `undefined` members, `render()` threw at `DICT.map(r=>r[0])`, and the outer catch around the data layer replaced the entire board with **"Data layer did not load: Cannot read properties of undefined (reading '0')"** above the static shell. Every viewer saw a blank dashboard; 176 pre-push checks were green.
+- **Fixed:** the commas are restored and `DICT` evaluates to 50 rows, all three-string. Counted and printed rather than assumed.
+- **The dictionary can no longer be a single point of failure.** The `dictBody` render is wrapped, filters non-array rows, and prints how many entries it withheld; a dictionary error can take down the dictionary row, never the board.
+- **New gate `dict.entries`:** the gate parses the `DICT` literal out of the promoted page in a sandbox, requires every entry to be a present, three-string row, fails on any hole or elision, fails on a double comma anywhere in the literal, and warns if the dictionary has shrunk below 20 entries. Structural validity of a data literal is now checked as data, not trusted as source.
+- No reading moved. M 96.6, E 11.8, G 4.5, T 82 unchanged.
+
 ### v4.42 — Leg 2 gets a numerator and still refuses to read
 - **New section 2.6.** The three credential series are now on the board, fetched from the NCES Digest of Education Statistics 2023 and parsed at build time by `build_leg2.py` (run inside `sync_data.sh`): J.D. first-professional degrees (18 points, table 324.10), doctor's degrees and master's degrees (45 points each, annual since 1948, table 318.10). Both source tables are cached in the repo, so a failed fetch cannot silently empty the panel.
 - **The refusal is the release.** The law numerator peaked in 2012-13 at 47,246 and reads 36,401 for 2021-22 — 23% off peak — which is a fact about the legal profession, not yet a fact about the leg. Master's and doctorates sit at their series maxima. None of it is a pressure reading: a numerator with no denominator and no absorption term is a civilisation trajectory, and level always rises. That is precisely how the A-team leg failed (72% of cases, 9 of 14 non-ruptures). Leg 2 therefore still reports **unpopulated** and the panel prints why.
