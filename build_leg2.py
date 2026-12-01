@@ -20,10 +20,10 @@ OUT = os.path.join(HERE, "leg2_panel.json")
 
 SOURCES = {
     "318.10": ("https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
-               "nces_318_10_cache.html",
+               os.path.join("leg2_cache", "nces_318_10.html"),
                "NCES Digest 2023, Table 318.10"),
     "324.10": ("https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
-               "nces_324_10_cache.html",
+               os.path.join("leg2_cache", "nces_324_10.html"),
                "NCES Digest 2023, Table 324.10"),
 }
 
@@ -46,7 +46,7 @@ def _valid(body):
 
 def fetch(key):
     url, cache, label = SOURCES[key]
-    path = os.path.join(HERE, cache)
+    path = os.path.join(HERE, cache) if not os.path.isabs(cache) else cache
     if os.path.exists(path):
         body = open(path, "rb").read()
         if not _valid(body):

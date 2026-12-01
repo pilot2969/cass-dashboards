@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.42 — Leg 2 gets a numerator and still refuses to read
+- **New section 2.6.** The three credential series are now on the board, fetched from the NCES Digest of Education Statistics 2023 and parsed at build time by `build_leg2.py` (run inside `sync_data.sh`): J.D. first-professional degrees (18 points, table 324.10), doctor's degrees and master's degrees (45 points each, annual since 1948, table 318.10). Both source tables are cached in the repo, so a failed fetch cannot silently empty the panel.
+- **The refusal is the release.** The law numerator peaked in 2012-13 at 47,246 and reads 36,401 for 2021-22 — 23% off peak — which is a fact about the legal profession, not yet a fact about the leg. Master's and doctorates sit at their series maxima. None of it is a pressure reading: a numerator with no denominator and no absorption term is a civilisation trajectory, and level always rises. That is precisely how the A-team leg failed (72% of cases, 9 of 14 non-ruptures). Leg 2 therefore still reports **unpopulated** and the panel prints why.
+- **Missing terms named on the panel:** the statutory denominator (authorised judgeships, IPEDS tenure-line faculty, BLS professional-managerial posts — FJC serves its chronology by script, so it needs a parser), absorption (NALP since 1974, SED commitments; no pre-1974 cohort match), and time-to-seat (leg 2c), the outlet half that can be built from dated events in days and would give the leg its first live reading.
+- **New gates:** `leg2.panel`, `leg2.channels`, `leg2.trend` (the gate re-derives the log-linear fit independently), `leg2.noclaim` (the leg must read unpopulated and the page must print the word), `leg2.missing`, `leg2.independent`, `leg2.render` per page.
+- **Dictionary:** seven terms added — Leg 2 / elite overproduction, Numerator, Denominator, Absorption, Unpopulated, Trend residual, Time-to-seat.
+- No other reading moved. M 96.6, E 11.8, G 4.5 and T unchanged; nothing in the model reads this panel.
+
 ### v4.41 — M leg refreshed to 2026-11-23; the cost-of-base spike has fully unwound
 - `build_m_flow.py --fetch` run against FRED on 2026-11-29. The M index now reads **96.6** for week 2026-W48 (obs 11-23), against **108.4** as of 11-09 — a 12-point gap that was fourteen days of unpublished movement, not a correction.
 - **The spike is over, on the tape.** Peak 126.5 on 2026-10-05; four-week delta **−26.0**, one-week −3.3, twelve-week −1.0. Brent 135.51 (10-02) → 91.80 (11-24), −32%; retail gasoline 4.354 → **3.642**; diesel 6.199 → **5.695**. The index is back to June levels (2026-06-15 read 94.9) and remains far above its July trough of 80.4.
