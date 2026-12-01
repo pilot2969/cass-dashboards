@@ -1349,7 +1349,7 @@ function renderDebtService(ds){
       h.map(r=>({k:r.y,x:String(r.y),v:r.pct,y:r.y,
         t:'FY'+r.y+' · net interest '+r.pct.toFixed(2)+'% of GDP'})),
       r=>'<b>FY'+r.y+'</b> — federal net interest outlays were <b>'+Number(r.v).toFixed(2)+'% of GDP</b>.');
-    if($('dbNote')) $('dbNote').innerHTML='<b>How to read it.</b> The big number is federal net interest outlays over nominal GDP for the latest fiscal year the series carries, '<+
+    if($('dbNote')) $('dbNote').innerHTML='<b>How to read it.</b> The big number is federal net interest outlays over nominal GDP for the latest fiscal year the series carries, '+
       'the year in which the state paid this much simply to stand still. It has gone from <b>'+pr.pct.toFixed(2)+'%</b> in '+pr.year+
       ' to <b>'+lt.pct.toFixed(2)+'%</b> in '+lt.year+' — up <b>'+d.change_pt.toFixed(2)+' points</b>, or '+d.change_pct.toFixed(0)+
       '% — while the debt held by the public rose by about a sixth over the same ten years. The stock of debt grew modestly; the bill for carrying it did not.'+

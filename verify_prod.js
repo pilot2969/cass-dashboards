@@ -511,6 +511,17 @@ async function main(){
       const C=dd.counts||{};
       let REC={}; try{ REC=JSON.parse(fs.readFileSync(path.join(DIR,'record.json'),'utf8')); }catch(e){}
 
+      // every panel note must render prose, not a bare JS value. 2026-12-01: a stray '<'
+      // in the debt-service note turned a string concatenation into a comparison, so
+      // dbNote printed "true". Valid JS, no throw, every other check green — the
+      // debt.nodial check reads dbNote *plus* the surrounding panel, so it passed anyway.
+      {
+        const BARE=/^(true|false|undefined|null|NaN|Infinity|\[object Object\]|-?\d+(\.\d+)?)$/;
+        const bad=q('[id$="Note"]').map(n=>txt(n.textContent)).filter(t=>t&&!['-','\u2013','\u2014'].includes(t)&&(BARE.test(t)||t.length<40));
+        bad.length?fail('render.note-text:'+f,`note(s) rendering a bare value or fragment: ${bad.map(t=>'"'+t.slice(0,30)+'"').join(', ')}`)
+                 :pass('render.note-text:'+f,`${q('[id$="Note"]').length} panel note(s) render prose`);
+      }
+
       // ledger: group counts must sum to the export, and no row may be undated
       {
         const n=(dd.mget_ledger||[]).length;
@@ -858,6 +869,17 @@ async function main(){
                 :pass('render.containers-filled:'+f,`${must.length} live container(s) filled`);
     const dh=[...doc.querySelectorAll('[id$="-host"]')].filter(h=>h.innerHTML.trim()==='').map(h=>h.id);
     if(dh.length)warn('render.legacy-host:'+f,`unused host div(s): ${dh.join(', ')} — cards mount elsewhere; cosmetic`);
+
+    // 3b. panel notes must render prose, not a bare JS value. 2026-12-01: a stray
+    // '<' on the debt-service note turned a string concatenation into a comparison,
+    // so dbNote rendered "true". Valid JS, no throw, 200+ checks green. A rendered
+    // type name is never prose: catch it here.
+    const BARE=/^(true|false|undefined|null|NaN|Infinity|\[object Object\]|-?\d+(\.\d+)?)$/;
+    const badNotes=[...doc.querySelectorAll('[id$="Note"]')].map(n=>({id:n.id,t:txt(n.textContent)}))
+      .filter(o=>o.t&&!['-','\u2013','\u2014',''].includes(o.t)&&(BARE.test(o.t)||o.t.length<40))
+      .map(o=>o.id+'="'+o.t.slice(0,30)+'"');
+    badNotes.length?fail('render.note-text:'+f,`note(s) rendering a bare value: ${badNotes.join(', ')}`)
+                 :pass('render.note-text:'+f,'panel notes render prose');
 
     // 4. fallback banners must be suppressed when live data rendered
     const fb=[...doc.querySelectorAll('[id$="-fallback"]')].filter(n=>n.style.display!=='none');
