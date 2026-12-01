@@ -5,13 +5,15 @@ terms: 7 generated from /space/term
 flow_panel: 31 dated events, 2 merged, 1 undated, 2 review candidate(s)
 leg2_panel: numerator channels built (see leg2_panel.json)
 m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76)
+debt_service: FY2026 net interest 4.11% of GDP (rank 80 of 80; FY2016 2.28%)
 leg_g: 13 withdrawals over 2026-09-04
 watch: 78 active, next expiry 2026-11-20
-regenerated: 10 movers, history through 2026-12-01, stamped 2026-12-01T12:14 ET
-deploy-serialization: clear (last run: completed:6b14ebe)
+regenerated: 10 movers, history through 2026-12-01, stamped 2026-12-01T12:22 ET
+stranded commits detected: 3 — completing interrupted push
+deploy-serialization: clear (last run: completed:00e2d98)
 staging gate: JSON valid
 daily_read cards parsed: 8
-promoted: preview.html -> Internal Telemetry.html (282965 bytes, staging furniture: none)
+promoted: preview.html -> Internal Telemetry.html (292009 bytes, staging furniture: none)
 Not implemented: navigation to another Document
 [PASS] schema.complete                                         all 162 predictions carry the card schema
 [PASS] schema.resolution_dates                                 every scored outcome is dated
@@ -123,7 +125,13 @@ Not implemented: navigation to another Document
 [PASS] record.expiry_not_promoted                              no expiry is scored as a hit
 [PASS] flow.m.bars:Internal Telemetry.html                     30 weekly bars in the M sparkline
 [PASS] flow.gauges:Internal Telemetry.html                     M 96.6 · E 13.9 · G 4.4
-[PASS] docs.changelog:Internal Telemetry.html                  footer v4.43 has a change-log entry
+[PASS] debt.service:Internal Telemetry.html                    panel 4.11% = debt_service.json (FY2026)
+[PASS] debt.series:Internal Telemetry.html                     80 annual bars = 80 in the export
+[PASS] debt.read:Internal Telemetry.html                       sparkline read line carries a dated fiscal year and a share of GDP
+[PASS] debt.nodial:Internal Telemetry.html                     panel states it carries no dial and feeds no leg
+[PASS] debt.rank                                               rank 80 of 80 recomputed from the series
+[PASS] debt.noleg                                              no forecast card reads the debt-service series
+[PASS] docs.changelog:Internal Telemetry.html                  footer v4.45 has a change-log entry
 [PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-01
 [PASS] prose.no-class-tokens:Target Panel Mock.html            no internal class tokens in prose
 [PASS] prose.no-raw-markdown:Target Panel Mock.html            no unrenderable markdown
@@ -190,7 +198,13 @@ Not implemented: navigation to another Document
 [PASS] record.expiry_not_promoted                              no expiry is scored as a hit
 [PASS] flow.m.bars:preview.html                                30 weekly bars in the M sparkline
 [PASS] flow.gauges:preview.html                                M 96.6 · E 13.9 · G 4.4
-[PASS] docs.changelog:preview.html                             footer v4.43 has a change-log entry
+[PASS] debt.service:preview.html                               panel 4.11% = debt_service.json (FY2026)
+[PASS] debt.series:preview.html                                80 annual bars = 80 in the export
+[PASS] debt.read:preview.html                                  sparkline read line carries a dated fiscal year and a share of GDP
+[PASS] debt.nodial:preview.html                                panel states it carries no dial and feeds no leg
+[PASS] debt.rank                                               rank 80 of 80 recomputed from the series
+[PASS] debt.noleg                                              no forecast card reads the debt-service series
+[PASS] docs.changelog:preview.html                             footer v4.45 has a change-log entry
 [PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-01
 
-prepush: 177 pass, 2 warn, 0 FAIL
+prepush: 189 pass, 2 warn, 0 FAIL

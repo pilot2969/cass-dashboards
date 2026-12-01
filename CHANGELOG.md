@@ -1,5 +1,11 @@
 # Changelog
 
+### v4.45 — the debt-service panel renders, and a panel can no longer blank the board
+- **Regression, second of the same shape in one day.** The 2.4c sparkline was handed rows in the shared `{k,x,v,y,t}` shape, and its read-line function asked for `r.pct`. The mismatch threw inside `mountSpark` on the first `say()`; because the debt panel renders from inside `renderFlowGauges`, the exception reached the outer data-layer catch and replaced the board with "Data layer did not load".
+- **Fixed:** the read line uses `r.v`. **Isolated:** `renderDebtService` is called behind its own try/catch and prints its failure on the panel face, so a panel-level throw costs one panel, not the dashboard.
+- **New gate `debt.read`:** the sparkline read line must carry a dated fiscal year and a share of GDP after render — the exact seam that broke.
+- `debt_service.json` rebuilt from its committed cache: 1947–2026, latest FY2026 at 4.11% of GDP, rank 80 of 80. No reading moved.
+
 ### v4.44 — the state's own bill goes on the board, with its failed test attached
 - **New section 2.4c.** Federal net interest outlays as a share of GDP, 1947 to FY2026, built by `build_debt_service.py` from FRED `FYOINT` over `GDP` and cached in the repo. It reads **4.11% of GDP** for FY2026, against **2.28%** in FY2016 — up 1.84 points, or 81%, while debt held by the public rose about a sixth. The stock grew modestly; the bill for carrying it did not. Every year in the series is a new high: FY2026 is 80th of 80.
 - **It is published as a fiscal fact, not as a signal.** The desk tested the wider ten-metric block this series comes from against the rupture corpus on 2026-12-01 and it **failed**: the composite is 50% explained by the linear year, its peak correlates 0.86 with the window's start year, and the one-line rule "year above 1998" separates the same windows perfectly. Two of fifty-nine years clear one sigma. So the panel carries no dial, moves no leg score, and prints the reason it has no dial rather than leaving the reader to assume one. Verdict object: `/space/backtest/dalio-supply-block-first-backtest.json`.

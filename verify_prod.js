@@ -752,6 +752,9 @@ async function main(){
           const bars=q('#dbSpark b').length;
           bars===ds.history.length?pass('debt.series:'+f,`${bars} annual bars = ${ds.history.length} in the export`)
                                   :fail('debt.series',`${bars} bar(s) rendered vs ${ds.history.length} annual points`);
+          const read=txt(gid('dbRead')?.textContent||'');
+          ((/FY[0-9]{4}/.test(read))&&(/% of GDP/.test(read)))?pass('debt.read:'+f,'sparkline read line carries a dated fiscal year and a share of GDP')
+            :fail('debt.read',`sparkline read line is "${read.slice(0,60)}" — the defSay/row shape does not line up`);
           const note=txt(gid('dbNote')?.textContent||'')+' '+txt(gid('dbBig')?.parentElement?.textContent||'');
           const hasNoDial=/no dial/i.test(note), hasNoFeed=/moves? no leg|not a leg reading|feeds no leg|moves no leg score/i.test(note);
           (hasNoDial&&hasNoFeed)?pass('debt.nodial:'+f,'panel states it carries no dial and feeds no leg')
