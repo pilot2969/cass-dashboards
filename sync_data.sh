@@ -496,6 +496,18 @@ try:
 except Exception as e:
     print("WARN flow_panel:", e)
 
+# 2026-12-01 LEG 2 NUMERATOR: leg 2 was 'unpopulated' for four weeks because it was
+# specified as one instrument doing two jobs (historical ratio + live queue read) and
+# neither could be built. build_leg2.py now puts the NUMERATOR series on the board from
+# the NCES Digest, parsed at build time and cached, and deliberately publishes no ratio,
+# no band and no leg status — the leg still reads unpopulated until a denominator and an
+# absorption term exist. A WARN here is not fatal: the panel prints the cache date.
+try:
+    _sp.run(["python3","build_leg2.py"],check=True,capture_output=True)
+    print("leg2_panel: "+open("leg2_panel.json").read()[:0]+"numerator channels built (see leg2_panel.json)")
+except Exception as e:
+    print("WARN leg2_panel:", e)
+
 # 2026-11-11 M-LEG FLOW: M was the one leg with a mechanism claim and no series.
 # build_m_flow.py indexes Brent, retail gasoline and diesel to a stated baseline week
 # from a COMMITTED cache (m_flow_cache.json), so an offline build dates what it has
@@ -754,11 +766,11 @@ PY2
 # for the daily_read panel; it must be committed with the generated artifacts or
 # the repo copy silently diverges from what was parsed (morning-wire incident:
 # rewrite landed after push -> deployed panel stale while local file current).
-git add data.json history.json preview.html "Daily Read.md" Daily\ Read\ 20*.md archive/ archive.html build_archive.py sync_data.sh verify_prod.js archive.log "Internal Telemetry.html" institutions.json mget_state.json internal_cards.txt outage_panel.json outage_ledger.csv build_outage.py
+git add data.json history.json preview.html "Daily Read.md" Daily\ Read\ 20*.md archive/ archive.html build_archive.py sync_data.sh verify_prod.js archive.log "Internal Telemetry.html" institutions.json mget_state.json internal_cards.txt outage_panel.json outage_ledger.csv build_outage.py leg2_panel.json build_leg2.py leg2_law_series.json nces_318_10_cache.html
 # v3.11.1: the commit trailer asserted "(data-only)" on every run, including releases
 # that changed the footer version and the dictionary — a label that contradicts the
 # artifact it sits on. Derive it from the tree: shell/dictionary/README changed = release.
-if git diff --cached --name-only | grep -qE '^(Internal Telemetry\.html|index\.html|command\.html|archive\.html|README\.md|CHANGELOG\.md|style\.css|verify_prod\.js|sync_data\.sh|mget_state\.json|institutions\.json|build_outage\.py|outage_panel\.json)$'; then
+if git diff --cached --name-only | grep -qE '^(Internal Telemetry\.html|index\.html|command\.html|archive\.html|README\.md|CHANGELOG\.md|style\.css|verify_prod\.js|sync_data\.sh|mget_state\.json|institutions\.json|build_outage\.py|outage_panel\.json|leg2_panel\.json|build_leg2\.py|leg2_law_series\.json|nces_318_10_cache\.html)$'; then
   _KIND="release"
 else
   _KIND="data-only"

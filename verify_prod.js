@@ -373,6 +373,85 @@ async function main(){
     }
   }
 
+
+  /* ---------- leg 2 numerator layer: canonical checks (2026-12-01) ----------
+     Section 2.6 renders leg2_panel.json, built by build_leg2.py from the NCES
+     Digest tables. Leg 2 has no reading, by design, so these checks enforce the
+     two things that could go wrong instead: a payload that has quietly started
+     publishing a claim, and a trend that the gate cannot reproduce from the
+     series it ships with. The fit is re-derived here independently. */
+  {
+    let L2=null;
+    try{ L2=JSON.parse(fs.readFileSync(path.join(DIR,'leg2_panel.json'),'utf8')); }catch(e){}
+    if(!L2) fail('leg2.panel','leg2_panel.json missing — section 2.6 has no data layer');
+    else {
+      const ch=L2.channels||[];
+      ch.length===3?pass('leg2.channels',`${ch.length} numerator channels`)
+                   :fail('leg2.channels',`${ch.length} channels — the panel is specified for 3 (law, academe, professional)`);
+      const short=ch.filter(c=>c.n_points!==(c.series||[]).length).map(c=>c.name);
+      short.length?fail('leg2.channels_series',`channel(s) whose point count disagrees with the series: ${short.join(', ')}`)
+                   :pass('leg2.channels_series',`every channel's point count equals its series length`);
+      const noseries=ch.filter(c=>!Array.isArray(c.series)||c.series.length<10).map(c=>c.name);
+      noseries.length?fail('leg2.series',`channel(s) with fewer than 10 points: ${noseries.join(', ')}`)
+                     :pass('leg2.series',`series present: ${ch.map(c=>c.name+' '+c.n_points).join(', ')}`);
+
+      // re-derive the log-linear fit from the shipped series, independently
+      const bad=[];
+      for(const c of ch){
+        const pts=c.series||[]; if(pts.length<5){bad.push(c.name+': too few points');continue;}
+        const xs=pts.map(p=>p.year), ys=pts.map(p=>Math.log(p.n)), n=xs.length;
+        const mx=xs.reduce((a,b)=>a+b,0)/n, my=ys.reduce((a,b)=>a+b,0)/n;
+        let sxx=0,sxy=0; for(let i=0;i<n;i++){sxx+=(xs[i]-mx)**2;sxy+=(xs[i]-mx)*(ys[i]-my);}
+        const b=sxy/sxx, a=my-b*mx;
+        const res=ys.map((y,i)=>y-(a+b*xs[i]));
+        const ssr=res.reduce((t,r)=>t+r*r,0), sst=ys.reduce((t,y)=>t+(y-my)**2,0);
+        const sd=Math.sqrt(ssr/(n-2));
+        const pdp=Math.round((Math.exp(b*10)-1)*100*100)/100;
+        const r2=Math.round((1-ssr/sst)*10000)/10000;
+        const lat=Math.round(res[n-1]/sd*100)/100;
+        const t=c.trend||{};
+        if(Math.abs((t.pct_per_decade??0)-pdp)>0.05) bad.push(`${c.name}: pct/decade ${t.pct_per_decade} vs ${pdp}`);
+        if(Math.abs((t.r2??0)-r2)>0.001) bad.push(`${c.name}: r2 ${t.r2} vs ${r2}`);
+        if(Math.abs((t.latest_resid_sd??0)-lat)>0.02) bad.push(`${c.name}: residual ${t.latest_resid_sd} vs ${lat}`);
+        const pk=Math.max(...pts.map(p=>p.n));
+        if((c.peak||{}).n!==pk) bad.push(`${c.name}: peak ${c.peak&&c.peak.n} vs ${pk}`);
+      }
+      bad.length?fail('leg2.trend',`fit does not reproduce from the shipped series — ${bad.slice(0,3).join(' | ')}`)
+                :pass('leg2.trend',`log-linear fits, peaks and latest residuals reproduce from all ${ch.length} series`);
+
+      // the leg must not have acquired a reading on the way through
+      (L2.leg_status==='unpopulated')?pass('leg2.noclaim',`leg status reads unpopulated, as specified`)
+        :fail('leg2.noclaim',`leg2_panel.json claims status "${L2.leg_status}" — the leg has no denominator and no absorption term, so it cannot read`);
+      const claimed=ch.filter(c=>['band','reading','score','stage','ratio','pressure'].some(k=>k in c)).map(c=>c.name);
+      const leaked=ch.filter(c=>(c.series||[]).some(p=>'band' in p)).map(c=>c.name);
+      (claimed.length||leaked.length)
+        ? fail('leg2.noband',`band/ratio field(s) attached to ${claimed.concat(leaked).join(', ')} — a numerator with no denominator is not a reading`)
+        : pass('leg2.noband','no channel carries a band, ratio, score or stage field');
+
+      const mt=L2.missing_terms||[];
+      const unbuilt=mt.filter(m=>m.status==='unbuilt');
+      mt.length>=3?pass('leg2.missing',`${mt.length} missing terms named, ${unbuilt.length} marked unbuilt`)
+                  :fail('leg2.missing',`only ${mt.length} missing term(s) named — denominator, absorption and outlet latency are the specified three`);
+      const why=mt.filter(m=>!m.what_it_needs||!m.why_it_matters).map(m=>m.term);
+      why.length?fail('leg2.missing_prose',`missing term(s) with no statement of what they need or why: ${why.join(', ')}`)
+                :pass('leg2.missing_prose','every missing term states what it needs and why it matters');
+
+      // independence: nothing in the model may read this panel
+      {
+        let readers=[];
+        try{
+          for(const f of fs.readdirSync('/space/instrument').filter(f=>f.endsWith('.json'))){
+            const t=fs.readFileSync('/space/instrument/'+f,'utf8');
+            if(t.includes('leg2_panel')) readers.push(f);
+          }
+        }catch(e){}
+        const inData=JSON.stringify(data).includes('leg2_panel');
+        (readers.length||inData)?fail('leg2.independent',`a leg now reads the panel (${readers.join(', ')||'data.json'}) — that is a design change, not a merge`)
+                                :pass('leg2.independent','no leg reads the leg 2 numerator panel');
+      }
+    }
+  }
+
   /* ---------- render-verified page checks ---------- */
   const pages=fs.readdirSync(DIR).filter(f=>f.endsWith('.html'));
   for(const f of pages){
@@ -480,6 +559,26 @@ async function main(){
           bigs.every(v=>v&&v!=='—')?pass('obs.values:'+f,`headline readings ${bigs.join(' / ')}`)
                                    :fail('obs.values:'+f,`a headline reading failed to render: ${bigs.join(' / ')}`);
         }
+      }
+
+      // leg 2 numerator panel: renders, and prints the refusal
+      if(gid('sec-2-6')){
+        let L2=null; try{ L2=JSON.parse(fs.readFileSync(path.join(DIR,'leg2_panel.json'),'utf8')); }catch(e){}
+        const cards=gid('l2Cards')?gid('l2Cards').querySelectorAll('.panel').length:0;
+        const nc=(L2&&L2.channels||[]).length;
+        cards===nc?pass('leg2.render:'+f,`${cards} channel cards rendered`):fail('leg2.render:'+f,`${cards} cards rendered vs ${nc} channels`);
+        const banner=txt(gid('l2Banner')&&gid('l2Banner').textContent);
+        /unpopulated/i.test(banner)?pass('leg2.noclaim_render:'+f,'the panel prints its own unpopulated status')
+                                   :fail('leg2.noclaim_render:'+f,'the unpopulated status is not on the rendered panel');
+        const rows=q('#l2Missing tr').length;
+        rows>=3?pass('leg2.missing_render:'+f,`${rows} missing terms rendered`):fail('leg2.missing_render:'+f,`${rows} missing-term row(s) rendered`);
+        const chans=q('#l2ChanTable tr').length;
+        chans===nc?pass('leg2.table_render:'+f,`${chans} channel rows`):fail('leg2.table_render:'+f,`${chans} rows vs ${nc} channels`);
+        const dials=q('#sec-2-6 .gauge, #sec-2-6 svg .dial').length;
+        dials?fail('leg2.nodial:'+f,`${dials} dial element(s) inside section 2.6 — a composite has been wired in`)
+             :pass('leg2.nodial:'+f,'no dial element in the leg 2 section');
+      } else {
+        warn('leg2.render:'+f,'this file does not carry section 2.6 yet');
       }
 
       // daily read: one card per card, edition stamp, freshness

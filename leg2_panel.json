@@ -1,0 +1,700 @@
+{
+ "as_of": "2026-12-01",
+ "generated_by": "build_leg2.py",
+ "leg": "leg_2_elite_overproduction",
+ "leg_status": "unpopulated",
+ "leg_status_why": "The v2 spec requires two complete channels (numerator, statutory denominator and absorption) before the leg reads at all. No channel has a denominator or an absorption term built, so the leg reports unpopulated rather than reporting the one column that exists.",
+ "sources": [
+  {
+   "table": "NCES Digest 2023, Table 318.10",
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+   "state": "fetched",
+   "used_for": "master's and doctor's totals, annual"
+  },
+  {
+   "table": "NCES Digest 2023, Table 324.10",
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
+   "state": "fetched",
+   "used_for": "J.D. / first-professional legal degrees, header years"
+  }
+ ],
+ "channels": [
+  {
+   "name": "Law",
+   "label": "J.D. - first-professional, legal professions and studies",
+   "unit": "degrees conferred, US total, academic year",
+   "n_points": 18,
+   "first": {
+    "year": 1971,
+    "label": "1970-71",
+    "n": 17441
+   },
+   "latest": {
+    "year": 2022,
+    "label": "2021-22",
+    "n": 36401
+   },
+   "peak": {
+    "year": 2013,
+    "label": "2012-13",
+    "n": 47246
+   },
+   "off_peak_pct": -23.0,
+   "trend": {
+    "slope_per_year": 0.006003,
+    "pct_per_decade": 6.19,
+    "r2": 0.2416,
+    "resid_sd_log": 0.1856,
+    "latest_resid_sd": -0.52
+   },
+   "note": "Header years only before 2012-13; the fit uses the points that exist.",
+   "series": [
+    {
+     "year": 1971,
+     "label": "1970-71",
+     "n": 17441
+    },
+    {
+     "year": 1976,
+     "label": "1975-76",
+     "n": 32369
+    },
+    {
+     "year": 1981,
+     "label": "1980-81",
+     "n": 36391
+    },
+    {
+     "year": 1986,
+     "label": "1985-86",
+     "n": 35898
+    },
+    {
+     "year": 1991,
+     "label": "1990-91",
+     "n": 38035
+    },
+    {
+     "year": 1996,
+     "label": "1995-96",
+     "n": 39919
+    },
+    {
+     "year": 2001,
+     "label": "2000-01",
+     "n": 38190
+    },
+    {
+     "year": 2006,
+     "label": "2005-06",
+     "n": 43569
+    },
+    {
+     "year": 2013,
+     "label": "2012-13",
+     "n": 47246
+    },
+    {
+     "year": 2014,
+     "label": "2013-14",
+     "n": 44169
+    },
+    {
+     "year": 2015,
+     "label": "2014-15",
+     "n": 40329
+    },
+    {
+     "year": 2016,
+     "label": "2015-16",
+     "n": 37034
+    },
+    {
+     "year": 2017,
+     "label": "2016-17",
+     "n": 35123
+    },
+    {
+     "year": 2018,
+     "label": "2017-18",
+     "n": 34373
+    },
+    {
+     "year": 2019,
+     "label": "2018-19",
+     "n": 34387
+    },
+    {
+     "year": 2020,
+     "label": "2019-20",
+     "n": 34450
+    },
+    {
+     "year": 2021,
+     "label": "2020-21",
+     "n": 35977
+    },
+    {
+     "year": 2022,
+     "label": "2021-22",
+     "n": 36401
+    }
+   ]
+  },
+  {
+   "name": "Academe",
+   "label": "Doctor's degrees (Ph.D., Ed.D. and comparable)",
+   "unit": "degrees conferred, US total, academic year",
+   "n_points": 45,
+   "first": {
+    "year": 1950,
+    "label": "1949-50",
+    "n": 6420
+   },
+   "latest": {
+    "year": 2022,
+    "label": "2021-22",
+    "n": 203884
+   },
+   "peak": {
+    "year": 2022,
+    "label": "2021-22",
+    "n": 203884
+   },
+   "off_peak_pct": 0.0,
+   "trend": {
+    "slope_per_year": 0.034008,
+    "pct_per_decade": 40.51,
+    "r2": 0.7416,
+    "resid_sd_log": 0.3288,
+    "latest_resid_sd": -0.67
+   },
+   "note": "Annual since 1948 in the fit window.",
+   "series": [
+    {
+     "year": 1950,
+     "label": "1949-50",
+     "n": 6420
+    },
+    {
+     "year": 1960,
+     "label": "1959-60",
+     "n": 9829
+    },
+    {
+     "year": 1970,
+     "label": "1969-70",
+     "n": 59486
+    },
+    {
+     "year": 1980,
+     "label": "1979-80",
+     "n": 95631
+    },
+    {
+     "year": 1981,
+     "label": "1980-81",
+     "n": 98016
+    },
+    {
+     "year": 1982,
+     "label": "1981-82",
+     "n": 97838
+    },
+    {
+     "year": 1983,
+     "label": "1982-83",
+     "n": 99335
+    },
+    {
+     "year": 1984,
+     "label": "1983-84",
+     "n": 100799
+    },
+    {
+     "year": 1985,
+     "label": "1984-85",
+     "n": 100785
+    },
+    {
+     "year": 1986,
+     "label": "1985-86",
+     "n": 100280
+    },
+    {
+     "year": 1987,
+     "label": "1986-87",
+     "n": 98477
+    },
+    {
+     "year": 1988,
+     "label": "1987-88",
+     "n": 99139
+    },
+    {
+     "year": 1989,
+     "label": "1988-89",
+     "n": 100571
+    },
+    {
+     "year": 1990,
+     "label": "1989-90",
+     "n": 103508
+    },
+    {
+     "year": 1991,
+     "label": "1990-91",
+     "n": 105547
+    },
+    {
+     "year": 1992,
+     "label": "1991-92",
+     "n": 109554
+    },
+    {
+     "year": 1993,
+     "label": "1992-93",
+     "n": 112072
+    },
+    {
+     "year": 1994,
+     "label": "1993-94",
+     "n": 112636
+    },
+    {
+     "year": 1995,
+     "label": "1994-95",
+     "n": 114266
+    },
+    {
+     "year": 1996,
+     "label": "1995-96",
+     "n": 115507
+    },
+    {
+     "year": 1997,
+     "label": "1996-97",
+     "n": 118747
+    },
+    {
+     "year": 1998,
+     "label": "1997-98",
+     "n": 118735
+    },
+    {
+     "year": 1999,
+     "label": "1998-99",
+     "n": 116700
+    },
+    {
+     "year": 2001,
+     "label": "2000-01",
+     "n": 119585
+    },
+    {
+     "year": 2002,
+     "label": "2001-02",
+     "n": 119663
+    },
+    {
+     "year": 2003,
+     "label": "2002-03",
+     "n": 121579
+    },
+    {
+     "year": 2004,
+     "label": "2003-04",
+     "n": 126325
+    },
+    {
+     "year": 2005,
+     "label": "2004-05",
+     "n": 134271
+    },
+    {
+     "year": 2006,
+     "label": "2005-06",
+     "n": 138056
+    },
+    {
+     "year": 2007,
+     "label": "2006-07",
+     "n": 144694
+    },
+    {
+     "year": 2008,
+     "label": "2007-08",
+     "n": 149190
+    },
+    {
+     "year": 2009,
+     "label": "2008-09",
+     "n": 154564
+    },
+    {
+     "year": 2010,
+     "label": "2009-10",
+     "n": 158590
+    },
+    {
+     "year": 2011,
+     "label": "2010-11",
+     "n": 163827
+    },
+    {
+     "year": 2012,
+     "label": "2011-12",
+     "n": 170217
+    },
+    {
+     "year": 2013,
+     "label": "2012-13",
+     "n": 175026
+    },
+    {
+     "year": 2014,
+     "label": "2013-14",
+     "n": 177587
+    },
+    {
+     "year": 2015,
+     "label": "2014-15",
+     "n": 178548
+    },
+    {
+     "year": 2016,
+     "label": "2015-16",
+     "n": 178134
+    },
+    {
+     "year": 2017,
+     "label": "2016-17",
+     "n": 181357
+    },
+    {
+     "year": 2018,
+     "label": "2017-18",
+     "n": 183734
+    },
+    {
+     "year": 2019,
+     "label": "2018-19",
+     "n": 187577
+    },
+    {
+     "year": 2020,
+     "label": "2019-20",
+     "n": 190133
+    },
+    {
+     "year": 2021,
+     "label": "2020-21",
+     "n": 194052
+    },
+    {
+     "year": 2022,
+     "label": "2021-22",
+     "n": 203884
+    }
+   ]
+  },
+  {
+   "name": "Professional",
+   "label": "Master's degrees (widest channel, weakest read)",
+   "unit": "degrees conferred, US total, academic year",
+   "n_points": 45,
+   "first": {
+    "year": 1950,
+    "label": "1949-50",
+    "n": 58183
+   },
+   "latest": {
+    "year": 2022,
+    "label": "2021-22",
+    "n": 880249
+   },
+   "peak": {
+    "year": 2022,
+    "label": "2021-22",
+    "n": 880249
+   },
+   "off_peak_pct": 0.0,
+   "trend": {
+    "slope_per_year": 0.034828,
+    "pct_per_decade": 41.66,
+    "r2": 0.9554,
+    "resid_sd_log": 0.1233,
+    "latest_resid_sd": -1.13
+   },
+   "note": "Annual since 1948. This channel has no cohort-matched absorption series at all.",
+   "series": [
+    {
+     "year": 1950,
+     "label": "1949-50",
+     "n": 58183
+    },
+    {
+     "year": 1960,
+     "label": "1959-60",
+     "n": 74435
+    },
+    {
+     "year": 1970,
+     "label": "1969-70",
+     "n": 213589
+    },
+    {
+     "year": 1980,
+     "label": "1979-80",
+     "n": 305196
+    },
+    {
+     "year": 1981,
+     "label": "1980-81",
+     "n": 302637
+    },
+    {
+     "year": 1982,
+     "label": "1981-82",
+     "n": 302447
+    },
+    {
+     "year": 1983,
+     "label": "1982-83",
+     "n": 296415
+    },
+    {
+     "year": 1984,
+     "label": "1983-84",
+     "n": 291141
+    },
+    {
+     "year": 1985,
+     "label": "1984-85",
+     "n": 293472
+    },
+    {
+     "year": 1986,
+     "label": "1985-86",
+     "n": 295850
+    },
+    {
+     "year": 1987,
+     "label": "1986-87",
+     "n": 296530
+    },
+    {
+     "year": 1988,
+     "label": "1987-88",
+     "n": 305783
+    },
+    {
+     "year": 1989,
+     "label": "1988-89",
+     "n": 316626
+    },
+    {
+     "year": 1990,
+     "label": "1989-90",
+     "n": 330152
+    },
+    {
+     "year": 1991,
+     "label": "1990-91",
+     "n": 342863
+    },
+    {
+     "year": 1992,
+     "label": "1991-92",
+     "n": 358089
+    },
+    {
+     "year": 1993,
+     "label": "1992-93",
+     "n": 375032
+    },
+    {
+     "year": 1994,
+     "label": "1993-94",
+     "n": 393037
+    },
+    {
+     "year": 1995,
+     "label": "1994-95",
+     "n": 403609
+    },
+    {
+     "year": 1996,
+     "label": "1995-96",
+     "n": 412180
+    },
+    {
+     "year": 1997,
+     "label": "1996-97",
+     "n": 425260
+    },
+    {
+     "year": 1998,
+     "label": "1997-98",
+     "n": 436037
+    },
+    {
+     "year": 1999,
+     "label": "1998-99",
+     "n": 446038
+    },
+    {
+     "year": 2001,
+     "label": "2000-01",
+     "n": 473502
+    },
+    {
+     "year": 2002,
+     "label": "2001-02",
+     "n": 487313
+    },
+    {
+     "year": 2003,
+     "label": "2002-03",
+     "n": 518699
+    },
+    {
+     "year": 2004,
+     "label": "2003-04",
+     "n": 564606
+    },
+    {
+     "year": 2005,
+     "label": "2004-05",
+     "n": 580562
+    },
+    {
+     "year": 2006,
+     "label": "2005-06",
+     "n": 599862
+    },
+    {
+     "year": 2007,
+     "label": "2006-07",
+     "n": 610703
+    },
+    {
+     "year": 2008,
+     "label": "2007-08",
+     "n": 630844
+    },
+    {
+     "year": 2009,
+     "label": "2008-09",
+     "n": 662082
+    },
+    {
+     "year": 2010,
+     "label": "2009-10",
+     "n": 693313
+    },
+    {
+     "year": 2011,
+     "label": "2010-11",
+     "n": 730922
+    },
+    {
+     "year": 2012,
+     "label": "2011-12",
+     "n": 755967
+    },
+    {
+     "year": 2013,
+     "label": "2012-13",
+     "n": 751718
+    },
+    {
+     "year": 2014,
+     "label": "2013-14",
+     "n": 754582
+    },
+    {
+     "year": 2015,
+     "label": "2014-15",
+     "n": 758804
+    },
+    {
+     "year": 2016,
+     "label": "2015-16",
+     "n": 785757
+    },
+    {
+     "year": 2017,
+     "label": "2016-17",
+     "n": 804542
+    },
+    {
+     "year": 2018,
+     "label": "2017-18",
+     "n": 820242
+    },
+    {
+     "year": 2019,
+     "label": "2018-19",
+     "n": 833792
+    },
+    {
+     "year": 2020,
+     "label": "2019-20",
+     "n": 843531
+    },
+    {
+     "year": 2021,
+     "label": "2020-21",
+     "n": 866932
+    },
+    {
+     "year": 2022,
+     "label": "2021-22",
+     "n": 880249
+    }
+   ]
+  }
+ ],
+ "missing_terms": [
+  {
+   "term": "denominator - statutory openings",
+   "status": "unbuilt",
+   "what_it_needs": "Authorised Article III judgeships by statute and date (FJC), net new tenure-line faculty (IPEDS), net new professional/managerial positions (BLS CES). The FJC chronology is served by script, not a table, so it needs a parser rather than a fetch.",
+   "why_it_matters": "Without a denominator a growing numerator cannot be distinguished from a growing profession. That distinction is the leg."
+  },
+  {
+   "term": "absorption - entrants into the target occupation",
+   "status": "unbuilt",
+   "what_it_needs": "NALP employment for law (annual since 1974), SED postgraduation commitments for academe. No pre-1974 five-year cohort match exists.",
+   "why_it_matters": "A credential surge that is absorbed is expansion, not overproduction. Absorption is the mechanism term, not a caveat."
+  },
+  {
+   "term": "outlet latency - time-to-seat (leg 2c)",
+   "status": "unbuilt",
+   "what_it_needs": "A personnel_event collection: vacancy date, nomination date, seating date, per statutory seat. Nothing on disk yet.",
+   "why_it_matters": "It is the half that can be built from the corpus alone, in days rather than decades, and it is the half that would give a live reading."
+  }
+ ],
+ "refusals": [
+  {
+   "question": "Is this a pressure reading?",
+   "answer": "No",
+   "why": "A numerator trend with no denominator and no absorption is a civilisation trajectory. Level always rises, so it fires everywhere - which is exactly how the A-team leg failed (72% of cases, 9 of 14 non-ruptures)."
+  },
+  {
+   "question": "Does it feed M, G, E or T?",
+   "answer": "No",
+   "why": "No exchange rate exists from degrees conferred to a 0-100 load. Nothing reads this panel."
+  },
+  {
+   "question": "Does it score a band or a stage?",
+   "answer": "No",
+   "why": "The bands in the v2 spec apply to a ratio with absorption. There is no ratio here."
+  }
+ ],
+ "targets": {
+  "peak_year_law": "2012-13",
+  "note": "Recorded so a later build can be checked against the same source: the law numerator peaked in 2012-13 and has fallen since - a fact about the profession, not yet a fact about the leg."
+ }
+}

@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-01",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-01T09:12 ET"
+  "generated_stamped": "2026-12-01T11:51 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -8195,6 +8195,59 @@
    ],
    "basename": "2026-12-18-to-2027-01-06-cotus-capitol-assembly",
    "confidence": 45
+  },
+  {
+   "title": "Fence regimes held by process outlast those held by vigilance (carrier variable)",
+   "date_made": "2026-12-01",
+   "time_et": "10:35",
+   "statement": "Across crisis-founded fence regimes, survival of the founding lesson past three generations is predicted by the CARRIER of maintenance, not by the moral quality of the successor cohort: regimes whose maintenance is written into process (funding formula, statutory trigger, standing appropriation, appointed office with budget) persist longer than regimes whose maintenance depends on vigilance (personnel attention, professional norms, unformalised review). Predicted gap: one generation or more of additional survival for process-carried regimes.",
+   "evidence_confirmed": [
+    "Durant ch.12 describes the decay and declines to date or mechanise it \u2014 the gap this card fills (/space/note/lessons-of-history-durant-crossover.json)",
+    "Leg 3 limit clause already encodes the asymmetric-causation read: the firm executes conversion, the state sets the price",
+    "Leg G: legitimation funding of the fence is falling (2026-09 2.8, 2026-10 1.6 per 100 journal), i.e. the cheaper currency of fence maintenance is withdrawing"
+   ],
+   "evidence_contradicted": [
+    "No coded carrier variable exists on the backtest cases yet; the test cannot run until each case is coded process-carried vs vigilance-carried",
+    "Survivorship in the historical record favours written regimes because writing IS survival \u2014 the same fact can produce the association without the mechanism, so the association alone is not evidence"
+   ],
+   "falsifier": "Coded across /space/backtest, the association fails if vigilance-carried regimes survive as long as process-carried ones (gap < ~15 years), or if the outcome is fully explained by founding-severity / external-threat intensity with no residual carrier effect. If the association is entirely an artefact of writing-as-survival, the card is void, not confirmed \u2014 survivorship is the named rival and it must be tested against, not waved past.",
+   "forward_watchlist": [
+    "code carrier type on each backtest case before reading outcomes",
+    "identify at least two cases where a process-carried regime FAILED (the mechanism predicts fewer, not zero)"
+   ],
+   "status": "pending",
+   "confirmer": "carrier coding of /space/backtest cases plus a survival comparison",
+   "confirmation_window": "rolling; adjudicated on registered threshold action",
+   "card_class": "ROLLING",
+   "resolution": "unresolved",
+   "window_opens": "2026-12-01",
+   "window_closes": null,
+   "anchor_type": "none \u2014 no external dated anchor exists for institutional survival curves",
+   "anchor_source": "n/a",
+   "anchor_grade": "E",
+   "window_basis": "Rule 1: an E-grade anchor may not be registered as MECHANISM/THESIS. Registered ROLLING with a threshold action, per /space/protocol/window-anchoring-and-rule-1-expiry.json.",
+   "threshold_definition": "Adjudicate when carrier coding exists for >=80% of backtest cases and a survival comparison is computed. This is the registered threshold action.",
+   "max_lifespan": "2028-12-01",
+   "skill_eligible": false,
+   "quarantine_reason": "E-grade anchor: unscored, no calibration credit until the threshold action lands.",
+   "public_status": "internal",
+   "instrument": "leg_3 / leg_g / backtest corpus",
+   "leg_primary": "N",
+   "leg_basis": "Structural claim about the carrier of institutional memory; no single leg measures it yet, which is itself a finding \u2014 the carrier variable is un-instrumented.",
+   "deadline_type": "conventional",
+   "tracking_state": "2026-12-01 registered; carrier coding not begun. Rival hypothesis (survivorship / writing-as-survival) named and must be tested.",
+   "review_cadence": "on demand",
+   "revision_log": [
+    {
+     "date": "2026-12-01",
+     "change": "initial registration; ROLLING at E-grade anchor per Rule 1; survivorship named as rival"
+    }
+   ],
+   "grace_horizon": "0 \u2014 class resolves on mechanism, not on a date; no window date exists to grant grace past",
+   "grace_locked": false,
+   "expiry_date": null,
+   "basename": "2026-12-01-fence-carrier-process-vs-vigilance",
+   "confidence": 60
   }
  ],
  "mget_ledger": [
@@ -16106,6 +16159,12 @@
    "trigger": "Dana White flew to Washington and met Monday after the Thursday Truth Social offer; reported across wires (Nov 7 morning wire)"
   },
   {
+   "time": "2026-12-01",
+   "ref": "Fence regimes held by process outlast those held by vigilance (carrier variable)",
+   "change": "confidence 60 \u2014 status pending",
+   "trigger": "Leg G: legitimation funding of the fence is falling (2026-09 2.8, 2026-10 1.6 per 100 journal), i.e. the cheaper currency of fence maintenance is withdrawing"
+  },
+  {
    "time": "2026-11-30 23:40 ET (evening wire)",
    "ref": "Iran: a new escalatory phase opens before the 120th Congress is seated (Cenk step 2)",
    "change": "confidence 30 \u2014 status pending",
@@ -16140,12 +16199,6 @@
    "ref": "COTUS-N1 \u2014 physical assembly at a capitol, 2026-12-18 to 2027-01-06",
    "change": "confidence 45 \u2014 status pending",
    "trigger": "Prior: no physical assembly call anywhere in the 595-post corpus, Jun-Nov. The page has never once named a place and a time together."
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "Band 2/4 \u2014 AI-linked critical-infrastructure deaths \u226510 in the US by 2031-12-31",
-   "change": "confidence 18 \u2014 status emergent",
-   "trigger": "The observed failure mode is over-obedience, which scales harm with the size of the permission surface attached"
   }
  ],
  "daily_read": {
@@ -16212,7 +16265,7 @@
  },
  "counts": {
   "items_today": 0,
-  "tracked_predictions": 156,
+  "tracked_predictions": 157,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -16386,11 +16439,11 @@
    }
   ],
   "register_load": {
-   "total": 134,
+   "total": 135,
    "by_leg": {
     "T": 49,
     "E": 14,
-    "N": 6,
+    "N": 7,
     "G": 43,
     "M": 22
    }
@@ -18881,7 +18934,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-01 14:12Z",
+  "generated": "2026-12-01 16:52Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

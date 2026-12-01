@@ -1,0 +1,99 @@
+{
+ "note": "NCES Digest 2023, Table 324.10 \u2014 header-year J.D./first-professional legal degrees, extracted 2026-12-01 on the first successful fetch and retained as the offline fallback. NCES answers repeated requests with a 'Currently Experiencing High Load' interstitial (531 bytes), which is not a table; the build refuses such a body rather than parsing it.",
+ "source": "NCES Digest 2023, Table 324.10",
+ "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
+ "row": "Legal professions and studies",
+ "extracted": "2026-12-01",
+ "series": [
+  {
+   "year": 1971,
+   "label": "1970-71",
+   "n": 17441
+  },
+  {
+   "year": 1976,
+   "label": "1975-76",
+   "n": 32369
+  },
+  {
+   "year": 1981,
+   "label": "1980-81",
+   "n": 36391
+  },
+  {
+   "year": 1986,
+   "label": "1985-86",
+   "n": 35898
+  },
+  {
+   "year": 1991,
+   "label": "1990-91",
+   "n": 38035
+  },
+  {
+   "year": 1996,
+   "label": "1995-96",
+   "n": 39919
+  },
+  {
+   "year": 2001,
+   "label": "2000-01",
+   "n": 38190
+  },
+  {
+   "year": 2006,
+   "label": "2005-06",
+   "n": 43569
+  },
+  {
+   "year": 2013,
+   "label": "2012-13",
+   "n": 47246
+  },
+  {
+   "year": 2014,
+   "label": "2013-14",
+   "n": 44169
+  },
+  {
+   "year": 2015,
+   "label": "2014-15",
+   "n": 40329
+  },
+  {
+   "year": 2016,
+   "label": "2015-16",
+   "n": 37034
+  },
+  {
+   "year": 2017,
+   "label": "2016-17",
+   "n": 35123
+  },
+  {
+   "year": 2018,
+   "label": "2017-18",
+   "n": 34373
+  },
+  {
+   "year": 2019,
+   "label": "2018-19",
+   "n": 34387
+  },
+  {
+   "year": 2020,
+   "label": "2019-20",
+   "n": 34450
+  },
+  {
+   "year": 2021,
+   "label": "2020-21",
+   "n": 35977
+  },
+  {
+   "year": 2022,
+   "label": "2021-22",
+   "n": 36401
+  }
+ ]
+}
