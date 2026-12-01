@@ -72,7 +72,7 @@ doc = {
     "change_pct": round((pts[last] / pts[prior] - 1) * 100, 1),
     "series_max": {"year": mx["y"], "pct": mx["pct"]},
     "rank_of": {"rank": rank, "of": len(years)},
-    "history": hist[-60:],
+    "history": hist,
     "note": "Net interest outlays over nominal GDP, fiscal year. No dial, no composite, "
             "no leg score: this panel does not move M, and M does not read it.",
 }
