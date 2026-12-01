@@ -7,9 +7,8 @@ leg2_panel: numerator channels built (see leg2_panel.json)
 m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76)
 leg_g: 13 withdrawals over 2026-09-04
 watch: 78 active, next expiry 2026-11-20
-regenerated: 10 movers, history through 2026-12-01, stamped 2026-12-01T12:10 ET
-stranded commits detected: 1 — completing interrupted push
-deploy-serialization: clear (last run: completed:428583d)
+regenerated: 10 movers, history through 2026-12-01, stamped 2026-12-01T12:14 ET
+deploy-serialization: clear (last run: completed:6b14ebe)
 staging gate: JSON valid
 daily_read cards parsed: 8
 promoted: preview.html -> Internal Telemetry.html (282965 bytes, staging furniture: none)
