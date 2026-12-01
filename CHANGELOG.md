@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.46 — a stray `<` in a panel note, and a gate that reads the note rather than its neighbours
+- **Regression, third of the same shape in one day, and the quietest.** The 2.4c "How to read it" note was built as a string concatenation, but one term ended `'<+` instead of `'+`. That is still valid JavaScript: `'…carries, ' <+ 'the year…'` parses as a comparison, so the note rendered as the word **`true`** and nothing threw. It shipped in the 2.4c release and survived two deploys.
+- **Why every gate missed it.** `debt.nodial` asserts the panel says it carries no dial and feeds no leg, but it reads `dbNote` **plus** the surrounding panel container — the panel's own lede carried both phrases, so the check passed while the note itself was garbage. A check that reads a container cannot police an element inside it.
+- **Fixed:** `'+` in `preview.html` (the promoted page is generated from it, so fixing the promoted copy alone would have been reverted on the next run).
+- **New gate `render.note-text`:** every `[id$="Note"]` element must render prose — not `true`/`false`/`undefined`/`null`/`NaN`/`[object Object]`/a bare number, and not a fragment under 40 characters. Run against both the pages the generic loop checks and the two v5 boards it skips. It caught the identical defect in `preview.html` on first run, after it had passed 197 checks.
+- **Deploy note:** two Pages `deploy` jobs (17:43Z and 17:45Z) failed on the push while `build` succeeded, so the live board served the previous build for ~15 minutes; the post-deploy gate refused to call it updated, as designed. A retrigger commit deployed clean at 207 pass, 0 FAIL.
+- No reading moved. The debt-service panel prints **4.11% of GDP**, FY2026, rank 80 of 80, exactly as exported.
+
 ### v4.45 — the debt-service panel renders, and a panel can no longer blank the board
 - **Regression, second of the same shape in one day.** The 2.4c sparkline was handed rows in the shared `{k,x,v,y,t}` shape, and its read-line function asked for `r.pct`. The mismatch threw inside `mountSpark` on the first `say()`; because the debt panel renders from inside `renderFlowGauges`, the exception reached the outer data-layer catch and replaced the board with "Data layer did not load".
 - **Fixed:** the read line uses `r.v`. **Isolated:** `renderDebtService` is called behind its own try/catch and prints its failure on the panel face, so a panel-level throw costs one panel, not the dashboard.
