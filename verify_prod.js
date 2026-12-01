@@ -737,6 +737,38 @@ async function main(){
         have.length===3?pass('flow.gauges:'+f,`M ${gv.M} · E ${gv.E} · G ${gv.G}`):fail('flow.gauges',`only ${have.length} of 3 flow readings rendered (${JSON.stringify(gv)})`);
       }
 
+      // 2.4c debt service (2026-12-01): a DESCRIPTIVE series that must stay descriptive.
+      // It ships beside M because the fiscal fact is worth publishing; it must never
+      // acquire a dial, a leg reading or a forecast claim, and its number must be the
+      // file's number. A panel whose whole justification is "we tested it and it failed"
+      // is exactly the panel that gets quietly promoted later if nobody asserts otherwise.
+      {
+        const ds=dd.m_flow&&dd.m_flow.debt_service;
+        if(ds&&ds.history&&ds.history.length){
+          const shown=txt(gid('dbBig')?.textContent||'');
+          const want=ds.latest.pct.toFixed(2)+'%';
+          shown===want?pass('debt.service:'+f,`panel ${shown} = debt_service.json (FY${ds.latest.year})`)
+                      :fail('debt.service',`panel prints "${shown}", debt_service.json says ${want}`);
+          const bars=q('#dbSpark b').length;
+          bars===ds.history.length?pass('debt.series:'+f,`${bars} annual bars = ${ds.history.length} in the export`)
+                                  :fail('debt.series',`${bars} bar(s) rendered vs ${ds.history.length} annual points`);
+          const note=txt(gid('dbNote')?.textContent||'')+' '+txt(gid('dbBig')?.parentElement?.textContent||'');
+          const hasNoDial=/no dial/i.test(note), hasNoFeed=/moves? no leg|not a leg reading|feeds no leg|moves no leg score/i.test(note);
+          (hasNoDial&&hasNoFeed)?pass('debt.nodial:'+f,'panel states it carries no dial and feeds no leg')
+            :fail('debt.nodial',`panel must say it carries no dial (${hasNoDial}) and feeds no leg (${hasNoFeed})`);
+          const vals=ds.history.map(r=>r.pct);
+          const rank=vals.slice().sort((a,b)=>a-b).indexOf(ds.latest.pct)+1;
+          rank===ds.rank_of.rank?pass('debt.rank',`rank ${rank} of ${vals.length} recomputed from the series`)
+            :fail('debt.rank',`stated rank ${ds.rank_of.rank}, series says ${rank} of ${vals.length}`);
+          // no leg may read it
+          const poll=(dd.predictions||[]).filter(x=>JSON.stringify(x).includes('net_interest')).length;
+          poll?fail('debt.noleg',`${poll} prediction card(s) cite net interest — the series is descriptive`):
+               pass('debt.noleg','no forecast card reads the debt-service series');
+        } else {
+          fail('debt.service','debt_service.json missing from data layer (m_flow.debt_service)');
+        }
+      }
+
       // version in the footer must appear in the change log
       {
         const ver=txt(doc.querySelector('.ftver')?.textContent);

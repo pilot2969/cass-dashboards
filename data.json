@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-01",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-01T12:18 ET"
+  "generated_stamped": "2026-12-01T12:19 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -18944,7 +18944,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-01 17:18Z",
+  "generated": "2026-12-01 17:19Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -19293,6 +19293,281 @@
     "index": 96.6
    }
   ],
-  "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with."
+  "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
+  "debt_service": {
+   "generated": "2026-12-01",
+   "leg": "M",
+   "label": "the state's own cost of the base",
+   "status": "descriptive",
+   "source": {
+    "series": {
+     "net_interest": "FYOINT",
+     "gdp": "GDP"
+    },
+    "provider": "FRED, Federal Reserve Bank of St. Louis (public domain)",
+    "cache_fetched": "2026-12-01T17:18Z"
+   },
+   "latest": {
+    "year": 2026,
+    "pct": 4.114
+   },
+   "decade_ago": {
+    "year": 2016,
+    "pct": 2.276
+   },
+   "change_pt": 1.84,
+   "change_pct": 80.8,
+   "series_max": {
+    "year": 2026,
+    "pct": 4.114
+   },
+   "rank_of": {
+    "rank": 80,
+    "of": 80
+   },
+   "history": [
+    {
+     "y": 1967,
+     "pct": 1.187
+    },
+    {
+     "y": 1968,
+     "pct": 1.166
+    },
+    {
+     "y": 1969,
+     "pct": 1.233
+    },
+    {
+     "y": 1970,
+     "pct": 1.324
+    },
+    {
+     "y": 1971,
+     "pct": 1.26
+    },
+    {
+     "y": 1972,
+     "pct": 1.199
+    },
+    {
+     "y": 1973,
+     "pct": 1.21
+    },
+    {
+     "y": 1974,
+     "pct": 1.375
+    },
+    {
+     "y": 1975,
+     "pct": 1.359
+    },
+    {
+     "y": 1976,
+     "pct": 1.417
+    },
+    {
+     "y": 1977,
+     "pct": 1.411
+    },
+    {
+     "y": 1978,
+     "pct": 1.48
+    },
+    {
+     "y": 1979,
+     "pct": 1.598
+    },
+    {
+     "y": 1980,
+     "pct": 1.839
+    },
+    {
+     "y": 1981,
+     "pct": 2.109
+    },
+    {
+     "y": 1982,
+     "pct": 2.526
+    },
+    {
+     "y": 1983,
+     "pct": 2.434
+    },
+    {
+     "y": 1984,
+     "pct": 2.72
+    },
+    {
+     "y": 1985,
+     "pct": 2.952
+    },
+    {
+     "y": 1986,
+     "pct": 2.952
+    },
+    {
+     "y": 1987,
+     "pct": 2.838
+    },
+    {
+     "y": 1988,
+     "pct": 2.874
+    },
+    {
+     "y": 1989,
+     "pct": 2.967
+    },
+    {
+     "y": 1990,
+     "pct": 3.065
+    },
+    {
+     "y": 1991,
+     "pct": 3.133
+    },
+    {
+     "y": 1992,
+     "pct": 3.036
+    },
+    {
+     "y": 1993,
+     "pct": 2.887
+    },
+    {
+     "y": 1994,
+     "pct": 2.768
+    },
+    {
+     "y": 1995,
+     "pct": 3.021
+    },
+    {
+     "y": 1996,
+     "pct": 2.964
+    },
+    {
+     "y": 1997,
+     "pct": 2.816
+    },
+    {
+     "y": 1998,
+     "pct": 2.644
+    },
+    {
+     "y": 1999,
+     "pct": 2.372
+    },
+    {
+     "y": 2000,
+     "pct": 2.161
+    },
+    {
+     "y": 2001,
+     "pct": 1.945
+    },
+    {
+     "y": 2002,
+     "pct": 1.556
+    },
+    {
+     "y": 2003,
+     "pct": 1.323
+    },
+    {
+     "y": 2004,
+     "pct": 1.302
+    },
+    {
+     "y": 2005,
+     "pct": 1.4
+    },
+    {
+     "y": 2006,
+     "pct": 1.634
+    },
+    {
+     "y": 2007,
+     "pct": 1.628
+    },
+    {
+     "y": 2008,
+     "pct": 1.696
+    },
+    {
+     "y": 2009,
+     "pct": 1.294
+    },
+    {
+     "y": 2010,
+     "pct": 1.296
+    },
+    {
+     "y": 2011,
+     "pct": 1.47
+    },
+    {
+     "y": 2012,
+     "pct": 1.351
+    },
+    {
+     "y": 2013,
+     "pct": 1.303
+    },
+    {
+     "y": 2014,
+     "pct": 1.286
+    },
+    {
+     "y": 2015,
+     "pct": 2.186
+    },
+    {
+     "y": 2016,
+     "pct": 2.276
+    },
+    {
+     "y": 2017,
+     "pct": 2.32
+    },
+    {
+     "y": 2018,
+     "pct": 2.508
+    },
+    {
+     "y": 2019,
+     "pct": 2.638
+    },
+    {
+     "y": 2020,
+     "pct": 2.408
+    },
+    {
+     "y": 2021,
+     "pct": 2.343
+    },
+    {
+     "y": 2022,
+     "pct": 2.725
+    },
+    {
+     "y": 2023,
+     "pct": 3.133
+    },
+    {
+     "y": 2024,
+     "pct": 3.832
+    },
+    {
+     "y": 2025,
+     "pct": 3.899
+    },
+    {
+     "y": 2026,
+     "pct": 4.114
+    }
+   ],
+   "note": "Net interest outlays over nominal GDP, fiscal year. No dial, no composite, no leg score: this panel does not move M, and M does not read it."
+  }
  }
 }

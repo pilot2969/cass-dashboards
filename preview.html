@@ -406,7 +406,7 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
   <p>Sections 2.1–2.3 print <b>stocks</b> — where the institutions stand today. This section prints <b>flows</b> — how fast the thing behind each score is actually moving. That distinction is the reason the section exists: a leg can read 80 and be going nowhere, and a rate can double while a score sits still.</p>
   <p><b>Three of the four legs can carry a rate. T cannot.</b> T fires on dated docking acts and its count is zero, so a series of zeros drawn beside a load of 82 invites exactly the wrong question. T's scoreboard is the four docking tests at 2.2, and it stays there.</p>
   <p>Each gauge gives one number, the shape behind it, and one line saying what that number is. <b>These are the same readings as the 2.1 row</b>, printed here at the resolution where they can be read: the row is the summary, this is the working.</p>
-  <p>All three are generated <b>inside the export</b> — M from a cached public price series by <code>build_m_flow.py</code>, E from <code>/space/repression_event</code> by <code>build_flow_panel.py</code>, G from <code>/space/legitimation_event</code> by <code>build_leg_g.py</code> — so no gauge can be older than the data it sits on. Nothing below is typed in.</p>
+  <p>All three are generated <b>inside the export</b> — M from a cached public price series by <code>build_m_flow.py</code>, the state-side series at 2.4c by <code>build_debt_service.py</code>, E from <code>/space/repression_event</code> by <code>build_flow_panel.py</code>, G from <code>/space/legitimation_event</code> by <code>build_leg_g.py</code> — so no gauge can be older than the data it sits on. Nothing below is typed in.</p>
 </div>
 
 <div class="grid3">
@@ -488,6 +488,21 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
   <div class="note" id="legGDisc" style="margin-top:10px"></div>
 </div>
 <div class="note" id="flowDisc" style="margin-top:10px"></div>
+
+<div class="subhead jtarget" id="sec-2-4-d">2.4c · M — the state's own bill</div>
+<div class="panel">
+  <h3>Federal net interest, share of GDP <span class="tag t-flow">SERIES</span></h3>
+  <div class="note" style="margin-top:0;color:#c3d2e6">The M panels above show what the base costs a household. This shows what the base costs the state that carries it — the one federal line that arrives as a <b>schedule</b> rather than an annual vote, and cannot be declined by any appropriations decision. <b>It is a descriptive series, not a leg reading.</b> Nothing here moves the M score, no composite is built from it, and it is not a rupture predictor: the desk tested that on 2026-12-01 and the test failed, because the series is dominated by the passage of time rather than by proximity to a rupture. What survives the test is the fiscal fact, and that is what is published.</div>
+  <div class="big" id="dbBig">–</div>
+  <div class="spark" id="dbSpark" role="group" aria-label="Federal net interest outlays as a share of GDP, annual, 1967 to the latest fiscal year"></div>
+  <div class="sparkx" id="dbSparkX"></div>
+  <div class="sparkread" id="dbRead">–</div>
+  <div class="kv"><span>Ten years ago</span><b id="dbPrior">–</b></div>
+  <div class="kv"><span>Series high</span><b id="dbMax">–</b></div>
+  <div class="kv"><span>Rank in the series</span><b id="dbRank">–</b></div>
+  <div class="note" id="dbNote">–</div>
+  <div class="note" id="dbFoot"></div>
+</div>
 
 
 <h2 id="sec-2-5">2.5 · The digital substrate — outage base rate</h2>
@@ -970,7 +985,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-11-05</td><td style="white-space:nowrap;vertical-align:top"><b>v3.99-preview</b></td><td style="vertical-align:top;line-height:1.72"><b>Restructure preview stood up on staging.</b> Standalone data-driven page reading the same data.json the live board does, so every figure except the accumulation flow panel is current. Prod untouched. En route the deploy exposed a stripped-exporter bug: deploy-cass.sh's exporter emits no mget and no generated keys, so the shape guard refused the push rather than ship a data.json with no model block. Carry list extended.</td></tr>
 </tbody></table></div>
 </details>
-<div class="note" style="margin-top:14px"><span class="ftver">v4.43</span> — staging preview build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
+<div class="note" style="margin-top:14px"><span class="ftver">v4.44</span> — staging preview build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
 <h2 id="0">9 · What we learned from the old model — the belief ledger</h2>
 <div class="note" style="margin-top:0">The full record, kept at the foot of the page rather than the head of it. The plain-language summary sits in the intro; this is the evidence behind it: seven v1 claims, the test that moved each, and what the board says now. Nothing here is smoothed — where a claim died, the death is dated.</div>
 <details class="dr" id="beliefledger">
@@ -1317,6 +1332,33 @@ function denomBreak(series){
   return {month:lt.month,journal:lt.journal,typical:prev.journal};
 }
 
+function renderDebtService(ds){
+  const $=id=>document.getElementById(id);
+  if(ds&&ds.history&&ds.history.length){
+    const d=ds, lt=d.latest, pr=d.decade_ago, h=d.history;
+    if($('dbBig')) $('dbBig').textContent=lt.pct.toFixed(2)+'%';
+    if($('dbPrior')) $('dbPrior').textContent=pr.pct.toFixed(2)+'% ('+pr.year+')';
+    if($('dbMax')) $('dbMax').textContent=d.series_max.pct.toFixed(2)+'% ('+d.series_max.year+')';
+    if($('dbRank')) $('dbRank').textContent=d.rank_of.rank+' of '+d.rank_of.of+' fiscal years';
+    mountSpark('dbSpark','dbSparkX','dbRead',
+      h.map(r=>({k:r.y,x:String(r.y),v:r.pct,y:r.y,
+        t:'FY'+r.y+' · net interest '+r.pct.toFixed(2)+'% of GDP'})),
+      r=>'<b>FY'+r.y+'</b> — federal net interest outlays were <b>'+r.pct.toFixed(2)+'% of GDP</b>.');
+    if($('dbNote')) $('dbNote').innerHTML='<b>How to read it.</b> The big number is federal net interest outlays over nominal GDP for the latest fiscal year the series carries, '<+
+      'the year in which the state paid this much simply to stand still. It has gone from <b>'+pr.pct.toFixed(2)+'%</b> in '+pr.year+
+      ' to <b>'+lt.pct.toFixed(2)+'%</b> in '+lt.year+' — up <b>'+d.change_pt.toFixed(2)+' points</b>, or '+d.change_pct.toFixed(0)+
+      '% — while the debt held by the public rose by about a sixth over the same ten years. The stock of debt grew modestly; the bill for carrying it did not.'+
+      '<br><br><b>Why it belongs beside M and nothing else claims it.</b> M is the leg that treats cost as a transmission belt. This is the same belt, seen from the state end of it: interest is the price the treasury pays for the base, and it is the one line that cannot be argued down in an appropriations cycle.'+
+      '<br><br><b>Why the panel carries no dial.</b> A high reading is not evidence of a coming rupture. Tested against the desk\u0027s rupture corpus on 2026-12-01, this series could not separate ruptures from non-ruptures once the calendar was controlled, and a one-line date rule matched it exactly. It is published as a fiscal fact about how long the pressure can be carried, not as a signal that it will break.';
+    if($('dbFoot')){
+      const srcd=Object.keys(d.source.series||{}).map(k=>d.source.series[k]).join(', ');
+      $('dbFoot').innerHTML='<b>Derivation:</b> net interest outlays (fiscal year, dollars) divided by the same year\u0027s nominal GDP. '+
+        '<b>Source:</b> FRED ('+esc(srcd)+'), public domain; cached in the repo and pulled '+esc(d.source.cache_fetched||'—')+
+        '; every bar carries its own fiscal year, and the newest year is the one most likely to be revised. The cache is committed, so a build without a network dates what it has rather than inventing a print.';
+    }
+  } else if($('dbBig')) $('dbBig').textContent='–';
+}
+
 function renderFlowGauges(m,g,e){
   const $=id=>document.getElementById(id);
 
@@ -1364,6 +1406,9 @@ function renderFlowGauges(m,g,e){
         'The cache is committed, so a build with no network dates what it has rather than inventing a print.';
     }
   } else if($('mgBig')) $('mgBig').textContent='–';
+
+  /* ---- M · the state's own bill (descriptive series, 2026-12-01) ---- */
+  renderDebtService(m&&m.debt_service);
 
   /* ---- G · institutional withdrawals ---- */
   if(g&&g.series&&g.series.length){
@@ -1924,7 +1969,7 @@ function fmtH(h){
   const hh=Math.floor(h), mm=Math.round((h-hh)*60);
   return hh+"h"+(mm?" "+String(mm).padStart(2,"0")+"m":"");
 }
-fetch("m_flow.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{ if(m&&m.series) renderFlowGauges(m,null,null); }).catch(()=>{});fetch("flow_panel.json",{cache:"no-store"}).then(r=>r.json()).then(f=>{ if(f&&f.panels) FLOWPANEL=f; }).catch(()=>{})
+fetch("m_flow.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{ if(m&&m.series) renderFlowGauges(m,null,null); }).catch(()=>{});fetch("debt_service.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{ renderDebtService(d); }).catch(()=>{});fetch("flow_panel.json",{cache:"no-store"}).then(r=>r.json()).then(f=>{ if(f&&f.panels) FLOWPANEL=f; }).catch(()=>{})
  .then(()=>fetch("outage_panel.json",{cache:"no-store"}).then(r=>r.json()).then(renderOutage).catch(()=>{}))
  .then(()=>fetch("leg2_panel.json",{cache:"no-store"}).then(r=>r.json()).then(renderLeg2).catch(()=>{}))
  .then(()=>fetch("data.json",{cache:"no-store"})).then(r=>r.json()).then(render).catch(e=>{
