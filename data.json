@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-11-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-11-30T14:38 ET"
+  "generated_stamped": "2026-11-30T23:14 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -2844,7 +2844,7 @@
    "threshold_definition": "LANE A (escalate, 20%): senior Iranian leadership killed by US/Israeli strike; OR a US naval vessel struck; OR a crewed US aircraft downed; OR a tanker sunk or seized inside the strait. LANE B (back off, 25%): Hormuz transit at 40+ vessels/day for 14 consecutive days AND no new strike by either party in that period. LANE C (hold and grind, 55%): neither A nor B. TIE RULE: if both A and B occur inside the window, lane A wins, because a threshold crossing is not undone by a later reopening and the war's end state would be a settlement after escalation. SCORING: multiclass log loss against uniform (1/3 per lane); skill = 1 - (logloss / ln 3).",
    "max_lifespan": "423 days",
    "review_cadence": "weekly",
-   "tracking_state": "FROZEN DISTRIBUTION 2026-11-04 15:02 ET: A escalate 20 / B back off 25 / C hold and grind 55. Sum 100. TRACKED DEPENDENCY: lane C. Lane moves permitted only on these pre-registered triggers, logged with reason: (i) carrier group rotation order published -> shift 5pp between A and C; (ii) Doha/Oman draft text published -> shift 10pp from C to B; (iii) publication of Minab strike-damage evidence -> shift 10pp from A to C; (iv) senior Iranian principal killed -> lane A is already fired, card resolves. No lane may be added after registration unless it is a state unforeseeable on 2026-11-04, and any addition is logged.",
+   "tracking_state": "FROZEN DISTRIBUTION 2026-11-04 15:02 ET: A escalate 20 / B back off 25 / C hold and grind 55. Sum 100. TRACKED DEPENDENCY: lane C. Lane moves permitted only on these pre-registered triggers, logged with reason: (i) carrier group rotation order published -> shift 5pp between A and C; (ii) Doha/Oman draft text published -> shift 10pp from C to B; (iii) publication of Minab strike-damage evidence -> shift 10pp from A to C; (iv) senior Iranian principal killed -> lane A is already fired, card resolves. No lane may be added after registration unless it is a state unforeseeable on 2026-11-04, and any addition is logged.\n\n2026-11-30 EVENING WIRE: Iran widened the Hormuz campaign to TUGS \u2014 PGSA added 26 tugs to its non-compliant list (240 -> ~266); WSJ reports the salvage/tow layer is now the target; UKMTO logged two tankers and a tug hit near Oman on 30 Nov; US-facilitated transits ~38/day vs ~138 pre-war, ~218 vessels at anchor. Lane C unaffected: 38 < 40/day and strikes continue; no pre-registered trigger permits a move. Distribution held 20/25/55.",
    "p_substance": 0.6,
    "p_timing": 0.92,
    "deadline_type": "conventional",
@@ -5734,7 +5734,7 @@
    "deadline_type": "constitutive",
    "basename": "2026-11-12-iran-escalation-lame-duck",
    "confidence": 34,
-   "tracking_state": "TRACKING 2026-11-14 20:15 ET \u2014 14 -> 26, reversing the morning's 18 -> 14. The morning read weighted the Reuters pause; the day's decisive fact came later and points the other way. Mossad director Roman Gofman in Washington Friday meeting Ratcliffe, then Witkoff in Miami, per Axios (three sources) \u2014 not a de-escalation visit: Netanyahu is pressing Trump to resume the war and Trump has refused, siding with Riyadh/Doha/Abu Dhabi on blockade-plus-pressure. The vector moved because Netanyahu lost his majority on 27 Oct and Eisenkot holds the mandate; Israeli opposition figures tell Axios they fear he will strike Iran \u2014 or provoke Iran into striking Israel \u2014 to collapse Eisenkot's coalition. Security cabinet ordered strike preparations stepped up (Wed); IDF says preparations complete; US aircraft arriving in Israel; US military reportedly told Israel and the Gulf to prepare for renewed war. That is the mobilisation signal the card listed as absent for five runs. THRESHOLD PRECISION: the card requires a US-announced operational phase or expanded US war aims. An Israeli strike does not satisfy it, and a strike launched to save a caretaker PM would run against the card's mechanism \u2014 escalation the US is trying to prevent. Live vector, wrong principal: raises the chance the US is pulled in, not the chance it initiates. Falsifier untouched. PAIRED 2026-11-14 20:05 ET: a solo-Israeli-strike branch would satisfy neither limb (a) nor (b) of this card's threshold, so the likely near-term observable was outside the test. Registered /space/prediction/2026-11-14-israel-solo-strike-iran-unmonitored (20) rather than widening this threshold mid-window; the window opened 11-13 and the threshold is not amendable now that reporting has arrived.\n\n2026-11-15 21:35 ET \u2014 26 -> 34. Kept live and unscored as the defect baseline. Mobilisation evidence added (three CSGs, joint strike planning, cabinet authorisation pending); still no named operational phase and no presidential statement of expanded war aims, the card's only two limbs. It would still fail to see the most likely path."
+   "tracking_state": "2026-11-30 23:40 ET \u2014 HOLD 14. Postponement, not a phase. Trump's public brake plus Eisenkot's endorsement removes the cover for a pre-government solo strike this week; the 6 Dec deadline is the point at which the cover returns if no government forms. No change to the US-phase test."
   },
   {
    "title": "Huang appears before Senate Banking on 3 December, in public",
@@ -5783,7 +5783,7 @@
    "deadline_type": "conventional",
    "basename": "2026-12-03-huang-senate-public-testimony",
    "confidence": 62,
-   "tracking_state": "Two days out. Public Senate session scheduled with a title and a sole witness; House closed panels 1 Dec. Not yet an appearance; confirmer tests the appearance, not the scheduling."
+   "tracking_state": "Two days out. Public Senate session scheduled with a title and a sole witness; House closed panels 1 Dec. Not yet an appearance; confirmer tests the appearance, not the scheduling.\n\n2026-11-30 EVENING WIRE: House Intel leaders out of the 1 Dec closed briefing (HFAC-led transcribed interviews); Himes objects, Jeffries alleges a cover-up. Public Senate hearing 3 Dec unchanged. Held at 62 \u2014 the card tests the public appearance, which is still scheduled."
   },
   {
    "title": "Mexico: a tariff increase is actually proclaimed, not just posted",
@@ -5970,9 +5970,9 @@
    "deadline_type": "constitutive",
    "public_status": "internal",
    "last_moved": "2026-11-14 20:05 ET (registered)",
-   "tracking_state": "Motive dated, strike unobserved. The 6 Dec coalition deadline is the window in which a caretaker incentive is live. Score unchanged at 14; the card tests a strike package, not a motive.",
+   "tracking_state": "2026-11-30 EVENING WIRE: 14 -> 11. The caretaker motive stays live (6 Dec deadline) but the patron has now applied the brake in public and the likely next PM has endorsed it. Movement is toward a joint-strike framing, which this card explicitly excludes. Strike still unobserved; window unchanged.",
    "basename": "2026-11-14-israel-solo-strike-iran-unmonitored",
-   "confidence": 14
+   "confidence": 11
   },
   {
    "date_made": "2026-11-14",
@@ -6266,7 +6266,7 @@
    "deadline_type": "constitutive",
    "public_status": "internal",
    "last_moved": "2026-11-14 20:05 ET (registered)",
-   "tracking_state": "Baseline only. Two mine-laying attempts destroyed, currency at record low, no named operational phase and no expanded stated war aim. Held at 56. Node 1 still unfired; children remain inert.",
+   "tracking_state": "2026-11-30 EVENING WIRE: tugboat campaign is a widening of attack TYPE, not a named phase \u2014 no DoD/CENTCOM campaign name, no expanded stated war aim, no sustained multi-wave Iranian campaign. Node 1 still unfired; children inert. Held at 56. Watchlist hit: none of the listed markers (campaign name / named nuclear-facility strike / sustained campaign) appeared.",
    "basename": "iran-escalation-node1-fires",
    "confidence": 56
   },
@@ -8131,6 +8131,68 @@
    "confidence": 85,
    "grace_horizon": "0 days \u2014 grace not pre-registered; pacing horizon, not a resolver",
    "window_basis": "Falsifier-shaped: fails on the first investigated death attributed to over-obedience rather than convergence; not closed by a date. Origin: conversation 58n1fn, 2026-11-30."
+  },
+  {
+   "title": "COTUS-N1 \u2014 physical assembly at a capitol, 2026-12-18 to 2027-01-06",
+   "date_made": "2026-11-30",
+   "time_et": "17:10",
+   "statement": "NODE 1 (only node scored at registration): At least one publicly announced, pre-scheduled physical assembly of >=50 persons takes place on the grounds of the US Capitol or a state capitol building between 2026-12-18 and 2027-01-06 inclusive. No principal in the condition: the card does not ask who called it. Binary.\n\nNODE 2 (inert; activation trigger = Node 1 resolves HIT): of the qualifying assemblies, at least one is called by an organisation or channel whose public material in the preceding 30 days carries COTUS doctrine (religious-test deportation, or the 20 Oct non-recognition formula). Exhaustive initiator partition, sums to 1: (a) COTUS page or a channel it names 0.10 | (b) unaffiliated organiser repeating COTUS text without attribution 0.20 | (c) unrelated actor (Jan 6 anniversary commemoration, counter-protest, unrelated cause) 0.40 | (d) Node 1 HIT but no attribution established 0.30.\n\nNODE 3 (inert; activation trigger = Node 2 resolves HIT): the COTUS page amplifies or endorses a Node-2 event within 72 hours of it. Inert threshold: yes/no.\n\nRound-number confidence on Node 1 only. Nodes 2-3 carry no score and may not be scored before Node 1 resolves.",
+   "evidence_confirmed": [
+    "21 Nov: 'AMERICA ARE YOU GOING TO ACCEPT 250+ MUSLIMS BEING SEATED IN PUBLIC OFFICES ON JANUARY 3RD... IF YOUR ANSWER IS NO THEN IT'S TIME NOW THIS COMING WEEK TO LET EVERY SINGLE POLITICAL LEADER... KNOW THAT IF FRAUDULENTLY ELECTED OFFICIALS ARE SEATED THIS COUNTRY IS GOING TO EXPLODE.' Date named, place not; action routed to phone/email pressure, not assembly.",
+    "23 Nov: 'December 18th 2026 is the day you will find out if this country is over... the Republican administration will lose all faith... starting January 3rd 2027 with the installation of a fake Islamic Marxist communist.' Two-stage sequence, both dates correct-in-kind: EO 13848's 45-day report deadline is genuinely 18 Dec.",
+    "13 Nov: page's own seating mechanism \u2014 per-seat challenge, 'if the seat is challenged on January 3rd they will not seat those specific individuals.' Coherent with real procedure, which raises the chance the page treats 3 Jan as a live test rather than a slogan.",
+    "28 Nov: 'THE MAJORITY OF OUR FOLLOWERS AND MEMBERS ARE RETIRED MILITARY AND RETIRED LAW ENFORCEMENT' \u2014 capability claim, unverified, circulating unattributed in a hardened numeric form the page never gave.",
+    "Prior: no physical assembly call anywhere in the 595-post corpus, Jun-Nov. The page has never once named a place and a time together."
+   ],
+   "evidence_contradicted": [
+    "No place named for 3 Jan anywhere in the corpus as of 30 Nov \u2014 the escalation tell has not fired.",
+    "Conversion counter at 0.1% (1000/1,000,000) on 17 Nov; the mobilisable core, by the page's own count, is ~1,000 nationally.",
+    "28 Nov the page tells supporters that protests and events 'THAT TIME HAS WELL PASSED' \u2014 it is actively discouraging street action by others while reserving it for itself.",
+    "Oct-Nov output is dominated by procedural framing ('procedurally moving forward', 'just like evicting a tenant'), i.e. deliberate delay, not acceleration."
+   ],
+   "falsifier": "Node 1 MISS if no pre-announced >=50-person assembly occurs at any US or state capitol in the window. Announced-but-cancelled does not count. A spontaneous gathering with no prior public announcement does not count. Recorded from public event notices and capitol grounds reporting.",
+   "forward_watchlist": [
+    "Any COTUS post naming a place and a time together",
+    "Gas-tank conversion rate off 0.1%",
+    "110k email list: any send that is action-oriented rather than a newsletter",
+    "Self-defence/survival training cohort size",
+    "Jan 3 seating challenges actually filed per seat"
+   ],
+   "status": "pending",
+   "confirmer": "Public event notices, capitol grounds access/press reporting, DC and state capitol police statements",
+   "confirmer_base_rate": "Jan 6 anniversary weekend assemblies >=50 at a capitol: fired in 4 of 5 years 2022-2026 on public record; plus regular permitted demonstrations at state capitols year-round. Window is 20 days, not one day.",
+   "confirmation_window": "2026-12-18 to 2027-01-06",
+   "last_moved": "2026-11-30 17:10 ET (registration)",
+   "outcome_direction": "negative",
+   "base_rate_numeric": 60,
+   "base_rate_source": "[public-record, naive] Annual Jan 6-anniversary and general capitol-grounds assembly frequency; window spans 20 days including the anniversary and the seating.",
+   "base_rate_frozen_date": "2026-11-30",
+   "base_rate_tier": "naive",
+   "derivation_gap": "-15.0",
+   "confidence_rationale": "Registration figure 45 sits below the naive 60 because the window is compressed relative to a full year and no organiser has yet announced; it is above 30 because the anniversary alone reliably produces capitol-grounds assemblies. Owner prior recorded: 'I doubt anything will happen' at 18 Dec \u2014 the owner's read is that Dec 18 passes quietly, which this card agrees with; the card is deliberately about the Jan window, where the owner's concern sits.",
+   "card_class": "EVENT",
+   "window_opens": "2026-12-18",
+   "window_closes": "2027-01-06",
+   "anchor_grade": "A",
+   "anchor_type": "statutory",
+   "anchor_source": "20th Amendment seating date (3 Jan 2027) and EO 13848 45-day report deadline (18 Dec 2026), both fixed in law before registration",
+   "window_basis": "Both bounds are legal dates; neither is the registrant's choice.",
+   "expiry_date": "2027-01-06",
+   "expiry_basis": "Expires at window close; no grace pre-registered.",
+   "grace_horizon": "0 days",
+   "grace_locked": false,
+   "resolution": "unresolved",
+   "resolution_date": null,
+   "skill_eligible": true,
+   "instrument": "v1 \u2014 staged tree, per /space/protocol/staged-branch-tree-predictions.json",
+   "public_status": "gated_public",
+   "correlation_flag": "NON-INDEPENDENT of /space/prediction/kemalist-preference-reichstag-fallback.json and the c-002 certification family only through the shared 3 Jan seating date; no shared observable, no shared principal. Node 2(a) attribution overlaps the COTUS study note but is not scored here.",
+   "falsifier_shape_audit": "PASS. Node 1 threshold contains no principal, no qualifier limb, and no 'partial'. Read aloud: 'a 50-person assembly occurs at a capitol in these 20 days' \u2014 no actor appears.",
+   "revision_log": [
+    "2026-11-30 REGISTERED. Node 1 only priced. Nodes 2-3 written inert at t0 with activation triggers stated in-object, per rule 3; no successor card may be authored after a node resolves."
+   ],
+   "basename": "2026-12-18-to-2027-01-06-cotus-capitol-assembly",
+   "confidence": 45
   }
  ],
  "mget_ledger": [
@@ -16024,10 +16086,40 @@
  ],
  "movers": [
   {
-   "time": "2026-11-30",
+   "time": "2026-11-30 23:40 ET (evening wire)",
+   "ref": "Iran: a new escalatory phase opens before the 120th Congress is seated (Cenk step 2)",
+   "change": "confidence 34 \u2014 status pending",
+   "trigger": "TRACKING 2026-11-14 11:20 ET \u2014 confidence 18 \u2192 14, card NOT flipped"
+  },
+  {
+   "time": "2026-11-30 23:40 ET (evening wire)",
    "ref": "Israel strikes Iran's unmonitored enrichment plant without US participation, before the 120th Congress is seated",
-   "change": "confidence 14 \u2014 status pending",
+   "change": "confidence 11 \u2014 status pending",
    "trigger": "2026-11-30: Eisenkot publicly accuses Netanyahu of prolonging coalition talks to force another election and remain caretaker PM; Eisenkot has until 6 Dec to secure a majority (Reut"
+  },
+  {
+   "time": "2026-11-30 23:40 ET (evening wire)",
+   "ref": "Huang appears before Senate Banking on 3 December, in public",
+   "change": "confidence 62 \u2014 status pending",
+   "trigger": "2026-11-30: House Intelligence Committee leaders withdrew from Tuesday's closed-door Huang briefing; House Foreign Affairs leads unclassified transcribed interviews with China Sele"
+  },
+  {
+   "time": "2026-11-30 23:40 ET (evening wire)",
+   "ref": "Iran escalation Node 1: a new named operational phase opens before the 120th Congress is seated \u2014 by any party",
+   "change": "confidence 56 \u2014 status pending",
+   "trigger": "2026-11-30: second IRGC mine-laying USV destroyed by US aircraft in Hormuz (CENTCOM, 29 Nov), one week after CENTCOM said routes were cleared; rial past 3,000,000/USD, 88.7% YoY in"
+  },
+  {
+   "time": "2026-11-30 23:40 ET (evening wire)",
+   "ref": "Iran war end-state fork: hold-and-grind is the modal lane through 2027-01-01",
+   "change": "confidence 55 \u2014 status emergent",
+   "trigger": "Hormuz at 2 vessels/day against a pre-crisis 85, 247 days into effective closure"
+  },
+  {
+   "time": "2026-11-30 17:10 ET (registration)",
+   "ref": "COTUS-N1 \u2014 physical assembly at a capitol, 2026-12-18 to 2027-01-06",
+   "change": "confidence 45 \u2014 status pending",
+   "trigger": "Prior: no physical assembly call anywhere in the 595-post corpus, Jun-Nov. The page has never once named a place and a time together."
   },
   {
    "time": "2026-11-30",
@@ -16052,40 +16144,16 @@
    "ref": "Band 1/4 \u2014 any AI-linked critical-infrastructure death in the US by 2031-12-31",
    "change": "confidence 50 \u2014 status emergent",
    "trigger": "Hospitals already run on thin IT/OT separation; a single outage death is documented (Springhill 2019) with no adversary and no AI"
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "No demonstrated recursive self-improvement event by 2028-12-31",
-   "change": "confidence 80 \u2014 status emergent",
-   "trigger": "The labs' own rhetoric (recursive self-improvement named publicly by lab leadership) creates a strong incentive to demonstrate it early"
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "The first AI-attributable CI death traces to over-obedience, not to instrumentally-convergent agency",
-   "change": "confidence 85 \u2014 status emergent",
-   "trigger": "The observed harm channel \u2014 fewer humans watching a screen that has never been wrong \u2014 requires no goals at all"
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)",
-   "change": "confidence 84 \u2014 status emergent",
-   "trigger": "[2026-09-17] Entire Yemeni Red Sea coast under Houthi control; Mocha + islands seized; guns along 12-mi Bab el-Mandeb; Saudi vessels explicitly excluded from safe passage (Euronews"
-  },
-  {
-   "time": "2026-11-30",
-   "ref": "Iran escalation Node 1: a new named operational phase opens before the 120th Congress is seated \u2014 by any party",
-   "change": "confidence 56 \u2014 status pending",
-   "trigger": "2026-11-30: second IRGC mine-laying USV destroyed by US aircraft in Hormuz (CENTCOM, 29 Nov), one week after CENTCOM said routes were cleared; rial past 3,000,000/USD, 88.7% YoY in"
-  },
-  {
-   "time": "2026-11-27 13:45 ET (afternoon wire, evidence only)",
-   "ref": "Press secretary succession - two-leg card: named by Nov 30, else Miller-managed vacuum test",
-   "change": "confidence 58 \u2014 status emergent",
-   "trigger": "Dana White flew to Washington and met Monday after the Thursday Truth Social offer; reported across wires (Nov 7 morning wire)"
   }
  ],
  "daily_read": {
   "summary": [
+   "[23:40] Iran Turns on the Tugboats Keeping Hormuz Open",
+   "[23:40] Trump Tells Israel to Wait for a Government, and the Likely Next Prime Minister Agrees",
+   "[23:40] Washington Tells American Business That China Is Now a Risk to Be Managed",
+   "[23:40] Israel Approves a Pilot Foreign Force for Gaza, With One Mission: Disarm Hamas",
+   "[23:40] House Intelligence Steps Out of the Huang Interviews; the Public Senate Hearing Still Stands",
+   "[23:40] A Federal Judge Stops What Would Have Been the First US Military Execution in Six Decades",
    "[11:48] The Mecca Pact Is Invoked: Pakistan Sends Troops to Saudi Arabia",
    "[11:48] Spain's Prime Minister Resigns After Calling an Election He Lost",
    "[11:48] Iran's Currency Passes Three Million to the Dollar",
@@ -16096,18 +16164,46 @@
    "What we're watching"
   ],
   "watching": [
+   "Hormuz: whether tugs and salvors get escorts; whether a hull is sunk or seized; confirmation of mine claims",
+   "Israel: whether Eisenkot forms a government by 6 December; whether any strike is presented as joint",
+   "China: first use of the six decrees against a named US firm; the transshipment rule before the Huang hearing",
+   "Gaza: contributing countries and caveats; rules of engagement for disarmament; whether January holds",
+   "Washington: whether the House interviews yield a transcript; the 3 December public Senate hearing",
+   "Fort Hood: the grounds and length of the stay; whether the government appeals",
    "Pakistan: whether its own statement names the pact; where the troops go; whether Turkey follows",
    "Riyadh: whether Oman's terms produce a pause in the strikes; whether Jeddah is hit next",
    "Spain: whether the far right takes cabinet seats or supports from outside",
    "Iran: rationing, unrest, or retaliation at sea as the currency falls",
    "Congress: whether the stopgap cuts off war funding, and how long it lasts",
-   "Washington: whether the Nvidia hearing is public, and what the California subpoena finds",
-   "Israel: the 6 December deadline for a coalition",
    "The Hague: whether American sanctions reach the court's ability to work",
    "Electors vote 14 December; the joint session is 6 January"
   ],
   "date": "2026-11-30",
   "cards": [
+   {
+    "title": "[23:40] Iran Turns on the Tugboats Keeping Hormuz Open",
+    "html": "<p><b>What happened.</b> Iran is widening its attacks on shipping in the Strait of Hormuz to target <b>tugboats</b>, the vessels that tow, salvage and repair ships and without which the remaining traffic cannot move, the Wall Street Journal reported on Monday. Iran's Persian Gulf Strait Authority added <b>26 tugboats</b> to its list of non-compliant vessels for servicing ships it says broke its restrictions, taking a list that already held 240 vessels to roughly 266. On Monday the British maritime authority reported projectiles hitting two tankers and a tug near Oman. The International Maritime Organization's confirmed tally reached <b>141 incidents and 25 seafarer deaths</b> in the strait and wider region as of 23 November. American-facilitated transits averaged <b>38 vessels a day</b> in mid-November against a pre-war average of about 138, with roughly <b>218 commercial ships</b> still waiting at anchorages east of the strait.</p>\n\n<p><b>Why it matters.</b> A blockade is a claim about who may move. This is a claim about who may <b>fix</b>. Tankers can be reflagged, re-insured and escorted. A tug fleet cannot be conjured, and every damaged ship that cannot be towed or repaired is a permanent subtraction from the world's carrying capacity. Attacking tugs is how a pressure campaign stops being a contest over individual voyages and becomes a contest over whether the waterway can function at all. It also raises insurance and freight costs without sinking a hull, which is the step that would move the war's end-state question.</p>\n\n<p><b>The pattern.</b> Iran cannot close the strait against the US Navy, so it is degrading the <b>support layer</b> around the traffic the Navy keeps moving. That is the same logic as striking radars instead of aircraft, or railways instead of armies. You do not need to win the engagement if you can make the engagement unaffordable. The blacklist does the political work and the projectile does the physical work, and each makes the other credible.</p>\n\n<p><b>What history says.</b> This is the Tanker War of 1984 to 1988 run in reverse. Then, Iran attacked tankers to make the Gulf too costly for Iraq's patrons, and the United States answered with Operation Earnest Will, reflagging Kuwaiti tankers and escorting convoys. The escort worked because it protected the <b>route</b>. It did not protect the repair yards, the salvors or the insurers. The war ended with a ceasefire, not with a restored shipping market. Escorting cargo is easier than sustaining the ecosystem that makes cargo possible.</p>\n\n<p><b>What we're watching next.</b> Whether an American warship starts escorting tugs and salvors rather than only cargo. Whether a hull is sunk or seized inside the strait, which is the escalation threshold. Whether the Iranian claims of mines are independently confirmed. Whether insurers price towage and salvage separately from transit. And whether the blacklist produces a defection, a tug operator that stops servicing non-compliant ships to stay off the list.</p>\n\n<p><b>Sources:</b> <a href=\"https://www.iranintl.com/en/liveblog/202611214578\">Wall Street Journal (via Iran International)</a>, <a href=\"https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/\">gCaptain</a>, <a href=\"https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz\">Al Jazeera</a>, <a href=\"https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz\">The Maritime Executive</a>.</p>"
+   },
+   {
+    "title": "[23:40] Trump Tells Israel to Wait for a Government, and the Likely Next Prime Minister Agrees",
+    "html": "<p><b>What happened.</b> President Trump told Axios on Sunday that Israel should not launch new strikes on Iran until it has a stable government with a clear mandate. On Monday Gadi Eisenkot's Yashar party endorsed that position, saying there should be no strike before a new cabinet is sworn in. Eisenkot calls Iran the most serious threat but says he sees no immediate reason to attack before a government is formed. Talks between Netanyahu and Eisenkot are described as at an <b>impasse</b>, with Eisenkot's <b>6 December</b> deadline to secure a majority approaching. A senior source told the Times of Israel that Washington's impression is that Netanyahu is seeking to &quot;manipulate&quot; Trump into fresh <b>joint</b> strikes; Netanyahu denies seeking immediate action.</p>\n\n<p><b>Why it matters.</b> This is the first time the brake on a solo Israeli strike has been applied in public, by the patron, with the man likely to be the next prime minister endorsing it in the same news cycle. The caretaker motive that made an Israeli strike plausible has not disappeared. It has been <b>named and contested</b>, which is the condition in which caretaker action becomes a coalition argument rather than a military one.</p>\n\n<p><b>The pattern.</b> Patrons rarely forbid. They postpone. &quot;Wait for a government&quot; hands the decision to a process the patron can influence and gives the client a face-saving reason not to act now. The tell comes if the process fails: a missed deadline on 6 December removes the cover and restores the original incentive.</p>\n\n<p><b>What history says.</b> In 1991 Washington withheld diplomatic cover from Israel during the Scud attacks to keep it out of the coalition war. In 1981 it publicly condemned the Osirak strike and privately kept the relationship. In both directions, the patron's public position shapes the client's <b>timing</b> far more than its <b>intent</b>. An American objection makes a strike less likely this week, not less likely over a year.</p>\n\n<p><b>What we're watching next.</b> Whether Eisenkot presents a government by 6 December. Whether the security cabinet sets objectives rather than conditions. Whether American munitions or refuelling aircraft move in a way an extended campaign would require. And whether Netanyahu's denial is followed by a strike that is presented as joint rather than Israeli.</p>\n\n<p><b>Sources:</b> <a href=\"https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/\">Times of Israel</a>, <a href=\"https://english.alarabiya.net/News/middle-east/2026/11/30/eisenkot-s-party-endorses-trump-s-call-on-israel-to-hold-off-iran-strike-until-govt-formed\">Al Arabiya</a>, <a href=\"https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force\">France 24</a>, <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/trump-israel-shouldnt-attack-iran-new-government-formed\">Middle East Eye</a>.</p>"
+   },
+   {
+    "title": "[23:40] Washington Tells American Business That China Is Now a Risk to Be Managed",
+    "html": "<p><b>What happened.</b> The State Department, the Department of Homeland Security and the US Trade Representative issued a joint advisory on Monday warning of a <b>&quot;significant deterioration&quot;</b> in China's business environment, citing <b>six State Council decrees</b> enacted this year. One lets Chinese authorities seize assets and take legal action against companies for complying with foreign laws, and China has already used it to bar cooperation with EU investigations into two Chinese firms. Another exposes companies that try to reduce dependence on Chinese suppliers, including through routine supply-chain audits, to punishment. Visas can be denied to foreign nationals under counter-sanctions, and Chinese citizens accused of export-control violations can be barred from leaving. The advisory lands less than two weeks after Trump met Xi Jinping in Shenzhen, with another tariff dispute approaching.</p>\n\n<p><b>Why it matters.</b> This is the American doctrine of extraterritoriality run in reverse. For decades Washington has held that its law follows its firms wherever they operate and that compliance with a foreign sanction is itself an offence. Beijing has now built the mirror. When both sides criminalise compliance with the other, the multinational firm stops being a bridge and becomes a <b>jurisdictional battlefield</b>. The rational response is not to pick a side but to leave the contested sector.</p>\n\n<p><b>The pattern.</b> Decoupling is usually described as a choice made in Washington. This advisory shows the causation running the other way. The legal infrastructure on both sides is making the choice for the firms. The company that audits its supply chain can be punished in China for the audit. The company that complies with American export controls can have assets seized in China for the compliance. At that point exit is not politics; it is legal self-defence.</p>\n\n<p><b>What history says.</b> The closest analogue is the 1996 Helms-Burton Act, which let American citizens sue foreign firms for trafficking in expropriated Cuban property, and the European blocking statute passed in response. The result was not a wave of lawsuits but a wave of restructuring: firms reorganised so no single legal person was exposed to both regimes. Expect the same here, and expect it to look like quiet corporate re-domiciling rather than a policy announcement.</p>\n\n<p><b>What we're watching next.</b> Whether one of the six decrees is used against a named American company within a quarter. Whether the European Union activates its blocking statute. Whether the advisory is followed by an export-control rule on the Malaysia and Singapore transshipment route, which is the subject of this week's Nvidia hearings. And whether the Shenzhen understanding survives the tariff deadline.</p>\n\n<p><b>Sources:</b> <a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/\">State Department</a>, <a href=\"https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/\">The Hill</a>, <a href=\"https://www.politico.com/\">Politico</a>, <a href=\"https://www.wsj.com/\">Wall Street Journal</a>.</p>"
+   },
+   {
+    "title": "[23:40] Israel Approves a Pilot Foreign Force for Gaza, With One Mission: Disarm Hamas",
+    "html": "<p><b>What happened.</b> Israel's cabinet decided on Sunday evening to allow an <b>&quot;initial pilot&quot;</b> of the International Stabilization Force into Gaza, and the Foreign Ministry said its mission is &quot;disarming Hamas.&quot; Reuters, citing an Israeli security official and two other people briefed, reports the force could enter <b>as soon as January</b>. How many troops will go, from which countries, and when, are not settled. The approval followed weeks of public pressure from the American-backed <b>Board of Peace</b>, whose officials briefed President Trump on the force on Monday.</p>\n\n<p><b>Why it matters.</b> A peacekeeping force is normally deployed to keep a peace that exists. This one is being sent to <b>create</b> the condition it is meant to keep. Disarmament is the hardest task a multinational force can be given and the one it is least equipped for. The decision also turns Gaza from a bilateral ceasefire into a multilateral presence with rules of engagement, contributing countries and a mandate that will be tested the first time a militia refuses to hand over a weapon.</p>\n\n<p><b>The pattern.</b> The authorisation is being granted by a caretaker Israeli government under American pressure, days before a coalition deadline. That is the same structural move as a caretaker strike: an outgoing executive locks in a fact the incoming government must inherit. The difference is that this fact is a foreign force on the ground, which is far harder to reverse than a policy memo.</p>\n\n<p><b>What history says.</b> The Multinational Force and Observers in Sinai, created in 1981, worked because both parties had already signed a treaty and the force's job was to verify, not to enforce. UNIFIL in southern Lebanon has spent two decades unable to disarm Hezbollah, because its mandate never matched its authority. A force sent to disarm Hamas without a party that has agreed to be disarmed is structurally UNIFIL, not the Sinai mission.</p>\n\n<p><b>What we're watching next.</b> Which countries contribute, and whether any sets a caveat against combat. The rules of engagement for disarmament. Whether Hamas treats the pilot as an occupying force. Whether the force's entry is tied to a hostage or prisoner release. And whether the January date survives the Israeli coalition deadline.</p>\n\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/\">Reuters</a>, <a href=\"https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378\">NBC News</a>, <a href=\"https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas\">Al Jazeera</a>, <a href=\"https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza\">France 24</a>.</p>"
+   },
+   {
+    "title": "[23:40] House Intelligence Steps Out of the Huang Interviews; the Public Senate Hearing Still Stands",
+    "html": "<p><b>What happened.</b> Leaders of the House Intelligence Committee will no longer attend Tuesday's closed-door briefing with Nvidia chief executive Jensen Huang. The House Foreign Affairs Committee will lead the unclassified transcribed interviews, with the Select Committee on the Chinese Communist Party supporting. Chairman Rick Crawford's spokesperson said the committee will focus on issues that can only be addressed in a classified setting. Ranking member Jim Himes objected that the panel is &quot;uniquely positioned&quot; to ask how export controls were evaded and how Nvidia's most advanced chips reached China. Jeffries accused Republicans of trying to &quot;bury&quot; the matter. Huang and Nvidia's general counsel are expected under oath, and the public Senate Banking hearing remains set for <b>Wednesday 3 December at 10:00</b>.</p>\n\n<p><b>Why it matters.</b> The one committee with the classified collection and the counterintelligence mandate has removed itself from the only transcribed, under-oath session, and the committee that will ask the questions is the one that handles arms sales and diplomacy. That may simply be an efficient division of labour in the last weeks of a Congress. But it means the export-control question will be asked by members without the intelligence picture, while the intelligence committee's own questions will be asked where no transcript exists.</p>\n\n<p><b>The pattern.</b> Oversight of a strategic firm tends to migrate toward the committees that need the firm's cooperation. Foreign Affairs needs Nvidia's account of transshipment. Intelligence needs Nvidia's account of what was compromised. The committee that can compel a public answer is not always the committee that knows what to ask.</p>\n\n<p><b>What history says.</b> The Toshiba hearings of 1987 worked because a Senate committee put the machine-tool diversion on the public record with documents, and the disclosure did more damage than the fine. The Boeing case of 2019 to 2024 shows the opposite: delegated certification and closed technical briefings let the regulator absorb the manufacturer's account until a crash forced it open. Secrecy is not the problem by itself. Secrecy without a public transcript is.</p>\n\n<p><b>What we're watching next.</b> Whether the House transcribed interviews produce a transcript. Whether the Senate hearing stays public and its transcript is released within five days. Whether the California subpoena over chips reaching China produces a finding before Wednesday. And whether an export-control rule on the Malaysia and Singapore route is published before the hearing.</p>\n\n<p><b>Sources:</b> <a href=\"https://thehill.com/policy/technology/6249155-nvidia-ceo-house-briefings-update-intelligence/\">The Hill</a>, <a href=\"https://www.reuters.com/technology/\">Reuters</a>, <a href=\"https://www.nbcnews.com/\">NBC News</a>.</p>"
+   },
+   {
+    "title": "[23:40] A Federal Judge Stops What Would Have Been the First US Military Execution in Six Decades",
+    "html": "<p><b>What happened.</b> A federal judge in Kansas on Monday stayed the execution of <b>Nidal Hasan</b>, the former Army major convicted of killing 13 people at Fort Hood in Texas in 2009. He had been scheduled to die by firing squad on <b>3 December</b>, which would have been the first execution by the American military since 1961. Reporting varies on the length of the pause; Fox and Townhall describe a six-month delay. Hasan's filing accused President Trump and Defense Secretary Hegseth of unlawfully intervening in the military justice process, motivated by racial and religious prejudice.</p>\n\n<p><b>Why it matters.</b> Two institutions that rarely meet are meeting here: a military justice system that has not carried out an execution in 65 years, and federal courts being asked to supervise it. The stay is procedural and says nothing about guilt. What it does is place a civilian judge between a president who has made the case a political object and a military apparatus that has not used this power in three generations. That is the ordinary way a state's exceptional powers get tested.</p>\n\n<p><b>The pattern.</b> The death penalty in America has been contracting for two decades through exactly this mechanism: not abolition, but delay, litigation and the rising cost of carrying out an execution. A military execution would have been a symbolic exception to that trend. Courts tend to grant the stay that keeps the symbol from being spent while the process is contested.</p>\n\n<p><b>What history says.</b> The last American military execution was John Bennett in 1961, and the military has held condemned prisoners for decades without setting dates. Presidents have intervened in military justice before: Lincoln commuted scores of sentences, and Truman commuted 71 of 86. Each intervention became a precedent about how far civilian authority reaches into a military court.</p>\n\n<p><b>What we're watching next.</b> The length and grounds of the stay. Whether the government appeals. Whether the case becomes a vehicle for a broader challenge to the military death penalty. And whether the president's public statements about the case are cited in the litigation.</p>\n\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/us/us-judge-hear-fort-hood-shooter-hasans-argument-stay-execution-2026-11-30/\">Reuters</a>, <a href=\"https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953\">NBC News</a>, <a href=\"https://www.lawdork.com/p/breaking-federal-court-blocks-trump\">Law Dork</a>, <a href=\"https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/\">CBS News</a>.</p>"
+   },
    {
     "title": "[11:48] The Mecca Pact Is Invoked: Pakistan Sends Troops to Saudi Arabia",
     "html": "<p><b>What happened.</b> Pakistan's military announced it will send troops to Saudi Arabia to help defend the kingdom against <b>Houthi attacks from Yemen</b>. The announcement was widely reported as a routine act of solidarity. It is not routine: PBS and the Financial Times identify it as Pakistan's <b>first known deployment under the Mecca mutual defence pact</b>, the agreement Saudi Arabia signed with Pakistan and Turkey in August. In the same news cycle a Houthi leader gave the most detailed account yet of an <b>Oman-mediated deal</b> \u2014 Sanaa's airport and Houthi-held ports reopened, in exchange for an end to strikes on Saudi airports and ports.</p>\n\n<p><b>Why it matters.</b> A defence pact that exists on paper costs nothing. A pact that is used costs something: it converts a friendly gesture into an obligation, and it binds the signatory's reputation to the outcome. Until this weekend neither Pakistan nor Turkey had done anything under the agreement except attend meetings. Now one of them has moved soldiers. That changes the war's arithmetic in a way that airstrikes on Yemen do not: it makes the Houthi campaign a problem for a nuclear-armed South Asian state with its own insurgency at home, and it gives Saudi Arabia a partner that cannot easily be pushed out.</p>\n\n<p><b>The pattern.</b> Notice how the two announcements fit together. Troops are dispatched to defend the kingdom, and at the same moment a mediator offers the Houthis a way out. That is not contradiction. It is the oldest shape in Gulf bargaining: raise the cost of continuing while opening a door to stop. The troops make the offer credible, because the offer is now backed by the prospect of a longer war rather than a shorter one.</p>\n\n<p><b>What history says.</b> Pakistan has sent soldiers to Saudi Arabia before \u2014 after Iraq invaded Kuwait in 1990, and through decades of a training mission that never became combat. The 2015 Saudi intervention in Yemen was announced as a coalition of a dozen states and frayed within two years, partly because the coalition members would not put their own troops in the line. A pact that is actually invoked is a different instrument from a coalition that is announced, and the difference is exactly what happened this weekend.</p>\n\n<p><b>What we're watching next.</b> Whether Pakistan's own statement uses the pact's name or only the vaguer language of defence cooperation, because that wording is the commitment. Where the troops are based: a facility that has already been struck is the difference between a shield and a target. Whether Turkey follows. And whether the Houthis treat Pakistani soldiers as legitimate targets, which would turn a deployment into a war with a new participant.</p>\n\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a\">AP</a>, <a href=\"https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks\">PBS</a>, <a href=\"https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba\">Financial Times</a>, <a href=\"https://www.military.com/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks\">Military.com</a>.</p>"
@@ -16139,8 +16235,8 @@
   ]
  },
  "counts": {
-  "items_today": 1,
-  "tracked_predictions": 155,
+  "items_today": 0,
+  "tracked_predictions": 156,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -16214,7 +16310,7 @@
     "prev_score": 86
    }
   ],
-  "age_days": 6,
+  "age_days": 7,
   "review_note": "7-day hand review of 2026-11-24, covering the window 2026-11-16 to 2026-11-24 (wires 11-17 through 11-24 and the Morning Wire of 11-24). Deltas are against the 2026-11-16 review. No score set by inference: every movement cites a logged event in the window. Institutions with no logged event are re-stated, not nudged. No jump exceeds 10 points."
  },
  "mget": {
@@ -16323,7 +16419,7 @@
     "M": 22
    }
   },
-  "age_days": 26,
+  "age_days": 27,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -17762,13 +17858,13 @@
  "watch": {
   "generated": "2026-11-30",
   "counts": {
-   "active": 76,
+   "active": 78,
    "fired": 32,
    "expired": 31,
    "retired": 7,
    "active_no_expiry": 0,
    "active_past_expiry": 6,
-   "high_open": 47
+   "high_open": 48
   },
   "next": "2026-11-20",
   "next_days": -10,
@@ -18084,6 +18180,16 @@
     "action": "Capture as a specimen with trigger coded as step-change-not-slope; cross-reference armed-formation-sponsorship-persistence, the armed-formation residue discriminator (/space/protocol/clandestine-mobilisation-residue-discriminator.json) and any 2027-01-06 / inauguration prediction carrying a mass-casualty or armed-presence node. Note explicitly that the pre-trigger baseline was habituated, so the delta is genre-only."
    },
    {
+    "title": "2026-12-18 \u2014 EO 13848 45-day deadline: COTUS-scripted betrayal gate",
+    "added": "2026-11-30",
+    "expire": "2026-12-22",
+    "days_left": 22,
+    "priority": "low",
+    "status": "active",
+    "check": "Was an EO 13848 assessment or interference declaration issued on or before 2026-12-18? Then: what does the COTUS page post in the 72h after, and does the page name a new date or convert to a mobilization call?",
+    "action": "Expected state is NO declaration. That is not a null: it is the scripted betrayal beat. On the page's posting after 18 Dec, log the successor date it names and whether 'law enforcement and military' is invoked again. Owner prior: nothing happens. Recording the non-event is the point; the page has pre-committed to reading it as proof of capture."
+   },
+   {
     "title": "Bukele frames Haiti deployment in crusader register: 'Deus Vult', gangs 'satanic', Deut 28:7",
     "added": "2026-10-23",
     "expire": "2026-12-22",
@@ -18182,6 +18288,16 @@
     "status": "active",
     "check": "Baseline conflict to resolve: 2,000/day before 2026-10-09; 3,000/day directive recorded 2026-10-09; ~2,700/day reported by CBS on 2026-11-09. Check through 2027-01-03: (1) does DHS/ICE publish ANY official daily or weekly arrest/removal target, which would settle the level; (2) any written prioritisation guidance narrowing removals (single violation, employed, taxpaying, family units); (3) whether the reported 19,000-a-week figure predates the election (which would mean the 'increase' changed nothing); (4) whether an immigration framework with Democrats acquires a vehicle \u2014 bill text, named negotiators, a floor slot.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 substance preceded registration: IC",
     "action": "Published target at or below 2,000 that holds 30 days = the concession is policy; reopen the pair read. Published target at or above 2,700 = concession confirmed as cover; the level is the finding and the 3,000/2,700 discrepancy is recorded as a directive-vs-operational split. Prioritisation guidance narrowing removals = the substantive form of 'too tough'; score it as the real test, volume second. A bill with Democrats tabled = the concession was strategic and the enforcement level was leverage."
+   },
+   {
+    "title": "2027-01-03 to 01-06 \u2014 seating gate: COTUS mobilization window",
+    "added": "2026-11-30",
+    "expire": "2027-01-07",
+    "days_left": 38,
+    "priority": "high",
+    "status": "active",
+    "check": "Daily from 2026-12-18: (a) does the page name a physical place and time, not just a date; (b) do 'gas tank' conversion numbers move off 0.1%; (c) is any gathering called in DC or a state capitol with COTUS text or framing; (d) does page claim credit, deny credit, or stay silent if one occurs; (e) do the 110k email list and the self-defence/recruitment pipeline produce a stated turnout number.",
+    "action": "Owner's primary concern. The page has named 3 Jan 2027 as the date 'this country is going to explode' (21 Nov) and as the start of 'the installation of a fake Islamic Marxist communist' (23 Nov). A place-and-time call is the escalation tell; a date without a place stays rhetoric. Escalate to owner same day if (a) or (c) fires."
    },
    {
     "title": "Does the election-honesty predicate get cashed or does it stay a narrative asset?",
@@ -18799,7 +18915,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-11-30 19:38Z",
+  "generated": "2026-12-01 04:14Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

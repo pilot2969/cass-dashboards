@@ -5,6 +5,12 @@ DATE: 2026-11-30
 **Rolling edition — stories stack as the wire runs all day. Archived at the start of the next day.**
 
 SUMMARY:
+- [23:40] Iran Turns on the Tugboats Keeping Hormuz Open
+- [23:40] Trump Tells Israel to Wait for a Government, and the Likely Next Prime Minister Agrees
+- [23:40] Washington Tells American Business That China Is Now a Risk to Be Managed
+- [23:40] Israel Approves a Pilot Foreign Force for Gaza, With One Mission: Disarm Hamas
+- [23:40] House Intelligence Steps Out of the Huang Interviews; the Public Senate Hearing Still Stands
+- [23:40] A Federal Judge Stops What Would Have Been the First US Military Execution in Six Decades
 - [11:48] The Mecca Pact Is Invoked: Pakistan Sends Troops to Saudi Arabia
 - [11:48] Spain's Prime Minister Resigns After Calling an Election He Lost
 - [11:48] Iran's Currency Passes Three Million to the Dollar
@@ -15,13 +21,17 @@ SUMMARY:
 - What we're watching
 
 WATCHING:
+- Hormuz: whether tugs and salvors get escorts; whether a hull is sunk or seized; confirmation of mine claims
+- Israel: whether Eisenkot forms a government by 6 December; whether any strike is presented as joint
+- China: first use of the six decrees against a named US firm; the transshipment rule before the Huang hearing
+- Gaza: contributing countries and caveats; rules of engagement for disarmament; whether January holds
+- Washington: whether the House interviews yield a transcript; the 3 December public Senate hearing
+- Fort Hood: the grounds and length of the stay; whether the government appeals
 - Pakistan: whether its own statement names the pact; where the troops go; whether Turkey follows
 - Riyadh: whether Oman's terms produce a pause in the strikes; whether Jeddah is hit next
 - Spain: whether the far right takes cabinet seats or supports from outside
 - Iran: rationing, unrest, or retaliation at sea as the currency falls
 - Congress: whether the stopgap cuts off war funding, and how long it lasts
-- Washington: whether the Nvidia hearing is public, and what the California subpoena finds
-- Israel: the 6 December deadline for a coalition
 - The Hague: whether American sanctions reach the court's ability to work
 - Electors vote 14 December; the joint session is 6 January
 
@@ -29,6 +39,113 @@ WATCHING:
 **CARD STACK** (newest first)
 
 ---
+
+
+<details open>
+<summary>[23:40] Iran Turns on the Tugboats Keeping Hormuz Open</summary>
+
+<p><b>What happened.</b> Iran is widening its attacks on shipping in the Strait of Hormuz to target <b>tugboats</b>, the vessels that tow, salvage and repair ships and without which the remaining traffic cannot move, the Wall Street Journal reported on Monday. Iran's Persian Gulf Strait Authority added <b>26 tugboats</b> to its list of non-compliant vessels for servicing ships it says broke its restrictions, taking a list that already held 240 vessels to roughly 266. On Monday the British maritime authority reported projectiles hitting two tankers and a tug near Oman. The International Maritime Organization's confirmed tally reached <b>141 incidents and 25 seafarer deaths</b> in the strait and wider region as of 23 November. American-facilitated transits averaged <b>38 vessels a day</b> in mid-November against a pre-war average of about 138, with roughly <b>218 commercial ships</b> still waiting at anchorages east of the strait.</p>
+
+<p><b>Why it matters.</b> A blockade is a claim about who may move. This is a claim about who may <b>fix</b>. Tankers can be reflagged, re-insured and escorted. A tug fleet cannot be conjured, and every damaged ship that cannot be towed or repaired is a permanent subtraction from the world's carrying capacity. Attacking tugs is how a pressure campaign stops being a contest over individual voyages and becomes a contest over whether the waterway can function at all. It also raises insurance and freight costs without sinking a hull, which is the step that would move the war's end-state question.</p>
+
+<p><b>The pattern.</b> Iran cannot close the strait against the US Navy, so it is degrading the <b>support layer</b> around the traffic the Navy keeps moving. That is the same logic as striking radars instead of aircraft, or railways instead of armies. You do not need to win the engagement if you can make the engagement unaffordable. The blacklist does the political work and the projectile does the physical work, and each makes the other credible.</p>
+
+<p><b>What history says.</b> This is the Tanker War of 1984 to 1988 run in reverse. Then, Iran attacked tankers to make the Gulf too costly for Iraq's patrons, and the United States answered with Operation Earnest Will, reflagging Kuwaiti tankers and escorting convoys. The escort worked because it protected the <b>route</b>. It did not protect the repair yards, the salvors or the insurers. The war ended with a ceasefire, not with a restored shipping market. Escorting cargo is easier than sustaining the ecosystem that makes cargo possible.</p>
+
+<p><b>What we're watching next.</b> Whether an American warship starts escorting tugs and salvors rather than only cargo. Whether a hull is sunk or seized inside the strait, which is the escalation threshold. Whether the Iranian claims of mines are independently confirmed. Whether insurers price towage and salvage separately from transit. And whether the blacklist produces a defection, a tug operator that stops servicing non-compliant ships to stay off the list.</p>
+
+<p><b>Sources:</b> <a href="https://www.iranintl.com/en/liveblog/202611214578">Wall Street Journal (via Iran International)</a>, <a href="https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/">gCaptain</a>, <a href="https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz">Al Jazeera</a>, <a href="https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz">The Maritime Executive</a>.</p>
+</details>
+
+---
+
+<details open>
+<summary>[23:40] Trump Tells Israel to Wait for a Government, and the Likely Next Prime Minister Agrees</summary>
+
+<p><b>What happened.</b> President Trump told Axios on Sunday that Israel should not launch new strikes on Iran until it has a stable government with a clear mandate. On Monday Gadi Eisenkot's Yashar party endorsed that position, saying there should be no strike before a new cabinet is sworn in. Eisenkot calls Iran the most serious threat but says he sees no immediate reason to attack before a government is formed. Talks between Netanyahu and Eisenkot are described as at an <b>impasse</b>, with Eisenkot's <b>6 December</b> deadline to secure a majority approaching. A senior source told the Times of Israel that Washington's impression is that Netanyahu is seeking to &quot;manipulate&quot; Trump into fresh <b>joint</b> strikes; Netanyahu denies seeking immediate action.</p>
+
+<p><b>Why it matters.</b> This is the first time the brake on a solo Israeli strike has been applied in public, by the patron, with the man likely to be the next prime minister endorsing it in the same news cycle. The caretaker motive that made an Israeli strike plausible has not disappeared. It has been <b>named and contested</b>, which is the condition in which caretaker action becomes a coalition argument rather than a military one.</p>
+
+<p><b>The pattern.</b> Patrons rarely forbid. They postpone. &quot;Wait for a government&quot; hands the decision to a process the patron can influence and gives the client a face-saving reason not to act now. The tell comes if the process fails: a missed deadline on 6 December removes the cover and restores the original incentive.</p>
+
+<p><b>What history says.</b> In 1991 Washington withheld diplomatic cover from Israel during the Scud attacks to keep it out of the coalition war. In 1981 it publicly condemned the Osirak strike and privately kept the relationship. In both directions, the patron's public position shapes the client's <b>timing</b> far more than its <b>intent</b>. An American objection makes a strike less likely this week, not less likely over a year.</p>
+
+<p><b>What we're watching next.</b> Whether Eisenkot presents a government by 6 December. Whether the security cabinet sets objectives rather than conditions. Whether American munitions or refuelling aircraft move in a way an extended campaign would require. And whether Netanyahu's denial is followed by a strike that is presented as joint rather than Israeli.</p>
+
+<p><b>Sources:</b> <a href="https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/">Times of Israel</a>, <a href="https://english.alarabiya.net/News/middle-east/2026/11/30/eisenkot-s-party-endorses-trump-s-call-on-israel-to-hold-off-iran-strike-until-govt-formed">Al Arabiya</a>, <a href="https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force">France 24</a>, <a href="https://www.middleeasteye.net/live-blog/live-blog-update/trump-israel-shouldnt-attack-iran-new-government-formed">Middle East Eye</a>.</p>
+</details>
+
+---
+
+<details open>
+<summary>[23:40] Washington Tells American Business That China Is Now a Risk to Be Managed</summary>
+
+<p><b>What happened.</b> The State Department, the Department of Homeland Security and the US Trade Representative issued a joint advisory on Monday warning of a <b>&quot;significant deterioration&quot;</b> in China's business environment, citing <b>six State Council decrees</b> enacted this year. One lets Chinese authorities seize assets and take legal action against companies for complying with foreign laws, and China has already used it to bar cooperation with EU investigations into two Chinese firms. Another exposes companies that try to reduce dependence on Chinese suppliers, including through routine supply-chain audits, to punishment. Visas can be denied to foreign nationals under counter-sanctions, and Chinese citizens accused of export-control violations can be barred from leaving. The advisory lands less than two weeks after Trump met Xi Jinping in Shenzhen, with another tariff dispute approaching.</p>
+
+<p><b>Why it matters.</b> This is the American doctrine of extraterritoriality run in reverse. For decades Washington has held that its law follows its firms wherever they operate and that compliance with a foreign sanction is itself an offence. Beijing has now built the mirror. When both sides criminalise compliance with the other, the multinational firm stops being a bridge and becomes a <b>jurisdictional battlefield</b>. The rational response is not to pick a side but to leave the contested sector.</p>
+
+<p><b>The pattern.</b> Decoupling is usually described as a choice made in Washington. This advisory shows the causation running the other way. The legal infrastructure on both sides is making the choice for the firms. The company that audits its supply chain can be punished in China for the audit. The company that complies with American export controls can have assets seized in China for the compliance. At that point exit is not politics; it is legal self-defence.</p>
+
+<p><b>What history says.</b> The closest analogue is the 1996 Helms-Burton Act, which let American citizens sue foreign firms for trafficking in expropriated Cuban property, and the European blocking statute passed in response. The result was not a wave of lawsuits but a wave of restructuring: firms reorganised so no single legal person was exposed to both regimes. Expect the same here, and expect it to look like quiet corporate re-domiciling rather than a policy announcement.</p>
+
+<p><b>What we're watching next.</b> Whether one of the six decrees is used against a named American company within a quarter. Whether the European Union activates its blocking statute. Whether the advisory is followed by an export-control rule on the Malaysia and Singapore transshipment route, which is the subject of this week's Nvidia hearings. And whether the Shenzhen understanding survives the tariff deadline.</p>
+
+<p><b>Sources:</b> <a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/">State Department</a>, <a href="https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/">The Hill</a>, <a href="https://www.politico.com/">Politico</a>, <a href="https://www.wsj.com/">Wall Street Journal</a>.</p>
+</details>
+
+---
+
+<details open>
+<summary>[23:40] Israel Approves a Pilot Foreign Force for Gaza, With One Mission: Disarm Hamas</summary>
+
+<p><b>What happened.</b> Israel's cabinet decided on Sunday evening to allow an <b>&quot;initial pilot&quot;</b> of the International Stabilization Force into Gaza, and the Foreign Ministry said its mission is &quot;disarming Hamas.&quot; Reuters, citing an Israeli security official and two other people briefed, reports the force could enter <b>as soon as January</b>. How many troops will go, from which countries, and when, are not settled. The approval followed weeks of public pressure from the American-backed <b>Board of Peace</b>, whose officials briefed President Trump on the force on Monday.</p>
+
+<p><b>Why it matters.</b> A peacekeeping force is normally deployed to keep a peace that exists. This one is being sent to <b>create</b> the condition it is meant to keep. Disarmament is the hardest task a multinational force can be given and the one it is least equipped for. The decision also turns Gaza from a bilateral ceasefire into a multilateral presence with rules of engagement, contributing countries and a mandate that will be tested the first time a militia refuses to hand over a weapon.</p>
+
+<p><b>The pattern.</b> The authorisation is being granted by a caretaker Israeli government under American pressure, days before a coalition deadline. That is the same structural move as a caretaker strike: an outgoing executive locks in a fact the incoming government must inherit. The difference is that this fact is a foreign force on the ground, which is far harder to reverse than a policy memo.</p>
+
+<p><b>What history says.</b> The Multinational Force and Observers in Sinai, created in 1981, worked because both parties had already signed a treaty and the force's job was to verify, not to enforce. UNIFIL in southern Lebanon has spent two decades unable to disarm Hezbollah, because its mandate never matched its authority. A force sent to disarm Hamas without a party that has agreed to be disarmed is structurally UNIFIL, not the Sinai mission.</p>
+
+<p><b>What we're watching next.</b> Which countries contribute, and whether any sets a caveat against combat. The rules of engagement for disarmament. Whether Hamas treats the pilot as an occupying force. Whether the force's entry is tied to a hostage or prisoner release. And whether the January date survives the Israeli coalition deadline.</p>
+
+<p><b>Sources:</b> <a href="https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/">Reuters</a>, <a href="https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378">NBC News</a>, <a href="https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas">Al Jazeera</a>, <a href="https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza">France 24</a>.</p>
+</details>
+
+---
+
+<details open>
+<summary>[23:40] House Intelligence Steps Out of the Huang Interviews; the Public Senate Hearing Still Stands</summary>
+
+<p><b>What happened.</b> Leaders of the House Intelligence Committee will no longer attend Tuesday's closed-door briefing with Nvidia chief executive Jensen Huang. The House Foreign Affairs Committee will lead the unclassified transcribed interviews, with the Select Committee on the Chinese Communist Party supporting. Chairman Rick Crawford's spokesperson said the committee will focus on issues that can only be addressed in a classified setting. Ranking member Jim Himes objected that the panel is &quot;uniquely positioned&quot; to ask how export controls were evaded and how Nvidia's most advanced chips reached China. Jeffries accused Republicans of trying to &quot;bury&quot; the matter. Huang and Nvidia's general counsel are expected under oath, and the public Senate Banking hearing remains set for <b>Wednesday 3 December at 10:00</b>.</p>
+
+<p><b>Why it matters.</b> The one committee with the classified collection and the counterintelligence mandate has removed itself from the only transcribed, under-oath session, and the committee that will ask the questions is the one that handles arms sales and diplomacy. That may simply be an efficient division of labour in the last weeks of a Congress. But it means the export-control question will be asked by members without the intelligence picture, while the intelligence committee's own questions will be asked where no transcript exists.</p>
+
+<p><b>The pattern.</b> Oversight of a strategic firm tends to migrate toward the committees that need the firm's cooperation. Foreign Affairs needs Nvidia's account of transshipment. Intelligence needs Nvidia's account of what was compromised. The committee that can compel a public answer is not always the committee that knows what to ask.</p>
+
+<p><b>What history says.</b> The Toshiba hearings of 1987 worked because a Senate committee put the machine-tool diversion on the public record with documents, and the disclosure did more damage than the fine. The Boeing case of 2019 to 2024 shows the opposite: delegated certification and closed technical briefings let the regulator absorb the manufacturer's account until a crash forced it open. Secrecy is not the problem by itself. Secrecy without a public transcript is.</p>
+
+<p><b>What we're watching next.</b> Whether the House transcribed interviews produce a transcript. Whether the Senate hearing stays public and its transcript is released within five days. Whether the California subpoena over chips reaching China produces a finding before Wednesday. And whether an export-control rule on the Malaysia and Singapore route is published before the hearing.</p>
+
+<p><b>Sources:</b> <a href="https://thehill.com/policy/technology/6249155-nvidia-ceo-house-briefings-update-intelligence/">The Hill</a>, <a href="https://www.reuters.com/technology/">Reuters</a>, <a href="https://www.nbcnews.com/">NBC News</a>.</p>
+</details>
+
+---
+
+<details open>
+<summary>[23:40] A Federal Judge Stops What Would Have Been the First US Military Execution in Six Decades</summary>
+
+<p><b>What happened.</b> A federal judge in Kansas on Monday stayed the execution of <b>Nidal Hasan</b>, the former Army major convicted of killing 13 people at Fort Hood in Texas in 2009. He had been scheduled to die by firing squad on <b>3 December</b>, which would have been the first execution by the American military since 1961. Reporting varies on the length of the pause; Fox and Townhall describe a six-month delay. Hasan's filing accused President Trump and Defense Secretary Hegseth of unlawfully intervening in the military justice process, motivated by racial and religious prejudice.</p>
+
+<p><b>Why it matters.</b> Two institutions that rarely meet are meeting here: a military justice system that has not carried out an execution in 65 years, and federal courts being asked to supervise it. The stay is procedural and says nothing about guilt. What it does is place a civilian judge between a president who has made the case a political object and a military apparatus that has not used this power in three generations. That is the ordinary way a state's exceptional powers get tested.</p>
+
+<p><b>The pattern.</b> The death penalty in America has been contracting for two decades through exactly this mechanism: not abolition, but delay, litigation and the rising cost of carrying out an execution. A military execution would have been a symbolic exception to that trend. Courts tend to grant the stay that keeps the symbol from being spent while the process is contested.</p>
+
+<p><b>What history says.</b> The last American military execution was John Bennett in 1961, and the military has held condemned prisoners for decades without setting dates. Presidents have intervened in military justice before: Lincoln commuted scores of sentences, and Truman commuted 71 of 86. Each intervention became a precedent about how far civilian authority reaches into a military court.</p>
+
+<p><b>What we're watching next.</b> The length and grounds of the stay. Whether the government appeals. Whether the case becomes a vehicle for a broader challenge to the military death penalty. And whether the president's public statements about the case are cited in the litigation.</p>
+
+<p><b>Sources:</b> <a href="https://www.reuters.com/world/us/us-judge-hear-fort-hood-shooter-hasans-argument-stay-execution-2026-11-30/">Reuters</a>, <a href="https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953">NBC News</a>, <a href="https://www.lawdork.com/p/breaking-federal-court-blocks-trump">Law Dork</a>, <a href="https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/">CBS News</a>.</p>
+</details>
 
 <details open>
 <summary>[11:48] The Mecca Pact Is Invoked: Pakistan Sends Troops to Saudi Arabia</summary>
