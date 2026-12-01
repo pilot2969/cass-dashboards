@@ -156,6 +156,30 @@
    "falsifier": "Falsifier was '15 January 2027 passes with Colette Kress or another acting arrangement still in place and no permanent CEO named.' Not fired: the board acted on day 5 of an open window.",
    "note": "Registered 2026-11-18 at 25 against a unanimous on-record board statement that it did not intend to reinstate Huang. Reversal four days later; AP attributes it to President Trump. A low-confidence call against the formal authority's own words — the register should keep both facts: the score was low because the board had ruled it out, and the board's ruling was the least reliable evidence in the case.",
    "conf": 25
+  },
+  {
+   "t": "Dirty-bomb claim: corroborated by independent sourcing before 1 December 2026",
+   "res": "miss",
+   "leg": "T",
+   "mech": "not-fired",
+   "mechnote": "The mechanism named in the test — a second outlet with its own sourcing, or an on-record agency or congressional confirmation — never ran. Every item traced to the same seven anonymous officials.",
+   "window": "clock",
+   "date": "2026-12-01",
+   "falsifier": "2026-12-01 arrives with no outlet reporting its own sourcing and no on-record agency or congressional confirmation. Re-reporting of the CNN story, anonymous restatements of the same seven officials, and general 'threats are common' commentary do NOT satisfy the test. A public repudiation of the assessment by an agency also fails it.",
+   "note": "The world neither confirmed nor killed this one; our clock ran out. Read as the corpus's first clean negative on a leaked homeland-threat claim: a fear-shaped story with one anonymous origin carried by every outlet for two weeks without ever acquiring an independent source.",
+   "conf": 50
+  },
+  {
+   "t": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited",
+   "res": "miss",
+   "leg": "T",
+   "mech": "not-fired",
+   "mechnote": "No fourth specimen appeared in the window at all, document-shaped or otherwise. The mechanism the card needed to observe was never presented.",
+   "window": "clock",
+   "date": "2026-11-30",
+   "falsifier": "If the next El-Sayed specimen is rhetorical or visual with no procedural shell, the ladder describes three samples rather than a sequence and this card MISSes. If no further specimen appears by 2026-11-30, the sequence ended at three and the ladder reading is dead.",
+   "note": "Expired unanswered, and absence here is corpus-observed rather than world-proven: the specimen stream is human-carried and the window closed on a zero-specimen day. Reads as a three-sample description — word, image, record — not an escalation series.",
+   "conf": 42
   }
  ]
 }
