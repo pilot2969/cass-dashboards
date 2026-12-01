@@ -61,6 +61,40 @@ async function main(){
               :pass('schema.grace_lock','grace-lock claims are all dated');
   }
 
+
+  /* ---------- the data dictionary must survive as data ----------
+     2026-12-01: six entries were appended to DICT with trailing double commas and one
+     with no comma at all. Array elisions are legal JS, so nothing failed to parse; DICT
+     simply gained undefined members, render() threw at DICT.map(r=>r[0]), and the catch
+     around the data layer blanked the whole board with "Cannot read properties of
+     undefined". 176 checks were green. Parse the literal, count the holes. */
+  {
+    const t=fs.readFileSync(path.join(DIR,'Internal Telemetry.html'),'utf8');
+    const i=t.indexOf('const DICT=[');
+    const j=i<0?-1:t.indexOf('\n];',i);
+    if(i<0||j<0) fail('dict.entries','no DICT literal found on the promoted page');
+    else{
+      let arr=null, why='';
+      try{ arr=require('vm').runInNewContext(t.slice(i+11,j+2)+'',{},{timeout:1000}); }
+      catch(e){ why=e.message; }
+      if(!Array.isArray(arr)) fail('dict.entries',`DICT did not evaluate to an array${why?': '+why:''}`);
+      else{
+        const bad=[];
+        for(let k=0;k<arr.length;k++){
+          const r=arr[k];
+          if(!(k in arr)){ bad.push(k+': hole'); continue; }
+          if(!Array.isArray(r)){ bad.push(k+': '+typeof r); continue; }
+          const wrong=[0,1,2].filter(c=>typeof r[c]!=='string');
+          if(r.length!==3||wrong.length) bad.push(k+`: ${r.length} fields`);
+        }
+        bad.length?fail('dict.entries',`${bad.length} malformed DICT entr${bad.length===1?'y':'ies'} — ${bad.slice(0,4).join(' | ')}`)
+                  :pass('dict.entries',`all ${arr.length} dictionary entries are three-string rows, no holes`);
+        if(arr.length<20) warn('dict.entries',`only ${arr.length} entries — the dictionary may have been truncated`);
+      }
+    }
+    if(/,\s*,/.test(t.slice(i+11,j+2))) fail('dict.entries','DICT literal contains a double comma (array elision)');
+  }
+
   /* ---------- the promoted page must carry no staging furniture ----------
      2026-11-11: found live with the footer reading "Preview page, staging only" and 113
      checks green. Nothing looked for it. The promoted file is generated from preview.html,
