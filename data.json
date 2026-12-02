@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-02",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-02T09:07 ET"
+  "generated_stamped": "2026-12-02T09:08 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -16244,7 +16244,7 @@
   "unscored_predictions": 0
  },
  "institutions": {
-  "reviewed": "2026-11-24",
+  "reviewed": "2026-12-02",
   "reviewer": "CASS hand review (owner-directed, 7-day cadence)",
   "scale_note": "0=Calm, 100=Captured/Non-functional. Bands: Calm 0-39, Strained 40-59, Warning 60-74, Critical 75-100. Scores are hand-set per review; wire citations belong in the note field.",
   "institutions": [
@@ -16252,32 +16252,32 @@
     "name": "Federal Courts",
     "score": 84,
     "band": "Critical",
-    "delta": 1,
-    "why": "Delta +1 from 83. Three appellate outcomes in four days, all of them decided by posture rather than merits. The Eighth Circuit denied the environmental groups' emergency request and cleared the Army's lead-azide permit (11-23), after which the executive proceeded; the Ninth Circuit granted the Justice Department's motion to dismiss its OWN California ballot suit (11-23), ending the 20,000-ballot sequestration route with ballots counted and the state certified; the Second Circuit revived the federal removal of the hush-money case (11-23). And in the Omar case the judge who signed the 12 October warrant is now on the record, in unsealed filings (11-23), repeatedly pressing the department on the protections owed to a member of Congress - a reservation raised, recorded, and routed around. The load keeps arriving and the Court keeps answering procedure rather than substance: it is holding, and holding more of the country's contested questions.",
-    "prev_score": 83
+    "delta": 0,
+    "why": "Delta 0 from 84. Re-stated. The load kept arriving (cert granted on assault-rifle bans; a Medicaid frailty rule blocked; a Georgetown scholar held removable) and the Court answered each by procedure. Nothing in the read window changes the posture finding of the 11-24 review.",
+    "prev_score": 84
    },
    {
     "name": "Congress",
-    "score": 80,
+    "score": 81,
     "band": "Critical",
-    "delta": 0,
-    "why": "Re-stated at 80. The one movement in the window is genuine oversight scheduling: Senate Banking chair Tim Scott put Huang before the committee publicly on 3 December with export controls named as central (11-23), and three House committees booked interviews. That is the chamber acting when the object is an individual it can summon - the same pattern as the referral: process when compelled, and the compulsion arrives from outside. Against it, the Omar record shows the House's own counsel recorded as having 'refused to be involved' before a member's home was searched (11-23), which is the House declining a protective role rather than exercising one. No movement; the two facts cancel at this score.",
+    "delta": 1,
+    "why": "Delta +1 from 80. The chamber functioned as a legislature twice in one day: 249-176 for the permitting overhaul and 419-4 for the Epstein enforcement bill, the second compelled past the Speaker by a discharge threat. Against that, the state's only examination of the AI supply-chain scandal was held closed with no transcript commitment. Process when compelled, an actual majority when the votes are there \u2014 the score moves only because the majority produced two statutes in a day.",
     "prev_score": 80
    },
    {
     "name": "Election Offices",
     "score": 83,
     "band": "Critical",
-    "delta": 1,
-    "why": "Delta +1 from 82. The count finished and nothing broke. California's 20,000 contested ballots were counted and the state certified after the plaintiff withdrew its own suit; the Ninth Circuit approved the dismissal (11-23). Alaska settled 11-16. Election Day plus three weeks produced no named national Republican refusing a state's result outside Alaska, and the count-refusal card sits at 40 unresolved. The +1 is for capacity demonstrated under a hostile filing rather than for calm: the offices were sued, sequestered, examined, and still delivered a count. The pressure at the legitimacy layer is unchanged, which is why this is not a larger move.",
-    "prev_score": 82
+    "delta": 0,
+    "why": "Delta 0 from 83. Re-stated. No election-administration event in the read window; the DOJ California grand-jury item that surfaced in the state sweep is dated 29-30 October and was stale, not new.",
+    "prev_score": 83
    },
    {
     "name": "Health Agencies",
-    "score": 80,
+    "score": 81,
     "band": "Critical",
-    "delta": 0,
-    "why": "Re-stated at 80. No health-agency capture event in the window. No evidence either way is not a movement.",
+    "delta": 1,
+    "why": "Delta +1 from 80. An RFK Jr. ally was installed as FDA commissioner on a temporary basis, which is the same technique logged elsewhere: the acting appointment that avoids a confirmation fight. One point, no more \u2014 a temporary commissioner is a placeholder, not a capture event.",
     "prev_score": 80
    },
    {
@@ -16285,36 +16285,36 @@
     "score": 91,
     "band": "Critical",
     "delta": 0,
-    "why": "Re-stated at 91. No new Senate-confirmed departure logged in the window. The offices emptied over the previous three weeks are still empty and the litigation load is unchanged; a quiet week in a series is not the end of the series.",
+    "why": "Delta 0 from 91. Re-stated. No Senate-confirmed departure logged in the read window.",
     "prev_score": 91
    },
    {
     "name": "Military Leadership",
-    "score": 78,
+    "score": 79,
     "band": "Critical",
-    "delta": 0,
-    "why": "Re-stated at 78. No new event in the window that bears on the uniformed chain: the Benghazi/Libya strike is a naval-drone story with no reported command friction, and the Pentagon's response to the Kasper resignation call was a statement, not a personnel action. The base-housing arrangement logged at the last review stands.",
+    "delta": 1,
+    "why": "Delta +1 from 78. An Army inquiry found that an Iranian drone killed six US soldiers in Kuwait after evading US defences. A single failure of air defence is not a command crisis, but it is a live finding against the uniformed chain in theatre, and it is the first in the read window.",
     "prev_score": 78
    },
    {
     "name": "Dollar & Credit",
     "score": 75,
     "band": "Critical",
-    "delta": 2,
-    "why": "Delta +2 from 73. The governance risk moved inward at the top of the capital stack. Nvidia's board reinstated Jensen Huang on 11-23, four days after a unanimous on-record statement that it did not intend to reinstate him, with AP attributing the reversal to the President - and Congress responded by summoning the chief executive rather than the board. A board that reverses itself under political direction is a credit fact about the largest company in the index, not a market mood; the same week, the White House asked Congress for $50bn for the air-traffic system with no lifecycle estimate. Top of the Warning band.",
-    "prev_score": 73
+    "delta": 0,
+    "why": "Delta 0 from 75. Re-stated. Nvidia moved to reassure investors amid executive turmoil and tighter export controls; the permitting bill is a capacity measure whose credit effect is not yet observable; the death of Warren Buffett opens a succession at Berkshire but no repricing was visible. Held.",
+    "prev_score": 75
    },
    {
     "name": "Department of Education",
-    "score": 86,
+    "score": 87,
     "band": "Critical",
-    "delta": 0,
-    "why": "Re-stated at 86. No Department of Education action logged in the window. Re-stated, not nudged.",
+    "delta": 1,
+    "why": "Delta +1 from 86. Senators demanded an investigation into the department's diminished oversight of campus sexual assault, which is a third-party finding of a protection removed rather than a new action. One point.",
     "prev_score": 86
    }
   ],
-  "age_days": 8,
-  "review_note": "7-day hand review of 2026-11-24, covering the window 2026-11-16 to 2026-11-24 (wires 11-17 through 11-24 and the Morning Wire of 11-24). Deltas are against the 2026-11-16 review. No score set by inference: every movement cites a logged event in the window. Institutions with no logged event are re-stated, not nudged. No jump exceeds 10 points."
+  "age_days": 0,
+  "review_note": "7-day hand review of 2026-12-02 (due date; previous review 2026-11-24). SCOPE DISCLOSED: the evidence base read for this review is the 2026-12-01 Morning Wire (covering 11-30 to 12-01 12:05 ET) and the 2026-12-02 Morning Wire (covering 12-01 12:05 to 12-02 09:00 ET); the 11-24 to 11-30 segment was not re-read for this pass and no score is moved on inference from it. Deltas are against 2026-11-24. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
  },
  "mget": {
   "reviewed": "2026-11-04",
@@ -16357,7 +16357,7 @@
     "question": "Can the institutions still produce decisions anyone accepts?",
     "plain": "Courts, Congress, election offices, agencies, the civil service, the military. High means they are still issuing orders, and fewer people are obeying them.",
     "state": "fired",
-    "score": 82,
+    "score": 83,
     "delta": 1,
     "derive": "Derived, not hand-set: the mean of the 8 institutional dials above, computed at sync. Moves only when they move.",
     "why": "Five of eight dials sit in Critical. The courts still enjoin; the same docket is now aimed at election administration itself. Congress lost its own session day to avoid a floor vote. Nothing has stopped working. Everything is working against itself.",
@@ -18917,7 +18917,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-02 14:07Z",
+  "generated": "2026-12-02 14:08Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
