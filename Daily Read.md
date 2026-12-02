@@ -1,130 +1,191 @@
-# The Daily Read — 2026-12-01
+# The Daily Read — 2026-12-02
 
-DATE: 2026-12-01
+DATE: 2026-12-02
 
 **Rolling edition — stories stack as the wire runs all day. Archived at the start of the next day.**
 
-SUMMARY:
-- [12:10] Kim Pays His First State Visit to Beijing
-- [12:10] The Family Crypto Token Falls 60 Per Cent, and the Bill Reads $1.84 Billion
-- [12:10] An AI Lab Says It Found a Way Into the Encryption the Internet Is Moving To
-- [12:10] Estonia Shuts Its Whole Border With Russia and Names a Sabotage Campaign
-- [12:10] The Ground Stop Was Two Routers That Could Not Talk to Each Other
-- [12:10] Senate Democrats Pick a Leader, and the Majority Hangs on the Margin
-- [12:10] A Prosecutor for East Texas, and the State That Decides the Count
-- [12:10] Spain's Bargaining Begins, and the Far Right Names Its Price
-- What we're watching
-WATCHING:
-- China and North Korea: whether the joint statement still says denuclearization; whether Kim adds an industrial site; any summit date with Washington
-- Israel: whether a government forms by 6 December; whether any strike is presented as joint; Europe's reception of the UN report on Lebanon
-- Iran: whether the American brake holds past 6 December; whether the spending fight cuts war money
-- The crypto token: a class action, a state attorney general, or a Senate inquiry before 6 January
-- Encryption: a working implementation or a stated cost; guidance from a national standards body; a second lab's verdict
-- Estonia: whether Finland or the Baltics follow; whether the EU sanctions the unit rather than individuals
-- Aviation: whether the hearing produces the change record and names the router vendor
-- The Senate: the leadership margin, and the winner's first floor move
-- East Texas: a Judiciary hearing before 6 January, and any election matter out of that district
-- Spain: whether Vox takes the interior ministry; the immigration clauses
-- Congress: the stopgap expires 11 December
-- Calendar: electors vote 14 December; the joint session is 6 January; inauguration 20 January
+SUMMARY: - [09:45] Nvidia's Chief Executive Spends Five Hours Behind Closed Doors and Comes Out Less Credible - [09:45] The Biggest Rewrite of Building Permits in Decades Goes to the President - [09:45] Two Tankers Burn on Mines in the Strait of Hormuz - [09:45] The House Votes 419 to 4 to Let Victims Sue the Justice Department Over Epstein Files - [09:45] Senate Democrats Keep Their Leader, and the Margin Is the Message - [09:45] Washington and Israel's Likely Next Leader Agree on Iran - [09:45] What Happened to the People Moved Out of Minnesota - What we’re watching
+
+WATCHING: - Nvidia: whether Thursday’s public Senate hearing produces a transcript, and whether senators ask about controlling remote access to computing power rather than the chips themselves - The chip affair: any criminal referral, any subpoena for documents, and whether a second company discloses a similar relationship - Permits: the signature, the first projects that re-file, and the first lawsuit - Hormuz: whether the tankers or their owner are named, whether shipping is warned off a defined area, and whether insurers reprice war risk within two days - Epstein: whether one senator blocks the bill, and who files the first lawsuit - Israel: whether a coalition is signed by 6 December, and who takes the defence ministry - Iran: whether the lull holds once a new Israeli government has a mandate - Immigration: whether a court orders a list of who was moved and where - Congress: the stopgap expires 11 December - Calendar: electors vote 14 December; the joint session is 6 January; inauguration 20 January
 
 <!--parser markers above; collapsible cards below-->
-**CARD STACK** (newest first)
-
----
-
+<p><strong>CARD STACK</strong> (newest first)</p>
+<hr />
 <details open>
-<summary>[12:10] Kim Pays His First State Visit to Beijing</summary>
-
-<p><b>What happened.</b> Kim Jong Un arrived in Beijing by armoured train on Tuesday and held talks with Xi Jinping at the Great Hall of the People. It is his <b>first state visit to China</b> in fifteen years of rule: his seventh trip since 2018, but the first staged at full head-of-state protocol rather than as a working visit. Reporting suggests the timing ran <b>two weeks later than Washington and Moscow wanted</b>, and it lands just before an expected Xi-Trump summit.</p>
-<p><b>Why it matters.</b> A state visit is the highest form of recognition short of a treaty. It is what a patron spends on a client it intends to keep. North Korea's older supply line has been contracting, and the question has been whether China absorbs the difference. A visit at this level is that answer in its most visible form — and it is timed to give Beijing something to hold in the room with Trump without spending a thing.</p>
-<p><b>The pattern.</b> When one patron's support shrinks, the client does not become independent. It re-denominates its dependency. What changes is not the dependence but the currency it is denominated in, and the ceremony is how the new denomination is announced.</p>
-<p><b>What history says.</b> Beijing withheld this form through the entire 2018-19 summit sequence, when Kim met Xi four times by train while the American track was live — those were coordination visits, kept deliberately below head-of-state level. In the 1960s, when the subsidy was structural, the protocol was full. The visit announces that the structure is back.</p>
-<p><b>What we're watching next.</b> Whether the joint statement still says denuclearization. Whether Kim adds a visit to an industrial or military site. Whether Russia is mentioned. And whether a summit date with Trump is announced out of this trip, which would make the state visit the preparation rather than the destination.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/world/china/north-korean-leader-kim-makes-first-state-visit-china-after-15-years-power-2026-12-01/">Reuters</a>, <a href="https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china">The Guardian</a>, <a href="https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit">Al Jazeera</a>, <a href="https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927">NBC News</a>.</p>
-
+<summary>
+[09:45] Nvidia's Chief Executive Spends Five Hours Behind Closed Doors and Comes Out Less Credible
+</summary>
+<p>
+<b>What happened.</b> Jensen Huang, chief executive of Nvidia, spent most of Tuesday in a <b>closed-door</b> interview with House lawmakers looking into his relationship with a woman suspected of spying for China and into the company's exports of advanced AI chips. He told the panel he did not believe he had given her sensitive information. Afterwards the chair of the China committee said Huang's national security credibility "has taken a serious hit," and the chair of the foreign affairs committee said he showed "wilful blindness," that his most frequent answers were "I do not recall" or "I don't know," and that he is not the best person to run the company. President Trump defended him the same day, called his statement "very truthful," and noted he had pushed for Huang's reinstatement as chief executive. <b>Huang testifies in public before the Senate Banking Committee on Thursday morning.</b>
+</p>
+<p>
+<b>Why it matters.</b> Two things happened and they point in opposite directions. The examination of the central scandal in the AI supply chain produced <b>no public record</b> — no transcript, only two chairmen's account of five hours. And the political cost landed anyway: the chairman of a committee, from the president's own party, saying the head of the world's most valuable company is not fit to run it, while the president defends him and discloses that he owns the stock. That is not a scandal story. It is a disclosure about who is inside the tent.
+</p>
+<p>
+<b>The pattern.</b> When a company's product becomes an instrument of state power, its chief executive becomes a security official without a clearance. The failure is rarely espionage; it is a man who cannot answer what he never thought to ask. That is why the remedy is not prosecution but licensing: the state does not indict the supplier, it makes the business conditional.
+</p>
+<p>
+<b>What history says.</b> In 1987 a Japanese company secretly sold machine tools that let the Soviet Union build quieter submarines; the result was criminal convictions, a cost of hundreds of millions, and a rewritten export-control regime in Tokyo. In 2018 a Chinese telecoms firm accepted a compliance monitor installed by Washington after a sanctions case. The sequence recurs: a supplier converted into a licensee after a scandal it did not consider a scandal.
+</p>
+<p>
+<b>What we’re watching next.</b> Whether Thursday's hearing is public and produces a transcript. Whether senators ask about remote access to computing power rather than about shipping chips, which is where the policy has been heading. Whether a criminal referral or a subpoena for documents follows. And whether the president's support survives a second senator saying no.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links">Al Jazeera</a>,
+<a href="https://www.rte.ie/news/business/2026/1202/1601400-nvidia-seeks-to-reassure-investors/">Reuters via RTÉ</a>,
+<a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">Senate Banking Committee</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] The Family Crypto Token Falls 60 Per Cent, and the Bill Reads $1.84 Billion</summary>
-
-<p><b>What happened.</b> The token issued by World Liberty Financial fell more than <b>60 per cent in three days</b> over the weekend. Outside investors' losses across the family's five main crypto ventures are now estimated at <b>more than $5.6 billion</b>, with <b>$1.84 billion</b> of that in this token alone. The same ventures have generated <b>more than $2 billion</b> for the president and his family, $1.6 billion of it from World Liberty. The family's other crypto-related holdings are also at record lows.</p>
-<p><b>Why it matters.</b> There are two numbers in the same story: what outsiders lost, and what the family took. That is the clearest public accounting of a political money machine anyone has produced, and it arrives while the administration's post-election repair is built on the word affordability. A falling price is the only audit this arrangement has, because nobody appointed an auditor.</p>
-<p><b>The pattern.</b> Patronage currencies move value from the many to the few. While the price rises it looks like a gift to ordinary buyers; when it falls, the direction of the transfer becomes visible.</p>
-<p><b>What history says.</b> The South Sea Company in 1720 sold subscriptions to insiders and losses to the public, and the inquiry that followed invented the modern distinction between a bubble and a fraud. The investment trusts of 1929 ran the same structure with borrowed money. The recent cycle of celebrity and political tokens ran it again at smaller scale: a concentrated early allocation, ordinary buyers as exit liquidity, no duty to disclose.</p>
-<p><b>What we're watching next.</b> Whether a class action or a state attorney general moves before the new Congress is seated. Whether the family buys back or says anything at all. Whether the token is ever given an official use, which is the point where a private loss becomes a public exposure. And whether the wider crypto market carries the damage into ordinary credit.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/business/finance/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-2026-11-30/">Reuters</a>, <a href="https://www.channelnewsasia.com/business/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-6594071">CNA</a>, <a href="https://www.usnews.com/news/top-news/articles/2026-11-30/as-trump-linked-crypto-token-plummets-investor-losses-hit-1-8-billion">US News</a>.</p>
-
+<summary>
+[09:45] The Biggest Rewrite of Building Permits in Decades Goes to the President
+</summary>
+<p>
+<b>What happened.</b> The House voted <b>249 to 176</b> to accept the Senate's version of a sweeping law that rewrites how the federal government approves energy and infrastructure projects. The bill, the Bipartisan American Affordability and Jobs Act, shortens environmental review and narrows the grounds for challenging a project in court. It covers fossil fuel and clean energy alike, and it now goes to the president, who is expected to sign it.
+</p>
+<p>
+<b>Why it matters.</b> This is the part of the affordability programme that changes what can actually be built. Data centres, power lines, pipelines, export terminals — all of it runs through a permit, and for a decade the binding limit in the United States has been litigation and review rather than money or demand. A law that shortens that clock is a change in <b>capacity</b>, and capacity is what the historical record says outlasts any one administration. It also arrives in the same week as the largest single jump in immigration enforcement coverage: the state is making it easier to build and easier to watch at the same time.
+</p>
+<p>
+<b>The pattern.</b> Permitting reform is the one area where coalitions that agree on nothing else can agree. The left wants transmission and solar; the right wants pipelines and export terminals; both want to stop losing to China on build time. The price is paid by whichever environmental challenge is weakest, and it is paid later, in particular places, by particular people.
+</p>
+<p>
+<b>What history says.</b> The 1970 environmental law created the review. The 2005 energy law introduced the first serious shortcuts. The 2023 debt-ceiling deal imposed two-year deadlines and page limits on impact statements, and this bill generalises that template. The 2022 climate law showed that demand can be legislated faster than delivery can be permitted; this is the answer to that gap.
+</p>
+<p>
+<b>What we’re watching next.</b> The signature and the date. Which projects re-file within ninety days. Whether a state sues and what its first request for a pause says. And whether the new rules are used by clean-energy developers as fast as by fossil ones — the honest test of a neutral process.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja">NPR</a>,
+<a href="https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247">NBC News</a>,
+<a href="https://www.washingtonpost.com/climate-environment/2026/12/01/sweeping-bill-ease-energy-projects-heads-trump-after-house-passage/">The Washington Post</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] An AI Lab Says It Found a Way Into the Encryption the Internet Is Moving To</summary>
-
-<p><b>What happened.</b> Anthropic said Monday that its AI models identified a <b>theoretical</b> method for attacking lattice-based cryptography, and released <b>four papers</b> on it. Lattice problems are the foundation under most of the post-quantum encryption now being deployed, and had been assumed hard even for quantum computers. The company said there is <b>no practical attack</b> and no implementation, and published anyway.</p>
-<p><b>Why it matters.</b> Two things happened and only one is about mathematics. The claim, if it holds, means the standard the world is migrating toward is softer than advertised. The precedent is that a lab holding a result of this class chose to publish it under its own name, four days after a rumour circulated that labs were sitting on exactly that kind of finding. A whisper became a checkable paper.</p>
-<p><b>The pattern.</b> The security of the internet rests on a very small number of assumptions that very few people can check. A theoretical result damages the assumption long before it damages a cipher, because the assumption is what everything is planned around.</p>
-<p><b>What history says.</b> Shor's algorithm in 1994 made today's public-key encryption obsolete against a quantum computer that did not exist, and the answer was a twenty-year standards process rather than a panic. Differential cryptanalysis in 1990 weakened the data standard of the day and was absorbed. The MD5 and SHA-1 collision results took more than a decade to force retirement. Papers come first; migration second; actual breakage rarely.</p>
-<p><b>What we're watching next.</b> Whether a working implementation or a stated cost appears. Whether national standards bodies issue guidance, which is the state's own reading. Whether a second lab confirms or disputes. And whether the papers survive cryptographer review in the next fortnight — the only test the company cannot run on itself.</p>
-<p><b>Sources:</b> <a href="https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596">AP</a>, <a href="https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption">NPR</a>, <a href="https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption">Euronews</a>.</p>
-
+<summary>
+[09:45] Two Tankers Burn on Mines in the Strait of Hormuz
+</summary>
+<p>
+<b>What happened.</b> Two oil tankers caught fire and exploded after striking sea mines in the <b>eastern Strait of Hormuz</b> early on Wednesday, according to Iran's Revolutionary Guard navy, quoted by state media. Iran's navy said the vessels had entered a <b>prohibited area with their identification and navigation systems switched off</b>. No owner has been named in the reports available, and no casualty figure is consistent across outlets.
+</p>
+<p>
+<b>Why it matters.</b> A mine that hits a tanker is how a blockade actually arrives — not with a declaration, but with insurance rates and a hole in a hull. The important line is not the explosion. It is Iran's framing: the ship was dark, in a forbidden area, and therefore at fault. A government that argues liability for a mine strike is describing a minefield it controls, and doing so while denying it laid the mines.
+</p>
+<p>
+<b>The pattern.</b> Iran does not need to close the strait to raise its price. A declared no-go area, mines, and ships running without transponders produce exactly what a closure would — rerouting, higher freight and war-risk costs, and a standing deterrent — at almost no cost to Tehran and at the cost of a hull or two a month to everyone else. The deniability lives in the ship's own paperwork.
+</p>
+<p>
+<b>What history says.</b> The Tanker War of the 1980s ran this way for four years: mines, reflagging, convoys, and a American frigate nearly lost to a mine in 1988, until a single day of retaliatory strikes. The 2019 attacks off Fujairah and in the Gulf of Oman produced the same evidentiary problem — attribution by inference, denial by Tehran. These cycles end not in a courtroom but in a new escort and insurance regime.
+</p>
+<p>
+<b>What we’re watching next.</b> Whether a vessel, owner or flag is named, and whether it is a shadow-fleet ship. Whether a warning area is published. Whether daily transits through the strait fall further below the level the tracker reported last week. And whether war-risk insurance reprices within forty-eight hours, which is the market's own verdict.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz">Reuters via Al-Monitor</a>,
+<a href="https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/">gCaptain</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] Estonia Shuts Its Whole Border With Russia and Names a Sabotage Campaign</summary>
-
-<p><b>What happened.</b> Estonia closed <b>all road crossings with Russia</b> on Tuesday, indefinitely, after two acts of sabotage against defence companies, including a foiled arson attack on a <b>drone factory</b>. Its domestic intelligence service blames Russia; reporting says the drone-factory attempt was ordered by Russian military intelligence. Eight people were detained in November over the arson attempt. Moscow denies it and called the closure an anti-Russian stunt. More than <b>215 Russia-linked incidents</b> have been counted across Europe since February 2022.</p>
-<p><b>Why it matters.</b> This is the first border closure in the alliance justified by sabotage against defence industry rather than by engineered migration. A NATO and EU member is treating a campaign of small fires and break-ins as continuous enough to suspend free movement at its eastern edge — and it has named a service and a target, which is the move that costs a covert campaign its cover.</p>
-<p><b>The pattern.</b> Campaigns kept below the threshold of open attack work by staying deniable and accumulating cost. The defender's answer is not mobilisation. It is attribution plus closing the channel, which raises the price of the next operation without ever crossing the line itself.</p>
-<p><b>What history says.</b> The Baltic states have closed crossing points before — Narva in 2023, Finland's entire eastern border later that year — but those answered engineered migration. The 2015-16 attacks on Ukraine's power grid, the Nord Stream explosions, and the arson and cyber wave across Poland, Czechia and Germany since 2024 establish this campaign's shape: proxies, industrial targets, and as few casualties as possible.</p>
-<p><b>What we're watching next.</b> Whether Finland, Latvia, Lithuania or Poland follow. Whether the EU sanctions the unit rather than the individuals. Whether the drone factory is named, since a named plant is a named list. And whether Moscow answers at the border, in the power grid, or in the air.</p>
-<p><b>Sources:</b> <a href="https://www.washingtonpost.com/world/2026/12/01/estonia-russia-border-close-sabotage-arson-intelligence/3432536c-ed44-11f1-9a60-dca748881cec_story.html">Washington Post</a>, <a href="https://wtop.com/world/2026/12/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/">AP via WTOP</a>, <a href="https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/">Defense News</a>, <a href="https://www.upi.com/Top_News/World-News/2026/12/01/estonia-closes-road-border-crossings-Russia/3421796111869/">UPI</a>.</p>
-
+<summary>
+[09:45] The House Votes 419 to 4 to Let Victims Sue the Justice Department Over Epstein Files
+</summary>
+<p>
+<b>What happened.</b> The House passed the <b>Epstein Files Transparency Act II</b> by <b>419 votes to 4</b> on Tuesday evening, the second time this year the chamber has forced a vote on the Epstein records over the Speaker's objections. The bill gives members of Congress, state attorneys general and Epstein's victims the right to <b>sue the Justice Department</b> to compel the release of withheld records. It now goes to the Senate, where a single senator can still block it.
+</p>
+<p>
+<b>Why it matters.</b> The first Epstein law asked the department to publish. This one builds a courthouse. That is a change of instrument, and it matters because the department's compliance has been the whole dispute: a duty to disclose with nobody able to sue is a press release. It also hands state attorneys general a federal cause of action against a federal agency — a tool that will outlive this controversy and be inherited by the next administration's opponents.
+</p>
+<p>
+<b>The pattern.</b> When an executive branch refuses a transparency mandate, the legislature's next move is to legislate a plaintiff. The freedom-of-information amendments of 1974 did exactly that: the statute already existed, agencies stalled, and Congress added deadlines, fee-shifting and a private right to sue. The enforcement clause is the reform.
+</p>
+<p>
+<b>What history says.</b> Those 1974 amendments passed over a presidential veto after a scandal made refusal untenable. The 1978 presidential records law came from the same impulse and was tested, not settled, decades later by the seizure of documents from a former president's home. Each time, what changed behaviour was the enforcement mechanism, not the norm.
+</p>
+<p>
+<b>What we’re watching next.</b> Whether the Senate passes it by unanimous consent or a senator holds it. Whether the first suit comes from a state attorney general or a victim's lawyer, which tells you which channel was designed. Whether the department releases records voluntarily to make the bill moot. And whether a 419-to-4 margin is read by the majority as permission to stop defending the Speaker's position.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://apnews.com/article/epstein-justice-department-house-massie-3cf9436482317216df9a326aef3ee575">AP</a>,
+<a href="https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197">NBC News</a>,
+<a href="https://clerk.house.gov/Votes/2026333">House Clerk, roll call 333</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] The Ground Stop Was Two Routers That Could Not Talk to Each Other</summary>
-
-<p><b>What happened.</b> The contractor that maintains the air traffic network told reporters that the <b>nationwide ground stop on 13 November</b> was caused by an <b>incompatibility between two types of router</b> during an upgrade in Arkansas. The mismatch flooded the network with messages faster than it could process them. The contractor has asked the router maker for a software fix. The head of the aviation agency, <b>Bryan Bedford, testifies to Congress on Tuesday</b>, more than two weeks after thousands of flights were grounded.</p>
-<p><b>Why it matters.</b> The cause is now a vendor, a state and a change event. Neither finding is capacity. There was no interoperability test before the change, and the remedy is somebody else's software patch — which makes the accountable question one of procurement: who approved the change, and on whose assurance. That matters because the political answer to a capacity story is money, and the political answer to a change-control story is a signature.</p>
-<p><b>The pattern.</b> Big network failures are almost always caused by a change and almost always by incompatibility, not demand. The system is usually fine until someone upgrades it.</p>
-<p><b>What history says.</b> A January 2023 outage grounded about 11,000 flights and traced to a contractor error in a redundant system. The December 2022 airline scheduling collapse was a system-integration failure inside a profitable company. The 737 MAX certification cases produced the same structural finding in a different domain: the regulator had delegated its assurance to the party it was assuring.</p>
-<p><b>What we're watching next.</b> Whether the hearing names the router vendor and produces the change record. Whether the patch ships and is verified. Whether Congress proposes certification reform rather than a funding line. And whether the agency's own safety review finds a second change with the same defect.</p>
-<p><b>Sources:</b> <a href="https://www.nbcnews.com/news/us-news/faa-leader-face-congress-contractor-says-incompatible-routers-caused-n-rcna612160">NBC News</a>, <a href="https://abcnews.com/Business/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555154">ABC News</a>, <a href="https://qz.com/l3harris-router-incompatibility-faa-ground-stop-120126">Quartz</a>, <a href="https://thenationaldesk.com/news/americas-news-now/faa-chief-bryan-bedford-to-face-congress-as-contractor-l3harris-cites-router-clash-behind-nationwide-ground-stop-house-transportation-and-infrastructure-committee-federal-aviation-administration-router-upgrades-air-traffic-control-fiber-optic-lines-duffy">The National Desk</a>.</p>
-
+<summary>
+[09:45] Senate Democrats Keep Their Leader, and the Margin Is the Message
+</summary>
+<p>
+<b>What happened.</b> Senate Democrats reelected <b>Chuck Schumer</b> as their leader on Tuesday by secret ballot, defeating Chris Van Hollen after a weeks-long public campaign. Reports describe the win as overwhelming. Van Hollen had argued the party needed a new face after a decade of Schumer's leadership, and was backed by progressive groups that had campaigned for his removal. The two men agree on most issues. The caucus met behind closed doors.
+</p>
+<p>
+<b>Why it matters.</b> The party that just won the Senate has answered the question of what the win meant, and the answer is: not a change of leadership. That settles who writes the floor calendar in January, and with it the order in which the stopgap, the Epstein bill, the chip hearings and the election-litigation questions are taken up. It also tells the groups that spent the autumn trying to remove him that they lost inside a caucus that had just gained seats.
+</p>
+<p>
+<b>The pattern.</b> Parties reward the leader who won, unless the win is credited to something other than the leader. A secret ballot exists so members can vote for change without paying for it in public; when the incumbent still wins big in secret, the challenge was never close.
+</p>
+<p>
+<b>What history says.</b> Contested leadership races among Senate Democrats are rare because they are expensive. The party's leadership changes have generally followed defeats, not victories. Challengers from a party's left have won leadership contests far more often in parliamentary systems, where the leader's value is ideological, than in the Senate, where it is procedural.
+</p>
+<p>
+<b>What we’re watching next.</b> The exact margin, if it leaks. Whether Van Hollen is paid off with a senior committee post. Whether the first floor move is the spending bill or the Epstein bill. And whether the groups that backed him treat the result as a defeat or as leverage for later.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4">AP</a>,
+<a href="https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html">The New York Times</a>,
+<a href="https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891">NBC News</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] Senate Democrats Pick a Leader, and the Majority Hangs on the Margin</summary>
-
-<p><b>What happened.</b> Senate Democrats vote by <b>secret ballot on Tuesday</b> between Chuck Schumer and Chris Van Hollen for majority leader — the <b>first contested race for the job in decades</b>. Schumer has the advantage of incumbency; Van Hollen argues the caucus needs a new face and is backed by progressive groups that spent weeks campaigning against Schumer. It comes a month after sweeping midterm wins, and the winner leads the chamber in January.</p>
-<p><b>Why it matters.</b> The party that just won has to decide what the win meant. If it validates the leadership, the incumbent wins comfortably; if it is read as a demand for change, the challenge is about the party rather than the person. The practical stake is the floor calendar in January — which decides whether a spending fight over war money, the questions raised about the country's most important technology company, and any election litigation actually reach a vote.</p>
-<p><b>The pattern.</b> Parties reward the leader who won, unless the victory is credited to something other than the leader. A secret ballot lets members vote for change without paying for it in public, which is why the size of the margin usually matters more than the result.</p>
-<p><b>What history says.</b> Contested leadership races are rare because they are expensive: caucuses usually settle in private. When they happen, the incumbent almost always wins and the challenger is paid in committee position, a shape both parties have followed for three decades.</p>
-<p><b>What we're watching next.</b> The margin rather than the winner — 51-49 is a different mandate from 40-10. What the loser is given. Whether the first floor move is the spending bill. And whether the groups that backed the challenge claim the win or go quiet.</p>
-<p><b>Sources:</b> <a href="https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4">AP</a>, <a href="https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/">Washington Post</a>, <a href="https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen">NPR</a>.</p>
-
+<summary>
+[09:45] Washington and Israel's Likely Next Leader Agree on Iran
+</summary>
+<p>
+<b>What happened.</b> President Trump said on Tuesday that he and the Israeli opposition leader, <b>Gadi Eisenkot</b>, are "on the same wavelength" on Iran, after their first telephone call. He called the conversation very constructive and said Eisenkot may be "tougher" than the current prime minister. Eisenkot is reported to be closing in on a coalition deal; the deadline to form a government is <b>6 December</b>.
+</p>
+<p>
+<b>Why it matters.</b> This is a brake and an accelerator at once, and it should not be read as restraint. A president personally endorsing the Iran views of a man who does not yet have a government is a patron choosing its counterpart before the counterpart has a mandate. It makes an Israeli strike without American involvement <i>less</i> likely, because the incoming leader has said he would wait. It makes a strike presented as <b>joint</b> more likely once a government exists — which is a different and larger event.
+</p>
+<p>
+<b>The pattern.</b> Patrons do not wait for coalition agreements to pick clients. A call before the government is sworn in is cheap, deniable, and it sets the terms of the first meeting after. The formation deadline is where the cover ends: a government with a mandate is precisely the condition Washington said it was waiting for.
+</p>
+<p>
+<b>What history says.</b> Israeli coalition deadlines have slipped before, and each caretaker period froze the Iran file. Every change of Israeli leadership since the early 1990s has left the security relationship intact; what moves is the tempo. The weeks after a new government is sworn in are when the tempo changes.
+</p>
+<p>
+<b>What we’re watching next.</b> Whether a coalition is signed by 6 December and who takes the defence ministry. Whether the first meeting between the two leaders is in Washington and what is on the table. Whether a strike is described as joint. And whether Iran answers the call with a diplomatic note rather than a headline, which would be the more serious signal.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://apnews.com/article/trump-israel-eisenkot-iran-858cc414150f2b9197cdc28c7e804a08">AP</a>,
+<a href="https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks">The Guardian</a>.
+</p>
 </details>
-
 <details open>
-<summary>[12:10] A Prosecutor for East Texas, and the State That Decides the Count</summary>
-
-<p><b>What happened.</b> The president nominated former congressman <b>Louie Gohmert</b> on Monday to be the top federal prosecutor for the <b>Eastern District of Texas</b>, covering 43 counties. Gohmert is a former state district judge and appellate chief justice. As a congressman he filed a lawsuit to overturn the 2020 result, which was dismissed for lack of standing, and he played down the events of 6 January. The post needs Senate confirmation.</p>
-<p><b>Why it matters.</b> A federal prosecutor decides which cases exist. The Eastern District sits in the state whose results are already the one place a challenge to the count has a superficially plausible arithmetic argument, and the nomination lands five weeks before the joint session. No statute changes with the appointment; the menu does.</p>
-<p><b>The pattern.</b> When an administration wants an outcome a law will not give it, it changes the person who applies the law. An appointment is the cheap version of a policy.</p>
-<p><b>What history says.</b> In 1973 the office, not the statute, was the object of the fight: two prosecutors resigned rather than obey an order, and the attorney general resigned with them. The 2006-07 dismissal of federal prosecutors produced the doctrine that they answer to the law rather than to the president, and a scandal that ended an attorney general's tenure. Every administration since has tested that line more quietly.</p>
-<p><b>What we're watching next.</b> Whether the Judiciary Committee schedules a hearing before 6 January, and what the bar association's rating says. Whether the district announces any election-related matter before the joint session. Whether a recess appointment is used if the Senate stalls. And whether other nominees come from the same group of 2020 litigants.</p>
-<p><b>Sources:</b> <a href="https://www.texastribune.org/2026/11/30/texas-louie-gohmert-trump-us-attorney-eastern-district-nomination/">Texas Tribune</a>, <a href="https://www.washingtonpost.com/politics/2026/12/01/trump-nominates-louis-gohmert-texas-us-attorney-position/">Washington Post</a>, <a href="https://www.politico.com/live-updates/2026/11/30/congress/louie-gohmert-us-attorney-01185415">Politico</a>, <a href="https://news.bloomberglaw.com/us-law-week/trump-taps-ex-house-ally-gohmert-as-top-east-texas-prosecutor">Bloomberg Law</a>.</p>
-
-</details>
-
-<details open>
-<summary>[12:10] Spain's Bargaining Begins, and the Far Right Names Its Price</summary>
-
-<p><b>What happened.</b> Spain's conservative PP and the far-right Vox began coalition negotiations on Monday, with PP leader Alberto Núñez Feijóo saying a good agreement is better than a quick one. Together they hold <b>184 seats, eight above the 176 needed</b> for an absolute majority. Vox has 52 of them; a proportional split of ministries would give it about <b>four</b>. Feijóo says he would prefer to govern alone with Vox's support from outside but has left the cabinet door open. Parliament votes in late December.</p>
-<p><b>Why it matters.</b> The election result was yesterday's news; the price is today's. Cabinet seats or support from outside is the difference between the Italian model of 2022 and the Dutch one of 2023, and it decides whether immigration policy is written by a party whose central promise is a crackdown or merely limited by one. It is the sixth time in four years that the wall between the mainstream right and the far right has been negotiated away in Europe, and the first time the price is being haggled in public.</p>
-<p><b>The pattern.</b> The mainstream right converts far-right votes into government by paying in policy rather than only in offices, and each payment raises the next price. Support from outside is cheaper and less durable: a government that depends on a party it will not seat tends to fall when that party wants an election.</p>
-<p><b>What history says.</b> Italy in 2022 put the far right in cabinet and in the premiership. The Netherlands in 2023 seated it in a coalition that collapsed within a year. France in 2024 relied on outside support and the government fell in months. Portugal kept it outside. Spain's own regions have run both versions since 2022 without the state dissolving.</p>
-<p><b>What we're watching next.</b> Whether Vox enters the cabinet, and whether it takes the interior ministry. The immigration and amnesty clauses. Whether the outgoing prime minister stays in office through the investiture vote. Whether Catalonia's parties price their support off Vox's entry. And whether Brussels opens a rule-of-law file.</p>
-<p><b>Sources:</b> <a href="https://apnews.com/article/spain-election-feijoo-abascal-popular-party-far-right-f05f82bccd96dde2c6a22c2eef3ccdcc">AP</a>, <a href="https://english.elpais.com/international/2026-12-01/pp-starts-negotiations-with-vox-from-scratch-a-good-agreement-is-better-than-a-quick-one.html">El País</a>, <a href="https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power">Al Jazeera</a>.</p>
-
+<summary>
+[09:45] What Happened to the People Moved Out of Minnesota
+</summary>
+<p>
+<b>What happened.</b> ProPublica, with Minnesota Public Radio, the Star Tribune, Sahan Journal and The Marshall Project, published an investigation on Wednesday into <b>Operation Metro Surge</b>: federal immigration agents sent thousands of people from Minnesota to detention centres in other states, and many of them disappeared from any record their families or lawyers could follow. The reporting follows the transfers — where people were sent, who could find them, and what happened to those nobody could.
+</p>
+<p>
+<b>Why it matters.</b> The number of arrests is not what makes a deportation system consequential. The <b>transfer</b> is. Moving a person out of the jurisdiction removes them from their lawyer, their local paper and their local court at the same moment, with no change to their legal status at all. That is an instrument of opacity with a body count attached, and it is the story the national feeds did not carry: a regional paper had it and no national outlet picked it up.
+</p>
+<p>
+<b>The pattern.</b> Dispersal is the modern administrative way of making a population unaccountable. The state does not have to deny anyone anything; it only has to relocate people faster than anyone can follow. The harm is in the routing, not in the order.
+</p>
+<p>
+<b>What history says.</b> The Cuban transfers of 1980, the mandatory-detention expansion of 1996, and the family-separation policy of 2018 each produced the same finding: the cruelty was logistical. In each case the only durable public record was a manifest, and in each case the manifest was the thing the government least wanted to produce.
+</p>
+<p>
+<b>What we’re watching next.</b> Whether a facility or a state is named and whether a court orders a list of who was moved and where. Whether a senator or a state attorney general demands the transfer records. And whether a second national outlet picks the story up within forty-eight hours, which is the difference between an investigation and a national fact.
+</p>
+<p>
+<b>Sources:</b>
+<a href="https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared">ProPublica</a>.
+</p>
 </details>
