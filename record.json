@@ -180,6 +180,18 @@
    "falsifier": "If the next El-Sayed specimen is rhetorical or visual with no procedural shell, the ladder describes three samples rather than a sequence and this card MISSes. If no further specimen appears by 2026-11-30, the sequence ended at three and the ladder reading is dead.",
    "note": "Expired unanswered, and absence here is corpus-observed rather than world-proven: the specimen stream is human-carried and the window closed on a zero-specimen day. Reads as a three-sample description — word, image, record — not an escalation series.",
    "conf": 42
+  },
+  {
+   "t": "Moldova: a further Russian violation of or strike on Moldovan territory",
+   "res": "hit",
+   "leg": "M",
+   "mech": "confirmed",
+   "mechnote": "Fired and confirmed: ISW's 24 November assessment records a drone violation of Moldovan airspace on 23 November, and Moldovan authorities reported a further incursion on 28 November — both inside the card's window",
+   "window": "world",
+   "date": "2026-12-01",
+   "falsifier": "No third-party-confirmed Russian violation or strike on Moldovan territory by 2026-12-01. FALSIFIED IN WINDOW: ISW recorded a 23 November incursion and Moldovan Air Operations Center a further one on 28 November.",
+   "note": "Backfilled card (registered 2026-11-20 from the 10-03 airspace watch item). Excluded from skill scoring: post-hoc registration, but the outcome was not visible at registration.",
+   "conf": 34
   }
  ]
 }
