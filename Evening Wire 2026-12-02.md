@@ -1,6 +1,6 @@
-# EVENING WIRE — 2026-12-02 (filed 23:35 ET, Wednesday)
+# EVENING WIRE — 2026-12-02 (filed 23:03 ET, Wednesday)
 
-Coverage: 09:00 ET to 23:20 ET Wednesday 2 December. Pass 1 tracked, pass 2 untracked, per /space/protocol/two-pass-wire-sweep.json. Wire Sweep v2 ran 04:01 UTC (23:01 ET): 549 items clustered into 389 distinct stories. Tier 1 substrate 4/4 OK (House Clerk latest roll 338, H R 4382, passed). Tier 2: Reuters via Google News **FAIL 429** — the sweep's only Reuters channel, so Reuters is absent tonight except where re-carried; Saint Paul metro **FAIL 429**, 16/17 metros live. Gauges (g4): legislative_action 7.2% (+1.0), court_and_injunction 4.1% (+0.1), repression_and_ban 3.9% (+0.4), enforcement_and_deportation 2.3% (+1.0), military_action 1.3% (−0.5), vanguard_churn 1.0% (+0.1), legitimacy_contest 1.0% (−0.7), opacity_and_secrecy 0.5% (−0.1, DEAD). 133 regional enforcement items kept across 16 metros, 24 state-programme items across 5 states, 47 blind-spot items. Specimen stream: 9 logged today.
+Coverage: 09:00 ET to 23:01 ET Wednesday 2 December. Pass 1 tracked, pass 2 untracked, per /space/protocol/two-pass-wire-sweep.json. Wire Sweep v2 ran 04:01 UTC (23:01 ET): 549 items clustered into 389 distinct stories. Tier 1 substrate 4/4 OK (House Clerk latest roll 338, H R 4382, passed). Tier 2: Reuters via Google News **FAIL 429** — the sweep's only Reuters channel, so Reuters is absent tonight except where re-carried; Saint Paul metro **FAIL 429**, 16/17 metros live. Gauges (g4): legislative_action 7.2% (+1.0), court_and_injunction 4.1% (+0.1), repression_and_ban 3.9% (+0.4), enforcement_and_deportation 2.3% (+1.0), military_action 1.3% (−0.5), vanguard_churn 1.0% (+0.1), legitimacy_contest 1.0% (−0.7), opacity_and_secrecy 0.5% (−0.1, DEAD). 133 regional enforcement items kept across 16 metros, 24 state-programme items across 5 states, 47 blind-spot items. Specimen stream: 9 logged today.
 
 ## Lead: the Senate passes the Epstein enforcement bill unanimously, and the executive privileges the other file
 
@@ -146,6 +146,6 @@ Watching. Whether the US names the system or releases an assessment. Whether Chi
 - `iran-escalation-node1-fires` — **hold 56**. No campaign name, no expanded war aim, no sustained multi-wave attack.
 - `2027-01-03-schumer-survives-leadership` — **hold 88**. Trump called to congratulate him (AP), which is a small further confirmation of the leadership result; no new failure path.
 
-## CLOSE (wire_close.py, run 23:20 ET)
+## CLOSE (wire_close.py, run 23:01 ET)
 
 ABSORPTION BACKLOG: 2 unabsorbed, both within the 72h SLA — 2026-11-30-citizens-us-page-shell-estate-and-venmo-rail (3d), 2026-12-02-citizens-us-sanctification-fear-and-removal-order (1d). UNAPPLIED ADMISSIONS: 0 ADMIT-PENDING. CARD QUEUE: 0 unexecuted candidates. Both queues clean; no workflow debt carried out of this run.

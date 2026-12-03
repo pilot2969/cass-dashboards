@@ -4,7 +4,7 @@ DATE: 2026-12-02
 
 **Rolling edition — stories stack as the wire runs all day. Archived at the start of the next day.**
 
-SUMMARY: - [23:35] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File - [23:35] The Supreme Court Hears the Rifle Cases and Sounds Closely Split - [23:35] A Senator Declares Artificial Intelligence a National Emergency - [23:35] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands - [23:35] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training - [23:35] The Pentagon Says China Tested a Weapon in Orbit - [09:45] Nvidia's Chief Executive Spends Five Hours Behind Closed Doors and Comes Out Less Credible - [09:45] The Biggest Rewrite of Building Permits in Decades Goes to the President - [09:45] Two Tankers Burn on Mines in the Strait of Hormuz - [09:45] The House Votes 419 to 4 to Let Victims Sue the Justice Department Over Epstein Files - [09:45] Senate Democrats Keep Their Leader, and the Margin Is the Message - [09:45] Washington and Israel's Likely Next Leader Agree on Iran - [09:45] What Happened to the People Moved Out of Minnesota - What we’re watching
+SUMMARY: - [23:03] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File - [23:03] The Supreme Court Hears the Rifle Cases and Sounds Closely Split - [23:03] A Senator Declares Artificial Intelligence a National Emergency - [23:03] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands - [23:03] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training - [23:03] The Pentagon Says China Tested a Weapon in Orbit - [09:45] Nvidia's Chief Executive Spends Five Hours Behind Closed Doors and Comes Out Less Credible - [09:45] The Biggest Rewrite of Building Permits in Decades Goes to the President - [09:45] Two Tankers Burn on Mines in the Strait of Hormuz - [09:45] The House Votes 419 to 4 to Let Victims Sue the Justice Department Over Epstein Files - [09:45] Senate Democrats Keep Their Leader, and the Margin Is the Message - [09:45] Washington and Israel's Likely Next Leader Agree on Iran - [09:45] What Happened to the People Moved Out of Minnesota - What we’re watching
 
 WATCHING: - Epstein: whether the president signs or vetoes; who files first; whether the Qatari memo privilege reaches a court - Nvidia: tomorrow's public Senate hearing and whether the vice-president's call to the board is put to the chief executive under oath - Guns: how broad the rifle ruling is, and how fast the appeals courts apply it - AI: whether a committee takes up the demand for a pause, and whether the White House answers with an executive order - Ohio: the 3 December recount and whether any national party body cites the district by name - Enforcement: whether the training hours are restored, and whether dismissed cases rise - Space: whether the United States names the system or proposes arms control - Nvidia: whether Thursday’s public Senate hearing produces a transcript, and whether senators ask about controlling remote access to computing power rather than the chips themselves - The chip affair: any criminal referral, any subpoena for documents, and whether a second company discloses a similar relationship - Permits: the signature, the first projects that re-file, and the first lawsuit - Hormuz: whether the tankers or their owner are named, whether shipping is warned off a defined area, and whether insurers reprice war risk within two days - Israel: whether a coalition is signed by 6 December, and who takes the defence ministry - Iran: whether the lull holds once a new Israeli government has a mandate - Immigration: whether a court orders a list of who was moved and where - Congress: the stopgap expires 11 December - Calendar: electors vote 14 December; the joint session is 6 January; inauguration 20 January
 
@@ -14,7 +14,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 
 <details open>
 <summary>
-[23:35] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File
+[23:03] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File
 </summary>
 <p>
 <b>What happened.</b> The Senate passed the Epstein Files Transparency Act II by unanimous consent on Wednesday, a day after the House passed it <b>419 to 4</b>. It now goes to the president. The bill does not order the Justice Department to publish anything. It gives members of Congress, state attorneys general and Epstein's victims the right to <b>sue the department</b> to make it hand over records. The same afternoon, the Justice Department invoked presidential privilege to refuse a request for a memo by former Attorney General Pam Bondi that gave the legal justification for the president to accept a <b>Qatari-donated Air Force One</b>.
@@ -41,7 +41,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </details>
 <details open>
 <summary>
-[23:35] The Supreme Court Hears the Rifle Cases and Sounds Closely Split
+[23:03] The Supreme Court Hears the Rifle Cases and Sounds Closely Split
 </summary>
 <p>
 <b>What happened.</b> The Supreme Court heard arguments on Wednesday in two challenges to bans on AR-15-style rifles, one from Cook County, Illinois and one from Connecticut, grouped under the name <b>Khaya v. Cook County</b>. The questions were whether these rifles are in "common use" and therefore protected by the Second Amendment, and how much the technology of a weapon should matter. Reports from across the courtroom describe the justices as <b>closely divided</b>, with the conservative majority skeptical of the bans and the liberal wing defending them. A transcript of the argument is on the Court's website.
@@ -67,7 +67,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </details>
 <details open>
 <summary>
-[23:35] A Senator Declares Artificial Intelligence a National Emergency
+[23:03] A Senator Declares Artificial Intelligence a National Emergency
 </summary>
 <p>
 <b>What happened.</b> Senator Bernie Sanders spoke on the Senate floor on Wednesday to declare artificial intelligence "a national emergency" and to demand a <b>pause on advanced AI</b> and a <b>ban on superintelligence</b>. He warned that unregulated development threatens "the very future existence of the human race," and published a companion newspaper column the same day. No bill was introduced and no committee announced action.
@@ -93,7 +93,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </details>
 <details open>
 <summary>
-[23:35] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands
+[23:03] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands
 </summary>
 <p>
 <b>What happened.</b> Election officials in <b>Lucas County</b>, Ohio discovered that <b>2,567 ballots</b> cast in the first two days of early voting had never been merged into the official count. When they were added, a state House seat, District 44, <b>changed hands</b>: the Republican who had been certified the winner by about 40 votes lost to the Democratic candidate. The cause was mundane. The board rebuilt its election database during early voting after a ballot-configuration error at a local library. Two days of results were on removable storage and were never merged into the rebuilt database. The paper ballots were always secure and had been tabulated. The gap appeared during recount preparation, when the paper count exceeded the reported total. The county had already been under the state's highest level of election oversight since 4 November. The recount is set for 3 December.
@@ -119,7 +119,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </details>
 <details open>
 <summary>
-[23:35] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training
+[23:03] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training
 </summary>
 <p>
 <b>What happened.</b> The inspector general at the Department of Homeland Security reported on Wednesday that deportation officers hired between August 2025 and July 2026 received <b>up to 45 per cent less in-person basic training</b> before they were deployed. In-person training fell from <b>543 hours over 72 days to 297 hours over 42 days</b>. The watchdog called the training "ineffective" and said the agency set aside long-standing safeguards in order to meet its expansion targets.
@@ -145,7 +145,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </details>
 <details open>
 <summary>
-[23:35] The Pentagon Says China Tested a Weapon in Orbit
+[23:03] The Pentagon Says China Tested a Weapon in Orbit
 </summary>
 <p>
 <b>What happened.</b> The Pentagon said on Wednesday that China recently tested a <b>space-based weapon system</b> in low-Earth orbit capable of attacking satellites. China said it remains committed to the peaceful use of outer space. President Trump responded that the United States "also tests weapons in space."
