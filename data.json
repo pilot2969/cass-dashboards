@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-02",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-02T09:09 ET"
+  "generated_stamped": "2026-12-02T23:03 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -8249,6 +8249,85 @@
    "expiry_date": null,
    "basename": "2026-12-01-fence-carrier-process-vs-vigilance",
    "confidence": 60
+  },
+  {
+   "title": "Governance by executive action as the post-defeat substitution regime",
+   "date_made": "2026-12-02",
+   "time_et": "11:55 ET",
+   "card_class": "PERSISTENCE",
+   "instrument": "v2 (class, anchor grade, expiry and threshold declared at registration)",
+   "status": "emergent",
+   "resolution": "unresolved",
+   "resolution_date": null,
+   "window_opens": "2026-12-02",
+   "window_closes": "2027-06-30",
+   "expiry_date": "2027-06-30",
+   "window_basis": "Registered 2026-12-02, after both chambers were called for Democrats (House and Senate cards resolved HIT 2026-11-03) and before any of the named instruments has been executed. No part of the outcome is observable at registration. The reporting that supplies the threshold predates registration by a month; the outcome window does not.",
+   "expiry_basis": "End of FY2027 Q3 and the 2027 appropriations cycle: a substitution regime that cannot survive one full appropriations round has not substituted for Congress.",
+   "grace_horizon": "none",
+   "grace_locked": false,
+   "max_lifespan": "Through 2027-06-30",
+   "review_cadence": "Weekly sweep of Federal Register documents and rules tiers; monthly on OMB guidance",
+   "tracking_state": "registered; no instrument executed. Earliest observable added 2026-12-02: first GAO/Comptroller General letter on a withheld appropriation (ICA, 2 U.S.C. 681-688), which is earlier and cheaper than any of the five named instruments.",
+   "anchor_type": "external_institutional",
+   "anchor_grade": "A",
+   "anchor_source": "Federal Register document numbers, OMB guidance issuances, and Federal court dockets \u2014 all external, none amendable by this board",
+   "base_rate_numeric": 45,
+   "base_rate_tier": "reference-class, derived",
+   "base_rate_source": "Reference class: presidential administrations facing at least one hostile chamber, 1947-2026 (n\u224822 two-year Congresses of divided or reversed control). Roughly 60-65% of such Congresses saw the president issue at least one significant unilateral instrument; only ~45% sustained a SUBSTITUTION regime \u2014 two or more named instruments executed and still in force one full appropriations cycle later. The card scores against the 45% class, not the 60-65% class.",
+   "base_rate_frozen_date": "2026-12-02",
+   "confidence_rationale": "Set above the 45% reference class for four reasons, all documentary: (1) the machinery was built before the outcome, not after \u2014 Miller and Vought have worked with the White House Counsel's Office since April 2026 specifically for this contingency, and federal agencies have already submitted proposals and legal reviews (Reuters, 2026-11-01, three sources); (2) the president was briefed and took part, and one source describes him as 'very comfortable' governing this way under a Democratic Congress; (3) the instruments are chosen for legal survivability rather than spectacle \u2014 tariffs, visa rules and grant-rule discretion sit in delegated statutory space where courts grant deference, unlike the mass-firing cases the administration has lost; (4) the appropriations leg is the tell: Vought is not asking for new money, he is asking which priorities can move on money already appropriated and how to route awards through political appointees. That is a design for operating without Congress. Held back from higher by two real brakes: the Senate's confirmation power over the whole appointed layer, and the courts, which the plan anticipates by pre-litigating and therefore expects to lose on some instruments.",
+   "statement": "Registered after Democrats took both chambers and before any instrument was executed. The claim: the administration's response to a fully hostile 121st Congress is a substitution regime rather than accommodation \u2014 it keeps governing through unilateral instruments in the delegated spaces (tariffs, visa categories, grant conditions, appropriated-but-undirected funds) at a scale that makes legislation optional rather than necessary, and holds that posture through one complete appropriations cycle. The claim is not 'Trump will issue executive orders' \u2014 the naive class rate for that is near universal and would make the card worthless. It is that unilateral action becomes the PRIMARY channel of domestic policy output, sustained and defended, with the White House treating a Democratic Congress's subpoenas and funding authority as constraints to be managed rather than as the source of its mandate.",
+   "evidence_confirmed": [
+    "Reuters 2026-11-01 (Bose and Reid; three sources including a White House official): Miller and Vought working with White House Counsel since April on executive actions in immigration, tariffs, housing and spending",
+    "Under consideration by name: tariffs on critical minerals and wind turbines; tighter visa rules for international students and temporary foreign workers; housing and construction cost measures",
+    "Federal agencies have submitted proposals and legal reviews of unilateral actions (one source with knowledge of the plans)",
+    "Vought mapping priorities executable on already-appropriated funds, and seeking grant-rule changes giving political appointees awardee discretion",
+    "White House counsel Will Scharf's team scoping where authority can be pushed and how to defend it in court",
+    "White House lawyers briefing appointees on subpoenas and document requests, advising caution about what is put in writing; DOJ opinion sought on executive privilege over private-adviser communications",
+    "Trump briefed and participating; source on his comfort level: 'very comfortable'",
+    "Both chambers called for Democrats 2026-11-03 (House and Senate cards, both resolved HIT) \u2014 the antecedent the plan was written for",
+    "Administration has already run this channel at scale since January 2025: tariffs, immigration enforcement, workforce reduction, and the Iran war without new authorisation"
+   ],
+   "evidence_contradicted": [
+    "The White House formally denies the premise and calls the reporting a false narrative (spokeswoman Lauren Bis) \u2014 denials of contingency planning are near-universal and carry little weight, but they are on the record",
+    "A Democratic Senate blocks the entire appointed layer, including any Supreme Court vacancy \u2014 the strongest structural brake, since unilateral governance still runs through Senate-confirmed officials",
+    "Courts have already blocked several high-salience executive actions this term; the plan's own pre-litigation posture concedes that some instruments will fail",
+    "Senate cloture and the appropriations process still require 60 votes for anything statutory; substitution cannot cover the roughly two thirds of federal spending that is annually appropriated",
+    "Prior administrations (Obama 2015-16, Bush 2007-08, Clinton 1995-96) all governed through unilateral action against hostile Congresses without it becoming a substitution regime \u2014 the class rate is the honest prior"
+   ],
+   "falsifier": "Any of the following, before 2027-06-30: (a) the administration negotiates and signs a significant statutory package with the Democratic Congress inside the window \u2014 accommodation rather than substitution; (b) no instrument from the named list is executed within 120 days of registration (by 2027-04-01), which is the plan failing on its own timetable rather than being blocked; (c) two or more executed instruments are reversed by statute within the window, showing Congress can still legislate over the executive. Any one is a MISS. Sustained execution of two or more named instruments with at least one still in force at close is a HIT.",
+   "confirmer": "TIER 2 (substitution regime evidenced): at least two named instruments executed by Federal Register document AND at least one still in force on 2027-06-30 AND the grant-rule discretion revision published as OMB guidance AND no statutory reversal. TIER 1 (mechanism tells): a critical-minerals or wind-turbine tariff proclamation; an OMB guidance revision shifting awardee discretion to political appointees; a student or temporary-worker visa restriction issued without statute; a published OLC opinion on privilege over private-adviser communications. Tier 1 confirms preparation and activation only.",
+   "confirmer_base_rate": "TIER 1 ~70% naive (any named instrument within seven months under divided government); TIER 2 ~40% naive for two-or-more-plus-survival-plus-no-reversal. Only Tier 2 is skill-eligible.",
+   "confirmation_window": "2026-12-02 through 2027-06-30",
+   "outcome_direction": "positive",
+   "quarantine_reason": null,
+   "public_status": "internal",
+   "skill_eligible": false,
+   "leg_primary": "G",
+   "leg_secondary": [
+    "G",
+    "E"
+   ],
+   "leg_basis": "Governance: the claim is the state's capacity to act while its legislative channel is closed \u2014 the leg whose dials this card moves. Enclosure secondary: the grant-rule rewrite converts a public funding function into an appointee-controlled rent stream, the enclosure mutation in its appropriations form. Both legs are observable in Federal Register and OMB output rather than in commentary.",
+   "forward_watchlist": [
+    "Federal Register: any proclamation under IEEPA or Section 232 naming critical minerals or wind turbines",
+    "OMB guidance revisions on grantee selection and awardee discretion",
+    "Federal Register visa rules affecting F-1/J-1 and H-2 categories issued without statute",
+    "OLC published opinions on executive privilege scope, especially over private advisers",
+    "Whether congressional subpoenas are answered, litigated or ignored \u2014 the Option 1 tell carried over from post-defeat-consolidation-menu",
+    "Whether a Democratic Congress can pass any appropriations bill at all; a shutdown it cannot end is itself substitution evidence",
+    "Senate confirmation pace for the appointed layer \u2014 the structural brake"
+   ],
+   "derivation_gap": "The gap between 45 (class) and 68 (card) rests on documentary preparation, not on inference from rhetoric. If the named instruments turn out to be routine tariff housekeeping rather than a designed substitution regime, the 23-point adjustment is unearned and must be logged as such in the post-mortem.",
+   "correlation_flag": "LOADS ON THE SAME FACTOR as post-defeat-consolidation-menu and regime-power-retention \u2014 all three describe the same regime response to the same defeat. This card is the LEGAL-INSTRUMENT branch of that factor; the others are the certification and retention branches. Not independent draws.",
+   "resolution_note": "skill_eligible=false: registered after the political antecedent (the Democratic sweep) was visible. The instruments are not yet executed, so the forward claim is genuinely prospective, but the environmental precondition was observable at registration \u2014 claiming skill credit for it would inflate the record.",
+   "revision_log": [
+    "2026-12-02 11:55 ET \u2014 registered. Origin: Reuters 2026-11-01 exclusive (full text /rool-drive/Misc/Sources/reuters-govern-without-congress-2026-11-01.md), surfaced by owner 2026-12-02 via a Substack carrier. Decision recorded: this evidence was NOT used to widen post-defeat-consolidation-menu's confirmer, because that card's 76 was priced against a narrower option set and widening it after seeing adjacent evidence would inflate a hit without moving the estimate. A separate card with its own frozen base rate is the honest instrument. No skill credit claimed for 2026-11-01 to 2026-12-02; that month is foregone by construction.",
+    "2026-12-02 12:05 ET \u2014 counter-instrument annotation, BEFORE any outcome and with no probability change (68 stands). The Impoundment Control Act, 2 U.S.C. 681-688, is a veto-proof counter-instrument to this card: 45-day rescission clock, GAO/Comptroller General finding, and 2 U.S.C. 687 suit authority in an officer removable only by joint resolution or impeachment. Because Vought described lane is moving already-appropriated money, the earliest observable for this card is not a tariff proclamation but the first GAO letter on a withheld appropriation. Full derivation: /space/note/2026-12-02-legislative-capability-inventory.json."
+   ],
+   "basename": "2026-12-02-govern-by-executive-action-post-defeat",
+   "confidence": 68
   }
  ],
  "mget_ledger": [
@@ -16142,6 +16221,12 @@
  ],
  "movers": [
   {
+   "time": "2026-12-02",
+   "ref": "Governance by executive action as the post-defeat substitution regime",
+   "change": "confidence 68 \u2014 status emergent",
+   "trigger": "Administration has already run this channel at scale since January 2025: tariffs, immigration enforcement, workforce reduction, and the Iran war without new authorisation"
+  },
+  {
    "time": "2026-12-01 12:10 ET (morning wire, resolution)",
    "ref": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited, not just asserted",
    "change": "confidence 42 \u2014 status emergent",
@@ -16194,12 +16279,6 @@
    "ref": "Iran war end-state fork: hold-and-grind is the modal lane through 2027-01-01",
    "change": "confidence 55 \u2014 status emergent",
    "trigger": "Hormuz at 2 vessels/day against a pre-crisis 85, 247 days into effective closure"
-  },
-  {
-   "time": "2026-11-30 17:10 ET (registration)",
-   "ref": "COTUS-N1 \u2014 physical assembly at a capitol, 2026-12-18 to 2027-01-06",
-   "change": "confidence 45 \u2014 status pending",
-   "trigger": "Prior: no physical assembly call anywhere in the 595-post corpus, Jun-Nov. The page has never once named a place and a time together."
   }
  ],
  "daily_read": {
@@ -16207,6 +16286,30 @@
   "watching": [],
   "date": "2026-12-02",
   "cards": [
+   {
+    "title": "[23:35] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File",
+    "html": "<p>\n<b>What happened.</b> The Senate passed the Epstein Files Transparency Act II by unanimous consent on Wednesday, a day after the House passed it <b>419 to 4</b>. It now goes to the president. The bill does not order the Justice Department to publish anything. It gives members of Congress, state attorneys general and Epstein's victims the right to <b>sue the department</b> to make it hand over records. The same afternoon, the Justice Department invoked presidential privilege to refuse a request for a memo by former Attorney General Pam Bondi that gave the legal justification for the president to accept a <b>Qatari-donated Air Force One</b>.\n</p>\n<p>\n<b>Why it matters.</b> Two tools for opening the record moved in opposite directions on the same day. Congress used the strongest procedure it has \u2014 agreement in both chambers \u2014 to turn a promise of disclosure into a <b>lawsuit with a plaintiff attached</b>. The executive used its strongest shield \u2014 treating a legal memo as part of the president's own thinking \u2014 to turn a document into something no request can reach. Neither move is a scandal by itself. Together they show where the fight now is: not over whether the public should know, but over who has the standing to make the government answer.\n</p>\n<p>\n<b>The pattern.</b> When an executive refuses a transparency law, the legislature's next move is to create a plaintiff. That is exactly how the Freedom of Information Act was fixed in 1974: the statute existed, agencies stalled, and Congress added deadlines, fee-shifting and a private right to sue. The enforcement clause, not the promise, is the reform. The executive's counter is always to widen the category of documents that count as \"the president's own\" \u2014 a category with no clear edge.\n</p>\n<p>\n<b>What history says.</b> The 1974 amendments passed over President Ford's veto after Watergate made refusal untenable, and they built the machinery that still governs. The 1978 Presidential Records Act came from the same impulse and was tested, not settled, by the 2022 seizure of records at Mar-a-Lago. The legal memos written after 2001 showed the limit of the comparison: a legal justification can be both the thing Congress most wants and the thing the executive most needs to keep. Each round, what changes behaviour is the enforcement mechanism, not the norm.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Whether the president signs it, vetoes it, or lets it become law without a signature. Who files the first suit \u2014 a state attorney general, a victim's lawyer or a member of Congress \u2014 because that tells you which door Congress actually built. Whether the Qatari memo dispute reaches a judge, and what that judge says about how far the privilege reaches. And whether the department releases anything on its own to make the lawsuits pointless.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress\">NPR</a>,\n<a href=\"https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390\">NBC News</a>,\n<a href=\"https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii\">The Guardian</a>,\n<a href=\"https://apnews.com/article/trump-qatari-air-force-one-bondi-e9dc31a698d3f8e340fd9edcc6776d1a\">AP</a>.\n</p>"
+   },
+   {
+    "title": "[23:35] The Supreme Court Hears the Rifle Cases and Sounds Closely Split",
+    "html": "<p>\n<b>What happened.</b> The Supreme Court heard arguments on Wednesday in two challenges to bans on AR-15-style rifles, one from Cook County, Illinois and one from Connecticut, grouped under the name <b>Khaya v. Cook County</b>. The questions were whether these rifles are in \"common use\" and therefore protected by the Second Amendment, and how much the technology of a weapon should matter. Reports from across the courtroom describe the justices as <b>closely divided</b>, with the conservative majority skeptical of the bans and the liberal wing defending them. A transcript of the argument is on the Court's website.\n</p>\n<p>\n<b>Why it matters.</b> This is the first major gun case since the midterm elections, and it lands directly on a fault line the Court created for itself in 2022, when it replaced balancing tests with a test based on history and tradition. That test was supposed to make gun cases predictable. Instead it produced a split among the appeals courts over whether the most commonly sold rifle in the country is \"common\" enough to be protected. Whichever way the Court rules, the decision will govern every state ban and every pending challenge \u2014 and it will be read far beyond guns, as a statement about how much room legislatures get when a constitutional right meets a claim of public safety.\n</p>\n<p>\n<b>The pattern.</b> The Court's gun law has moved in one generation from \"reasonable regulation\" to \"historical analogue.\" Each move takes the decision away from legislatures and gives it to litigants, because the new test is a question of fact about the eighteenth and nineteenth centuries that only lawyers can argue. The political fight over a gun law therefore does not end when the law passes. It restarts in the expert reports.\n</p>\n<p>\n<b>What history says.</b> The 2008 <i>Heller</i> decision established an individual right and said little definitive about rifles. The 2022 <i>Bruen</i> decision rewrote the method. In between, the federal assault-weapons ban expired in 2004 and a decade of state bans created a natural experiment with contested results \u2014 which is exactly why the \"common use\" question is now empirical. The Court has repeatedly declined to give the lower courts a clean rule. This case is the bill for that.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Who writes the opinion, and how narrow it is. Whether \"common use\" is judged nationally or state by state. Whether the Court says anything about large-capacity magazines. And how quickly the appeals courts apply the new rule to the bans still in force.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427\">AP</a>,\n<a href=\"https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/\">CBS News</a>,\n<a href=\"https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf\">Argument transcript (25-238)</a>.\n</p>"
+   },
+   {
+    "title": "[23:35] A Senator Declares Artificial Intelligence a National Emergency",
+    "html": "<p>\n<b>What happened.</b> Senator Bernie Sanders spoke on the Senate floor on Wednesday to declare artificial intelligence \"a national emergency\" and to demand a <b>pause on advanced AI</b> and a <b>ban on superintelligence</b>. He warned that unregulated development threatens \"the very future existence of the human race,\" and published a companion newspaper column the same day. No bill was introduced and no committee announced action.\n</p>\n<p>\n<b>Why it matters.</b> This is the first time a sitting senator with a national following has put the strongest word in American politics \u2014 emergency \u2014 behind a demand to stop frontier development. It gives the AI debate something it has lacked: a named political actor, not a think tank, holding the \"pause\" position. It also lands in a remarkable week. On Tuesday the House questioned Nvidia's chief executive behind closed doors about his China ties. On Thursday he testifies in public. Now a senator says the technology itself is the emergency. In seven days the state has treated advanced computing as a strategic export, a security risk and a national emergency \u2014 three frames that point to three different remedies: licensing, oversight, and a moratorium.\n</p>\n<p>\n<b>The pattern.</b> Emergency language is how American politics squeezes a slow structural problem into a legislative window. The bank holiday did it in 1933, the energy crisis in the 1970s, the resolution after September 2001. Each time the declaration changed nothing by itself. It changed what Congress was permitted to be seen doing quickly. Whether this becomes a law or stays a speech depends on one thing: whether a second senator with real committee power repeats the word.\n</p>\n<p>\n<b>What history says.</b> The 1975 Asilomar conference on genetic engineering produced a voluntary pause among scientists and then a regulatory system \u2014 the model Sanders is reaching for. The long effort to ban fully autonomous weapons produced years of talk and no treaty, because the great powers would not sign one. Voluntary pauses work when the actors are few, visible, and funded by the governments that would enforce the rules. Frontier AI is none of those things.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Whether a committee with jurisdiction \u2014 Commerce, Armed Services or Intelligence \u2014 takes up the demand. Whether a bill appears with an actual definition of \"superintelligence.\" Whether the White House answers with an executive order, which is how an emergency frame gets absorbed without Congress. And whether the leading AI companies say anything at all, because their silence would suggest they are waiting for the speech to pass.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/\">Prepared remarks</a>,\n<a href=\"https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech\">The Guardian</a>,\n<a href=\"https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/\">TechCrunch</a>.\n</p>"
+   },
+   {
+    "title": "[23:35] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands",
+    "html": "<p>\n<b>What happened.</b> Election officials in <b>Lucas County</b>, Ohio discovered that <b>2,567 ballots</b> cast in the first two days of early voting had never been merged into the official count. When they were added, a state House seat, District 44, <b>changed hands</b>: the Republican who had been certified the winner by about 40 votes lost to the Democratic candidate. The cause was mundane. The board rebuilt its election database during early voting after a ballot-configuration error at a local library. Two days of results were on removable storage and were never merged into the rebuilt database. The paper ballots were always secure and had been tabulated. The gap appeared during recount preparation, when the paper count exceeded the reported total. The county had already been under the state's highest level of election oversight since 4 November. The recount is set for 3 December.\n</p>\n<p>\n<b>Why it matters.</b> This is a real administrative failure, corrected by the same machinery that caused it \u2014 and it has produced the appearance of a stolen count anyway. The correction is a three-hundred-word procedural explanation. The story that traveled was a headline asking whether it was legal. One outlet published within the hour with the facts exactly right, including 2,567, and the explanation withdrawn: \"sudden,\" \"discovery\" in quotation marks, \"supposedly,\" \"they claim.\" Nothing in it was invented. It was built entirely from true statements, which is why no fact-check will retire it. The honest case needs no invention either: the board certified a 40-vote margin over a database it had rebuilt mid-count, and its reconciliation did not catch the missing ballots before certification.\n</p>\n<p>\n<b>The pattern.</b> A certified result is a claim about arithmetic that almost nobody outside the board can independently check. When the check fails \u2014 even in the direction of correcting an error \u2014 the correction and the accusation sound identical in public, because both arrive as \"the count was wrong.\" An institution's only defence is speed and specificity: a reconciliation report before the story sets, not after.\n</p>\n<p>\n<b>What history says.</b> Florida in 2000, Florida and Georgia in 2018, Pennsylvania and Arizona in 2020: a local administrative failure, a legal remedy, and a legitimacy dispute that outlived the remedy. The 2022 review of Maricopa County is the cautionary case \u2014 an inquiry that changed no result and permanently changed a share of the public's belief about elections.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> The 3 December recount, and whether it finds a further discrepancy \u2014 which would turn a clerical error into something systemic. Whether the state escalates its oversight to a takeover of the board. Whether a national party committee or a House leadership office cites this district by name, which is the step that turns circulation into an organised campaign. And whether the board publishes its reconciliation review before January.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://apnews.com/article/election-2026-toledo-ohio-early-voting-28c6306b4281370ea1271ea31769031a\">AP</a>,\n<a href=\"https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/\">The Hill</a>,\n<a href=\"https://www.usnews.com/news/best-states/ohio/articles/2026-12-02/ohio-county-discovers-results-from-over-2-500-ballots-that-went-uncounted-flipping-legislative-seat\">US News</a>.\n</p>"
+   },
+   {
+    "title": "[23:35] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training",
+    "html": "<p>\n<b>What happened.</b> The inspector general at the Department of Homeland Security reported on Wednesday that deportation officers hired between August 2025 and July 2026 received <b>up to 45 per cent less in-person basic training</b> before they were deployed. In-person training fell from <b>543 hours over 72 days to 297 hours over 42 days</b>. The watchdog called the training \"ineffective\" and said the agency set aside long-standing safeguards in order to meet its expansion targets.\n</p>\n<p>\n<b>Why it matters.</b> The government has been hiring deportation officers at a pace the country has not seen in decades, and this report supplies the cost of that pace. Capacity is not the same as headcount. An agency that doubles its officers while nearly halving their training has bought numbers and spent judgement \u2014 and the bill arrives later, as cases thrown out, stops that go wrong, and courts that stop believing the officer on the stand. It connects directly to another story on Wednesday: a failed prosecution of immigration protesters in Chicago that has put the top federal prosecutor there under scrutiny. That is what happens when a case is brought before it is built.\n</p>\n<p>\n<b>The pattern.</b> Rapid growth in a coercive institution always trades training for throughput, because training is the only input that produces no visible result this quarter. The trade stays invisible until a specific failure makes it visible \u2014 and then the failure is blamed on the individual officer rather than on the schedule that produced him.\n</p>\n<p>\n<b>What history says.</b> The Border Patrol expansion of 2006 to 2008 made the same trade and produced a documented rise in corruption and misconduct cases. The surge in Capitol Police hiring after January 2021 produced retention and readiness problems that the department's own reviews recorded. The pattern is not partisan: an institution that grows faster than its training pipeline buys a liability with every hire.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Whether the department accepts the finding and restores the hours. Whether any court decision in the next three months cites an officer's training. Whether Congress holds a hearing. And whether the rising number of enforcement actions is matched by a rising number of cases dismissed for procedural defects \u2014 the clearest measure of whether the trade was worth it.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring\">The Guardian</a>,\n<a href=\"https://www.usnews.com/news/politics/articles/2026-12-02/watchdog-finds-ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree\">AP</a>,\n<a href=\"https://www.chicagotribune.com/2026/12/02/ice-hiring-surge-report/\">Chicago Tribune</a>.\n</p>"
+   },
+   {
+    "title": "[23:35] The Pentagon Says China Tested a Weapon in Orbit",
+    "html": "<p>\n<b>What happened.</b> The Pentagon said on Wednesday that China recently tested a <b>space-based weapon system</b> in low-Earth orbit capable of attacking satellites. China said it remains committed to the peaceful use of outer space. President Trump responded that the United States \"also tests weapons in space.\"\n</p>\n<p>\n<b>Why it matters.</b> This is the first public confirmation of a weapon <i>based</i> in orbit, as distinct from a missile fired from the ground at a satellite. That difference matters. A ground-launched weapon is a decision made at a moment; a weapon that stays in orbit is a standing threat that is always already there. It sits in the same layer of space as the satellites that carry military communications, navigation and early-warning \u2014 and the commercial constellations that carry ordinary internet traffic. The president's answer may be the more consequential sentence of the day: an American admission that the same thing is being done ends the treaty argument before anyone makes it.\n</p>\n<p>\n<b>The pattern.</b> Every new domain follows the same sequence \u2014 a demonstration, a denial, a great-power admission, and then a race described as deterrence. Sputnik in 1957, the missile-defence programme announced in 1983, the Chinese anti-satellite test in 2007. Each produced a doctrine and a budget line within a decade. Space is later than those and faster, because the commercial constellation it threatens is already built and already essential.\n</p>\n<p>\n<b>What history says.</b> The 1967 Outer Space Treaty banned nuclear weapons in orbit but not conventional ones \u2014 a gap papered over for sixty years by the absence of a deployed system. The 2007 Chinese test created a debris field that still threatens the space station and produced no treaty, only a voluntary pause on debris-generating tests that both sides have since broken. The law follows the capability, rarely the other way around.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Whether the United States names the system or releases an assessment. Whether China follows with a second test or a demonstration. Whether the administration proposes space arms control \u2014 which would suggest the confirmation was meant as leverage rather than warning. And whether commercial satellite operators change how they insure or move their spacecraft, which is the market's own verdict.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/\">The Washington Post</a>,\n<a href=\"https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do\">BBC News</a>,\n<a href=\"https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\">Ars Technica</a>.\n</p>"
+   },
    {
     "title": "[09:45] Nvidia's Chief Executive Spends Five Hours Behind Closed Doors and Comes Out Less Credible",
     "html": "<p>\n<b>What happened.</b> Jensen Huang, chief executive of Nvidia, spent most of Tuesday in a <b>closed-door</b> interview with House lawmakers looking into his relationship with a woman suspected of spying for China and into the company's exports of advanced AI chips. He told the panel he did not believe he had given her sensitive information. Afterwards the chair of the China committee said Huang's national security credibility \"has taken a serious hit,\" and the chair of the foreign affairs committee said he showed \"wilful blindness,\" that his most frequent answers were \"I do not recall\" or \"I don't know,\" and that he is not the best person to run the company. President Trump defended him the same day, called his statement \"very truthful,\" and noted he had pushed for Huang's reinstatement as chief executive. <b>Huang testifies in public before the Senate Banking Committee on Thursday morning.</b>\n</p>\n<p>\n<b>Why it matters.</b> Two things happened and they point in opposite directions. The examination of the central scandal in the AI supply chain produced <b>no public record</b> \u2014 no transcript, only two chairmen's account of five hours. And the political cost landed anyway: the chairman of a committee, from the president's own party, saying the head of the world's most valuable company is not fit to run it, while the president defends him and discloses that he owns the stock. That is not a scandal story. It is a disclosure about who is inside the tent.\n</p>\n<p>\n<b>The pattern.</b> When a company's product becomes an instrument of state power, its chief executive becomes a security official without a clearance. The failure is rarely espionage; it is a man who cannot answer what he never thought to ask. That is why the remedy is not prosecution but licensing: the state does not indict the supplier, it makes the business conditional.\n</p>\n<p>\n<b>What history says.</b> In 1987 a Japanese company secretly sold machine tools that let the Soviet Union build quieter submarines; the result was criminal convictions, a cost of hundreds of millions, and a rewritten export-control regime in Tokyo. In 2018 a Chinese telecoms firm accepted a compliance monitor installed by Washington after a sanctions case. The sequence recurs: a supplier converted into a licensee after a scandal it did not consider a scandal.\n</p>\n<p>\n<b>What we\u2019re watching next.</b> Whether Thursday's hearing is public and produces a transcript. Whether senators ask about remote access to computing power rather than about shipping chips, which is where the policy has been heading. Whether a criminal referral or a subpoena for documents follows. And whether the president's support survives a second senator saying no.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links\">Al Jazeera</a>,\n<a href=\"https://www.rte.ie/news/business/2026/1202/1601400-nvidia-seeks-to-reassure-investors/\">Reuters via RT\u00c9</a>,\n<a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\">Senate Banking Committee</a>.\n</p>"
@@ -16239,7 +16342,7 @@
  },
  "counts": {
   "items_today": 0,
-  "tracked_predictions": 157,
+  "tracked_predictions": 158,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -16313,7 +16416,7 @@
     "prev_score": 86
    }
   ],
-  "age_days": 0,
+  "age_days": 1,
   "review_note": "7-day hand review of 2026-12-02 (due date; previous review 2026-11-24). SCOPE DISCLOSED: the evidence base read for this review is the 2026-12-01 Morning Wire (covering 11-30 to 12-01 12:05 ET) and the 2026-12-02 Morning Wire (covering 12-01 12:05 to 12-02 09:00 ET); the 11-24 to 11-30 segment was not re-read for this pass and no score is moved on inference from it. Deltas are against 2026-11-24. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
  },
  "mget": {
@@ -16413,16 +16516,16 @@
    }
   ],
   "register_load": {
-   "total": 135,
+   "total": 136,
    "by_leg": {
     "T": 49,
     "E": 14,
     "N": 7,
-    "G": 43,
+    "G": 44,
     "M": 22
    }
   },
-  "age_days": 28,
+  "age_days": 29,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -18917,7 +19020,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-02 14:09Z",
+  "generated": "2026-12-03 04:03Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -19268,7 +19371,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2026-12-02",
+   "generated": "2026-12-03",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
