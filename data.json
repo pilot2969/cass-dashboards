@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-03",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-03T10:20 ET"
+  "generated_stamped": "2026-12-03T10:24 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -16296,8 +16296,31 @@
   }
  ],
  "daily_read": {
-  "summary": [],
-  "watching": [],
+  "summary": [
+   "[10:24] The Encryption Warning Is Real, and the Bank Account It Threatens Is Not the One You Think",
+   "[09:42] The Signals Agency and the Tech Industry Warned About Encryption on the Same Morning",
+   "[09:42] The Nvidia Hearing Runs at Ten, and the Senate's Anger Has Turned on the Commerce Secretary",
+   "[09:42] The Epstein Bill Goes to a President Who Won't Say He'll Sign It",
+   "[09:42] Nepal Declares Thousands of Its Missing Dead",
+   "[09:42] Ohio Runs Its Recount Against the Database It Rebuilt Mid-Count",
+   "[09:42] The Fort Hood Shooter Asks the Supreme Court to Stop a Firing Squad",
+   "[09:42] Poland Asks NATO to Shoot Down Missiles, and Washington Says Don't Widen the War",
+   "What we\u2019re watching"
+  ],
+  "watching": [
+   "Encryption for individuals: whether a regulator addresses AI-written or AI-voiced fraud, and whether any AI assistant is granted payment authority over a bank account",
+   "Encryption: whether a standards agency issues a real deadline, whether any lab publishes a working attack, and whether a bank or cloud provider discloses an emergency migration",
+   "Nvidia: what is said in public, whether the commerce secretary appears, and whether a second company admits the same kind of relationship",
+   "Epstein: whether the president signs, vetoes, or simply lets the bill become law",
+   "Nepal: whether a number is published, and whether relief money is tied to a death certificate",
+   "Ohio: whether today's recount finds more ballots or confirms the correction",
+   "The Fort Hood case: whether a stay is granted or a date is set",
+   "Poland: whether the alliance changes what its aircraft are allowed to shoot at",
+   "Syria: whether a package or a training mission is actually named",
+   "Israel: whether a coalition is signed by 6 December, and who takes the defence ministry",
+   "Congress: the stopgap expires 11 December",
+   "Calendar: electors vote 14 December; the joint session is 6 January; inauguration 20 January"
+  ],
   "date": "2026-12-03",
   "cards": [
    {
@@ -19014,7 +19037,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-03 15:20Z",
+  "generated": "2026-12-03 15:24Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
