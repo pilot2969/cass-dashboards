@@ -13,8 +13,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 <hr />
 
 <details open>
-<summary>
-[23:03] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File
+<summary>[23:03] Congress Votes to Let the Public Sue for the Epstein Files, and the White House Refuses Another File
 </summary>
 <p>
 <b>What happened.</b> The Senate passed the Epstein Files Transparency Act II by unanimous consent on Wednesday, a day after the House passed it <b>419 to 4</b>. It now goes to the president. The bill does not order the Justice Department to publish anything. It gives members of Congress, state attorneys general and Epstein's victims the right to <b>sue the department</b> to make it hand over records. The same afternoon, the Justice Department invoked presidential privilege to refuse a request for a memo by former Attorney General Pam Bondi that gave the legal justification for the president to accept a <b>Qatari-donated Air Force One</b>.
@@ -40,8 +39,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </p>
 </details>
 <details open>
-<summary>
-[23:03] The Supreme Court Hears the Rifle Cases and Sounds Closely Split
+<summary>[23:03] The Supreme Court Hears the Rifle Cases and Sounds Closely Split
 </summary>
 <p>
 <b>What happened.</b> The Supreme Court heard arguments on Wednesday in two challenges to bans on AR-15-style rifles, one from Cook County, Illinois and one from Connecticut, grouped under the name <b>Khaya v. Cook County</b>. The questions were whether these rifles are in "common use" and therefore protected by the Second Amendment, and how much the technology of a weapon should matter. Reports from across the courtroom describe the justices as <b>closely divided</b>, with the conservative majority skeptical of the bans and the liberal wing defending them. A transcript of the argument is on the Court's website.
@@ -66,8 +64,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </p>
 </details>
 <details open>
-<summary>
-[23:03] A Senator Declares Artificial Intelligence a National Emergency
+<summary>[23:03] A Senator Declares Artificial Intelligence a National Emergency
 </summary>
 <p>
 <b>What happened.</b> Senator Bernie Sanders spoke on the Senate floor on Wednesday to declare artificial intelligence "a national emergency" and to demand a <b>pause on advanced AI</b> and a <b>ban on superintelligence</b>. He warned that unregulated development threatens "the very future existence of the human race," and published a companion newspaper column the same day. No bill was introduced and no committee announced action.
@@ -92,8 +89,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </p>
 </details>
 <details open>
-<summary>
-[23:03] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands
+<summary>[23:03] An Ohio County Finds 2,567 Ballots It Never Counted, and a Seat Changes Hands
 </summary>
 <p>
 <b>What happened.</b> Election officials in <b>Lucas County</b>, Ohio discovered that <b>2,567 ballots</b> cast in the first two days of early voting had never been merged into the official count. When they were added, a state House seat, District 44, <b>changed hands</b>: the Republican who had been certified the winner by about 40 votes lost to the Democratic candidate. The cause was mundane. The board rebuilt its election database during early voting after a ballot-configuration error at a local library. Two days of results were on removable storage and were never merged into the rebuilt database. The paper ballots were always secure and had been tabulated. The gap appeared during recount preparation, when the paper count exceeded the reported total. The county had already been under the state's highest level of election oversight since 4 November. The recount is set for 3 December.
@@ -118,8 +114,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </p>
 </details>
 <details open>
-<summary>
-[23:03] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training
+<summary>[23:03] The Watchdog Finds That Hiring Thousands of Deportation Officers Cost Them Nearly Half Their Training
 </summary>
 <p>
 <b>What happened.</b> The inspector general at the Department of Homeland Security reported on Wednesday that deportation officers hired between August 2025 and July 2026 received <b>up to 45 per cent less in-person basic training</b> before they were deployed. In-person training fell from <b>543 hours over 72 days to 297 hours over 42 days</b>. The watchdog called the training "ineffective" and said the agency set aside long-standing safeguards in order to meet its expansion targets.
@@ -144,8 +139,7 @@ WATCHING: - Epstein: whether the president signs or vetoes; who files first; whe
 </p>
 </details>
 <details open>
-<summary>
-[23:03] The Pentagon Says China Tested a Weapon in Orbit
+<summary>[23:03] The Pentagon Says China Tested a Weapon in Orbit
 </summary>
 <p>
 <b>What happened.</b> The Pentagon said on Wednesday that China recently tested a <b>space-based weapon system</b> in low-Earth orbit capable of attacking satellites. China said it remains committed to the peaceful use of outer space. President Trump responded that the United States "also tests weapons in space."

@@ -70,7 +70,7 @@
      "raw": 1,
      "per_100_journal": 50.0,
      "journal": 2,
-     "ledger": 0,
+     "ledger": 1,
      "days_covered": 1
     }
    ],

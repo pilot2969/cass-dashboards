@@ -8332,6 +8332,20 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-02",
+   "time_et": "23:25",
+   "track": "Congressional access to the executive record / rule by enforcement clause",
+   "mget_legs_tested": [
+    "G: can institutions still produce decisions anyone accepts",
+    "T: procedural disclosure \u2014 whether a duty reaches a document"
+   ],
+   "verdict": "strains",
+   "reasoning": "One afternoon produced a unanimous Senate passage of the Epstein Files Transparency Act II (419-4 in the House the day before) and a Justice Department assertion of presidential privilege over the Bondi memo justifying the Qatari-donated Air Force One. The bill does not publish anything; it creates a private right of action for members, state attorneys general and victims against the department. That is the FOIA-1974 move: when disclosure norms stall, legislate a plaintiff.\n\nThe G reading is a strain, not a break. The institution is still producing decisions nobody has to reinterpret: both chambers agreed by margins that cannot be explained by party balance, and unanimous consent means no senator was willing to be recorded against it. That is capacity. What it cannot yet produce is a document. The remedy is litigation, which is slow, expensive and reversible by the next executive's litigators. The privilege assertion is the matching move on the other side: widen the category of 'the president's own' until the duty has nothing to reach.\n\nSo the ledger reads: the legislative branch can still act, and its action is now almost entirely the construction of enforcement machinery rather than the production of records. A government in which every transparency question ends in a courthouse is a government that has moved the argument from politics to procedure \u2014 better than the alternative, and a measure of how little the norm is worth on its own.",
+   "forward_signal": "1) Signature, veto or pocket pass, and the date. 2) Who files first \u2014 a state AG, victims' counsel or a member \u2014 because that identifies which channel was designed. 3) Whether the Qatari memo denial is appealed and whether a court treats the privilege as reviewable. 4) Whether DOJ releases anything voluntarily to moot the suits, which would show the bill's deterrent working without litigation. 5) Any second privilege assertion over a legal-justification memo in the same week, which would make this a policy rather than a case.",
+   "confidence_moves": "None. Same-day self-assessment ban holds; the cards touched are scored in their own records.",
+   "basename": "2026-12-02-evening-wire-transparency"
+  },
+  {
    "date": "2026-11-30",
    "time_et": "11:55",
    "track": "Article I oversight / the strategic firm as protected substrate",
@@ -18901,7 +18915,7 @@
       "raw": 1,
       "per_100_journal": 50.0,
       "journal": 2,
-      "ledger": 0,
+      "ledger": 1,
       "days_covered": 1
      }
     ],
