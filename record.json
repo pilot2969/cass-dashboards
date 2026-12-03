@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-24",
+ "as_of": "2026-12-03",
  "rows": [
   {
    "t": "Mid-August Oil Price Shock",
@@ -192,6 +192,18 @@
    "falsifier": "No third-party-confirmed Russian violation or strike on Moldovan territory by 2026-12-01. FALSIFIED IN WINDOW: ISW recorded a 23 November incursion and Moldovan Air Operations Center a further one on 28 November.",
    "note": "Backfilled card (registered 2026-11-20 from the 10-03 airspace watch item). Excluded from skill scoring: post-hoc registration, but the outcome was not visible at registration.",
    "conf": 34
+  },
+  {
+   "t": "Huang appears before Senate Banking on 3 December, in public",
+   "res": "hit",
+   "leg": "T",
+   "mech": "confirmed",
+   "mechnote": "Fired and confirmed: the Senate Banking session convened at 10:00 ET on 3 December and ran about three hours in public, Huang as sole witness, televised. The confirmer was an open session, so it is satisfied by the event rather than by its content.",
+   "window": "world",
+   "date": "2026-12-03",
+   "falsifier": "No appearance by 2026-12-03, or an appearance held closed with no transcript released within five days. NOT FALSIFIED: the session was public and transcribed.",
+   "note": "Registered 13 Nov at 55 -> 62 (14 Nov) -> 68 (2 Dec). Resolved on the event, not on the content; the credibility and conflict-of-interest findings are carried by the 3 Dec evening wire and observation/2026-12-03-huang-hearing-credibility-to-conflict-turn.",
+   "conf": 68
   }
  ]
 }
