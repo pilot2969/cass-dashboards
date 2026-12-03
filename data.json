@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-03",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-03T17:58 ET"
+  "generated_stamped": "2026-12-03T17:59 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -5784,7 +5784,8 @@
    "deadline_type": "conventional",
    "basename": "2026-12-03-huang-senate-public-testimony",
    "confidence": 68,
-   "tracking_state": "2026-12-02 MORNING WIRE: 62 -> 68. Senate Banking hearing formally noticed for Thursday 2026-12-03 10:00 ET, 'Protecting America's AI Advantage: Oversight of U.S. Export Controls', Huang sole witness. The 1 Dec House session was closed-door and a different chamber, so it does NOT satisfy the confirmer; no transcript commitment reported. Scheduling one day out is the strongest it has been. Miss path: postponement or a closed/gagged Thursday session with no transcript within five days.\n\n2026-12-03 09:42 ET MORNING WIRE: hold 68, eighteen minutes before the 10:00 gavel. Nothing left to price: the schedule has been known since 30 Nov and the only open facts are whether the session convenes and whether it is transcribed. Context added this run, not scored: Senate Republicans' anger has moved from Nvidia to Lutnick (Tillis says he should resign if he cannot handle accountability), the GOP Intelligence chair has requested Huang for a classified briefing, and the California subpoena plus the Gigabyte/Malaysia trace supply the export-control context. Do not grade until the session is transcribed; a postponement is still the miss path.\n\n2026-12-03 18:45 ET EVENING WIRE: RESOLVED HIT. The Senate Banking session convened at 10:00 ET in public and ran about three hours with Huang as sole witness (AP, Reuters, CNN, NBC, CBS, CNBC, TIME). The confirmer was a public session, and it occurred; this resolves on the event, not the content. Registered 13 Nov at 55 -> 62 (14 Nov) -> 68 (2 Dec). Miss path (postponement, or closed session with no transcript in five days) did not occur. Content findings belong to the wire and to a separate conflict-of-interest line: bipartisan credibility attacks (Ricketts: 'I don't believe a single word that you say'; Warren: 'you lied to the public and you lied to your investors'), a conditional subpoena authorised for Lutnick if absent 17 Dec, and the chair signalling subpoenas for Nvidia's board."
+   "tracking_state": "2026-12-02 MORNING WIRE: 62 -> 68. Senate Banking hearing formally noticed for Thursday 2026-12-03 10:00 ET, 'Protecting America's AI Advantage: Oversight of U.S. Export Controls', Huang sole witness. The 1 Dec House session was closed-door and a different chamber, so it does NOT satisfy the confirmer; no transcript commitment reported. Scheduling one day out is the strongest it has been. Miss path: postponement or a closed/gagged Thursday session with no transcript within five days.\n\n2026-12-03 09:42 ET MORNING WIRE: hold 68, eighteen minutes before the 10:00 gavel. Nothing left to price: the schedule has been known since 30 Nov and the only open facts are whether the session convenes and whether it is transcribed. Context added this run, not scored: Senate Republicans' anger has moved from Nvidia to Lutnick (Tillis says he should resign if he cannot handle accountability), the GOP Intelligence chair has requested Huang for a classified briefing, and the California subpoena plus the Gigabyte/Malaysia trace supply the export-control context. Do not grade until the session is transcribed; a postponement is still the miss path.\n\n2026-12-03 18:45 ET EVENING WIRE: RESOLVED HIT. The Senate Banking session convened at 10:00 ET in public and ran about three hours with Huang as sole witness (AP, Reuters, CNN, NBC, CBS, CNBC, TIME). The confirmer was a public session, and it occurred; this resolves on the event, not the content. Registered 13 Nov at 55 -> 62 (14 Nov) -> 68 (2 Dec). Miss path (postponement, or closed session with no transcript in five days) did not occur. Content findings belong to the wire and to a separate conflict-of-interest line: bipartisan credibility attacks (Ricketts: 'I don't believe a single word that you say'; Warren: 'you lied to the public and you lied to your investors'), a conditional subpoena authorised for Lutnick if absent 17 Dec, and the chair signalling subpoenas for Nvidia's board.",
+   "resolution_date": "2026-12-03"
   },
   {
    "title": "Mexico: a tariff increase is actually proclaimed, not just posted",
@@ -19055,7 +19056,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-03 22:58Z",
+  "generated": "2026-12-03 22:59Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

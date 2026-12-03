@@ -68,8 +68,8 @@
     {
      "month": "2026-12",
      "raw": 1,
-     "per_100_journal": 50.0,
-     "journal": 2,
+     "per_100_journal": 33.3,
+     "journal": 3,
      "ledger": 1,
      "days_covered": 2
     }
@@ -84,11 +84,11 @@
      "2026-09": 176,
      "2026-10": 189,
      "2026-11": 36,
-     "2026-12": 2
+     "2026-12": 3
     },
     "note": "journal volume is this machine's attention, which reacts to the events it records. The denominator is endogenous: neither number is the true one, the pair is the reading."
    },
-   "headline": "Raw series peaks in 2026-09 (9 events); the controlled series peaks in 2026-12 (50.0 per 100 journal). Only 2026-12 outruns the recording rate \u2014 the rest of the raw movement is the desk going to work.",
+   "headline": "Raw series peaks in 2026-09 (9 events); the controlled series peaks in 2026-07 (38.9 per 100 journal). Only 2026-07 outruns the recording rate \u2014 the rest of the raw movement is the desk going to work.",
    "disclosers": [
     "Raw = unique dated events after declared dedupe (35 objects, 2 pairs merged, 1 undated excluded = 32 dated events).",
     "The control denominator is ENDOGENOUS: journal volume is this machine's attention, which reacts to the events it records. Neither number is the true one; the pair is the reading.",
