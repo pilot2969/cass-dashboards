@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-02",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-02T23:04 ET"
+  "generated_stamped": "2026-12-02T23:05 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -19034,7 +19034,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-03 04:04Z",
+  "generated": "2026-12-03 04:05Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
