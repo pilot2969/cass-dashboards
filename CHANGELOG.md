@@ -1,5 +1,16 @@
 # Changelog
 
+### v5.1.0-preview — every section says what it is, what it tells you, and why it is here
+- **Why.** Each tab and section opened with a line of flavour text — *what happened, then what the instrument reads*. It set a tone and carried no information. The line is replaced by a **three-cell strip**: **What this is · What it tells us · Why we use it**.
+- **Two scales, one pattern.** The strip sits under the title of all seven tabs, and again at section scale (11.8px, dimmer border) on the ten numbered sections — 2.1–2.6 and 3.1–3.4. Stacks to one column under 820px.
+- **2.1 lost a third of its wall.** Its opening paragraph listed the four numbers; the definitions moved into the strip, so that paragraph and the next are now one. The rules survive word for word in meaning: not on the same scale, cannot be added or ranked, a reading in one box is not corroboration for another.
+- **3.5 and 3.6 skipped deliberately.** Both are folded and already open with what-this-is / what-it-tells prose; a strip would be the third statement of the same sentence.
+- **Tab 1:** kicker gone; *What the board is measuring* → **Explainer — What is MGET?**. Copy inside unchanged.
+- **Fixed: the change-log count had drifted.** Heading said **29 entries**, table held **39** — typed by hand, never recomputed. The count is now read off the table at load; the heading ships with no typed number.
+- No reading moved. No renderer, id, fetch or number changed.
+
+---
+
 ### v5.0.0-preview — the board becomes seven tabs, and T gets a tab of its own
 - **Why.** The board was organised by function — institutions, absorption, coverage, registers — so a reader who wanted to know what the M leg was doing had to know the model first. It is now organised the way the model is: one tab per leg, plus what happened, what we said, and the reference layer.
 - **The seven tabs.** 1 Daily Read and MGET scores · 2 M, cost of the base · 3 G, governance · 4 E, enforcement and absorption · 5 T and Structure · 6 The Record and the Ledger · 7 Reference. A **fixed reading strip** above every tab carries M / G / E / T, legs fired, phase, gate and data date, because tabs hide state as easily as they reveal it.

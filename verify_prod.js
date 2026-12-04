@@ -792,6 +792,14 @@ async function main(){
         const newestLog=(logged.join(' ').match(/\d{4}-\d{2}-\d{2}/)||[])[0];
         (newestLog&&daysBetween(newestLog,today)>30)?fail('docs.changelog_fresh:'+f,`newest entry ${newestLog} — ${daysBetween(newestLog,today)}d behind`)
           :pass('docs.changelog_fresh',`newest change-log entry ${newestLog}`);
+      // (c2) the entry count must be read off the table, never typed: it read
+      //      "29 entries" against a 39-row table for weeks.
+      const logN=doc.querySelectorAll('#changelog tbody tr.z12').length;
+      const cEl=doc.querySelector('#logcount');
+      !doc.querySelector('.tabbtn') ? pass('docs.logcount','not a tabbed board page — count rule not applied')
+      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span id="logcount">')
+        : (+cEl.textContent.trim()===logN ? pass('docs.logcount',`change-log count reads ${logN} from the table`)
+          : fail('docs.logcount',`change-log count says ${cEl.textContent.trim()}, table holds ${logN}`));
       }
       // 10a. TAB SHELL INTEGRITY (2026-12-04). The v5 restructure made the page a
       // seven-tab document. A tab that renders empty, a button pointing at a pane that
@@ -1014,6 +1022,14 @@ async function main(){
       const newestLog=(logged.join(' ').match(/\d{4}-\d{2}-\d{2}/)||[])[0];
       (newestLog&&daysBetween(newestLog,today)>30)?fail('docs.changelog_fresh',`newest change-log entry ${newestLog} — ${daysBetween(newestLog,today)}d behind`)
         :pass('docs.changelog_fresh',`newest change-log entry ${newestLog}`);
+      // (c2) the entry count must be read off the table, never typed: it read
+      //      "29 entries" against a 39-row table for weeks.
+      const logN=doc.querySelectorAll('#changelog tbody tr.z12').length;
+      const cEl=doc.querySelector('#logcount');
+      !doc.querySelector('.tabbtn') ? pass('docs.logcount','not a tabbed board page — count rule not applied')
+      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span id="logcount">')
+        : (+cEl.textContent.trim()===logN ? pass('docs.logcount',`change-log count reads ${logN} from the table`)
+          : fail('docs.logcount',`change-log count says ${cEl.textContent.trim()}, table holds ${logN}`));
 
       // 10b. the "big questions" section is legacy baked HTML with no renderer —
       // exactly the failure mode that kept this board stale. Its numbers are now
