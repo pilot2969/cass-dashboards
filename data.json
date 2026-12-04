@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-04",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-04T08:05 ET"
+  "generated_stamped": "2026-12-04T11:33 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -2736,10 +2736,10 @@
    "time_et": "10:05",
    "statement": "TESTABLE CLAIM LOGGED AGAINST ITSELF. Robert Pape (UChicago, CPOST) stated on the Decoded Genius interview (published 2026-10-14, recorded ~Oct 12-13) that there is a >50/50 chance Iran obtains a nuclear weapon within a year, and a roughly ONE IN THREE chance Iran TESTS a nuclear weapon before the November 2026 midterms \u2014 'the October surprise.' Mechanism as he gives it: (1) maximum incentive, because without a weapon the US-Israeli attack cycle of June 2025 and Feb 28 2026 onward simply repeats forever; (2) midterm leverage, because a detonation collapses Trump's entire stated Iran strategy ('Iran cannot have, in any way, shape, or form, a Nuclear Weapon'), which he frames as a gambler's all-chips-on-red bet; (3) capability, because Iran holds mined uranium, centrifuge technology and enough HEU to assemble ~5 devices in dispersed drone-storage bunkers, without needing Fordow-scale facilities; (4) the binding constraint is covertness, not will or capability. His added predicate: ONE device is not enough \u2014 a single test invites preemption, two forecloses it (Hiroshima/Nagasaki logic), so any real event is a TWO-DETONATION sequence on a short fuse. Kick-on claim: a test would 'largely sink the Trump presidency,' produce a Democratic wave in both chambers, and deter future US attacks on the North Korea model. BOARD'S OWN NUMBER: 0.07 for a test before polls close Nov 3 \u2014 a deliberate, stated disagreement with Pape's 0.33, on window length and on the absence of a detection ladder, not on his capability read.",
    "confidence": 7,
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "late",
-   "resolution_date": null,
+   "resolution": "miss",
+   "resolution_date": "2026-11-03",
    "window_closes": "2026-11-03",
    "grace_horizon": "0 days \u2014 grace not pre-registered (the 90-day class default was applied retroactively on 2026-11-02 and is therefore not granted)",
    "grace_locked": false,
@@ -4040,7 +4040,8 @@
    "window_opens": "2026-09-01",
    "window_basis": "Close is a date fixed in law; the open is the registrant's.",
    "expiry_date": "2027-03-31",
-   "expiry_basis": "REINSTATED 2026-11-20 (owner ruling, /space/protocol/pacing-over-dates.json). The card was scored miss on 2026-11-03, five months before its own falsification date: the falsifier reads 'MISSES if SPR crude stocks remain above 350 million barrels through 2027-03-31'. The window close silently overrode the falsifier \u2014 a scoring defect, not a judgement. Unscored; expiry now sits at the falsifier's own date. window_closes stays at 2026-11-03 as the PACING mark only: the shatter did not arrive by the midterms, and that tempo gap is the measurement."
+   "expiry_basis": "REINSTATED 2026-11-20 (owner ruling, /space/protocol/pacing-over-dates.json). The card was scored miss on 2026-11-03, five months before its own falsification date: the falsifier reads 'MISSES if SPR crude stocks remain above 350 million barrels through 2027-03-31'. The window close silently overrode the falsifier \u2014 a scoring defect, not a judgement. Unscored; expiry now sits at the falsifier's own date. window_closes stays at 2026-11-03 as the PACING mark only: the shatter did not arrive by the midterms, and that tempo gap is the measurement.",
+   "tracking_state": "\n\nPACING 2026-12-04 09:40 ET \u2014 the runway ran out, 29 days after the window. EIA: SPR 270.5M barrels, -3.0M on the week, lowest since November 1982, on the March DOE agreement to release 172M. So the structural claim is now over-delivered: the card's ~290M cavern-damage floor was crossed on 2026-09-18 (285.4M) and is now 20M below it. What did NOT happen is the consequence limb: no pre-midterm break, and the midterms produced a Democratic sweep rather than a regime fatality. Delta 2026-11-03 -> 2026-12-02. Reading: mechanism right, tempo slower than the window implied, and the political translation wrong in kind \u2014 an energy drawdown this deep did not convert into regime crisis inside the election frame. That is the standing finding, and it is portable: Americans absorb oil-shock pass-through without a regime-level rupture.\n\nFALSIFIER STATUS: not dead, and the reason matters. DOE plans the return of >216M barrels beginning early next year; 270.5 + 216 = ~486M, so 'SPR remains above 350M through 2027-03-31' can still fire on a fast refill. Card stays open, unscored, expiry at 2027-03-31 as reinstated 2026-11-20. What would close it early: a returned volume above 350M confirmed by EIA before 03-31 (falsified), or an oil-shock break landing before that date (late-hit with delta)."
   },
   {
    "basename": "state-natalism-turning-marker",
@@ -4892,7 +4893,7 @@
    "threshold_definition": "Three separate Houthi-attributed strike events on Saudi territory, each independently reported, between 2026-11-06 and 2026-12-31. Each event counts once regardless of munition count. An uncorroborated claim does not count.",
    "max_lifespan": "56 days",
    "review_cadence": "weekly",
-   "tracking_state": "TRACKING 2026-11-29 12:10 ET \u2014 holds at 70, NOT resolved. Events on Saudi territory inside window: (1) 2026-11-08 Riyadh Aramco administrative building damaged by falling debris after an attempted attack; (2) 2026-11-29 Saudi Arabia intercepts missiles the Houthis claimed were aimed at Riyadh airport and Saudi energy sites (no damage assessment given). That is 2 of the 3 required strike events. Watchlist hit: Pakistan's army announced troop deployment to Saudi Arabia \u2014 Reuters does not say pact invocation, and Pakistan has kept a long-standing training mission there, so this is a watchlist hit pending wording, not pact activation (the tell is a joint statement naming the mutual-defence instrument). Second falsifier untouched: the coalition's 'war can end tomorrow if the Houthis come to the table' is an offer, not a de-escalation holding 30 days.",
+   "tracking_state": "TRACKING 2026-11-29 12:10 ET \u2014 holds at 70, NOT resolved. Events on Saudi territory inside window: (1) 2026-11-08 Riyadh Aramco administrative building damaged by falling debris after an attempted attack; (2) 2026-11-29 Saudi Arabia intercepts missiles the Houthis claimed were aimed at Riyadh airport and Saudi energy sites (no damage assessment given). That is 2 of the 3 required strike events. Watchlist hit: Pakistan's army announced troop deployment to Saudi Arabia \u2014 Reuters does not say pact invocation, and Pakistan has kept a long-standing training mission there, so this is a watchlist hit pending wording, not pact activation (the tell is a joint statement naming the mutual-defence instrument). Second falsifier untouched: the coalition's 'war can end tomorrow if the Houthis come to the table' is an offer, not a de-escalation holding 30 days.\n\nTRACKING 2026-12-04 09:35 ET \u2014 count now reaches 3 of 3, but NOT cleanly, so it is not resolved. (3) 2026-12-03: Houthi strike on a Saudi naval base killed Syria's naval commander and three senior Syrian officers (Reuters/AP/WaPo; Houthis claimed it). TWO DEFECTS against the card's wording, recorded rather than absorbed: (a) TARGET CLASS \u2014 the card specifies civilian and energy infrastructure; a military naval base hosting a foreign training/exercise mission is neither, so this is the vector generalising beyond the stated targets, which supports the thesis while not satisfying its literal clause; (b) ATTRIBUTION \u2014 Syria and Saudi Arabia both described it as an accident during a naval exercise (BBC), and the Houthi claim is being carried on the strength of Syrian and regional officials rather than Saudi confirmation. A contested attribution cannot be counted at full weight two hours in. Disposition: hold at 70, unresolved. If Saudi confirms a Houthi attack inside the window, the card resolves YES on count and the target-class defect is recorded as a flaw in our own wording, not as a miss. If the exercise-accident line holds for a week, event 3 is withdrawn and the count returns to 2 of 3 with three weeks left. Watchlist hit: none new \u2014 the Saudi-Pakistan pact question is unchanged from 11-29.",
    "leg_primary": "M",
    "leg_secondary": [
     "G"
@@ -5138,7 +5139,7 @@
    "expiry_basis": "Leg 1 expiry 2026-11-30; leg 2 carries the card with a hard horizon at 2027-03-09. No amendment to either date once Nov 9 passes.",
    "threshold_definition": "Permanent press secretary publicly designated; acting/rotating/absorbed does not count. Leg 2 adds the four-month vacuum horizon.",
    "review_cadence": "Daily from Nov 9",
-   "tracking_state": "LEG-1 GATE PASSED WITHOUT NAMING, 2026-11-30. No permanent White House press secretary was publicly named by the deadline; the Thursday offer was recast as a joke and no candidate was named. Under the card's own structure this does not resolve anything: leg 2 (the Miller-managed vacuum test) is now live and the card stays open to 2027-03-09 or until a successor is named. First fortnight observation: the podium question is now cumulative, not party-specific.",
+   "tracking_state": "LEG-1 GATE PASSED WITHOUT NAMING, 2026-11-30. No permanent White House press secretary was publicly named by the deadline; the Thursday offer was recast as a joke and no candidate was named. Under the card's own structure this does not resolve anything: leg 2 (the Miller-managed vacuum test) is now live and the card stays open to 2027-03-09 or until a successor is named. First fortnight observation: the podium question is now cumulative, not party-specific.\n\nTRACKING 2026-12-04 09:40 ET \u2014 leg 1 read confirmed by the sweep, with a detail the 11-30 note missed: a successor WAS named inside the window and then vanished. Trump announced Katie Zacharia 2026-10-09 (WaPo, TIME, Newsweek, NBC, DW); she lasted five days in the briefing room; as of 2026-12-02 the reporting is that the search 'sets another record' and the president is 'in no rush' (Yahoo/Radar, both 12-02). So the card's leg-1 gate failed not by inaction but by a failed appointment \u2014 a stronger form of the vacuum hypothesis than a silent deadline, because it shows the seat is now hard to fill rather than merely unfilled. No permanent press secretary as of 09:40 ET 12-04. Card stays open on leg 2 (Miller-managed vacuum) to 2027-03-09 as written.",
    "deadline_type": "conventional",
    "falsifier_shape_audit": "Leg 1 is a clean dated yes/no. Leg 2 is a two-outcome OR with a hard calendar horizon - sound shape, but it carries one judgement call: whether Miller 'personally manages press interactions' is observable and logged, not scored, so the vacuum character is evidence, not a resolution trigger. Weakest edge remains 'named but not in post' - flagged at resolution rather than split.",
    "leg_primary": "N",
@@ -5265,8 +5266,8 @@
     "Any resignation or 'performing the duties of' designation before the vote, which voids the card",
     "Whether the Senate signals it will set the trial aside, which reduces the cost of a House yea"
    ],
-   "status": "pending",
-   "resolution": "late",
+   "status": "failed",
+   "resolution": "miss",
    "window_opens": "2026-11-09",
    "window_closes": "2026-11-12",
    "expiry_date": "2026-11-12",
@@ -5301,7 +5302,7 @@
    "successor_card": "/space/decomposition/2026-11-09-hegseth-successor-class-pregistered.json",
    "basename": "2026-11-09-hegseth-house-floor-vote",
    "confidence": 23,
-   "resolution_date": null
+   "resolution_date": "2026-11-12"
   },
   {
    "title": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited, not just asserted",
@@ -5327,7 +5328,7 @@
     "Any 'dossier' or 'opposition research' document circulating with a byline but no outlet",
     "Whether the fabricated text reappears with a different name swapped in"
    ],
-   "status": "emergent",
+   "status": "failed",
    "resolution": "miss",
    "window_opens": "2026-11-09",
    "window_closes": "2026-11-30",
@@ -5750,7 +5751,7 @@
     "House chairs were negotiating a CLOSED-door appearance, establishing a preference for non-public testimony"
    ],
    "falsifier": "No appearance by 2026-12-03, or an appearance held closed with no transcript released within 5 days.",
-   "status": "pending",
+   "status": "confirmed",
    "window_closes": "2026-12-03",
    "window_opens": "2026-11-12",
    "anchor_type": "announced",
@@ -6753,7 +6754,7 @@
     "Any change to the District's protective posture or an FBI/DHS public notice",
     "Whether the claim is later folded into the Iran escalation Node 1 announcement or quietly dropped after the Shenzhen trilateral"
    ],
-   "status": "pending",
+   "status": "failed",
    "window_opens": "2026-11-17",
    "window_closes": "2026-12-01",
    "anchor_type": "conventional",
@@ -7369,7 +7370,7 @@
    "evidence_contradicted": [],
    "falsifier": "No third-party-confirmed Russian violation or strike on Moldovan territory by 2026-12-01.",
    "forward_watchlist": [],
-   "status": "emergent",
+   "status": "confirmed",
    "resolution": "hit",
    "card_class": "EVENT",
    "window_opens": "2026-11-20",
@@ -7387,7 +7388,7 @@
    "instrument": "Registered from the R3 card queue, reverse order: /space/protocol/card-registration-queue.json",
    "p_substance": 0.35,
    "p_timing": 0.97,
-   "tracking_state": "RESOLVED HIT at window close 2026-12-01. ISW's 24 Nov 2026 assessment records a drone violating Moldovan airspace on 23 November; Moldovan authorities reported a further incursion on 28 November (UA.NEWS, Moldovan Air Operations Center). Both inside the window and third-party carried. Backfilled card: exclude from skill scoring.",
+   "tracking_state": "RESOLVED HIT at window close 2026-12-01. ISW's 24 Nov 2026 assessment records a drone violating Moldovan airspace on 23 November; Moldovan authorities reported a further incursion on 28 November (UA.NEWS, Moldovan Air Operations Center). Both inside the window and third-party carried.\n\nSCORING CORRECTED 2026-12-04 09:35 ET (owner instruction). The 2026-12-01 note carried 'exclude from skill scoring'. That exclusion was typed prose, not a rule: no protocol grounds it, and the card's own field says skill_eligible=true. 'Backfilled' meant late against the QUEUE register-by date (14 Nov, cleared in reverse on 20 Nov), not late against the EVENT. The forfeit test governing late registration \u2014 nothing in the corpus shows the outcome already visible \u2014 PASSED: the 23 Nov drone incursion was three days in the future at 12:55 ET on 20 Nov. The card was blind. It SCORES at 34, hit, joint Brier 0.4356; substance leg S=1, timing leg T=1. Backfill is now a provenance tag, never an exclusion.\nCORRELATION: batch_id 2026-11-20-r3-reverse \u2014 20 cards authored in one 12:55 sitting off one corpus read. Reported as a correlation flag, not excluded.",
    "review_cadence": "daily via Tier 3b sweep; hard review 2026-12-01",
    "deadline_type": "conventional",
    "confidence_rationale": "Five weapons crossed on 3 October and then nothing in seven weeks of daily checks. Either the incursion was a one-off message or Moldova fell out of coverage \u2014 and the two look identical from inside the corpus, which is the actual problem with this card.",
@@ -16289,7 +16290,7 @@
   {
    "time": "2026-12-03 18:45 ET (evening wire)",
    "ref": "Huang appears before Senate Banking on 3 December, in public",
-   "change": "confidence 68 \u2014 status pending",
+   "change": "confidence 68 \u2014 status confirmed",
    "trigger": "2026-12-03: PUBLIC SESSION HELD. Huang testified before Senate Banking for ~3 hours, televised, sole witness. Confirmer satisfied by the event."
   },
   {
@@ -16307,13 +16308,13 @@
   {
    "time": "2026-12-01 12:10 ET (morning wire, resolution)",
    "ref": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited, not just asserted",
-   "change": "confidence 42 \u2014 status emergent",
+   "change": "confidence 42 \u2014 status failed",
    "trigger": "A candidate page already carried the fabricated version; candidate pages emit press releases as native output, and the artefact step is the cheapest thing such a page can do next"
   },
   {
    "time": "2026-12-01 12:10 ET (morning wire, resolution)",
    "ref": "Dirty-bomb claim: corroborated by independent sourcing before 1 December 2026",
-   "change": "confidence 50 \u2014 status pending",
+   "change": "confidence 50 \u2014 status failed",
    "trigger": "Filed 2026-11-17 09:20 ET on the claim as reported by CNN from seven unnamed officials; the White House called the threat not 'credible' and the President, asked in Manila, said th"
   },
   {
@@ -18051,147 +18052,17 @@
  "watch": {
   "generated": "2026-12-04",
   "counts": {
-   "active": 79,
-   "fired": 34,
-   "expired": 31,
-   "retired": 7,
+   "active": 68,
+   "fired": 35,
+   "expired": 37,
+   "retired": 11,
    "active_no_expiry": 0,
-   "active_past_expiry": 13,
-   "high_open": 47
+   "active_past_expiry": 0,
+   "high_open": 39
   },
-  "next": "2026-11-20",
-  "next_days": -14,
+  "next": "2026-12-04",
+  "next_days": 0,
   "rows": [
-   {
-    "title": "9th Circuit / Washington ballot-seizure front \u2014 Tuesday hearing + verified eligibility count",
-    "added": "2026-10-26",
-    "expire": "2026-11-20",
-    "days_left": -14,
-    "priority": "high",
-    "status": "active",
-    "check": "TRIGGER (mechanism confirm): any state or court produces a verified count of how many names on a federal sequestration list were actually ineligible, OR DOJ asks a fourth state to sequester ballots before 11-03, OR post-election filings cite these pre-election lists as the record of irregularity. TRIGGER (mechanism strain): a court grants sequestration on the merits, or Washington complies voluntarily without suit \u2014 either would mean the state apparatus is cooperating rather than resisting. Check Tuesday 10-27 CA district court hearing; Washington's response to the 24-hour deadline (comply / refuse / sue); whether Alaska certification is enjoined. || 2026-10-29 RUN NOTE (partial trigger, cou",
-    "action": "File ledger entry; if post-election filings cite the lists, move c-002 confidence on the contestation mechanism leg"
-   },
-   {
-    "title": "Bahrain MoI public threat alert (Nov 14, 7:32 PM ET) \u2014 attributed or unattributed?",
-    "added": "2026-11-14",
-    "expire": "2026-11-21",
-    "days_left": -13,
-    "priority": "high",
-    "status": "active",
-    "check": "SPECIMEN 2026-11-14 20:55 ET, submitted by owner. Screenshot of OSINTdefender post (17m old) relaying a Bahrain Ministry of Interior tweet dated 7:32 PM Nov 14: 'An alert of potential threat. The Ministry of Interior urged citizens and residents to remain calm, proceed to the nearest safe location, and follow news through official channels.' OSINTdefender text: alerts across Bahrain, some reports of explosions heard. Two-hop compression (screenshot of screenshot), blurred band, ad injected; only anchors are the timestamp and 4,340 views. RECORD FIELDS: intensity \u2014 not assigned, owner read it as very vague; trigger \u2014 unknown; nulls \u2014 top of feed checked, nothing to submit. CLASS \u2014 assigned by",
-    "action": "Discriminator is attribution, not alarms. 1) Does any government name an actor, or does the alert stand alone \u2014 an unattributed public alert during an announced US pause matches the proxy/unattributed branch, not Iran-initiates. 2) Does CENTCOM, the Bahraini government or the Fifth Fleet confirm a strike on any Bahraini installation (radar site already claimed by Iranian outlets in the morning wire, unconfirmed). 3) Explosions-heard reports with no damage confirmation are the residue class that can be manufactured by a single screenshot cascade \u2014 do not score as escalation absent a second independent carrier. 4) Note substrate: NSA Bahrain was already destroyed earlier in the war (intake-log"
-   },
-   {
-    "title": "DOJ action on the 43507 referral: post vs. process",
-    "added": "2026-11-07",
-    "expire": "2026-11-21",
-    "days_left": -13,
-    "priority": "high",
-    "status": "active",
-    "check": "Watch for any of: (a) a grand jury empanelled, (b) subpoenas issued to sitting members of Congress or their staffs for conduct in the legislative sphere, (c) a formal FBI case file opened and confirmed by a named official, (d) a public statement from the AG or a US Attorney naming the investigation as an investigation (not 'reviewing'). Absence of all four by 2026-11-21 = the 43507 post was comms, not command. FIRES on (b) specifically: subpoenas to members for legislative-sphere conduct would be the first irreversible act of the post-election period and would supply the domestic-enforcement predicate under 10 USC 252.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2027-02-01-speech-as-crim",
-    "action": "If (b) fires: log to mget_ledger as a structural break, upgrade the domestic-enforcement decomposition, and re-examine the Hegseth exit card's 'stays' branch \u2014 a loyalty test that reaches Congress changes the cost of dissent inside the cabinet. If nothing fires by 11-21: mark 43507 as pure comms and discount the principal-owned lane's institutional weight."
-   },
-   {
-    "title": "Rubio posts open CIA recruiting solicitation to Cubans on X (3.2M views)",
-    "added": "2026-10-23",
-    "expire": "2026-11-22",
-    "days_left": -12,
-    "priority": "medium",
-    "status": "active",
-    "check": "Covert action normalized on main; deniability layer deliberately stripped. TRIGGER: a second cabinet-level open solicitation or overt regime-change statement re Cuba/Venezuela/Iran within 30 days confirms template spread. Walk-back or resumed Havana diplomacy with deniability restored falsifies. Watch: Cuban reciprocity, diaspora-organizing claims, projection symmetry with domestic color-revolution accusations.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/serial-donroe-template-hemisphere.json] The 30-day template-spread test sits inside the serial Donroe card.",
-    "action": "File ledger entry; update color-revolution-target-ladder prediction if ladder-adjacent"
-   },
-   {
-    "title": "Korea \u2014 North's border artillery display: managed signal or pre-attack? (new sensor; was a blind spot)",
-    "added": "2026-10-26",
-    "expire": "2026-11-25",
-    "days_left": -9,
-    "priority": "high",
-    "status": "active",
-    "check": "Three markers, first to fire wins. (a) Any weapon fired across the MDL/JMD, or a device injuring ROK personnel. (b) NK state media announcing forward deployment of a 'new tactical weapon' with independent imagery confirming a class beyond the 122mm legacy SPH. (c) NK engaging Seoul's dialogue offer, or a working-level channel opening around Kim's China diplomacy. Secondary threads to track alongside: whether US-ROK combined air drills (this week) draw North Korean counter-moves; whether Kim's border-city China visit produces a NK-US dialogue channel per Seoul's read; whether ROK domestic politics (Lee government, ballot-shortage probe, ex-first lady warrant hearing) constrains Seoul's respon",
-    "action": "(a) or (b) fires -> escalate to a hard prediction on Korea escalation within 72h, and re-score the Institutional Stress board for the military leg on a two-theater basis; check whether the Iran strike clock and Korean flashpoint interact (US asset draw). (c) fires -> record the artillery as a bargaining chip, close the watch as managed-signalling, and log that the distraction thesis was NOT exercised in this case \u2014 a non-event is data. If nothing fires by expire -> close as managed-signalling and keep Korea as a standing low-priority sensor."
-   },
-   {
-    "title": "Citizens of The United States: does the EO 13848 gate open, and does the '50 million' roster ever become countable",
-    "added": "2026-11-07",
-    "expire": "2026-11-28",
-    "days_left": -6,
-    "priority": "high",
-    "status": "active",
-    "check": "The page publicly posted its own activation condition on 2026-11-07: 'we are going to defer to the Trump administration and his use of the executive order 13848 and see if he flags the election as fraudulent. If he does not that will be the last Great White Hope. At that point we would expect well in excess of 50 million people to join our organization.' Check, in order: (a) is EO 13848 actually invoked, or credibly reported as in preparation, by 2026-11-21? (b) does the page issue the promised 'global email next week' and does anything verifiable come out of the ProtonMail intake (named org, chapter, spokespeople, dated event)? (c) is the page still up, and has its engagement risen or decay",
-    "action": "If (a) fires: this is not a page-level story \u2014 log it to mget_ledger as an institutional event and re-read every leg-3 readiness item against it (the post made the invocation its own trigger, so the invocation legitimizes the roster claim retroactively). If (a) fails by 2026-11-21 and the page emits no artifact: mark the specimen absorbed-and-inert, note the pre-registered irrelevance, and stop tracking the '50 million' number. If (b) or (d) fires: open a prediction card on named-organization formation / a dated event, and check the Sponsorship watch for whether an institutional patron appears."
-   },
-   {
-    "title": "Flynn 'traitors and arrest them' \u2014 DOJ conversion test",
-    "added": "2026-10-24",
-    "expire": "2026-11-30",
-    "days_left": -4,
-    "priority": "high",
-    "status": "active",
-    "check": "Does the Flynn/Howell/Lee/DataRepublican 'color revolution plot' push convert into official action: (a) DOJ or FBI investigation of Renew American Democracy, DSA, or former officials on the leaked call; (b) White House press endorsement of the 'traitors' frame; (c) subpoenas or referrals targeting Slotkin per Mike Davis; (d) DataRepublican's DoD special-employee status used to present claims as government-sourced?\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2027-02-01-speech-as-criminal-predicate.json] 'Does the traitors frame convert into official action' is the same threshold as speech-as-predicate, registered 2026-11-12.",
-    "action": "If (a): upgrade P20-T Tier-1 evidence (community organizing networks + former federal staff = first operationalized tier). If (b) or (c): log pre-election pre-criminalization cascade. All checks: update ledger verdict; feed C-002 certification-contestation context (regime pre-framing midterms as contested)."
-   },
-   {
-    "title": "Legacy-register monthly check (project vs estate index)",
-    "added": "2026-11-04",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "medium",
-    "status": "active",
-    "check": "MONTHLY (1st of month, after CPD publishes the prior month). Rebuild the scripted-remarks corpus, recompute project and estate indices per /space/protocol/legacy-register-monitor.json, and compare the trailing 3-month mean to the frozen post-Oct-2025 baseline (project 4.83, estate 2.90; pre-Oct-2025: 6.36 / 2.00).\n\nREAD: continuation = project under 4.2 with estate over 3.4. Acceleration = project under 3.5 with estate over 3.5. Reversal = project over 6.36 or estate under 2.0, sustained two months. Anything between is flat and gets no narrative.\n\nALWAYS report rally share of the scripted set alongside the reading, and label the last ~5 weeks provisional (WH.gov, not yet in CPD).\n\nFIRST RUN:",
-    "action": "Report the pair to the owner with rally share and provisional labelling; on acceleration open the asset-vs-opponent referent cross-check; on reversal retire the estate reading explicitly."
-   },
-   {
-    "title": "Moldova airspace violation escalation (5 Russian weapons on territory, Oct 3 2026)",
-    "added": "2026-10-03",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "high",
-    "status": "active",
-    "check": "Daily: (a) further Russian airspace violations or strikes on Moldovan territory; (b) Moldovan/EU/NATO response escalation (invocations of Article 4, hybrid-attack designations); (c) any US administration reaction - silence is itself a tell; (d) Moldova-adjacent influence-operation activity (foreign-bot lane) resurging around the violation.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-moldova-territory-violation-again.json",
-    "action": "Log as repression_event (hybrid-attack form) if NATO/EU response escalates or US admin reacts; feed to hybrid-war signal set and dehumanization-velocity watch."
-   },
-   {
-    "title": "Musk threatens 'I will come for them' over planned Democratic oversight",
-    "added": "2026-10-22",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "high",
-    "status": "active",
-    "check": "Politico (Oct 20) reports Democrats plan oversight of Musk's empire (conflicts of interest, DOGE data access, funds withholding, USAID dismantling, alleged Ukraine Starlink slowdown) if they win gavels. Musk responded: 'I will come for them.' SpaceX/Tesla/Starlink hold ~$48B in federal contracts; Trump previously threatened to terminate subsidies. Dual levers: platform (X) and state-dependent infrastructure.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Depends on a contingency that has not occurred (a Democratic gavel with a live Musk oversight agenda). Register when the subpoena exists.",
-    "action": "One week before the midterms. If Musk interferes on X in the final week, or acts on the threat against the government, this becomes an absorption entry with a prelegitimation frame \u2014 the threat was made before the outcome, on record."
-   },
-   {
-    "title": "Omar home raid - HSI/DOJ search warrant on sitting congresswoman",
-    "added": "2026-10-12",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "medium",
-    "status": "active",
-    "check": "HSI agents (DHS, with DOJ) executed a judicially authorized search warrant on Rep. Ilhan Omar's (D-MN) Washington DC home ~6:00 AM Mon 2026-10-12. DOJ confirmed warrant in statement; probe described (Fox sources) as immigration-fraud investigation into paperwork her late father filed decades ago when she was a child. Follows Homan's September 'ongoing criminal investigation' announcement. Story topology: DOJ statement -> Fox exclusive -> Blaze/Mediaite/PJ Media/RedState/Breitbart recirculation. Timing: 24 days to midterms; target is one of Trump's most visible critics; camera-visible pre-dawn raid on sitting member. DO NOT file as repression_event (schema built for mass-deportation field act",
-    "action": "Promote to repression_event per triggers above. Otherwise watch: whether DOJ announces charges, whether additional members/officials are raided, whether Omar's floor statement or Democratic caucus response shifts the frame, whether right-media recirculation amplifies 'raid on Omar' as midterm-cycle narrative.\nFEED UPTAKE (2026-10-13 ~20:59 ET, owner observation, not yet specimen): Omar content appears to be queuing as the next rage-bait wave \u2014 owner's read of emerging feed pattern, no captured post yet. If confirmed next cycle, this is the displacement fill for the expiring Columbus Day slot (see /space/observation/2026-10-13-columbus-day-rage-bait-noise-floor.json): seasonal calendar real e"
-   },
-   {
-    "title": "PHP2Shell \u2014 critical unauthenticated RCE in PHP, exploited in the wild before disclosure",
-    "added": "2026-10-22",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "high",
-    "status": "active",
-    "check": "Exploitation attempts predate disclosure (MadPot honeypot saw them Oct 17, three days before the Oct 20 announcement). Two CVEs (2026-109618/109619), CVSS 9.2, unauthenticated RCE; patched Oct 21 in 8.5.12/8.4.27/8.3.36/8.2.35; EOL branches get no official fix. PHP runs ~70% of websites; NSA and NCSC issued warnings.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Patch and exploitation telemetry is a data series with no institutional act.",
-    "action": "If attribution suggests a state actor, or if election-adjacent infrastructure is hit this week, upgrade to an absorption entry \u2014 pre-disclosure exploitation is a tell, not a routine bug story."
-   },
-   {
-    "title": "Pre-election othering recurrence (legitimacy-stripping of named candidates)",
-    "added": "2026-10-17",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "medium",
-    "status": "active",
-    "check": "Baseline specimen: Vance's 10-15 El-Sayed rally speech (veiled-cause, dual-citizenship insinuation, 'little weasel', 'Punish him', Muslim Brotherhood x8). Watch through certification: (1) recurrence of named-candidate othering from executive-branch speakers (count instances, don't assert threshold); (2) whether the frame transfers to other named Democratic candidates or stays single-target; (3) whether dual-citizenship/foreign-loyalty insinuation is picked up by surrogate accounts or official channels only; (4) any post-election attribution of the candidate's result to foreignness \u2014 the pre-contestation payoff condition. | 2026-10-17 addendum: DOJ-instrument companion live \u2014 Emmer (House Maj",
-    "action": "On (1): log count in next wire run; on (4): fold into certification-contestation prediction as legitimacy-stripping evidence. Do not count social-media recirculation as recurrence \u2014 executive speakers only."
-   },
    {
     "title": "Irony tier: does the imperial/order register cross into elite speech?",
     "added": "2026-11-04",
@@ -18463,6 +18334,16 @@
     "action": "A confirmed date = log the alignment pivot and move the world-war-in-reverse thesis from framing to live process. Exclusion of Zelenskyy from a dated summit = the substrate-swap leg fires."
    },
    {
+    "title": "Legacy-register monthly check (project vs estate index)",
+    "added": "2026-11-04",
+    "expire": "2027-01-01",
+    "days_left": 28,
+    "priority": "medium",
+    "status": "active",
+    "check": "MONTHLY (1st of month, after CPD publishes the prior month). Rebuild the scripted-remarks corpus, recompute project and estate indices per /space/protocol/legacy-register-monitor.json, and compare the trailing 3-month mean to the frozen post-Oct-2025 baseline (project 4.83, estate 2.90; pre-Oct-2025: 6.36 / 2.00).\n\nREAD: continuation = project under 4.2 with estate over 3.4. Acceleration = project under 3.5 with estate over 3.5. Reversal = project over 6.36 or estate under 2.0, sustained two months. Anything between is flat and gets no narrative.\n\nALWAYS report rally share of the scripted set alongside the reading, and label the last ~5 weeks provisional (WH.gov, not yet in CPD).\n\nFIRST RUN:",
+    "action": "Report the pair to the owner with rally share and provisional labelling; on acceleration open the asset-vs-opponent referent cross-check; on reversal retire the estate reading explicitly."
+   },
+   {
     "title": "Hegseth referral \u2014 discharge arithmetic: does any member file on H RES 1655, and do four Republicans sign",
     "added": "2026-11-11",
     "expire": "2027-01-03",
@@ -18693,6 +18574,16 @@
     "action": "On (c): open a risk ladder entry tying 14438 to the Scharf refusal chain and to the contractor-coercion series, and record it as the first operative case of oversight supply removed at the private custodian. On (b): record the reporting duty as binding and the disclosure duty as not, and set the next check on whether a privilege designation is ever actually issued. On a named refusal: record it as the counter-case and use it to price the order down."
    },
    {
+    "title": "Musk threatens 'I will come for them' over planned Democratic oversight",
+    "added": "2026-10-22",
+    "expire": "2027-03-31",
+    "days_left": 117,
+    "priority": "high",
+    "status": "active",
+    "check": "Politico (Oct 20) reports Democrats plan oversight of Musk's empire (conflicts of interest, DOGE data access, funds withholding, USAID dismantling, alleged Ukraine Starlink slowdown) if they win gavels. Musk responded: 'I will come for them.' SpaceX/Tesla/Starlink hold ~$48B in federal contracts; Trump previously threatened to terminate subsidies. Dual levers: platform (X) and state-dependent infrastructure.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Depends on a contingency that has not occurred (a Democratic gavel with a live Musk oversight agenda). Register when the subpoena exists.\n\n[CLOSE PASS 2026-12-04] EXTENDED, NOT CLOSED. The audit's own condition is now half-met: the Democratic House majority",
+    "action": "One week before the midterms. If Musk interferes on X in the final week, or acts on the threat against the government, this becomes an absorption entry with a prelegitimation frame \u2014 the threat was made before the outcome, on record."
+   },
+   {
     "title": "Rung 2 fires: first official act naming a domestic political organisation with a foreign tie",
     "added": "2026-11-08",
     "expire": "2027-05-08",
@@ -18855,84 +18746,84 @@
   ],
   "high": [
    {
-    "title": "9th Circuit / Washington ballot-seizure front \u2014 Tuesday hearing + verified eligibility count",
+    "title": "Miller as chief of staff \u2014 does the circle narrow further, and does enforcement accelerate",
+    "added": "2026-11-08",
+    "expire": "2026-12-08",
+    "days_left": 4,
+    "priority": "high",
+    "status": "active",
+    "check": "Within 30 days (to 2026-12-08): (1) any departure of White House counsel, legislative affairs director or OMB director \u2014 that is narrowing, not turnover; (2) immigration enforcement tempo rising without new statutory authority (ICE removals, worksite raids, denaturalisation referrals); (3) the Iran decision process widening back to a full principals' process, which would disconfirm the acceleration reading.\n\n|| 2026-11-09 09:20 MORNING WIRE \u2014 TWO OBSERVABLES, ONE EACH WAY. (a) NARROWING: deputy chief of staff Richard Walters left the administration Saturday (Axios), the day after Wiles; he is not one of the three named posts, so this is logged as corroboration, not the trigger. (b) DISCONFIR",
+    "action": "Log to leg 2 with the substitution field populated; if enforcement tempo rises absent new authority, escalate to Samuel as an acceleration marker."
+   },
+   {
+    "title": "Iran: which bloc wins the next decision \u2014 major combat, sanctions-and-blockade, or a deal",
+    "added": "2026-11-09",
+    "expire": "2026-12-09",
+    "days_left": 5,
+    "priority": "high",
+    "status": "active",
+    "check": "Three blocs reported advising the president (WSJ): Vance+Witkoff (deal, reopen Hormuz), Hegseth+Adm. Cooper (return to major combat), Rubio+Bessent (tighten sanctions, continue blockade). Check through 2026-12-09: (1) the next observable order \u2014 a major-package strike, a suspension of strikes, or a new sanctions tranche; (2) whether Qatar's two-day bridge produces a published text or a Hormuz reopening date; (3) whether Vance's role expands or contracts after his post blaming the war for the losses and Trump's public pushback ('he should have made one other statement'); (4) whether Hegseth's removal, if it happens, removes the major-combat bloc's principal advocate.\n\n[R3 AUDIT 2026-11-12 CAR",
+    "action": "Major-package strike = Hegseth/Cooper bloc won; log war escalation and treat Vance's positioning as failed. Published text or reopening date = Vance/Witkoff won; the war-risk premium should fall and the attribution gap closes by agreement rather than by attribution. New sanctions tranche with no military move = Rubio/Bessent won; the blockade becomes the durable instrument, which is the de-dollarization/substrate-choke channel. Hegseth removed while the deal track advances = the removal was the price of the diplomatic branch."
+   },
+   {
+    "title": "Vance domestic corruption portfolio \u2014 does it acquire staff, an office, a budget, or a named-state instrument",
+    "added": "2026-11-12",
+    "expire": "2026-12-12",
+    "days_left": 8,
+    "priority": "high",
+    "status": "active",
+    "check": "Thirty-day falsifier running from the 2026-11-12 08:07 ET post. Check in order: (1) whether DOJ, an FBI field office, or a USAO is named as the executing component, or whether the work runs outside DOJ entirely; (2) any grand jury, new US Attorney, task force, IG referral, or funding condition naming Minnesota, California or Illinois; (3) whether the Vance office acquires staff, a named portfolio, or a budget line; (4) whether Vance's public calendar empties of foreign policy and the Tehran channel stays dark; (5) whether any Republican governor of a Democratic state is publicly exempted, which reveals the target as party rather than geography; (6) any appropriations move attaching 'recovere",
+    "action": "On any named-state federal instrument: open a card on the enforcement-to-revenue mechanism with the instrument as its anchor, and tell Samuel same hour. On budget/staff materialisation: log as the portfolio becoming an institution. On nothing by 2026-12-12: record that the post was framing, not tasking, and downgrade the read \u2014 the mechanism tests behaviour, so an unannounced build remains a disclosed ambiguity, not an exoneration."
+   },
+   {
+    "title": "Alaska: does the margin fall inside the number of rejected absentee ballots the court refused to disclose",
+    "added": "2026-11-12",
+    "expire": "2026-12-15",
+    "days_left": 11,
+    "priority": "high",
+    "status": "active",
+    "check": "Superior Court Judge Thomas Matthews ruled 2026-11-11 that the Peltola campaign's request for the list of rejected absentee ballots was 'not reasonable' on capacity grounds. Check: (1) whether the Peltola-Sullivan race is called and at what margin; (2) whether any filing, statement or press report puts a NUMBER on rejected or questioned absentee ballots, and whether that number exceeds the margin; (3) whether the campaign appeals and on what ground; (4) whether the Division of Elections ever produces the report; (5) whether the seat decides the Senate majority margin of 55 or 56.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 outcome visible before registration: Alaska certified for Peltola on 2026",
+    "action": "On a published rejected-ballot count exceeding the margin: file as a specimen of disclosure refused on capacity grounds where the withheld figure was decisive, and tell Samuel. On the race being called with a margin larger than any plausible rejected count: log the refusal as immaterial and retire. On nothing by 12-15: record that the count closed without either number ever being published."
+   },
+   {
+    "title": "Epstein report denial campaign response \u2014 'election stunt' framing from right",
     "added": "2026-10-26",
-    "expire": "2026-11-20",
-    "days_left": -14,
+    "expire": "2026-12-15",
+    "days_left": 11,
     "priority": "high",
     "status": "active",
-    "check": "TRIGGER (mechanism confirm): any state or court produces a verified count of how many names on a federal sequestration list were actually ineligible, OR DOJ asks a fourth state to sequester ballots before 11-03, OR post-election filings cite these pre-election lists as the record of irregularity. TRIGGER (mechanism strain): a court grants sequestration on the merits, or Washington complies voluntarily without suit \u2014 either would mean the state apparatus is cooperating rather than resisting. Check Tuesday 10-27 CA district court hearing; Washington's response to the 24-hour deadline (comply / refuse / sue); whether Alaska certification is enjoined. || 2026-10-29 RUN NOTE (partial trigger, cou",
-    "action": "File ledger entry; if post-election filings cite the lists, move c-002 confidence on the contestation mechanism leg"
+    "check": "Owner expectation (10-26): right's active denial campaign reframes HJC report as election strategy rather than engaging evidence. Watch: (1) 'Democrat October surprise' frame in official/surrogate channels; (2) evidence-avoidance vs rebuttal \u2014 no engagement with the 11 accounts or Blanche interview transcript; (3) counter-declassification or selective release to muddy; (4) Maxwell testimony disrupted or delayed; (5) Blanche recusal pressure ignored.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Frame-avoidance test with no institutional consequence attached; recorded in absorption.",
+    "action": "Log specimen of denial frame; note whether frame originates in media layer or official layer; if official, upgrade to cover-up-legitimation track and feed C-002/P16-T context (post-election grievance stacking)."
    },
    {
-    "title": "Bahrain MoI public threat alert (Nov 14, 7:32 PM ET) \u2014 attributed or unattributed?",
-    "added": "2026-11-14",
-    "expire": "2026-11-21",
-    "days_left": -13,
+    "title": "Execution-spectacle lane: occurrence + frame migration (consolidated)",
+    "added": "2026-10-17",
+    "expire": "2026-12-15",
+    "days_left": 11,
     "priority": "high",
     "status": "active",
-    "check": "SPECIMEN 2026-11-14 20:55 ET, submitted by owner. Screenshot of OSINTdefender post (17m old) relaying a Bahrain Ministry of Interior tweet dated 7:32 PM Nov 14: 'An alert of potential threat. The Ministry of Interior urged citizens and residents to remain calm, proceed to the nearest safe location, and follow news through official channels.' OSINTdefender text: alerts across Bahrain, some reports of explosions heard. Two-hop compression (screenshot of screenshot), blurred band, ad injected; only anchors are the timestamp and 4,340 views. RECORD FIELDS: intensity \u2014 not assigned, owner read it as very vague; trigger \u2014 unknown; nulls \u2014 top of feed checked, nothing to submit. CLASS \u2014 assigned by",
-    "action": "Discriminator is attribution, not alarms. 1) Does any government name an actor, or does the alert stand alone \u2014 an unattributed public alert during an announced US pause matches the proxy/unattributed branch, not Iran-initiates. 2) Does CENTCOM, the Bahraini government or the Fifth Fleet confirm a strike on any Bahraini installation (radar site already claimed by Iranian outlets in the morning wire, unconfirmed). 3) Explosions-heard reports with no damage confirmation are the residue class that can be manufactured by a single screenshot cascade \u2014 do not score as escalation absent a second independent carrier. 4) Note substrate: NSA Bahrain was already destroyed earlier in the war (intake-log"
+    "check": "Consolidates recurring triggers from four absorption cards (Daily Wire fait-accompli, public-executions normie adoption, Starnes purge frame, Deuteronomy-13 participatory theology). Watch: (a) any actual public execution spectacle occurring \u2014 livestreamed or publicized state killings presented as deterrence; (b) 'you celebrated this' or hypocrisy frame migrating from comment sections to elite accounts after a spectacle; (c) a named class of people identified as the target set in purge language (highest-value escalation check); (d) unrelated personal-account recurrence of high-trust/NRx execution advocacy or >1k engagement on such posts; (e) Dec 3 execution-day captures per the full-stack-cap",
+    "action": "On (a) or (c): capture 72h narrative response per anchor calendar; log specimen to absorption with dehumanization framing check; compare against pre-crisis-spark pattern. On (c) specifically: escalate to high priority and notify owner in next wire."
    },
    {
-    "title": "DOJ action on the 43507 referral: post vs. process",
-    "added": "2026-11-07",
-    "expire": "2026-11-21",
-    "days_left": -13,
+    "title": "Force-posture gate: third carrier arrival as the Iran escalation clock",
+    "added": "2026-10-27",
+    "expire": "2026-12-15",
+    "days_left": 11,
     "priority": "high",
     "status": "active",
-    "check": "Watch for any of: (a) a grand jury empanelled, (b) subpoenas issued to sitting members of Congress or their staffs for conduct in the legislative sphere, (c) a formal FBI case file opened and confirmed by a named official, (d) a public statement from the AG or a US Attorney naming the investigation as an investigation (not 'reviewing'). Absence of all four by 2026-11-21 = the 43507 post was comms, not command. FIRES on (b) specifically: subpoenas to members for legislative-sphere conduct would be the first irreversible act of the post-election period and would supply the domestic-enforcement predicate under 10 USC 252.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2027-02-01-speech-as-crim",
-    "action": "If (b) fires: log to mget_ledger as a structural break, upgrade the domestic-enforcement decomposition, and re-examine the Hegseth exit card's 'stays' branch \u2014 a loyalty test that reaches Congress changes the cost of dissent inside the cabinet. If nothing fires by 11-21: mark 43507 as pure comms and discount the principal-owned lane's institutional weight."
+    "check": "LOGISTICS AS THE FALSIFIER. The 10-18 Daily Caller exclusive indexed war tempo to the midterms ('ballistic after Nov 3'). The force package that underwrites that claim does not exist on Nov 3: two CSGs in theater, Roosevelt in Japan since 10-16 for Keen Sword, reported to reach CENTCOM by end-November (WSJ via National, National Interest 10-21; USNI fleet tracker 10-13). Checks: (1) Roosevelt transit reports \u2014 Suez or Cape route, any deviation east; (2) whether the 96-hour readiness order is extended or executed; (3) any pre-Nov 3 strike activity (would falsify the sequencing claim outright); (4) post-Nov 3: does escalation begin before the third hull is on station (would mean the tempo was ",
+    "action": "If Roosevelt crosses into CENTCOM before any major strike: log as the true opening of the window and re-date the escalation forecast. If strikes begin before she arrives: the constraint was never logistical \u2014 record as a sequencing finding against my own reading, and treat the midterm calendar as sufficient cause by itself."
    },
    {
-    "title": "Korea \u2014 North's border artillery display: managed signal or pre-attack? (new sensor; was a blind spot)",
-    "added": "2026-10-26",
-    "expire": "2026-11-25",
-    "days_left": -9,
+    "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
+    "added": "2026-11-12",
+    "expire": "2026-12-15",
+    "days_left": 11,
     "priority": "high",
     "status": "active",
-    "check": "Three markers, first to fire wins. (a) Any weapon fired across the MDL/JMD, or a device injuring ROK personnel. (b) NK state media announcing forward deployment of a 'new tactical weapon' with independent imagery confirming a class beyond the 122mm legacy SPH. (c) NK engaging Seoul's dialogue offer, or a working-level channel opening around Kim's China diplomacy. Secondary threads to track alongside: whether US-ROK combined air drills (this week) draw North Korean counter-moves; whether Kim's border-city China visit produces a NK-US dialogue channel per Seoul's read; whether ROK domestic politics (Lee government, ballot-shortage probe, ex-first lady warrant hearing) constrains Seoul's respon",
-    "action": "(a) or (b) fires -> escalate to a hard prediction on Korea escalation within 72h, and re-score the Institutional Stress board for the military leg on a two-theater basis; check whether the Iran strike clock and Korean flashpoint interact (US asset draw). (c) fires -> record the artillery as a bargaining chip, close the watch as managed-signalling, and log that the distraction thesis was NOT exercised in this case \u2014 a non-event is data. If nothing fires by expire -> close as managed-signalling and keep Korea as a standing low-priority sensor."
-   },
-   {
-    "title": "Citizens of The United States: does the EO 13848 gate open, and does the '50 million' roster ever become countable",
-    "added": "2026-11-07",
-    "expire": "2026-11-28",
-    "days_left": -6,
-    "priority": "high",
-    "status": "active",
-    "check": "The page publicly posted its own activation condition on 2026-11-07: 'we are going to defer to the Trump administration and his use of the executive order 13848 and see if he flags the election as fraudulent. If he does not that will be the last Great White Hope. At that point we would expect well in excess of 50 million people to join our organization.' Check, in order: (a) is EO 13848 actually invoked, or credibly reported as in preparation, by 2026-11-21? (b) does the page issue the promised 'global email next week' and does anything verifiable come out of the ProtonMail intake (named org, chapter, spokespeople, dated event)? (c) is the page still up, and has its engagement risen or decay",
-    "action": "If (a) fires: this is not a page-level story \u2014 log it to mget_ledger as an institutional event and re-read every leg-3 readiness item against it (the post made the invocation its own trigger, so the invocation legitimizes the roster claim retroactively). If (a) fails by 2026-11-21 and the page emits no artifact: mark the specimen absorbed-and-inert, note the pre-registered irrelevance, and stop tracking the '50 million' number. If (b) or (d) fires: open a prediction card on named-organization formation / a dated event, and check the Sponsorship watch for whether an institutional patron appears."
-   },
-   {
-    "title": "Flynn 'traitors and arrest them' \u2014 DOJ conversion test",
-    "added": "2026-10-24",
-    "expire": "2026-11-30",
-    "days_left": -4,
-    "priority": "high",
-    "status": "active",
-    "check": "Does the Flynn/Howell/Lee/DataRepublican 'color revolution plot' push convert into official action: (a) DOJ or FBI investigation of Renew American Democracy, DSA, or former officials on the leaked call; (b) White House press endorsement of the 'traitors' frame; (c) subpoenas or referrals targeting Slotkin per Mike Davis; (d) DataRepublican's DoD special-employee status used to present claims as government-sourced?\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2027-02-01-speech-as-criminal-predicate.json] 'Does the traitors frame convert into official action' is the same threshold as speech-as-predicate, registered 2026-11-12.",
-    "action": "If (a): upgrade P20-T Tier-1 evidence (community organizing networks + former federal staff = first operationalized tier). If (b) or (c): log pre-election pre-criminalization cascade. All checks: update ledger verdict; feed C-002 certification-contestation context (regime pre-framing midterms as contested)."
-   },
-   {
-    "title": "Moldova airspace violation escalation (5 Russian weapons on territory, Oct 3 2026)",
-    "added": "2026-10-03",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "high",
-    "status": "active",
-    "check": "Daily: (a) further Russian airspace violations or strikes on Moldovan territory; (b) Moldovan/EU/NATO response escalation (invocations of Article 4, hybrid-attack designations); (c) any US administration reaction - silence is itself a tell; (d) Moldova-adjacent influence-operation activity (foreign-bot lane) resurging around the violation.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-moldova-territory-violation-again.json",
-    "action": "Log as repression_event (hybrid-attack form) if NATO/EU response escalates or US admin reacts; feed to hybrid-war signal set and dehumanization-velocity watch."
-   },
-   {
-    "title": "Musk threatens 'I will come for them' over planned Democratic oversight",
-    "added": "2026-10-22",
-    "expire": "2026-12-01",
-    "days_left": -3,
-    "priority": "high",
-    "status": "active",
-    "check": "Politico (Oct 20) reports Democrats plan oversight of Musk's empire (conflicts of interest, DOGE data access, funds withholding, USAID dismantling, alleged Ukraine Starlink slowdown) if they win gavels. Musk responded: 'I will come for them.' SpaceX/Tesla/Starlink hold ~$48B in federal contracts; Trump previously threatened to terminate subsidies. Dual levers: platform (X) and state-dependent infrastructure.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Depends on a contingency that has not occurred (a Democratic gavel with a live Musk oversight agenda). Register when the subpoena exists.",
-    "action": "One week before the midterms. If Musk interferes on X in the final week, or acts on the threat against the government, this becomes an absorption entry with a prelegitimation frame \u2014 the threat was made before the outcome, on record."
+    "check": "Houthis claimed 11-12 a drone strike on an East-West pipeline pumping station, a ballistic missile at Yanbu, and an Aramco building in Riyadh, after earlier claims against King Khalid airport and multiple pumping stations. Check each run: (1) any Saudi or Aramco statement acknowledging damage or publishing capacity; (2) East-West throughput, if any figure appears; (3) war-risk premiums for Red Sea and Gulf loading; (4) whether US escort or carrier posture in the strait changes; (5) whether the Houthi claim is dated and corroborated by a second source, since the group did not specify the day.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-gulf-bypass-saudi-ackn",
+    "action": "On confirmed damage to the bypass with capacity loss: open a card on dual-route closure and the price mechanism. On repeated unattributed claims with no Saudi acknowledgement: record the attribution gap as the finding \u2014 infrastructure attack below the threshold of response."
    }
   ]
  },
@@ -19127,7 +19018,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-04 13:05Z",
+  "generated": "2026-12-04 16:33Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
