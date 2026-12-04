@@ -1,0 +1,175 @@
+{
+ "generated": "2026-12-04 04:39 UTC",
+ "generator": "build_chokepoint.py",
+ "source": "IMF PortWatch daily chokepoint crossings (free, no key), collected daily to /rool-drive/data/chokepoints/",
+ "subject": "Strait of Hormuz",
+ "unit": "vessel crossings per day",
+ "baseline": {
+  "year": 2025,
+  "tanker": 48.2,
+  "total": 85.5,
+  "note": "pre-crisis baseline; the old leg used total crossings against 85/day, which mixed tankers with general cargo"
+ },
+ "latest": {
+  "month": "2026-11",
+  "tanker": 0.55,
+  "total": 2.59,
+  "tanker_pct": 1.1,
+  "total_pct": 3.0
+ },
+ "last_print": "2026-11-29",
+ "print_lag_days": 5,
+ "thresholds": {
+  "release_tanker": 40.0,
+  "release_prints": 14,
+  "streak_now": 0
+ },
+ "series": [
+  {
+   "m": "2025-06",
+   "t": 57.5,
+   "n": 102.23,
+   "days": 30
+  },
+  {
+   "m": "2025-07",
+   "t": 54.23,
+   "n": 95.23,
+   "days": 31
+  },
+  {
+   "m": "2025-08",
+   "t": 53.13,
+   "n": 94.55,
+   "days": 31
+  },
+  {
+   "m": "2025-09",
+   "t": 49.83,
+   "n": 87.93,
+   "days": 30
+  },
+  {
+   "m": "2025-10",
+   "t": 49.48,
+   "n": 89.42,
+   "days": 31
+  },
+  {
+   "m": "2025-11",
+   "t": 38.4,
+   "n": 67.37,
+   "days": 30
+  },
+  {
+   "m": "2025-12",
+   "t": 30.42,
+   "n": 55.55,
+   "days": 31
+  },
+  {
+   "m": "2026-01",
+   "t": 31.13,
+   "n": 58.45,
+   "days": 31
+  },
+  {
+   "m": "2026-02",
+   "t": 43.46,
+   "n": 78.25,
+   "days": 28
+  },
+  {
+   "m": "2026-03",
+   "t": 0.94,
+   "n": 3.19,
+   "days": 31
+  },
+  {
+   "m": "2026-04",
+   "t": 3.17,
+   "n": 7.13,
+   "days": 30
+  },
+  {
+   "m": "2026-05",
+   "t": 1.29,
+   "n": 3.94,
+   "days": 31
+  },
+  {
+   "m": "2026-06",
+   "t": 5.4,
+   "n": 12.93,
+   "days": 30
+  },
+  {
+   "m": "2026-07",
+   "t": 4.77,
+   "n": 10.19,
+   "days": 31
+  },
+  {
+   "m": "2026-08",
+   "t": 1.87,
+   "n": 4.71,
+   "days": 31
+  },
+  {
+   "m": "2026-09",
+   "t": 1.13,
+   "n": 3.63,
+   "days": 30
+  },
+  {
+   "m": "2026-10",
+   "t": 0.74,
+   "n": 3.84,
+   "days": 31
+  },
+  {
+   "m": "2026-11",
+   "t": 0.55,
+   "n": 2.59,
+   "days": 29
+  }
+ ],
+ "global": {
+  "baseline_total": 1973.0,
+  "latest_month": "2026-11",
+  "latest_total": 1771.6,
+  "pct": 89.8,
+  "baseline_tanker": 583.0,
+  "latest_tanker": 494.1,
+  "tanker_pct": 84.8,
+  "scope": "all 28 PortWatch chokepoints, per-day mean across the month"
+ },
+ "caveat": "AIS visibility degrades under attack and under sanctions evasion: a low print is ambiguous between fewer ships and less reporting. Crossings also count a ballast transit the same as a laden one.",
+ "releases": [
+  {
+   "month": "2019-11",
+   "from": 45.03,
+   "to": 35.13
+  },
+  {
+   "month": "2020-12",
+   "from": 40.3,
+   "to": 38.32
+  },
+  {
+   "month": "2024-12",
+   "from": 46.83,
+   "to": 39.68
+  },
+  {
+   "month": "2025-11",
+   "from": 49.48,
+   "to": 38.4
+  },
+  {
+   "month": "2026-03",
+   "from": 43.46,
+   "to": 0.94
+  }
+ ]
+}

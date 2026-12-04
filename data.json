@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-03",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-03T19:12 ET"
+  "generated_stamped": "2026-12-03T23:40 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -18051,7 +18051,7 @@
  "watch": {
   "generated": "2026-12-03",
   "counts": {
-   "active": 78,
+   "active": 79,
    "fired": 34,
    "expired": 31,
    "retired": 7,
@@ -18793,6 +18793,16 @@
     "action": "If (B) follows a mosque attack within 30 days in two or more states, open a decomposition card on the securitisation route and re-read /space/instrument/leg-g-legitimation-flow.json. If (B) never follows an attack, record the null and close the coupling question rather than extending the watch."
    },
    {
+    "title": "Tanker freight as a physical readout on military operations \u2014 supply-side constraint watch",
+    "added": "2026-12-03",
+    "expire": "2027-12-03",
+    "days_left": 365,
+    "priority": "medium",
+    "status": "active",
+    "check": "Track VLCC and Aframax time-charter equivalent (TCE) rates and vessel availability monthly, against physical transit prints. Series to hold: (1) VLCC MEG-China and Aframax MEG-East TCE, monthly, from a published broker index; (2) count of VLCC/Aframax fixtures out of the Gulf THREE months forward (a spike = operators positioning for supply, not price); (3) war-risk premium quoted for Gulf loadings; (4) newbuild delivery schedule for cargo pumps and main engines \u2014 the claim under test that no hull can be delivered before 2030 regardless of price. Claim under test (Khanna, Heidmar, Bloomberg Intelligence 2026-10-20): ~330 of ~1,000 VLCC on order, similar share of Suezmax; components, not shipy",
+    "action": "If (3) war-risk premium rises with any new outbreak of military operations in a chokepoint region AND (1) TCE rates rise within 30 days, log the operations as oil-constrained and record the freight delta as the cost of the operation's logistics \u2014 this is the price the operation pays, not the price the market pays. If freight FALLS with sanctions unchanged, open a decomposition card on shadow-fleet evasion. If the 2030 pump claim is falsified by a documented pre-2030 delivery against an order placed after 2026, retire reading (A) and record the correction. Do NOT treat headline Brent as an input \u2014 the ledger has a 7.6% tape move on four verbal conditions with zero movement in any physical ser"
+   },
+   {
     "title": "AI event -> life loss via critical infrastructure: tracking the conjunction, not the cyberattack",
     "added": "2026-11-29",
     "expire": "2027-12-31",
@@ -19117,7 +19127,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-04 00:12Z",
+  "generated": "2026-12-04 04:40Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
