@@ -1,12 +1,15 @@
 # Changelog
 
-### v5.2.0-preview — the handover panel goes on the T tab, and the resemblance table does not
+### v5.2.0 — the handover panel goes on the T tab, and the resemblance table does not
 - **Why.** The rebuild asked for an analogy panel: present state against the fourteen docking cases. Built and previewed internally, it failed its own test.
 - **The failure.** Every moment before a rupture has no docking register fired, so *any* pre-event day matches the control set at distance zero. The panel would have printed a nearest analogue every day until an act — reporting the calendar, not the condition. The base rate (1 of 8 fired cases surviving, 7 of 7 controls) is a property of how the corpus was assembled, not a frequency.
 - **What ships: sections D and E only, on Tab 5.** Neighbour table, distance ranking and base rate cut. What remains is the mechanism — *an act does not convert itself* — as two cells and an arrow, the right-hand cell carrying the live reading: **handover absent**. The act is not forecast; whether anything exists to receive it is.
 - **The second panel is the falsifier.** All three pre-registered trials (1993, 2017, 2018) tested a vanguard that had to *overcome* the state. Today the executive is the vanguard's patron — a configuration the corpus does not contain. Stated on the page, because it bounds what the trials can be cited for.
 - **One phrase rewritten for a public reader:** the internal "mirrored vanguard" reads on the board as a street vanguard adjacent to the state rather than opposed to it.
 - No reading moved. No renderer, id, fetch or number changed.
+- **Promoted to prod with a copy-standards pass.** The h1 tagline ("CASS — the board, tabbed preview") is removed; the tab row and section headings carry that. Four headings were still in the old `2.1 Macro · model state` shape while every other numbered heading reads `2.5 · The digital substrate — outage base rate`; all four (2.1 Macro, 2.2 Micro, 2.3 Finest, 2.4 Flow) now match. Quotation marks were straight in panel prose and curly in the change log; prose is curly throughout, technical strings untouched. `Handover` added to the data dictionary.
+- **Deliberately not fixed: section numbers remain out of sequence** (Tab 3 opens on 4, Tab 4 on 3; 2.2, 2.5, 2.6 sit on Tab 5). Renumbering would break every reference in the log and the corpus. Numbers stay as the model's vocabulary; the tab carries position.
+- **Two cards closed today; the record panel had drifted from the register.** `record.rows` refused the push at 17 rows against 19 resolved. Rows written for **Iran nuclear test before the midterms** (expired unanswered, date-locked) and the **Hegseth floor vote** (contradicted — a motion to refer carried 211–204; the card had been carried as "late" since 12 Nov, wrong on its own terms). Record now: 19 closed, 10 right, 9 wrong, 1 contradicted, 7 expired unanswered, 1 unmeasured. Both sentences that stated these totals were typed ("Fourteen have closed", "of those seven, only one") and were wrong by two closes; all counts are now computed from `record.json`.
 
 ---
 ### v5.1.0-preview — every section says what it is, what it tells you, and why it is here

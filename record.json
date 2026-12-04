@@ -204,6 +204,30 @@
    "falsifier": "No appearance by 2026-12-03, or an appearance held closed with no transcript released within five days. NOT FALSIFIED: the session was public and transcribed.",
    "note": "Registered 13 Nov at 55 -> 62 (14 Nov) -> 68 (2 Dec). Resolved on the event, not on the content; the credibility and conflict-of-interest findings are carried by the 3 Dec evening wire and observation/2026-12-03-huang-hearing-credibility-to-conflict-turn.",
    "conf": 68
+  },
+  {
+   "t": "Iran conducts a nuclear test before the Nov 3 2026 midterms (Pape's October surprise, scored)",
+   "res": "miss",
+   "leg": "T",
+   "mech": "not-fired",
+   "mechnote": "No detonation and no detection ladder: no CTBTO seismic or radionuclide event in Iran, no state acknowledgement, and no NPT withdrawal announcement. The rung the card needed was never reached — the three weeks were silent.",
+   "window": "clock",
+   "date": "2026-11-03",
+   "falsifier": "RESOLVES NEGATIVE on 2026-11-03 23:59 ET with no confirmed Iranian nuclear detonation (no CTBTO seismic/radionuclide event in Iran, no state acknowledgement, no second detonation). Secondary falsifier: an Iranian NPT withdrawal announcement before Nov 3 would count as a ladder-rung confirmation even absent a detonation.",
+   "note": "Closed 2026-12-04 by expiry. EXPIRED UNANSWERED — a date-locked catalyst where the window is the mechanism, so the window resolves it; not a late arrival, because 'before the midterms' cannot be satisfied after them. Kept at the registered probability. No tracking note was ever written on this card, which is itself the process defect.",
+   "conf": 7
+  },
+  {
+   "t": "House passes the Massie privileged resolution on Hegseth on or before 2026-11-12",
+   "res": "miss",
+   "leg": "—",
+   "mech": "not-fired",
+   "mechnote": "The floor mechanism did not deliver: a motion to refer carried 211-204 — a recorded vote, and with it the resolution died. The four Republicans the card counted on to reach 218 did not materialise.",
+   "window": "world",
+   "date": "2026-11-12",
+   "falsifier": "HIT if the resolution receives 218 or more yeas, or is adopted by any recorded vote, on or before 2026-11-12. MISS if it fails a recorded vote or is not brought to a vote by then — a tabled or referred motion ends the card as MISS.",
+   "note": "CORRECTED 2026-12-04 under the close protocol. Carried as 'late' since 11-12, which is wrong on the card's own terms: a motion to refer carried 211-204, a recorded vote, and the resolution is dead. Classification CONTRADICTED — the world went the other way — not expired and not late. Second instance of a mislabelled close in the register; both logged.",
+   "conf": 23
   }
  ]
 }
