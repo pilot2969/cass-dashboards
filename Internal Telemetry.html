@@ -1968,7 +1968,7 @@ function renderRecord(rec){
              "nineteen","twenty"];
     const w=n=>n>=0&&n<=20?W[n]:String(n);
     const cd=cN("contradicted"), ex=cN("expired"), un=cN("unmeasured");
-    const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+    const cap=t=>t.replace(/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase());
     if($("recTally")) $("recTally").textContent=cap(
       w(R.length)+" have closed. "+w(hit)+" "+(hit===1?"was":"were")+" right, "+w(miss)+" "+(miss===1?"was":"were")+
       " wrong — but of those "+w(miss)+", "+w(cd)+" "+(cd===1?"was":"were")+" contradicted by the world, "+
