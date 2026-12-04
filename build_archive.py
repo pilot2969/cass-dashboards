@@ -53,7 +53,22 @@ def plain_text(html_body):
     return re.sub(r"\s+", " ", H.unescape(t)).strip()
 
 entries = []
-for md in sorted(glob.glob(os.path.join(REPO, "Daily Read*.md"))):
+# 2026-12-04 FIX: the day-roll MOVES a finished edition from the repo root into
+# archive/, so a root-only glob stopped seeing every past edition and the index
+# rebuild silently dropped them -- 51 pages existed on disk, 15 were searchable.
+# Scan both locations, de-duplicate by slug, and keep the fullest source.
+_cands = sorted(glob.glob(os.path.join(REPO, "Daily Read*.md"))
+                + glob.glob(os.path.join(ARCH, "Daily Read*.md")))
+_seen = {}
+for _p in _cands:
+    try:
+        _c = open(_p, encoding="utf-8").read()
+    except OSError:
+        continue
+    _s = slugify(os.path.basename(_p), _c)
+    if _s not in _seen or len(_c) > len(_seen[_s][1]):
+        _seen[_s] = (_p, _c)
+for md in sorted(_p for _p, _ in _seen.values()):
     _raw = open(md, encoding="utf-8").read() if os.path.getsize(md) else ""
     # Skip empty/reset rolling file with no parseable date anywhere (content or
     # filename) — prevents the 2026-10-22 'Daily Read-morning' garbage-entry bug.
@@ -77,7 +92,11 @@ for md in sorted(glob.glob(os.path.join(REPO, "Daily Read*.md"))):
         print(f"skipped (reset template, no cards filed): {os.path.basename(md)}")
         continue
     m = re.search(r"DATE:\s*(\S+)", txt)
-    edate = (date_from_content(raw) or slug)
+    # 2026-12-04 FIX: three archived editions carried a stale DATE: line from the
+    # previous day (the rolling file was copied forward), so the page was filed
+    # under the wrong day. The filename date is what the day-roll wrote it as.
+    _nm = re.search(r"(\d{4}-\d{2}-\d{2})", name)
+    edate = _nm.group(1) if _nm else (date_from_content(raw) or slug)
     h1 = next((l for l in open(md).read().splitlines() if l.startswith("# ")), name)
     pretty = re.sub(r"^# |^The (Morning|Evening) Read — ", "", h1).strip()
     if not pretty or pretty == "The Daily Read":
@@ -102,6 +121,40 @@ for md in sorted(glob.glob(os.path.join(REPO, "Daily Read*.md"))):
     entries.append({"date": edate, "title": pretty, "file": f"archive/{slug}.html",
                     "slug": slug, "filed": filed, "summary": summary, "text": txt})
     print(f"archived: {name} -> archive/{slug}.html ({len(txt)} chars)")
+
+# Carry forward any archived page whose Markdown source is gone, by reading the
+# page back. Without this the rebuild erases real editions from search entirely.
+_have = {os.path.basename(e["file"])[:-5] for e in entries}
+for hp in sorted(glob.glob(os.path.join(ARCH, "daily-read-*.html"))):
+    s = os.path.basename(hp)[:-5]
+    if s in _have:
+        continue
+    doc = open(hp, encoding="utf-8").read()
+    tm = re.search(r"<h1>(.*?)</h1>", doc, re.S)
+    title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", tm.group(1))).strip() if tm else s
+    dm = re.search(r"<span class=z0>(.*?)</span>", doc, re.S)
+    edate = H.unescape(dm.group(1)).strip() if dm else (re.search(r"\d{4}-\d{2}-\d{2}", s).group(0) if re.search(r"\d{4}-\d{2}-\d{2}", s) else "undated")
+    fm2 = re.search(r"<p class=z11>(.*?)</p>", doc, re.S)
+    filed = H.unescape(re.sub(r"<[^>]+>", " ", fm2.group(1))).strip() if fm2 else ""
+    am = re.search(r"<article[^>]*>(.*?)</article>", doc, re.S)
+    txt = plain_text(am.group(1)) if am else ""
+    # A placeholder page (day-roll reset, no wire run) is not an edition.
+    if len(txt) < 600 and "no sections filed yet" in txt:
+        print(f"skipped placeholder page: archive/{s}.html")
+        continue
+    entries.append({"date": edate, "title": H.unescape(title), "file": f"archive/{s}.html",
+                    "slug": s, "filed": filed, "summary": "", "text": txt})
+    print(f"carried forward (no .md source): archive/{s}.html ({len(txt)} chars)")
+
+# 2026-12-04: an edition whose prose carried no DATE: line was indexed with its
+# slug as the date, which sorted it to the top and printed a filename in the
+# archive header. Recover the date from the slug, then the title.
+for _e in entries:
+    if not re.match(r"^\d{4}-\d{2}-\d{2}", _e["date"] or ""):
+        _m = (re.search(r"\d{4}-\d{2}-\d{2}", _e.get("slug", ""))
+              or re.search(r"\d{4}-\d{2}-\d{2}", _e.get("title", "")))
+        if _m:
+            _e["date"] = _m.group(0)
 
 entries.sort(key=lambda e: e["date"], reverse=True)
 idx = [{k: e[k] for k in ("date", "title", "file", "filed", "summary")} | {"text": e["text"]} for e in entries]
