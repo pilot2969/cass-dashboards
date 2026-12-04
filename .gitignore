@@ -11,3 +11,7 @@ snapshots/
 .dayroll-*
 .dayroll-*
 .dayroll-*
+_blocks.pkl
+_blocks.json
+_head.html
+_tail.html

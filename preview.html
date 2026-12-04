@@ -286,60 +286,92 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
 .obs-kv b{font-variant-numeric:tabular-nums}
 .obs-stale{display:none;border:1px solid var(--hot);background:#241210;color:#f0b3ae;border-radius:7px;padding:9px 12px;font:700 11px/1.5 ui-sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
 .obs-stale.on{display:block}
+
+/* ==== v5 tab shell (2026-12-04) ================================================
+   Seven tabs, one sticky top bar. The readings strip stays visible on every tab:
+   tabs fix one axis of organisation and hide the others, so the four numbers that
+   define the state are never one click away.
+   Hash routing (#tab-m) is real: a wire citation can point at a tab, and the
+   anchor handler switches tab before it scrolls, so old #sec-2-4 links still land. */
+.topbar{position:sticky;top:0;z-index:30;background:#0e1420;border-bottom:1px solid var(--line);
+ margin:0 -20px 0;padding:0 20px;box-shadow:0 6px 18px -12px #000}
+.strip{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;padding:10px 0 9px}
+.stitem{display:flex;gap:6px;align-items:baseline}
+.stitem span{font:700 9px/1 ui-sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.stitem b{font:700 15px/1 ui-sans-serif;font-variant-numeric:tabular-nums}
+.stitem i{font:400 10px/1.1 ui-sans-serif;color:var(--dim);font-style:normal;letter-spacing:.06em;text-transform:uppercase}
+.stitem i.fired{color:var(--hot)}
+.stitem i.absent{color:var(--dim);opacity:.7}
+.stitem.stdate b{font-size:12px;font-weight:600;color:var(--dim)}
+.stsep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:0 20px}
+.tabs::-webkit-scrollbar{display:none}
+.tabbtn{appearance:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--dim);
+ font:inherit;cursor:pointer;padding:9px 12px 10px;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
+.tabbtn:hover{color:var(--ink);background:#141c29}
+.tabbtn .tn{font:700 9.5px/1 ui-sans-serif;color:var(--acc);opacity:.75}
+.tabbtn .tl{font:700 12.5px/1 ui-sans-serif;letter-spacing:.02em}
+.tabbtn .ts{font:400 10.5px/1 ui-sans-serif;opacity:.65}
+.tabbtn[aria-selected=true]{color:#fff;border-bottom-color:var(--acc);background:#151d2b}
+.tabbtn[aria-selected=true] .ts{opacity:.8}
+.tabbtn:focus-visible{outline:1px solid var(--acc);outline-offset:-3px}
+.tab[hidden]{display:none}
+main#tabpanes{padding-top:6px}
+.tabhead{margin:26px 0 22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.tabnum{font:700 9.5px/1 ui-sans-serif;letter-spacing:.16em;color:var(--acc);opacity:.8;margin-bottom:7px}
+.tabtitle{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0;color:var(--ink);text-transform:none}
+.tabkick{color:var(--dim);font-size:13.5px;margin-top:7px}
+h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);
+ margin:34px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700}
+@media(max-width:700px){.tabbtn .ts{display:none}.strip{gap:12px}}
+@media print{.topbar{display:none}.tab[hidden]{display:block}}
 </style></head>
 <body>
-<div class="mockbar"><b>STAGING PREVIEW</b><span>v5 — revisions applied — rendered from the live data layer, not the live board.</span><a href="./index.html">← current live board</a></div>
+<div class="mockbar"><b>STAGING PREVIEW</b><span>v5 tab shell — seven tabs — rendered from the live data layer, not the live board.</span><a href="./index.html">← current live board</a></div>
 <div class="wrap">
-
-<h1>CASS — restructured board<span class="staging-tag">, live preview</span></h1>
+<h1>CASS — the board<span class="staging-tag">, tabbed preview</span></h1>
 <div class="sub" id="stamp">Loading the data layer…</div>
 <div id="fail" class="err hidden"></div>
-
-<h2>What this board is measuring</h2>
+<div class="topbar">
+<div class="strip" id="strip">
+ <div class="stitem"><span>M</span><b id="stM">–</b><i id="stMst">–</i></div>
+ <div class="stitem"><span>G</span><b id="stG">–</b><i id="stGst">–</i></div>
+ <div class="stitem"><span>E</span><b id="stE">–</b><i id="stEst">–</i></div>
+ <div class="stitem"><span>T</span><b id="stT">–</b><i id="stTst">–</i></div>
+ <div class="stsep"></div>
+ <div class="stitem"><span>Legs fired</span><b id="stFired">–</b></div>
+ <div class="stitem"><span>Phase</span><b id="stPhase">–</b></div>
+ <div class="stitem"><span>Gate</span><b id="stGate">–</b></div>
+ <div class="stitem stdate"><span>Data</span><b id="stDate">–</b></div>
+</div>
+<nav class="tabs" role="tablist" aria-label="board sections">
+ <button class="tabbtn" role="tab" id="tabbtn-daily" aria-controls="tab-daily" data-tab="daily" aria-selected="false" tabindex="-1"><span class="tn">1</span><span class="tl">Daily Read</span><span class="ts">MGET scores</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-m" aria-controls="tab-m" data-tab="m" aria-selected="false" tabindex="-1"><span class="tn">2</span><span class="tl">M</span><span class="ts">Material</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-g" aria-controls="tab-g" data-tab="g" aria-selected="false" tabindex="-1"><span class="tn">3</span><span class="tl">G</span><span class="ts">Governance</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-e" aria-controls="tab-e" data-tab="e" aria-selected="false" tabindex="-1"><span class="tn">4</span><span class="tl">E</span><span class="ts">Enforcement</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-t" aria-controls="tab-t" data-tab="t" aria-selected="false" tabindex="-1"><span class="tn">5</span><span class="tl">T</span><span class="ts">Structure</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-rec" aria-controls="tab-rec" data-tab="rec" aria-selected="false" tabindex="-1"><span class="tn">6</span><span class="tl">Record</span><span class="ts">Ledger</span></button>
+ <button class="tabbtn" role="tab" id="tabbtn-ref" aria-controls="tab-ref" data-tab="ref" aria-selected="false" tabindex="-1"><span class="tn">7</span><span class="tl">Reference</span><span class="ts">Dictionary · Log</span></button>
+</nav>
+</div>
+<main id="tabpanes">
+<section class="tab" id="tab-daily" role="tabpanel" aria-labelledby="tabbtn-daily">
+<div class="tabhead"><div class="tabnum">TAB 1</div><h2 class="tabtitle">Daily Read and MGET scores</h2><div class="tabkick">what happened, then what the instrument reads</div></div>
+<details class="fold" id="aboutfold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">What this board is measuring</h2><span class="foldcue"></span></summary>
+<div class="foldbody">
 <div class="panel" id="mget-intro">
  <p style="margin:0 0 14px;font-size:16.5px;line-height:1.65;color:#e6edf7">Our model rests on what we call <b>Material-Generational Enclosure Theory</b>. Western history, on this account, is a long struggle between two forces: one that encloses human life &mdash; turning people into things that can be measured, owned and sold &mdash; and one that resists it, the drive for liberty, autonomy and rights. The enclosing force keeps changing shape: slavery, in which the body itself was the property; feudalism, in which land and inherited status were; capitalism, in which labour, money and attention were. It is mutating again now.</p>
  <p style="margin:0 0 14px;font-size:14.5px;line-height:1.62;color:#dbe5f2">Roughly every eighty to a hundred years the pattern reaches a crisis point &mdash; what Strauss and Howe call a <b>turning</b>. A turning is what this struggle looks like in its acute phase. Naming the mechanism that drives the recurring cycle, rather than merely describing its rhythm, is the aim of the model.</p>
  <p style="margin:0 0 14px;font-size:14.5px;line-height:1.62;color:#dbe5f2">MGET is a unification of three things that were never joined. It keeps Strauss and Howe's phase language, which describes the cycle but cannot explain it. It takes Turchin's measurable drivers of collapse &mdash; elite overproduction, fiscal strain, the erosion of state legitimacy &mdash; as the engine that moves the cycle. And it takes Polanyi's double movement, the counter-pull that enclosure always provokes, as the shape of the resistance. Joined and instrumented, they give the cycle a quantitative footing it has never had.</p>
  <p style="margin:0;font-size:14.5px;line-height:1.62;color:#dbe5f2">The theory is built to be wrong in public. If the cycle is driven by enclosure, it should be possible to say in advance what a turning looks like before it arrives, and to name what would count as evidence against the claim. Our instrument does this with four legs, each carrying a number, a measurement window and a stated condition that would falsify it. A turning that cannot be distinguished from ordinary institutional wear, a resistance that fails to appear where enclosure is deepest, or a crisis that arrives with no prior loss of legitimacy &mdash; each of these would count against the model rather than for it. That is a stricter standard than the genre is used to. It is also the only kind of claim worth making about the future.</p>
-</div>
-
-<h2>Model updates</h2>
-<div class="panel">
- <div class="note">Nothing was deleted from the record: the thesis pile is still counted, the wire ledger is still here, and the forecast register still scores in public. What was deleted is one card that explained the page to itself.</div>
-<div class="panel">
- <h3 style="margin-top:0">What we learned from the old model</h3>
- <p style="margin:8px 0 0;font-size:14.5px;line-height:1.62;color:#dbe5f2">Version 1 of this board was built on a thesis and it presented its readings as measurements. Running it in public killed one of its load-bearing claims and demoted two more, and the honest thing to do with that is say it on the front page rather than bury it in a change log. <b>The turning-window calendar does not survive its first out-of-sample test</b> — it stays on the board as framing and a live hypothesis, no longer as a confirmed timing instrument. <b>The continental-windows claim is withdrawn</b>, because the check that was supposed to validate the calendar independently turned out to be measuring an artefact. <b>Window independence is refuted</b>: inside English history a window that brackets an event is close to a definition, not a discovery. Two things were rebuilt rather than dropped — legs 1 and 2 now run on external baselines instead of hand-set anchors, and the docking test gives leg 4 a real kill condition. What all of it bought is a board that can say where it is blind instead of quietly filling the gap.</p>
- <div class="note"><b>The full record is at the foot of the page</b>, collapsed: <a href="#0" style="color:var(--blue)">section 9 &mdash; the belief ledger</a>, with every claim, the test that moved it, the dated verdict, and the snapshots of what the board looked like before each structural change.</div>
-</div>
-
-</div>
-
+</div></div></details>
 <h2>1 · Daily Read</h2>
 <details class="dr" id="drwrap" open>
   <summary><span class="cue" id="drcue">DAILY READ</span><span class="lead" id="drlead">Loading…</span></summary>
   <div id="dailyread"></div>
   <a class="drarch" id="drarchive" href="archive.html">Daily Read Archive →</a>
 </details>
-
-<h2>The record — how our forecasts have turned out</h2>
-<div class="secintro">
-  <p>This board makes calls with dates on them. Here is what happened to every one that has closed. <b>Fourteen have closed. Seven were right, seven were wrong — but of those seven, only one was contradicted by the world; five simply ran out of time unanswered, and one could not be measured.</b> They are listed together, misses first and nothing softened, because a record that only shows the wins is a marketing page. Open any row to see the condition that decided it, in the words it was written in before the outcome was known.</p>
-</div>
-<div id="recStrip"></div>
-<div class="rectablewrap"><div id="recBody"><div class="note" style="margin:12px">Loading…</div></div></div>
-<div class="note" id="recNote"><b>Three questions per call, not one.</b> <b>Event</b> asks whether the named thing happened — that is the only question a deadline can settle, and it is the one scored. <b>Mechanism</b> asks whether the chain of causes the card described actually ran; several cards failed the event while their mechanism fired, which is a different result from being wrong about the world. <b>Ended by</b> asks whether the call died because the world went the other way or because our own clock ran out — a card that expires unresolved is a MISS by rule, but it is not the same evidence as one the world contradicted.</div>
-
-<h2>The watch — the standing claims still open, and when each one expires</h2>
-<div class="secintro">
-  <p>The record above is what has closed. This is what is still open: <b>seventy-six conditions we have put on the record and are waiting on</b>, each carrying the date we stop waiting. They are the same kind of claim as a forecast card, and they are held to the same rule — a condition with no date is not a watch, it is permanent framing. Every open condition carries one, and the strip prints the nearest so the page cannot age in silence.</p>
-</div>
-<div class="panel">
- <div class="wkpis" id="watchKpis"></div>
- <div class="wtablewrap"><table><thead><tr><th style="width:52%">Condition</th><th style="width:12%">Priority</th><th style="width:16%">Expires</th><th class="num" style="width:20%">Days left</th></tr></thead><tbody id="watchBody"></tbody></table></div>
- <div class="note" id="watchNote"></div>
-</div>
-
-<h2>2 · The MGET model — macro to micro</h2>
+<h2 class="grp">MGET scores — the four readings</h2>
 <div class="subhead">2.1 Macro · model state</div>
 <div class="secintro">
   <p>Four numbers, four different questions — and they are not on the same scale, so they cannot be added, averaged or ranked against each other. Read them as a set, left to right: <b>how much of the model is firing</b> (a count out of four), <b>how hard the state is pressing</b> (enforcement events per hundred entries written), <b>how captured the institutions already are</b> (an average out of 100), and <b>how fast they are withdrawing their own standing</b> (withdrawals per month).</p>
@@ -365,7 +397,7 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
     <div class="kv"><span>Recorded events, latest month</span><b id="flowW">–</b></div>
     <div class="kv"><span>Controlled rate, latest month</span><b id="flowC">–</b></div>
     <div class="kv"><span>Window</span><b id="flowWin">–</b></div>
-    <div class="note" id="flowHeadline"><b>Generated, not hand-set.</b> Recorded state enforcement events per month from <code>/space/repression_event</code>, with the machine's own recording rate as the control. Detail and disclosers at 2.4.</div>
+    <div class="note" id="flowHeadline"><b>Generated, not hand-set.</b> Recorded state enforcement events per month from <code>/space/repression_event</code>, with the machine's own recording rate as the control. Detail and disclosers on the M, G and E tabs.</div>
   </div>
   <div class="panel">
     <h3>Institutional Pressure <span class="tag t-stock term" data-term="stock">STOCK</span><a class="jump" href="#sec-2-3" title="Jump to the individual institutional dials behind the mean">↓ the dials</a></h3>
@@ -383,7 +415,7 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
     <div class="kv"><span>Counter-events (reversals)</span><b id="legGGr">–</b></div>
     <div class="kv"><span>Controlled rate, latest month</span><b id="legGC">–</b></div>
     <div class="kv"><span>Window</span><b id="legGWin">–</b></div>
-    <div class="note" id="legGNote"><b>Generated, not hand-set.</b> Dated institutional withdrawals of standing per month from <code>/space/legitimation_event</code>, split by direction. Detail and disclosers at 2.4.</div>
+    <div class="note" id="legGNote"><b>Generated, not hand-set.</b> Dated institutional withdrawals of standing per month from <code>/space/legitimation_event</code>, split by direction. Detail and disclosers on the M, G and E tabs.</div>
   </div>
 </div>
 
@@ -401,30 +433,25 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
   <div class="kv"><span>Prints above the release threshold</span><b id="chStreak">–</b></div>
   <div class="note" id="chNote"><b>Generated, not hand-set.</b> Daily vessel crossings from IMF PortWatch, collected to <code>/rool-drive/data/chokepoints/</code> and built by <code>build_chokepoint.py</code>. Tanker crossings are the headline because oil is the constraint; total crossings are the old denominator and are shown only so the change can be followed.</div>
 </div>
-
-<div class="subhead jtarget" id="sec-2-2">2.2 Micro · what feeds each leg</div>
-<div class="panel">
- <div class="note" style="margin-top:0;color:#c3d2e6">Four anchors per leg, each scored 0 to 5 on one written scale, and <b>load = (sum of anchors ÷ 4) × 20</b>. An anchor is something you can go and find, not a judgement about how bad things feel. The legs read in model order: M, G, E, T.</div>
- <div class="grid2" style="margin-top:12px" id="legs-live"></div>
- <div class="note" style="margin-top:14px">The computed load is what the four anchors produce, and it is the reading the model runs on. <b>Live board reads</b> is the number the old board still carries on its hand-set scale; it retires at cutover and is shown only so the change can be followed.</div>
-</div>
-
-<div class="subhead jtarget" id="sec-2-3">2.3 Finest · institutional dials</div>
-<div class="panel" style="margin-top:10px">
- <table><thead><tr><th>Dial</th><th class="num">Score</th><th class="barcell">Load · tick at 80</th><th>Band</th></tr></thead><tbody id="dialBody"></tbody></table>
- <div class="note" id="dialNote"></div>
-</div>
-
+<h2 class="grp">How the three rates are built</h2>
 <div class="subhead jtarget" id="sec-2-4">2.4 Flow · what the legs record, and how fast</div>
 <div class="secintro">
   <p>Sections 2.1–2.3 print <b>stocks</b> — where the institutions stand today. This section prints <b>flows</b> — how fast the thing behind each score is actually moving. That distinction is the reason the section exists: a leg can read 80 and be going nowhere, and a rate can double while a score sits still.</p>
-  <p><b>Three of the four legs can carry a rate. T cannot.</b> T fires on dated docking acts and its count is zero, so a series of zeros drawn beside a load of 82 invites exactly the wrong question. T's scoreboard is the four docking tests at 2.2, and it stays there.</p>
-  <p>Each gauge gives one number, the shape behind it, and one line saying what that number is. <b>These are the same readings as the 2.1 row</b>, printed here at the resolution where they can be read: the row is the summary, this is the working.</p>
-  <p>All three are generated <b>inside the export</b> — M from a cached public price series by <code>build_m_flow.py</code>, the state-side series at 2.4c by <code>build_debt_service.py</code>, E from <code>/space/repression_event</code> by <code>build_flow_panel.py</code>, G from <code>/space/legitimation_event</code> by <code>build_leg_g.py</code> — so no gauge can be older than the data it sits on. Nothing below is typed in.</p>
+  <p><b>Three of the four legs can carry a rate. T cannot, and has no gauge by design — see Tab 5.</b> T fires on dated docking acts and its count is zero, so a series of zeros drawn beside a load of 82 invites exactly the wrong question. T's scoreboard is the four docking tests at 2.2, and it stays there.</p>
+  <p>Each gauge gives one number, the shape behind it, and one line saying what that number is. <b>These are the same readings as the score row on Tab 1</b>, printed at the resolution where they can be read: Tab 1 is the summary, each leg tab is the working.</p>
+  <p>All three are generated <b>inside the export</b> — M from a cached public price series by <code>build_m_flow.py</code>, the state-side series at 2.4c by <code>build_debt_service.py</code>, E from <code>/space/repression_event</code> by <code>build_flow_panel.py</code>, G from <code>/space/legitimation_event</code> by <code>build_leg_g.py</code> — so no gauge can be older than the data it sits on. Nothing on a leg tab is typed in.</p>
+</div>
+<div class="note" style="margin-top:10px"><b>What all three rates share is a denominator the desk controls.</b> E and G divide by journal entries written; M divides by a June baseline the desk chose. None of them divides by the size of the country. A rate can therefore move because the world moved <i>or</i> because the recording did, and the only defence is printing the denominator beside the number — which every card above does.</div>
+<div class="panel" style="margin-top:14px;border-style:dashed">
+ <h3>Closest historical case — not built yet</h3>
+ <div class="note" style="margin-top:2px">The 14 docking cases and the 25 control cases in <code>/space/mget_control</code> can be compared to the present at the <b>pattern level</b> — which legs fire, which hold — and that comparison is the planned resemblance panel: nearest cases ranked by legs agreeing, the disagreeing leg named, the outcome distribution across the matched set, and what would break the analogy. It is deliberately <b>not</b> a similarity score: the leg series are modern-only and thin (Leg 1 has 5 points, Leg 3 has 2) and no 1859 or 1933 series exists on the same definitions, so a percentage printed from them would be numerology. Work order: code <code>/space/mget_control</code> as a table, freeze the coding, exclude near-self cases, allow "no close match".</div>
 </div>
 
-<div class="grid3">
-  <div class="panel jtarget" id="sec-2-4-m">
+</section>
+
+<section class="tab" id="tab-m" role="tabpanel" aria-labelledby="tabbtn-m" hidden>
+<div class="tabhead"><div class="tabnum">TAB 2</div><h2 class="tabtitle">M — Material</h2><div class="tabkick">cost of the base</div></div>
+<div class="grid2"><div class="panel jtarget" id="sec-2-4-m">
     <h3>M · Cost of the base <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-m-series" title="Jump to the weekly series and the weights">↓ the series</a></h3>
     <div class="big" id="mgBig">–</div>
     <div class="spark" id="mgSpark" role="group" aria-label="Cost of the base, weekly index, 100 = first week of June 2026"></div>
@@ -434,8 +461,34 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
     <div class="kv"><span>Retail gasoline</span><b id="mgGas">–</b></div>
     <div class="kv"><span>Baseline · 100</span><b id="mgBase">–</b></div>
     <div class="note" id="mgNote">–</div>
-  </div>
-  <div class="panel">
+  </div></div>
+<div class="subhead jtarget" id="sec-2-4-m-series">2.4a · M — the weekly series behind the index</div>
+<div class="panel">
+  <h3>M · Cost of the base, week by week <span class="tag t-flow">FLOW</span></h3>
+  <div class="note" style="margin-top:0;color:#c3d2e6">M is the only leg whose own text claims a <b>mechanism</b> — that cost is the transmission belt, arriving in household budgets before it arrives in any statistic. A stock score cannot show a belt; a price series can. <b>Index = 100 in the week of 2026-06-01</b>, weighted 0.5 Brent + 0.3 gasoline + 0.2 diesel. The weights are the desk's, printed so they can be argued with. Source: FRED, public domain.</div>
+  <table><thead><tr><th>Week</th><th class="num">Index</th><th class="barcell">Index</th><th class="num">Brent $</th><th class="num">Gasoline $/gal</th><th class="num">Diesel $/gal</th></tr></thead><tbody id="mgSeries"></tbody></table>
+  <div class="note" id="mgFoot"></div>
+</div>
+<div class="subhead jtarget" id="sec-2-4-d">2.4c · M — the state's own bill</div>
+<div class="panel">
+  <h3>Federal net interest, share of GDP <span class="tag t-flow">SERIES</span></h3>
+  <div class="note" style="margin-top:0;color:#c3d2e6">The M panels above show what the base costs a household. This shows what the base costs the state that carries it — the one federal line that arrives as a <b>schedule</b> rather than an annual vote, and cannot be declined by any appropriations decision. <b>It is a descriptive series, not a leg reading.</b> This panel carries no dial and feeds no leg: nothing here moves the M score, no composite is built from it, and it is not a rupture predictor: the desk tested that on 2026-12-01 and the test failed, because the series is dominated by the passage of time rather than by proximity to a rupture. What survives the test is the fiscal fact, and that is what is published.</div>
+  <div class="big" id="dbBig">–</div>
+  <div class="spark" id="dbSpark" role="group" aria-label="Federal net interest outlays as a share of GDP, annual, 1967 to the latest fiscal year"></div>
+  <div class="sparkx" id="dbSparkX"></div>
+  <div class="sparkread" id="dbRead">–</div>
+  <div class="kv"><span>Ten years ago</span><b id="dbPrior">–</b></div>
+  <div class="kv"><span>Series high</span><b id="dbMax">–</b></div>
+  <div class="kv"><span>Rank in the series</span><b id="dbRank">–</b></div>
+  <div class="note" id="dbNote">–</div>
+  <div class="note" id="dbFoot"></div>
+</div>
+<div class="note">The weekly series and the state's own bill are the only two M instruments that produce a dated number. The anchors behind the 0–100 score are on Tab 5, 2.2.</div>
+</section>
+
+<section class="tab" id="tab-g" role="tabpanel" aria-labelledby="tabbtn-g" hidden>
+<div class="tabhead"><div class="tabnum">TAB 3</div><h2 class="tabtitle">G — Governance</h2><div class="tabkick">institutional pressure and withdrawals</div></div>
+<div class="grid2"><div class="panel">
     <h3>G · Institutional withdrawals <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-g" title="Jump to the G series, the institution composition and the disclosers">↓ the series</a></h3>
     <div class="big" id="ggBig">–</div>
     <div class="spark" id="ggSpark" role="group" aria-label="Institutional withdrawals per month"></div>
@@ -445,45 +498,7 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
     <div class="kv"><span>Counter-events</span><b id="ggGrants">–</b></div>
     <div class="kv"><span>Window</span><b id="ggWin">–</b></div>
     <div class="note" id="ggNote">–</div>
-  </div>
-  <div class="panel">
-    <h3>E · Enforcement rate <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-e" title="Jump to the month-by-month series and the recording control">↓ the series</a></h3>
-    <div class="big" id="egBig">–</div>
-    <div class="spark" id="egSpark" role="group" aria-label="Enforcement events per hundred journal entries, by month"></div>
-    <div class="sparkx" id="egSparkX"></div>
-    <div class="sparkread" id="egRead">–</div>
-    <div class="kv"><span>Recorded events, latest month</span><b id="egRaw">–</b></div>
-    <div class="kv"><span>Control denominator</span><b id="egCtl">–</b></div>
-    <div class="kv"><span>Window</span><b id="egWin">–</b></div>
-    <div class="note" id="egNote">–</div>
-  </div>
-</div>
-
-<div class="note" style="margin-top:10px"><b>What all three rates share is a denominator the desk controls.</b> E and G divide by journal entries written; M divides by a June baseline the desk chose. None of them divides by the size of the country. A rate can therefore move because the world moved <i>or</i> because the recording did, and the only defence is printing the denominator beside the number — which every card above does.</div>
-
-<div class="subhead jtarget" id="sec-2-4-m-series">2.4a · M — the weekly series behind the index</div>
-<div class="panel">
-  <h3>M · Cost of the base, week by week <span class="tag t-flow">FLOW</span></h3>
-  <div class="note" style="margin-top:0;color:#c3d2e6">M is the only leg whose own text claims a <b>mechanism</b> — that cost is the transmission belt, arriving in household budgets before it arrives in any statistic. A stock score cannot show a belt; a price series can. <b>Index = 100 in the week of 2026-06-01</b>, weighted 0.5 Brent + 0.3 gasoline + 0.2 diesel. The weights are the desk's, printed so they can be argued with. Source: FRED, public domain.</div>
-  <table><thead><tr><th>Week</th><th class="num">Index</th><th class="barcell">Index</th><th class="num">Brent $</th><th class="num">Gasoline $/gal</th><th class="num">Diesel $/gal</th></tr></thead><tbody id="mgSeries"></tbody></table>
-  <div class="note" id="mgFoot"></div>
-</div>
-
-<div class="subhead">2.4b · The two legs the instrument already counts</div>
-<div class="grid2" style="margin-top:10px">
-  <div class="panel jtarget" id="sec-2-4-e">
-    <h3>E · Enforcement-capacity flow <span class="tag t-flow term" data-term="flow">FLOW</span></h3>
-    <div class="note" style="margin-top:0" id="flowESub">Reading: recorded state enforcement events per month.</div>
-    <table><thead><tr><th>Month</th><th class="num">Events</th><th class="num">Per 100 journal</th><th class="barcell">Controlled</th></tr></thead><tbody id="flowSeriesBody"></tbody></table>
-    <div class="note" id="flowEHead"></div>
-  </div>
-  <div class="panel">
-    <h3>E · Event composition <span class="tag t-flow term" data-term="flow">FLOW</span></h3>
-    <div class="note" style="margin-top:0" id="flowCSub">Share of unique events by type.</div>
-    <table><thead><tr><th>Type</th><th class="num">n</th><th class="barcell">Share</th><th class="num">%</th></tr></thead><tbody id="flowCompBody"></tbody></table>
-    <div class="note" id="flowCHead"></div>
-  </div>
-</div>
+  </div></div>
 <div class="panel" id="sec-2-4-g" style="margin-top:10px">
   <h3>G · Institutional withdrawals — the series <span class="tag t-flow">FLOW</span></h3>
   <div class="note" style="margin-top:0;color:#c3d2e6">This was the board's named blind spot until the 11-09 build: G carried a hand-set score and no series, and the panel said so rather than pretending. The series existed — <code>/space/legitimation_event</code> had been filling since 2026-09-04 on a closed taxonomy — and nobody had counted it. Counted now, and the limits are printed beside the number rather than underneath the fold.</div>
@@ -502,106 +517,73 @@ tr.drillable td:first-child::before{content:"›";color:var(--acc);font-weight:7
   <div class="note" id="legGDisc" style="margin-top:10px"></div>
 </div>
 <div class="note" id="flowDisc" style="margin-top:10px"></div>
-
-<div class="subhead jtarget" id="sec-2-4-d">2.4c · M — the state's own bill</div>
+<div class="subhead jtarget" id="sec-2-3">2.3 Finest · institutional dials</div>
+<div class="panel" style="margin-top:10px">
+ <table><thead><tr><th>Dial</th><th class="num">Score</th><th class="barcell">Load · tick at 80</th><th>Band</th></tr></thead><tbody id="dialBody"></tbody></table>
+ <div class="note" id="dialNote"></div>
+</div>
+<details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">4 · Institutional coverage — where the dial set has holes</h2><span class="foldcue"></span></summary>
+<div class="foldbody">
 <div class="panel">
-  <h3>Federal net interest, share of GDP <span class="tag t-flow">SERIES</span></h3>
-  <div class="note" style="margin-top:0;color:#c3d2e6">The M panels above show what the base costs a household. This shows what the base costs the state that carries it — the one federal line that arrives as a <b>schedule</b> rather than an annual vote, and cannot be declined by any appropriations decision. <b>It is a descriptive series, not a leg reading.</b> This panel carries no dial and feeds no leg: nothing here moves the M score, no composite is built from it, and it is not a rupture predictor: the desk tested that on 2026-12-01 and the test failed, because the series is dominated by the passage of time rather than by proximity to a rupture. What survives the test is the fiscal fact, and that is what is published.</div>
-  <div class="big" id="dbBig">–</div>
-  <div class="spark" id="dbSpark" role="group" aria-label="Federal net interest outlays as a share of GDP, annual, 1967 to the latest fiscal year"></div>
-  <div class="sparkx" id="dbSparkX"></div>
-  <div class="sparkread" id="dbRead">–</div>
-  <div class="kv"><span>Ten years ago</span><b id="dbPrior">–</b></div>
-  <div class="kv"><span>Series high</span><b id="dbMax">–</b></div>
-  <div class="kv"><span>Rank in the series</span><b id="dbRank">–</b></div>
-  <div class="note" id="dbNote">–</div>
-  <div class="note" id="dbFoot"></div>
+ <div class="note" style="margin-top:0;color:#c3d2e6">Eight dials was not a list of institutions, it was a list of <b>the ones that happened to be scored</b>. Audited against four admission rules, and the audit found real gates and real capture targets missing from the set:</div>
+ <table style="margin-top:10px"><thead><tr><th style="width:20%">Rule</th><th>Test</th></tr></thead><tbody>
+  <tr><td><b>R1 · Gate</b></td><td>Does it sit astride a decision another actor must clear to complete a transfer of function? A gate is a veto, not an opinion.</td></tr>
+  <tr><td><b>R2 · Capture target</b></td><td>Would its compliance decide whether an enforcement action actually lands on the street, or whether a claim can be published at all?</td></tr>
+  <tr><td><b>R3 · Not already inside a dial</b></td><td>Sub-components do not get their own dial. The bar is not the courts; the accreditation office is not the university.</td></tr>
+  <tr><td><b>R4 · Scoreable</b></td><td>Can a hand-set score be defended at the monthly review from public observables? If you cannot name the observable, it is a mood, not a dial.</td></tr>
+ </tbody></table>
+ <table style="margin-top:18px"><thead><tr><th style="width:22%">Candidate</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th><th>Verdict</th></tr></thead><tbody id="gapBody"></tbody></table>
+ <div class="note" id="gapNote"></div>
+</div>
+<div class="panel" style="margin-top:10px">
+ <h3>The series break nobody would notice</h3>
+ <div class="note" style="margin-top:4px;color:#c3d2e6">Adding dials changes the mean by arithmetic, not by news. Media at 84, State Governments at 70, Local Law Enforcement at 74 and Arts and Expression at 83 take the set from 8 to 12: the <b>mean moves 78 → 78</b> (627 ÷ 8 = 78.4; 938 ÷ 12 = 78.2 — it rounds back to the same integer), while <b>dials at Critical falls from 5 of 8 to 7 of 12</b>, or 63% to 58%. Nothing got calmer and nothing got worse. Two Warning dials diluted the share; one further Critical dial restored part of it.
+ <div class="note"><b>Rule adopted:</b> every reading stores its set version (<code>8-dial-2026-10</code> → <code>12-dial-2026-11</code>) and no mean or Critical share is ever compared across a set change. A mean published without a set version is a FAIL at the gate. The twelve-dial set is the baseline from today; every future addition is a dated recalibration, never a quiet append.</div>
+ </div>
 </div>
 
+<div class="panel" style="margin-top:10px">
+ <h3>What the audit could not have found, and how Arts got in</h3>
+ <div class="note" style="margin-top:4px;color:#c3d2e6">The candidate list above was generated by a frame, and the frame had a bias: every name on it holds either a <b>formal veto</b> (a court, a certification, a governor's Guard authorisation) or a <b>licence</b> (a broadcast authorisation, an accreditation, an appropriation). Institutions whose power is <b>legitimation rather than procedure</b> — a stage, a museum, a schedule, a canon — hold neither, so R1 failed them on the way in and the audit never reached the question of whether they matter.
+ <div class="note">Arts and Expression was not found by the audit. It was named, and it had to be, because the case is already in the record and none of it is speculative: a federal court refused to inscribe the president's name on the Kennedy Center, holding that Congress holds naming authority; <b>the board he controls voted to shut the building hours later</b>, citing a structural emergency and a $23M deficit, with the stated remedy being his name on the facade to secure promised funding; fencing went up the next day and a sworn declaration describes a forklift running into the pillars; the $257M congressionally approved renovation was linked publicly to "recognition." Judge Cooper then imposed thirty days' notice before demolition plus a sworn status report. That is a captured flagship, a conditioned money valve, and an executive in open compliance-and-continue around an expressive institution — scored <b>83, Critical</b>, below Civil Service at 90 and Education at 86, above the courts at 81.</div>
+ <div class="note"><b>What keeps it under 90:</b> the naming ruling held; the notice order is live; Rep. Beatty's suit is active; no endowment statute has been rewritten; and no artist-visa or grant-conditioning campaign appears anywhere in the record. The dial scores a captured flagship, not a purged field. <b>What would move it down:</b> the renovation money released without a naming condition, or the building reopened on court order with the name struck. <b>What would move it up:</b> the first grant or visa denial tied to the content of a work.</div>
+ <div class="note"><b>Gate rule adopted:</b> a candidate list must contain at least one institution whose function is legitimation, not procedure. Without that line, the audit will always return the institutions that issue permissions and never the ones that issue meanings.</div>
+ </div>
+</div>
+</div>
+</details>
+<div class="note">G is the only leg with two instruments that disagree by construction: the dial set is a stock scored at review, the withdrawals series is a flow coded from dated acts. When they diverge, the flow is the one that moved.</div>
+</section>
 
-<h2 id="sec-2-5">2.5 · The digital substrate — outage base rate</h2>
-<div class="note" style="margin-top:0;max-width:980px">Section 2 measures the country's <b>stocks</b> and its <b>flows</b>. This measures something neither can see: whether the digital substrate the whole apparatus now runs on is <b>deteriorating</b>. It is an <b>independent tracker</b> — four readings, <b>no dial and no composite</b>. It never feeds M, G, E or T, and the panel's reason for refusing is printed below so it can be argued with.</div>
-<div class="obs-stale" id="obsStale">Stale — the ledger codes provider-level outages only, at roughly 20 a year with a 2026 median gap of 12 days, so a quiet fortnight is normal rather than a warning. One event from the 13–19 November window was admitted to the series on review (FAA/FTI, 13 Nov); the rest remain archived in <i>Cluster 2026-11-13 to 2026-11-19</i>. This panel is showing an ageing picture, not a current one.</div>
-
+<section class="tab" id="tab-e" role="tabpanel" aria-labelledby="tabbtn-e" hidden>
+<div class="tabhead"><div class="tabnum">TAB 4</div><h2 class="tabtitle">E — Enforcement</h2><div class="tabkick">what the state does, and how fast the frame is absorbed</div></div>
+<div class="grid2"><div class="panel">
+    <h3>E · Enforcement rate <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-e" title="Jump to the month-by-month series and the recording control">↓ the series</a></h3>
+    <div class="big" id="egBig">–</div>
+    <div class="spark" id="egSpark" role="group" aria-label="Enforcement events per hundred journal entries, by month"></div>
+    <div class="sparkx" id="egSparkX"></div>
+    <div class="sparkread" id="egRead">–</div>
+    <div class="kv"><span>Recorded events, latest month</span><b id="egRaw">–</b></div>
+    <div class="kv"><span>Control denominator</span><b id="egCtl">–</b></div>
+    <div class="kv"><span>Window</span><b id="egWin">–</b></div>
+    <div class="note" id="egNote">–</div>
+  </div></div>
+<div class="subhead">2.4b · The two legs the instrument already counts</div>
 <div class="grid2" style="margin-top:10px">
-  <div class="panel">
-    <h3>Frequency <span class="tag t-stock">INDEPENDENT</span></h3>
-    <div class="big" style="color:var(--warm)" id="obsFreqBig">—</div>
-    <div class="note" style="margin:2px 0 10px" id="obsFreqSub"></div>
-    <div id="obsFreqBars"></div>
-    <div class="obs-kv"><span>2024 → 2026</span><b id="obsMult"></b></div>
-    <div class="obs-kv"><span>Last coded event</span><b id="obsLast"></b></div>
-    <div class="note" id="obsFreqRule"></div>
+  <div class="panel jtarget" id="sec-2-4-e">
+    <h3>E · Enforcement-capacity flow <span class="tag t-flow term" data-term="flow">FLOW</span></h3>
+    <div class="note" style="margin-top:0" id="flowESub">Reading: recorded state enforcement events per month.</div>
+    <table><thead><tr><th>Month</th><th class="num">Events</th><th class="num">Per 100 journal</th><th class="barcell">Controlled</th></tr></thead><tbody id="flowSeriesBody"></tbody></table>
+    <div class="note" id="flowEHead"></div>
   </div>
-
   <div class="panel">
-    <h3>Severity — median against longest <span class="tag t-stock">INDEPENDENT</span></h3>
-    <div class="big" style="color:var(--ok)" id="obsSevBig">—</div>
-    <div class="note" style="margin:2px 0 10px" id="obsSevSub"></div>
-    <div id="obsSevBars"></div>
-    <div class="obs-kv"><span>Longest closed event, 2026</span><b id="obsSevMax26"></b></div>
-    <div class="obs-kv"><span>Longest, 2025</span><b id="obsSevMax25"></b></div>
-    <div class="note" id="obsSevNote"></div>
+    <h3>E · Event composition <span class="tag t-flow term" data-term="flow">FLOW</span></h3>
+    <div class="note" style="margin-top:0" id="flowCSub">Share of unique events by type.</div>
+    <table><thead><tr><th>Type</th><th class="num">n</th><th class="barcell">Share</th><th class="num">%</th></tr></thead><tbody id="flowCompBody"></tbody></table>
+    <div class="note" id="flowCHead"></div>
   </div>
 </div>
-
-<div class="grid2" style="margin-top:10px">
-  <div class="panel">
-    <h3>Composition — what is actually breaking <span class="tag t-stock">INDEPENDENT</span></h3>
-    <div class="obs-rlab"><span id="obsCompL25"></span><span id="obsCompL26"></span></div>
-    <div id="obsCompRails"></div>
-    <div class="legend" id="obsCompLegend"></div>
-    <div class="obs-kv" style="margin-top:10px"><span>Power &amp; cooling, 2025</span><b id="obsP25"></b></div>
-    <div class="obs-kv"><span>Power &amp; cooling, 2026</span><b id="obsP26"></b></div>
-    <div class="note" id="obsCompNote"></div>
-  </div>
-
-  <div class="panel">
-    <h3>Legibility — deliberate attack <span class="tag t-stock">FLOOR</span></h3>
-    <div class="big" style="color:var(--hot)" id="obsLegBig">—</div>
-    <div class="note" style="margin:2px 0 10px" id="obsLegSub"></div>
-    <div id="obsLegEvents" style="margin:4px 0 12px"></div>
-    <div id="obsLegKv"></div>
-    <div class="obs-banner warn" style="margin-top:11px" id="obsLegBanner"></div>
-    <div class="note" id="obsLegCounted"></div>
-  </div>
-</div>
-
-<div class="subhead">2.5a · The live assertions this panel carries</div>
-<div class="panel">
-  <div class="obs-banner" style="margin-bottom:12px" id="obsBreadth"></div>
-  <div id="obsGuards"></div>
-</div>
-
-<div class="subhead">2.5b · What it deliberately does not do</div>
-<div class="panel">
-  <table><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody id="obsDoesNot"></tbody></table>
-</div>
-
-<h2 id="sec-2-6">2.6 · The elite channel — Leg 2, one column built and nothing claimed</h2>
-<div class="note" style="margin-top:0;max-width:980px">Leg 2 asks whether there are more credentialed aspirants than there are positions to absorb them, and whether the surplus stays unabsorbed. It is the leg that would decide whether stored pressure <b>converts</b>. It has read <b>unpopulated</b> for four weeks, because it was specified as one instrument doing two jobs — a historical ratio that carries the falsifier, and a live reading of the queue — and neither could be built, so it was reported as <i>thin</i> in every summary.</div>
-<div class="note" style="max-width:980px">This panel changes that in the only honest way available. It puts the <b>numerator</b> on the board: three credential series, 18, 45 and 45 points, fetched from the NCES Digest and computed at build time, so no figure here is typed. It does <b>not</b> publish a ratio, a band or a stage, and the leg still reports <b>unpopulated</b> — because a numerator with no denominator and no absorption term is a trajectory of civilisation, and level always rises.</div>
-<div class="obs-banner warn" id="l2Banner">Unpopulated — the leg has a numerator and nothing else. The v2 specification requires two complete channels (numerator, statutory denominator, absorption) before Leg 2 reads at all. Two of the three terms are unbuilt and are named below.</div>
-
-<div class="grid3" style="margin-top:10px" id="l2Cards"></div>
-
-<div class="subhead">2.6a · The three numerator channels — degrees conferred, US total</div>
-<div class="panel">
-  <table><thead><tr><th>Channel</th><th>First</th><th>Latest</th><th>Peak</th><th>Off peak</th><th>Trend / decade</th><th>Residual now</th></tr></thead><tbody id="l2ChanTable"></tbody></table>
-  <div class="note" id="l2ChanNote"></div>
-</div>
-
-<div class="subhead">2.6b · What is missing, named rather than implied</div>
-<div class="panel">
-  <table><thead><tr><th style="width:24%">Term</th><th style="width:10%">Status</th><th>What it would need</th><th>Why it matters</th></tr></thead><tbody id="l2Missing"></tbody></table>
-</div>
-
-<div class="subhead">2.6c · What this panel refuses to do</div>
-<div class="panel">
-  <table><thead><tr><th style="width:26%">Question</th><th style="width:8%">Answer</th><th>Why</th></tr></thead><tbody id="l2Refusals"></tbody></table>
-  <div class="note" id="l2SourceNote"></div>
-</div>
-
+<h2 class="grp">Absorption velocity — the information environment the E leg rides on</h2>
 <h2>3 · Absorption velocity</h2>
 <div class="note" style="margin-top:0">Section 2 measures <b>stocks</b>: holdings, hand-set once a month. This measures a <b>flow</b>: how fast dehumanizing frames move through the feed, counted continuously. The two answer different questions. A stock says how captured an institution is today; a flow says whether the audience that would have to accept force is being prepared faster than it was last week. The second is the leading indicator, and it never belonged in the dial table — you cannot defend "dehumanization is 71" from public observables, but you can defend "33 specimens this week, 45 coded right-flank, 25 reciprocal."</div>
 
@@ -712,6 +694,37 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </details>
 
 
+<div class="note">3.6 — the instrument register, which is the evidence for the structure legs — now sits on <b>Tab 5, T &amp; Structure</b>. It was not cut; it moved to the tab that shows what each leg can actually see.</div>
+</section>
+
+<section class="tab" id="tab-t" role="tabpanel" aria-labelledby="tabbtn-t" hidden>
+<div class="tabhead"><div class="tabnum">TAB 5</div><h2 class="tabtitle">T and Structure</h2><div class="tabkick">the phase clock, and the conditions underneath it</div></div>
+<h2 class="grp">T status — the phase clock, and the structure underneath it</h2>
+<div class="secintro"><p>T is the only leg that is not a flow. It fires on dated acts, not on a rate, so it carries a <b>phase</b> and a <b>closing date</b> instead of a gauge — the board prints no number for T that would look like the other three. What would make it fire sits in the docking test at 3.6 below.</p></div>
+<div class="grid2">
+  <div class="panel">
+    <h3>Phase clock <span class="tag t-state">STATE</span></h3>
+    <div class="big" id="tPhase">–</div>
+    <div class="kv"><span>Phase closes</span><b id="tCloses">–</b></div>
+    <div class="kv"><span>Gate</span><b id="tGate">–</b></div>
+    <div class="kv"><span>Days to close</span><b id="tDays">–</b></div>
+    <div class="note">A phase is a claim, so it can be early, late, or wrong. The close date is the day the claim is scored, not the day the world is expected to end.</div>
+  </div>
+  <div class="panel">
+    <h3>T · Vanguard <span class="tag t-state term" data-term="state">STATE</span></h3>
+    <div class="big" id="tLoad">–</div>
+    <div class="kv"><span>State</span><b id="tState">–</b></div>
+    <div class="kv"><span>Legs fired</span><b id="tFired">–</b></div>
+    <div class="note">Load and state are different fields on purpose: T can read high and still be <b>absent</b> because nothing has docked. A leg can carry heavy pressure and not fire — that distinction is the whole model.</div>
+  </div>
+</div>
+
+<div class="subhead jtarget" id="sec-2-2">2.2 Micro · what feeds each leg</div>
+<div class="panel">
+ <div class="note" style="margin-top:0;color:#c3d2e6">Four anchors per leg, each scored 0 to 5 on one written scale, and <b>load = (sum of anchors ÷ 4) × 20</b>. An anchor is something you can go and find, not a judgement about how bad things feel. The legs read in model order: M, G, E, T.</div>
+ <div class="grid2" style="margin-top:12px" id="legs-live"></div>
+ <div class="note" style="margin-top:14px">The computed load is what the four anchors produce, and it is the reading the model runs on. <b>Live board reads</b> is the number the old board still carries on its hand-set scale; it retires at cutover and is shown only so the change can be followed.</div>
+</div>
 <details class="fold"><summary>
 <h3 class="subhead" style="margin-top:22px">3.6 · Instrument register — what each leg can actually see <span class="tag t-state">rebuilt, 2026-11-06 17:06</span></h3><span class="foldcue"></span>
 </summary>
@@ -758,165 +771,131 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </div>
 </div>
 </details>
+<h2 id="sec-2-5">2.5 · The digital substrate — outage base rate</h2>
+<div class="note" style="margin-top:0;max-width:980px">Section 2 measures the country's <b>stocks</b> and its <b>flows</b>. This measures something neither can see: whether the digital substrate the whole apparatus now runs on is <b>deteriorating</b>. It is an <b>independent tracker</b> — four readings, <b>no dial and no composite</b>. It never feeds M, G, E or T, and the panel's reason for refusing is printed below so it can be argued with.</div>
+<div class="obs-stale" id="obsStale">Stale — the ledger codes provider-level outages only, at roughly 20 a year with a 2026 median gap of 12 days, so a quiet fortnight is normal rather than a warning. One event from the 13–19 November window was admitted to the series on review (FAA/FTI, 13 Nov); the rest remain archived in <i>Cluster 2026-11-13 to 2026-11-19</i>. This panel is showing an ageing picture, not a current one.</div>
 
+<div class="grid2" style="margin-top:10px">
+  <div class="panel">
+    <h3>Frequency <span class="tag t-stock">INDEPENDENT</span></h3>
+    <div class="big" style="color:var(--warm)" id="obsFreqBig">—</div>
+    <div class="note" style="margin:2px 0 10px" id="obsFreqSub"></div>
+    <div id="obsFreqBars"></div>
+    <div class="obs-kv"><span>2024 → 2026</span><b id="obsMult"></b></div>
+    <div class="obs-kv"><span>Last coded event</span><b id="obsLast"></b></div>
+    <div class="note" id="obsFreqRule"></div>
+  </div>
 
-<details class="fold"><summary>
-<h3 class="subhead" style="margin-top:22px">3.7 · Historical base rate — 25 control cases, 1517–2026 <span class="tag t-state">new, 2026-11-06</span></h3><span class="foldcue"></span>
-</summary>
+  <div class="panel">
+    <h3>Severity — median against longest <span class="tag t-stock">INDEPENDENT</span></h3>
+    <div class="big" style="color:var(--ok)" id="obsSevBig">—</div>
+    <div class="note" style="margin:2px 0 10px" id="obsSevSub"></div>
+    <div id="obsSevBars"></div>
+    <div class="obs-kv"><span>Longest closed event, 2026</span><b id="obsSevMax26"></b></div>
+    <div class="obs-kv"><span>Longest, 2025</span><b id="obsSevMax25"></b></div>
+    <div class="note" id="obsSevNote"></div>
+  </div>
+</div>
+
+<div class="grid2" style="margin-top:10px">
+  <div class="panel">
+    <h3>Composition — what is actually breaking <span class="tag t-stock">INDEPENDENT</span></h3>
+    <div class="obs-rlab"><span id="obsCompL25"></span><span id="obsCompL26"></span></div>
+    <div id="obsCompRails"></div>
+    <div class="legend" id="obsCompLegend"></div>
+    <div class="obs-kv" style="margin-top:10px"><span>Power &amp; cooling, 2025</span><b id="obsP25"></b></div>
+    <div class="obs-kv"><span>Power &amp; cooling, 2026</span><b id="obsP26"></b></div>
+    <div class="note" id="obsCompNote"></div>
+  </div>
+
+  <div class="panel">
+    <h3>Legibility — deliberate attack <span class="tag t-stock">FLOOR</span></h3>
+    <div class="big" style="color:var(--hot)" id="obsLegBig">—</div>
+    <div class="note" style="margin:2px 0 10px" id="obsLegSub"></div>
+    <div id="obsLegEvents" style="margin:4px 0 12px"></div>
+    <div id="obsLegKv"></div>
+    <div class="obs-banner warn" style="margin-top:11px" id="obsLegBanner"></div>
+    <div class="note" id="obsLegCounted"></div>
+  </div>
+</div>
+
+<div class="subhead">2.5a · The live assertions this panel carries</div>
+<div class="panel">
+  <div class="obs-banner" style="margin-bottom:12px" id="obsBreadth"></div>
+  <div id="obsGuards"></div>
+</div>
+
+<div class="subhead">2.5b · What it deliberately does not do</div>
+<div class="panel">
+  <table><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody id="obsDoesNot"></tbody></table>
+</div>
+<h2 id="sec-2-6">2.6 · The elite channel — Leg 2, one column built and nothing claimed</h2>
+<div class="note" style="margin-top:0;max-width:980px">Leg 2 asks whether there are more credentialed aspirants than there are positions to absorb them, and whether the surplus stays unabsorbed. It is the leg that would decide whether stored pressure <b>converts</b>. It has read <b>unpopulated</b> for four weeks, because it was specified as one instrument doing two jobs — a historical ratio that carries the falsifier, and a live reading of the queue — and neither could be built, so it was reported as <i>thin</i> in every summary.</div>
+<div class="note" style="max-width:980px">This panel changes that in the only honest way available. It puts the <b>numerator</b> on the board: three credential series, 18, 45 and 45 points, fetched from the NCES Digest and computed at build time, so no figure here is typed. It does <b>not</b> publish a ratio, a band or a stage, and the leg still reports <b>unpopulated</b> — because a numerator with no denominator and no absorption term is a trajectory of civilisation, and level always rises.</div>
+<div class="obs-banner warn" id="l2Banner">Unpopulated — the leg has a numerator and nothing else. The v2 specification requires two complete channels (numerator, statutory denominator, absorption) before Leg 2 reads at all. Two of the three terms are unbuilt and are named below.</div>
+
+<div class="grid3" style="margin-top:10px" id="l2Cards"></div>
+
+<div class="subhead">2.6a · The three numerator channels — degrees conferred, US total</div>
+<div class="panel">
+  <table><thead><tr><th>Channel</th><th>First</th><th>Latest</th><th>Peak</th><th>Off peak</th><th>Trend / decade</th><th>Residual now</th></tr></thead><tbody id="l2ChanTable"></tbody></table>
+  <div class="note" id="l2ChanNote"></div>
+</div>
+
+<div class="subhead">2.6b · What is missing, named rather than implied</div>
+<div class="panel">
+  <table><thead><tr><th style="width:24%">Term</th><th style="width:10%">Status</th><th>What it would need</th><th>Why it matters</th></tr></thead><tbody id="l2Missing"></tbody></table>
+</div>
+
+<div class="subhead">2.6c · What this panel refuses to do</div>
+<div class="panel">
+  <table><thead><tr><th style="width:26%">Question</th><th style="width:8%">Answer</th><th>Why</th></tr></thead><tbody id="l2Refusals"></tbody></table>
+  <div class="note" id="l2SourceNote"></div>
+</div>
+</section>
+
+<section class="tab" id="tab-rec" role="tabpanel" aria-labelledby="tabbtn-rec" hidden>
+<div class="tabhead"><div class="tabnum">TAB 6</div><h2 class="tabtitle">The Record and the Ledger</h2><div class="tabkick">how the forecasts turned out, and every adjudication behind them</div></div>
+<h2>The record — how our forecasts have turned out</h2>
+<div class="secintro">
+  <p>This board makes calls with dates on them. Here is what happened to every one that has closed. <b>Fourteen have closed. Seven were right, seven were wrong — but of those seven, only one was contradicted by the world; five simply ran out of time unanswered, and one could not be measured.</b> They are listed together, misses first and nothing softened, because a record that only shows the wins is a marketing page. Open any row to see the condition that decided it, in the words it was written in before the outcome was known.</p>
+</div>
+<div id="recStrip"></div>
+<div class="rectablewrap"><div id="recBody"><div class="note" style="margin:12px">Loading…</div></div></div>
+<div class="note" id="recNote"><b>Three questions per call, not one.</b> <b>Event</b> asks whether the named thing happened — that is the only question a deadline can settle, and it is the one scored. <b>Mechanism</b> asks whether the chain of causes the card described actually ran; several cards failed the event while their mechanism fired, which is a different result from being wrong about the world. <b>Ended by</b> asks whether the call died because the world went the other way or because our own clock ran out — a card that expires unresolved is a MISS by rule, but it is not the same evidence as one the world contradicted.</div>
+<h2>The watch — the standing claims still open, and when each one expires</h2>
+<div class="secintro">
+  <p>The record above is what has closed. This is what is still open: <b>seventy-six conditions we have put on the record and are waiting on</b>, each carrying the date we stop waiting. They are the same kind of claim as a forecast card, and they are held to the same rule — a condition with no date is not a watch, it is permanent framing. Every open condition carries one, and the strip prints the nearest so the page cannot age in silence.</p>
+</div>
+<div class="panel">
+ <div class="wkpis" id="watchKpis"></div>
+ <div class="wtablewrap"><table><thead><tr><th style="width:52%">Condition</th><th style="width:12%">Priority</th><th style="width:16%">Expires</th><th class="num" style="width:20%">Days left</th></tr></thead><tbody id="watchBody"></tbody></table></div>
+ <div class="note" id="watchNote"></div>
+</div>
+<h2>6 · MGET wire ledger</h2>
+<details class="dr" id="ledwrap">
+  <summary><span class="cue">WIRE LEDGER</span><span class="lead" id="ledlead">Loading…</span><span class="small" id="ledmeta"></span></summary>
+  <div id="ledger"></div>
+</details>
+<div class="note">Not dropped. The ledger is the running record of what the wire said against each leg — every entry is a dated observation with a verdict, and it is the only place the model can be caught being wrong on a Tuesday. Collapsed by default because it is <span id="ledN">487</span> entries and grows by roughly ten a day, and <b>grouped by age</b> so an old entry can never pose as a new one: last 7 days, last 30, older. Twelve per group, newest first, with a count on every group header. Full run stays on the live board.</div>
+ <div class="note"><b>How to read a row.</b> The right-hand stamp is when it was filed. The label on the left is derived from the entry itself, not from the track name — <i>genre</i> is what the wire was carrying (oil, courts, media), <i>subject</i> is what the entry is about, and the NAME chip is a named actor only when the entry names one. The scraped track string is kept in the tooltip, where it cannot be read as a claim. Entries with no time filed show a date alone; an entry with no time is not a claim about the morning.</div>
+</section>
+
+<section class="tab" id="tab-ref" role="tabpanel" aria-labelledby="tabbtn-ref" hidden>
+<div class="tabhead"><div class="tabnum">TAB 7</div><h2 class="tabtitle">Reference</h2><div class="tabkick">dictionary, changelog, version, known gaps</div></div>
+<details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">7 · Data dictionary</h2><span class="foldcue"></span></summary>
 <div class="foldbody">
 <div class="panel">
-<p class="note" style="margin-top:0">The MGET legs were scored, but never against anything. This block takes every case in <code>/space/mget_control</code> (25), reads its four leg bands and its leg loads out of the case file, and sets them against <b>what actually happened in the window</b> — coded by hand into a <code>event_class</code> register with the basis stated per case, not inferred from the desk's own verdict and not from the model's score. Three fields are kept apart on purpose: <b>event</b> (what happened), <b>model score</b> (whether the desk's call held: 13 pass, 4 pass-on-class/miss-on-rupture, 2 strain, 1 pending, 1 open, 4 unclassified), and <b>leg bands</b> (what the instrument read). Mixing them is how a failed prediction becomes a passing one.</p>
+ <div class="note" style="margin-top:0;color:#c3d2e6">Every term this board uses in a way that is not ordinary English, plus where each number comes from. The provenance column replaces the old "what is real on this page" card: it answers the same question next to the thing it describes, instead of in a separate box you have to remember.</div>
+ <table style="margin-top:12px"><thead><tr><th style="width:22%">Term</th><th>What it means</th><th style="width:20%">Where it comes from</th></tr></thead><tbody id="dictBody"></tbody></table>
+</div>
 
-<table><thead><tr><th style="width:14%">Legs fired</th><th class="num">rupture</th><th class="num">P(rupture)</th><th class="barcell">rate</th><th>cases</th></tr></thead><tbody><tr><td class="num"><b>0</b> legs</td><td class="num">0/4</td><td class="num"><b>0%</b></td><td class="barcell"><div class="bar" style="width:1.2%"></div></td><td class="note" style="margin:0">pax-americana-1990-2000, post-war-settlement-1945-1970, sim-t1c-1993-year1-prediction, sim-t1c-1993-year1-verdict</td></tr><tr><td class="num"><b>1</b> legs</td><td class="num">1/9</td><td class="num"><b>11%</b></td><td class="barcell"><div class="bar" style="width:11.1%"></div></td><td class="note" style="margin:0">sim-t1-2017-aug-charlottesville, sim-t1-2017-jan-travel-ban, sim-t1-2017-may-comey, sim-t1-2017-oct-manafort-corker …</td></tr><tr><td class="num"><b>2</b> legs</td><td class="num">2/6</td><td class="num"><b>33%</b></td><td class="barcell"><div class="bar" style="width:33.300000000000004%"></div></td><td class="note" style="margin:0">british-fin-de-siecle-1890-1914, convergence-window-sept-2026, eastern-variant-china-full-leg-test, gilded-age-1870-1910 …</td></tr><tr><td class="num"><b>3</b> legs</td><td class="num">1/4</td><td class="num"><b>25%</b></td><td class="barcell"><div class="bar" style="width:25.0%"></div></td><td class="note" style="margin:0">crisis-2-civil-war, crisis-3-great-depression-wwii, crisis-4-millennial-awakening-chrysalis, western-sweep-2026-france</td></tr><tr><td class="num"><b>4</b> legs</td><td class="num">2/2</td><td class="num"><b>100%</b></td><td class="barcell"><div class="bar" style="width:100.0%"></div></td><td class="note" style="margin:0">crisis-1-american-revolution, western-sweep-french-revolution-1785</td></tr></tbody></table>
-<p class="note"><b>The curve is not monotonic.</b> Three legs fired gives 25% and two legs fired gives 33%, so counting legs is not a severity scale. The reason is in the next table: leg 2 fires on almost everything, including eras that ended quietly.</p>
-
-<h4 style="margin:18px 0 6px;font-size:13px;letter-spacing:.02em">Leg diagnostics — fire rate, and mean leg load by event class</h4>
-<div class="scroll"><table><thead><tr><th style="width:26%">Leg</th><th class="num">fires</th><th class="num">no rupture</th><th class="num">renewal</th><th class="num">external war</th><th class="num">civil war</th><th class="num">liberation</th><th class="num">open / current</th></tr></thead><tbody><tr><td><b>1</b> · complexity cap</td><td class="num">9/25 <span class="small">(36%)</span></td><td class="num">0.35</td><td class="num">0.95</td><td class="num">0.63</td><td class="num">0.95</td><td class="num">0.61</td><td class="num">0.86</td></tr><tr><td><b>2</b> · elite overproduction</td><td class="num">18/25 <span class="small">(72%)</span></td><td class="num">0.63</td><td class="num">0.95</td><td class="num">0.67</td><td class="num">0.95</td><td class="num">0.74</td><td class="num">0.82</td></tr><tr><td><b>3</b> · enclosure mutation</td><td class="num">10/25 <span class="small">(40%)</span></td><td class="num">0.28</td><td class="num">0.95</td><td class="num">0.61</td><td class="num">0.95</td><td class="num">0.67</td><td class="num">0.84</td></tr><tr><td><b>4</b> · vanguard alignment</td><td class="num">4/25 <span class="small">(16%)</span></td><td class="num">0.18</td><td class="num">0.08</td><td class="num">0.30</td><td class="num">0.50</td><td class="num">0.74</td><td class="num">0.27</td></tr></tbody></table></div>
-<p class="note"><b>Leg 2 fires in 72% of all cases and 9 of 14 no-rupture cases.</b> A field that is always high carries no information: the credential-surplus level has been elevated since the 1970s, so a level test measures <i>modernity</i>, not <i>excess</i>. It needs a deviation from trend, not a threshold. <b>Leg 4 is the only leg that separates the outcome</b> — 0.55 mean load on rupture cases against 0.18 on no-rupture — and it is the only leg that reads quiet in the two quiet eras (post-war settlement, 1933).</p>
-
-<h4 style="margin:18px 0 6px;font-size:13px;letter-spacing:.02em">Leg 4 as the selector, among cases with three or more legs fired</h4>
-<table><thead><tr><th style="width:16%">Leg 4 band</th><th class="num">n</th><th class="num">rupture</th><th class="num">P</th><th>outcomes</th></tr></thead><tbody><tr><td><b>fired</b></td><td class="num">2</td><td class="num">2/2</td><td class="num"><b>100%</b></td><td class="note" style="margin:0">liberation</td></tr><tr><td><b>elevated</b></td><td class="num">1</td><td class="num">1/1</td><td class="num"><b>100%</b></td><td class="note" style="margin:0">civil_war</td></tr><tr><td><b>quiet</b></td><td class="num">2</td><td class="num">0/2</td><td class="num"><b>0%</b></td><td class="note" style="margin:0">open, renewal</td></tr></tbody></table>
-<p class="note">Three of three cases with leg 4 fired or elevated ruptured; two of two with leg 4 quiet did not. n is 5, so this is a hypothesis with a 100% hit rate, not a rate. Two counter-cases are already visible and are printed rather than smoothed: <b>Glorious Revolution 1678</b> is a rupture with one leg fired, leg 4 alone, which is the strongest single piece of support for the selector; <b>1914</b> ruptured into external war with leg 4 low, which is the strongest single piece against it.</p>
-
-<h4 style="margin:18px 0 6px;font-size:13px;letter-spacing:.02em">What this changes in the model</h4>
-<p class="note" style="margin-top:0">The four legs are not four of the same thing, and scoring them the same way is the defect this table exposes. <b>Legs 1–3 are pressure</b> — continuous state variables, chronically elevated in any late-modern society, useful as an index of strain and useless as a classifier. <b>Leg 4 is conversion</b> — the variable that decides whether stored pressure discharges into a rupture or vents as reform. Turchin's own structure has the same asymmetry: elite overproduction is a slow structural trend across whole centuries, while elite disunity and legitimation failure are what cluster at the break. From this build the legs are scored separately: a <b>pressure index</b> (mean of legs 1–3, continuous, no threshold claims) and a <b>conversion read</b> (leg 4 band). Case-level falsifier: if leg 4 quiet cases begin rupturing as the 2026 window resolves, the selector is dead and the legs revert to a single pooled score.</p>
-<p class="note"><b>What is still missing.</b> Only 6 of 25 cases are ruptures, and the control set is not a random sample — it is the cases the desk chose to run, which over-weights crises it found interesting. The base rates above are base rates <i>of this panel</i>, not of history. Filling that needs quiet windows drawn on a rule (every fifth year, say) rather than on interest, which needs series for legs 1–3 that go back far enough — the leg 1 and leg 2 external series start in 1948 and 2000 respectively, so anything before 1948 is being scored off desk judgement, and the table says so by leaving the loads blank where the case file has no score.</p>
+<div id="drill" class="drill hidden" role="dialog" aria-modal="false" aria-labelledby="drillTitle">
+ <header><b id="drillTitle">Evidence</b><span class="small" id="drillMeta"></span><span class="x" id="drillX" role="button" tabindex="0" aria-label="Close">✕</span></header>
+ <div class="body" id="drillBody"></div>
 </div>
 </div>
 </details>
-
-
-<details class="fold"><summary>
-<h3 class="subhead" style="margin-top:22px">3.8 · The panel is an S&amp;H panel — and that changes what it can prove <span class="tag t-state">new, 2026-11-06</span></h3><span class="foldcue"></span>
-</summary>
-<div class="foldbody">
-<div class="panel">
-<p class="note" style="margin-top:0">Correction to 3.7. The 25 control cases were not picked for being interesting crises; they were drawn from the <b>Strauss &amp; Howe saeculum calendar</b>, which is the thing the whole apparatus exists to test. That is a stronger bias than interest, and a different one: the cases were selected <i>on the theory's own prediction of when regimes break</i>. Twenty-two of twenty-five map onto a turning, and every canonical Fourth Turning in the Anglo-American sequence is present (1773–94, 1860–65, 1929–46, 2008–). So the P(rupture) column in 3.7 is partly a property of the inclusion rule, not a finding about history. A panel built from a crisis list will find crises.</p>
-<p class="note">What the panel <i>can</i> do is the thing worth doing. Selection was on S&amp;H's window, <b>not</b> on the leg readings — so any discrimination the legs achieve <i>inside</i> a predicted crisis window is not contaminated by how the cases were chosen. That is the one non-circular test available here, and it is the test MGET has to pass to earn a place beside S&amp;H rather than under it.</p>
-
-<table><thead><tr><th style="width:30%">S&amp;H reading of the window</th><th class="num">n</th><th class="num">regime-level rupture</th><th class="num">no regime break</th><th>verdict on S&amp;H</th></tr></thead><tbody>
-<tr><td><b>Fourth Turning (full window)</b></td><td class="num">7</td><td class="num">4</td><td class="num">3</td><td class="note" style="margin:0">liberation ×3 (1776, 1789, 1688), civil war ×1 (1861); renewal 1933–46 and two open</td></tr>
-<tr><td>sub-windows <i>inside</i> the 2008– Fourth Turning</td><td class="num">8</td><td class="num">0</td><td class="num">8</td><td class="note" style="margin:0">by construction — month/year windows cannot rupture a regime</td></tr>
-<tr><td>non-crisis turnings (High / Awakening / Unraveling)</td><td class="num">7</td><td class="num">1</td><td class="num">6</td><td class="note" style="margin:0">the one is 1914, a boundary year, and it discharged <i>abroad</i></td></tr>
-<tr><td>off-calendar (1517, 1848, China)</td><td class="num">3</td><td class="num">1</td><td class="num">2</td><td class="note" style="margin:0">1517 discharges as confessional war; 1848 is a European crisis the Anglo calendar does not name</td></tr>
-</tbody></table>
-<p class="note"><b>S&amp;H's own record on this panel:</b> four canonical Fourth Turnings, four regime-level events, but only two replaced the regime (1776, 1861) — 1929–46 rebuilt the guardrails and kept the form, and two parallels (Brittany, 1688) resolved without a break. The calendar called the <i>timing</i> well and the <i>severity</i> loosely. Non-crisis windows stayed quiet except at a boundary year. That is a real hit on "crisis windows cluster regime stress," and it is silent on whether the cycle exists, because the non-crisis windows were also chosen by the desk rather than by rule.</p>
-
-<h4 style="margin:18px 0 6px;font-size:13px;letter-spacing:.02em">The non-circular test: do the legs discriminate inside a predicted crisis?</h4>
-<table><thead><tr><th style="width:34%">mean leg load, Fourth-Turning cases only</th><th class="num">leg 1</th><th class="num">leg 2</th><th class="num">leg 3</th><th class="num">leg 4</th></tr></thead><tbody>
-<tr><td><b>ruptured at regime level</b> (n=4)</td><td class="num">0.69</td><td class="num">0.79</td><td class="num">0.74</td><td class="num"><b>0.68</b></td></tr>
-<tr><td><b>did not</b> (n=9, incl. sub-windows)</td><td class="num">0.43</td><td class="num">0.76</td><td class="num">0.36</td><td class="num"><b>0.21</b></td></tr>
-<tr><td><i>same, full windows only</i></td><td class="num">0.87</td><td class="num">0.87</td><td class="num">0.87</td><td class="num">0.68 vs <b>0.17</b></td></tr>
-</tbody></table>
-<p class="note"><b>Legs 1–3 carry no information inside a crisis window.</b> 1929–46 and 2026 both read 0.95 / 0.95 / 0.95 on pressure, and one renewed while the other is open; the sub-windows sit at the same pressure level as the ruptures. Pressure is a property of the era, not of the resolution. <b>Leg 4 is the entire signal</b>: 0.68 among crises that broke the regime, 0.17–0.21 among those that did not, and the only leg that reads low in 1929–46 (0.08) — the crisis that rebuilt the guardrails instead of the regime.</p>
-<p class="note"><b>Two live calls fall out of this, both falsifiable.</b> (1) <b>France 2026</b> sits in its own Fourth Turning with leg 4 at 0.27 — quiet. The read is that the Fifth Republic survives the current crisis in institutional form, whatever happens to the government. (2) <b>The 2008– window</b> has leg 4 unparsed at the window level and elevated in three of eight sub-windows, never fired. The read is a regime-level rupture before 2029 only if leg 4 climbs into the fired band; on the current panel that has happened in the American Revolution and the French Revolution and nowhere else. If the window closes with leg 4 never fired and the regime nonetheless breaks, the leg-4 selector is dead.</p>
-<p class="note"><b>The limit, stated plainly.</b> This panel cannot test whether turnings exist. Testing S&amp;H requires windows drawn by rule without reference to the calendar — a fixed-year draw (every fifth year, say) scored blind, plus S&amp;H's own non-crisis predictions as matched controls. Until that exists, the honest claim is narrow: <i>within windows S&amp;H named as crises, a leg-4 reading separates the ones that resolved the regime question from the ones that did not.</i> That is a claim about a supplement to the theory, not a proof of the theory.</p>
-</div>
-</div>
-</details>
-
-
-<details class="fold"><summary>
-<h3 class="subhead" style="margin-top:22px">3.9 · The blind draw — what the calendar is actually worth <span class="tag t-state">working tool, 2026-11-06</span></h3><span class="foldcue"></span>
-</summary>
-<div class="foldbody">
-<div class="panel">
-<p class="note" style="margin-top:0"><b>The test that was missing.</b> 3.8 could only test discrimination <i>inside</i> windows S&amp;H named. This section tests the naming itself, on a panel the calendar had no hand in selecting: <b>every 5th year from 1690 to 2020, forward 10-year window, per polity</b> — 272 windows across the US, UK, France and Germany. Rule fixed before events were coded; the draw is blind, the event coding is desk work and is shown in full so it can be attacked.</p>
-<p class="note"><b>Rupture</b> means replacement or reconstitution of the constitutional order — independence, a new constitution, a change of sovereign form. Not a change of government, not a change of party. 20 events: US 3, UK 2, France 10, Germany 5. Six further windows carry a constitutional mutation with the form retained (1832 and 1911 UK, 1933 US) and are coded <i>not rupture</i>.</p>
-
-<table><thead><tr><th style="width:34%">panel</th><th class="num">crisis windows</th><th class="num">other windows</th><th class="num">risk ratio</th><th class="num">Fisher p</th></tr></thead><tbody>
-<tr><td><b>Anglo (US+UK), Anglo calendar</b> — the theory's own domain</td><td class="num">7/50 = 14%</td><td class="num">1/86 = 1%</td><td class="num">12.0</td><td class="num">0.004</td></tr>
-<tr><td>US alone</td><td class="num">6/25 = 24%</td><td class="num">0/43 = 0%</td><td class="num">—</td><td class="num">0.002</td></tr>
-<tr><td>UK alone</td><td class="num">1/25 = 4%</td><td class="num">1/43 = 2%</td><td class="num">1.7</td><td class="num">1.00</td></tr>
-<tr><td>France alone</td><td class="num">9/25 = 36%</td><td class="num">11/43 = 26%</td><td class="num">1.4</td><td class="num">0.41</td></tr>
-<tr><td>Germany alone</td><td class="num">6/25 = 24%</td><td class="num">6/43 = 14%</td><td class="num">1.7</td><td class="num">0.33</td></tr>
-</tbody></table>
-<p class="note"><b>Those numbers are inflated and the inflated part is mine.</b> With a 5-year stride on 10-year windows each event is counted twice, so 272 windows contain only 20 events and the p-values treat overlapping windows as independent. Correcting that properly — a permutation test that places each polity's actual number of rupture years at random in 1680–2025 and asks how often as many land inside a crisis window — gives the honest figure:</p>
-<table><thead><tr><th style="width:52%">permutation test on event years, 40,000 draws</th><th class="num">observed</th><th class="num">null mean</th><th class="num">p</th></tr></thead><tbody>
-<tr><td>Rupture years falling inside an S&amp;H crisis window (5 windows cover 25% of the timeline)</td><td class="num"><b>9/20 (45%)</b></td><td class="num">5.1/20 (25%)</td><td class="num">0.048</td></tr>
-<tr><td>Distinct decade containing ruptures in 3 polities at once (clustering)</td><td class="num">3 (1940s)</td><td class="num">—</td><td class="num">0.48</td></tr>
-</tbody></table>
-<p class="note"><b>Read that carefully. The calendar is worth about 1.8×, and it is worth it on 20 events.</b> Not 12×: that was the overlap artefact. 45% of Western regime ruptures since 1680 fall inside one of five S&amp;H crisis windows covering a quarter of the calendar. Real, modest, and at the edge of significance on this sample. <b>The clustering claim fails outright</b> — ruptures do not bunch across polities beyond chance except in the 1940s, so "the West enters its crisis together" is not supported by this coding, and the deck should stop implying it.</p>
-<p class="note"><b>Scope holds.</b> The signal is Anglo. France and Germany show no timing effect (p 0.41, 0.33) — which is what S&amp;H actually claim: a British-American saeculum, not a Western one. That is a confirmation of the theory's boundary, and it means every parallel drawn from 1789, 1848 or 1933 Germany is analogy, not theory. Cite it as analogy or drop it.</p>
-<p class="note"><b>Power, stated so nobody over-reads it.</b> With 20 events and 25% calendar coverage, this panel can detect an effect around 2×. A true enrichment of 1.5× would come back null. So the honest conclusion is bounded in both directions: <i>the calendar's timing edge is not large, and this panel cannot rule out that it is real.</i> To do better needs more polities with older continuous constitutional records, or a longer window with better event coding — not more analysis of these 20.</p>
-
-<h4 style="margin:20px 0 6px;font-size:13px;letter-spacing:.02em">"X happened at every turning" — the signature, and where we are now</h4>
-<p class="note">Twelve features coded across all four canonical Fourth Turnings. All twelve are present in all four. The current window scores nine live and three partial.</p>
-<table><thead><tr><th style="width:23%">feature</th><th style="width:34%">at every turning</th><th style="width:9%" class="num">now</th><th>current reading</th></tr></thead><tbody>
-<tr><td><b>Elite factional split</b></td><td>Leisler vs Andros; patriot vs loyalist gentry; sectional elite breach; business elite vs New Deal</td><td class="num" style="color:var(--red)">live</td><td>Dhillon exit 11-05; Rubio succession fight with two poles; Vance breaking with Trump on Israel</td></tr>
-<tr><td><b>Contested succession</b></td><td>1688 succession; charter revocation; 1860 election then secession; 1932 election and court fights</td><td class="num" style="color:var(--red)">live</td><td>Alaska vote-transfer demand; Mississippi no-recount; California ballots rejected in hours; rigged-election narrative at profile level</td></tr>
-<tr><td><b>Executive self-extension</b></td><td>Dispensing power and Dominion; Coercive Acts; habeas suspension; court-packing and third term</td><td class="num" style="color:var(--red)">live</td><td>Texas emergency-powers strip and senate-rules strip; election-infrastructure memo; monument legacy act</td></tr>
-<tr><td><b>Purge and loyalty test</b></td><td>Andros officials ousted; loyalist expropriation; loyalty oaths; HUAC and internment</td><td class="num" style="color:var(--red)">live</td><td>Chaplaincy purge; GFO slot cut; officer removals; denaturalisation push; Detachment 201</td></tr>
-<tr><td><b>Press restriction</b></td><td>Licensing under Andros; loyalist presses shut; telegraph control; OWI</td><td class="num" style="color:var(--red)">live</td><td>White House media ban; press-ban injunction; pool restrictions</td></tr>
-<tr><td><b>New mobilisation medium</b></td><td>Print and coffee house; committees of correspondence; telegraph and cheap press; radio and newsreel</td><td class="num" style="color:var(--red)">live</td><td>AI-generated text at profile scale; ranked feed producing local micro-narratives within 24h</td></tr>
-<tr><td><b>Armed non-state formation</b></td><td>Bacon's men; Minutemen; guerrillas and Klan; Bund and strike violence</td><td class="num" style="color:var(--red)">live</td><td>Armed private postal guards; ICE-adjacent contractors; masked federal columns</td></tr>
-<tr><td><b>Territorial question</b></td><td>Frontier charters; Quebec Act and western lands; the territories; Pacific empire</td><td class="num" style="color:var(--red)">live</td><td>Alaska transfer demand as institutional carrier; Greenland annexation track</td></tr>
-<tr><td><b>Migration surge</b></td><td>Huguenot and frontier refugees; loyalist flight; contraband camps; Dust Bowl</td><td class="num" style="color:var(--red)">live</td><td>ICE enforcement deaths; LPR detention; deportation programme timed to elections</td></tr>
-<tr><td><b>External war</b></td><td>King William's War; French alliance; blockade; Pearl Harbor</td><td class="num" style="color:var(--amber)">elev</td><td>Iran decision window open; boat strikes; Hormuz routing; base-damage leak</td></tr>
-<tr><td><b>Fiscal strain</b></td><td>Colonial war debt; Continental finance; Confederate inflation; debt deflation</td><td class="num" style="color:var(--amber)">part</td><td>Capex unwind read as theme not macro; datacenter repricing; 10y-6% watch open</td></tr>
-<tr><td><b>Currency or debt repudiation</b></td><td>Paper money; Continental repudiation; Confederate collapse; gold confiscation</td><td class="num" style="color:var(--amber)">part</td><td>SPR runway as war bridge; reserve rotation; no domestic repudiation event</td></tr>
-</tbody></table>
-<p class="note"><b>The signature is saturated and that is the one thing it cannot tell you.</b> Twelve of twelve live is what a crisis window looks like by construction — these features were chosen because they appear in every turning, so of course 2026 has them; 2026 is inside a turning. This table is a <b>necessary-condition checklist</b> for the desk: it says the window is real in the sense that the conditions for resolution are assembled. It says nothing about which way it resolves. The resolution question still runs on leg 4, which sits at <b>elevated, not fired</b>: elite fracture is visible and public, but no faction has fused with a command apparatus. That is the gap between 1776 and 1929–46 in 3.8, and it is the single number to watch.</p>
-<p class="note"><b>What this tool will not do.</b> It will not call the outcome. On the record from 3.8 and 3.9 together: the calendar's timing edge is 1.8× and Anglo-scoped; the legs discriminate only through leg 4; the signature detects that a window is open and cannot rank resolutions. Anything stronger than that is being supplied by the analyst, not the instrument — and the instrument is now precise enough that a claim it cannot carry should be marked as a judgment call in the prose.</p>
-</div>
-</div>
-</details>
-
-
-<details class="fold"><summary>
-<h3 class="subhead" style="margin-top:22px">3.10 · Pre-registered replication — and it does not replicate <span class="tag t-state">2026-11-06, run</span></h3><span class="foldcue"></span>
-</summary>
-<div class="foldbody">
-<div class="panel">
-<p class="note" style="margin-top:0"><b>Rule frozen before coding</b> (<a href="../../MGET/prereg-replication.json" style="color:var(--blue)">prereg-replication.json</a>): four settler polities (Canada, Australia, New Zealand, Ireland) plus deeper English time 1485–1688. Same rupture definition as 3.9, contentious cases deliberately excluded (EEC 1973, Brexit 2020) so the omission cannot inflate the count.</p>
-<table><thead><tr><th style="width:40%">panel</th><th class="num">in window</th><th class="num">null</th><th class="num">RR</th><th class="num">p</th></tr></thead><tbody>
-<tr><td><b>Deep English time</b> 1534–1688</td><td class="num">5/8 = 63%</td><td class="num">32%</td><td class="num">1.96</td><td class="num">0.075</td></tr>
-<tr><td><b>Settler replication</b> CA/AU/NZ/IE</td><td class="num">2/13 = 15%</td><td class="num">12.3%</td><td class="num">1.25</td><td class="num">0.49</td></tr>
-<tr><td>Anglo core pooled (US+UK)</td><td class="num">8/11 = 73%</td><td class="num">—</td><td class="num">—</td><td class="num">0.002</td></tr>
-<tr><td>Continental pooled (FR+DE)</td><td class="num">5/11 = 45%</td><td class="num">—</td><td class="num">—</td><td class="num">0.007</td></tr>
-</tbody></table>
-<p class="note"><b>Result: half replicates, half does not.</b> Deep English time lands at <b>1.96×, p=0.075</b> — same effect size as 3.9, independent events. The settler Anglosphere comes back <b>2/13 against 1.6 expected</b>. Canada 1867, Ireland 1922, and nothing in Australia or New Zealand.</p>
-<p class="note"><b>Read the settler null carefully, because it cuts both ways.</b> 13 events at 12% coverage detects a 3× effect only 57% of the time and a 2× effect just 19% of the time. The 90% interval on the risk ratio is <b>0.23–3.33</b>. So this is <i>absence of evidence</i>: it excludes a large settler effect and cannot exclude a 1.8× one. It is not a refutation. But the 3.9 result in the US rested on 6/25 against 0/43 — and the settler world, with equally good records and no author bias toward the conclusion, produced nothing.</p>
-<h4 style="margin:20px 0 6px;font-size:13px">The finding that matters more than any p-value</h4>
-<p class="note"><b>Every canonical window is drawn around an English or American rupture.</b> Codable check: the Glorious Revolution window 1675–1704 brackets 1688; the American window 1773–1794 brackets 1776 and 1787; the Civil War window 1860–1865 brackets 1861. Four more — Roses 1459–87, Reformation 1517–47, Armada 1580–1603, Puritan 1640–60 — bracket 1485, 1534, 1603 and 1649/1660. In other words <b>inside English history there is no clean test available at all</b>: the calendar was built from the events, so "the events fall in the windows" is close to definitional. The only windows in the entire system that were not fitted to the polity being tested are the ones the settler polities fall outside of.</p>
-<p class="note"><b>And the continental p-values are an artefact, not a result.</b> Hold France's events fixed and move only the year its clock starts: RR 2.44 from 1680, 3.95 from 1789, 3.52 from 1815, <b>5.74 from 1871</b>. The significance level is being set by an arbitrary span choice. A test that swings that far on an input nobody measured is not ready to carry weight — that part is my tool being wrong, and it is the honest reason to distrust 3.9's 0.048 as well.</p>
-<p class="note"><b>Verdict.</b> This is now a hypothesis problem more than a tool problem. The calendar reliably describes the world it came from and does not extend beyond it. The tool is fine; the instrument is answering a question that was partly built into it. Usable position: <i>the saeculum is a periodisation of Anglo-American history that has not survived its first out-of-sample test.</i> It remains a legitimate framing device and a legitimate hypothesis; it is not yet a predictor, and the board must stop presenting its timing as confirmed.</p>
-</div>
-</div>
-</details>
-
-<div class="note">Sections 4, 5 and 7 are reference material — coverage, registers and the data dictionary — so they sit folded. Open one when a term or a dial needs explaining.</div>
-<details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">4 · Institutional coverage — where the dial set has holes</h2><span class="foldcue"></span></summary>
-<div class="foldbody">
-<div class="panel">
- <div class="note" style="margin-top:0;color:#c3d2e6">Eight dials was not a list of institutions, it was a list of <b>the ones that happened to be scored</b>. Audited against four admission rules, and the audit found real gates and real capture targets missing from the set:</div>
- <table style="margin-top:10px"><thead><tr><th style="width:20%">Rule</th><th>Test</th></tr></thead><tbody>
-  <tr><td><b>R1 · Gate</b></td><td>Does it sit astride a decision another actor must clear to complete a transfer of function? A gate is a veto, not an opinion.</td></tr>
-  <tr><td><b>R2 · Capture target</b></td><td>Would its compliance decide whether an enforcement action actually lands on the street, or whether a claim can be published at all?</td></tr>
-  <tr><td><b>R3 · Not already inside a dial</b></td><td>Sub-components do not get their own dial. The bar is not the courts; the accreditation office is not the university.</td></tr>
-  <tr><td><b>R4 · Scoreable</b></td><td>Can a hand-set score be defended at the monthly review from public observables? If you cannot name the observable, it is a mood, not a dial.</td></tr>
- </tbody></table>
- <table style="margin-top:18px"><thead><tr><th style="width:22%">Candidate</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th><th>Verdict</th></tr></thead><tbody id="gapBody"></tbody></table>
- <div class="note" id="gapNote"></div>
-</div>
-<div class="panel" style="margin-top:10px">
- <h3>The series break nobody would notice</h3>
- <div class="note" style="margin-top:4px;color:#c3d2e6">Adding dials changes the mean by arithmetic, not by news. Media at 84, State Governments at 70, Local Law Enforcement at 74 and Arts and Expression at 83 take the set from 8 to 12: the <b>mean moves 78 → 78</b> (627 ÷ 8 = 78.4; 938 ÷ 12 = 78.2 — it rounds back to the same integer), while <b>dials at Critical falls from 5 of 8 to 7 of 12</b>, or 63% to 58%. Nothing got calmer and nothing got worse. Two Warning dials diluted the share; one further Critical dial restored part of it.
- <div class="note"><b>Rule adopted:</b> every reading stores its set version (<code>8-dial-2026-10</code> → <code>12-dial-2026-11</code>) and no mean or Critical share is ever compared across a set change. A mean published without a set version is a FAIL at the gate. The twelve-dial set is the baseline from today; every future addition is a dated recalibration, never a quiet append.</div>
- </div>
-</div>
-
-<div class="panel" style="margin-top:10px">
- <h3>What the audit could not have found, and how Arts got in</h3>
- <div class="note" style="margin-top:4px;color:#c3d2e6">The candidate list above was generated by a frame, and the frame had a bias: every name on it holds either a <b>formal veto</b> (a court, a certification, a governor's Guard authorisation) or a <b>licence</b> (a broadcast authorisation, an accreditation, an appropriation). Institutions whose power is <b>legitimation rather than procedure</b> — a stage, a museum, a schedule, a canon — hold neither, so R1 failed them on the way in and the audit never reached the question of whether they matter.
- <div class="note">Arts and Expression was not found by the audit. It was named, and it had to be, because the case is already in the record and none of it is speculative: a federal court refused to inscribe the president's name on the Kennedy Center, holding that Congress holds naming authority; <b>the board he controls voted to shut the building hours later</b>, citing a structural emergency and a $23M deficit, with the stated remedy being his name on the facade to secure promised funding; fencing went up the next day and a sworn declaration describes a forklift running into the pillars; the $257M congressionally approved renovation was linked publicly to "recognition." Judge Cooper then imposed thirty days' notice before demolition plus a sworn status report. That is a captured flagship, a conditioned money valve, and an executive in open compliance-and-continue around an expressive institution — scored <b>83, Critical</b>, below Civil Service at 90 and Education at 86, above the courts at 81.</div>
- <div class="note"><b>What keeps it under 90:</b> the naming ruling held; the notice order is live; Rep. Beatty's suit is active; no endowment statute has been rewritten; and no artist-visa or grant-conditioning campaign appears anywhere in the record. The dial scores a captured flagship, not a purged field. <b>What would move it down:</b> the renovation money released without a naming condition, or the building reopened on court order with the name struck. <b>What would move it up:</b> the first grant or visa denial tied to the content of a work.</div>
- <div class="note"><b>Gate rule adopted:</b> a candidate list must contain at least one institution whose function is legitimation, not procedure. Without that line, the audit will always return the institutions that issue permissions and never the ones that issue meanings.</div>
- </div>
-</div>
-</div>
-</details>
-
 <details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">5 · Registers — what each pile can and cannot tell you</h2><span class="foldcue"></span></summary>
 <div class="foldbody">
 <div class="panel">
@@ -933,35 +912,35 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </div>
 </div>
 </details>
-
-<h2>6 · MGET wire ledger</h2>
-<details class="dr" id="ledwrap">
-  <summary><span class="cue">WIRE LEDGER</span><span class="lead" id="ledlead">Loading…</span><span class="small" id="ledmeta"></span></summary>
-  <div id="ledger"></div>
-</details>
-<div class="note">Not dropped. The ledger is the running record of what the wire said against each leg — every entry is a dated observation with a verdict, and it is the only place the model can be caught being wrong on a Tuesday. Collapsed by default because it is <span id="ledN">487</span> entries and grows by roughly ten a day, and <b>grouped by age</b> so an old entry can never pose as a new one: last 7 days, last 30, older. Twelve per group, newest first, with a count on every group header. Full run stays on the live board.</div>
- <div class="note"><b>How to read a row.</b> The right-hand stamp is when it was filed. The label on the left is derived from the entry itself, not from the track name — <i>genre</i> is what the wire was carrying (oil, courts, media), <i>subject</i> is what the entry is about, and the NAME chip is a named actor only when the entry names one. The scraped track string is kept in the tooltip, where it cannot be read as a claim. Entries with no time filed show a date alone; an entry with no time is not a claim about the morning.</div>
-
-<details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">7 · Data dictionary</h2><span class="foldcue"></span></summary>
-<div class="foldbody">
+<h2>Model updates</h2>
 <div class="panel">
- <div class="note" style="margin-top:0;color:#c3d2e6">Every term this board uses in a way that is not ordinary English, plus where each number comes from. The provenance column replaces the old "what is real on this page" card: it answers the same question next to the thing it describes, instead of in a separate box you have to remember.</div>
- <table style="margin-top:12px"><thead><tr><th style="width:22%">Term</th><th>What it means</th><th style="width:20%">Where it comes from</th></tr></thead><tbody id="dictBody"></tbody></table>
+ <div class="note">Nothing was deleted from the record: the thesis pile is still counted, the wire ledger is still here, and the forecast register still scores in public. What was deleted is one card that explained the page to itself.</div>
+<div class="panel">
+ <h3 style="margin-top:0">What we learned from the old model</h3>
+ <p style="margin:8px 0 0;font-size:14.5px;line-height:1.62;color:#dbe5f2">Version 1 of this board was built on a thesis and it presented its readings as measurements. Running it in public killed one of its load-bearing claims and demoted two more, and the honest thing to do with that is say it on the front page rather than bury it in a change log. <b>The turning-window calendar does not survive its first out-of-sample test</b> — it stays on the board as framing and a live hypothesis, no longer as a confirmed timing instrument. <b>The continental-windows claim is withdrawn</b>, because the check that was supposed to validate the calendar independently turned out to be measuring an artefact. <b>Window independence is refuted</b>: inside English history a window that brackets an event is close to a definition, not a discovery. Two things were rebuilt rather than dropped — legs 1 and 2 now run on external baselines instead of hand-set anchors, and the docking test gives leg 4 a real kill condition. What all of it bought is a board that can say where it is blind instead of quietly filling the gap.</p>
+ <div class="note"><b>The full record is at the foot of the page</b>, collapsed: <a href="#0" style="color:var(--blue)">section 9 &mdash; the belief ledger</a>, with every claim, the test that moved it, the dated verdict, and the snapshots of what the board looked like before each structural change.</div>
 </div>
 
-<div id="drill" class="drill hidden" role="dialog" aria-modal="false" aria-labelledby="drillTitle">
- <header><b id="drillTitle">Evidence</b><span class="small" id="drillMeta"></span><span class="x" id="drillX" role="button" tabindex="0" aria-label="Close">✕</span></header>
- <div class="body" id="drillBody"></div>
 </div>
+<h2 class="grp">Known gaps — what the instrument cannot see</h2>
+<div class="panel">
+ <div class="note" style="margin-top:0;color:#c3d2e6">Every leg prints its own blind spot where the reading is made. Collected here so that "where is this board blind?" has one answer instead of seven. <b>A gap listed here is not a caveat added afterwards — it is the boundary of the instrument, written before the reading was taken.</b></div>
+ <table style="margin-top:12px"><thead><tr><th style="width:13%">Leg</th><th style="width:28%">What it measures</th><th>What it cannot see</th></tr></thead><tbody>
+  <tr><td><b>M</b></td><td>Cost of the base — Brent, gasoline, diesel, weekly</td><td>Whether the cost is <i>afforded</i>. A price series shows transmission, not household capacity: no income, savings or credit denominator sits under it, and M divides by a June baseline the desk chose. Also blind to food and fertiliser, which the leg's own text names.</td></tr>
+  <tr><td><b>G</b></td><td>Institutional withdrawals of standing; the institutional pressure stock</td><td>Whether a withdrawal is <i>refusal</i> or <i>housekeeping</i>. G codes dated public acts; it cannot see the internal decision, nor the institution that declines silently. Counter-events exist but the split is thin.</td></tr>
+  <tr><td><b>E</b></td><td>Recorded state enforcement events per hundred journal entries</td><td>Events the machine did not record and events the state did not publicise. The denominator is the desk's own recording rate, so E moves when the recording moves, and it cannot separate more illegal action from more willing courts.</td></tr>
+  <tr><td><b>T</b></td><td>The phase clock; vanguard docking D1–D4</td><td>Everything between the acts. T counts dated docks, so slow erosion that never produces an act reads as absent. The 14 docking cases were drafted by someone who knew the outcomes — 7 of 7 separation on a specification built around its own answers is a warning, not a result.</td></tr>
+  <tr><td><b>Legs 1–3</b></td><td>Complexity cap, elite overproduction, fence share</td><td>Leg 1 rests on an annualised estimate with a definitional break underneath it. Leg 2's rate means nothing until exits are coded by type. Leg 3 is one observation on 6 of 9 firms. The register's own line: <b>4 of 4 instrumented, 2 of 4 thin</b>.</td></tr>
+  <tr><td><b>Absorption</b></td><td>Specimens coded per week, with direction and composition</td><td>A corpus with one sampler. Composition is now printed beside velocity so a demand-driven spike cannot be read as a supply-side campaign, but the sampler is still the desk.</td></tr>
+  <tr><td><b>The calendar</b></td><td>Windows, as framing</td><td>Its first out-of-sample test returned 2 of 13 events against 1.6 expected. It is not a predictor and its timing is not presented as confirmed. Any panel ranking the present against a historical turning inherits this.</td></tr>
+ </tbody></table>
 </div>
-</details>
-
-
 
 <h2>8 · Change log</h2>
 <div class="note" style="margin-top:0">Every build that changed a reading, a claim or a panel's meaning, newest first — 28 entries. This is the audit trail rather than board content, so it is folded: open it when you want to know what moved and why.</div>
 <details class="fold" id="changelog"><summary><h3 class="subhead" style="margin:0">8.1 · Full change log — 29 entries, newest first</h3><span class="foldcue"></span></summary>
 <div class="scroll"><table><thead><tr><th style="width:11%">Date</th><th style="width:13%">Version</th><th>What changed</th></tr></thead><tbody>
+<tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-04</td><td style="white-space:nowrap;vertical-align:top"><b>v5.0.0-preview</b></td><td style="vertical-align:top;line-height:1.72"><b>The board becomes seven tabs, and T gets a tab of its own.</b><br><br><b>Why.</b> The board was organised by function &mdash; institutions, absorption, coverage, registers &mdash; so a reader who wanted to know what the M leg was doing had to know the model first. It is now organised the way the model is: one tab per leg, plus what happened, what we said, and the reference layer.<br><br><b>The seven tabs.</b> 1 Daily Read and MGET scores &middot; 2 M, cost of the base &middot; 3 G, governance &middot; 4 E, enforcement and absorption &middot; 5 T and Structure &middot; 6 The Record and the Ledger &middot; 7 Reference. A <b>fixed reading strip</b> sits above every tab carrying M / G / E / T, legs fired, phase, gate and data date, because tabs hide state as easily as they reveal it. Each leg tab is the same four blocks: the reading, the series behind it, the kill condition, and what the leg cannot see.<br><br><b>T and Structure is the merge, not a new claim.</b> The phase clock, the four anchor groups (2.2), the instrument register (3.6, moved here from section 3 with a pointer left in its place), the digital substrate (2.5) and the elite channel (2.6) were five places answering one question &mdash; <i>what kind of moment is this</i>. They are one tab. <b>3.6 was not cut, it moved</b>, and the pointer on the E tab says so.<br><br><b>New: Known gaps, on the reference tab.</b> Every leg already prints its own blind spot where the reading is made; they are now collected so &ldquo;where is this board blind?&rdquo; has one answer. It is the panel most likely to be dropped in a rebuild, which is why it ships in the rebuild it was designed for.<br><br><b>New: hash routing.</b> <code>#tab-m</code> is a real address, so a wire citation can point at a tab. Every pre-existing anchor (<code>#sec-2-4</code>, <code>#0</code>) still works: the handler switches tab first, then scrolls. No renderer, id or fetch changed &mdash; the data layer is untouched and all 211 existing assertions still pass.<br><br><b>New gate <code>nav.integrity</code>:</b> tab buttons and panels must match one for one, every pane must be reachable, headed and non-empty. A restructure can lose a section without breaking the JSON layer, and nothing else in the gate would see it.<br><br><b>Not built, and named on the page:</b> the resemblance panel &mdash; present state compared against the 14 docking and 25 control cases. It can be done at the <i>pattern</i> level today; it cannot be done as a similarity score, because the leg series are modern-only and thin (Leg 1 has 5 points, Leg 3 has 2). Tab 1 carries a dashed placeholder stating what the work order is.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-03</td><td style="white-space:nowrap;vertical-align:top"><b>v4.47</b></td><td style="vertical-align:top;line-height:1.72"><b>The strait goes on the board, and an anchor that contradicted its own data comes off.</b><br><br>New gauge at 2.1: <b>Hormuz tanker throughput</b>, built by <code>build_chokepoint.py</code> from IMF PortWatch daily crossings, collected daily to <code>/rool-drive/data/chokepoints/</code>. It reads <b>0.55 tanker crossings a day in November 2026 against a 48.2/day 2025 baseline — 1.1%</b>, on a print dated 2026-11-29. World tanker crossings across all 28 chokepoints are <b>84.8%</b> of baseline, so the barrels were replaced rather than rerouted.<br><br><b>The denominator was the error.</b> Leg 1b measured tanker throughput against an <b>85/day all-vessel</b> baseline; the tanker baseline is <b>48.2/day</b>. The old figure survives as the secondary series only.<br><br><b>A stale claim removed.</b> The Material leg's energy-chokepoint anchor read &ldquo;Hormuz constrained, not closed … transit continuing&rdquo; while the series beside it printed single digits. It said the opposite of its own data for a month, because a prose anchor no generator refreshes has no expiry date. It now reads the measured state and is scored to match.<br><br><b>Why it went unexamined.</b> The leg carried &ldquo;no transit print&rdquo; from 2026-10-31 to 2026-11-29 while a free daily print existed the whole time. The collector runs at 06:15 UTC daily and stamps the <i>print</i> date, so a lag reads on the panel face instead of looking like a dead series.<br><br><b>Limit printed on the panel:</b> AIS visibility degrades under attack and under sanctions evasion, so a low print is ambiguous between fewer ships and less reporting.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-01</td><td style="white-space:nowrap;vertical-align:top"><b>v4.46</b></td><td style="vertical-align:top;line-height:1.72"><b>A stray &lt; in a panel note, and a gate that reads the note rather than its neighbours.</b><br><br>The 2.4c “How to read it” note was built as a string concatenation, but one term ended <code>'&lt;+</code> instead of <code>'+</code>. That is still valid JavaScript: <code>'&hellip;carries, ' &lt;+ 'the year&hellip;'</code> parses as a comparison, so the note rendered as the word <b>true</b> and nothing threw. It shipped with 2.4c and survived two deploys.<br><br><b>Why every gate missed it.</b> <code>debt.nodial</code> asserts the panel says it carries no dial and feeds no leg, but it reads the note <i>plus</i> the surrounding panel container — and the panel’s own lede carries both phrases, so the check passed while the note itself was garbage. A check that reads a container cannot police an element inside it.<br><br><b>Fixed:</b> the concatenation, in <code>preview.html</code> — the promoted page is generated from it, so mending the promoted copy alone would have been reverted on the next run.<br><br><b>New gate <code>render.note-text</code>:</b> every <code>[id$="Note"]</code> element must render prose — not <code>true</code>, <code>false</code>, <code>undefined</code>, <code>null</code>, <code>NaN</code>, <code>[object Object]</code> or a bare number, and not a fragment under 40 characters. Run against the pages the generic loop checks and the two v5 boards it skips. It caught the identical defect in <code>preview.html</code> on its first run, after the rest of the gate had passed.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-01</td><td style="white-space:nowrap;vertical-align:top"><b>v4.45</b></td><td style="vertical-align:top;line-height:1.72"><b>The debt-service panel renders, and a panel can no longer blank the board.</b><br><br>The 2.4c sparkline was handed rows in the shared shape <code>{k,x,v,y,t}</code> and its read-line function then asked for <code>r.pct</code>, which those rows do not carry. The mismatch threw inside <code>mountSpark</code> on the first <code>say()</code>, and because the debt panel renders from inside <code>renderFlowGauges</code>, the exception travelled up to the outer data-layer catch and replaced the whole board with <i>&ldquo;Data layer did not load&rdquo;</i> — the same failure shape as the v4.43 dictionary defect, one panel further in.<br><br><b>Fixed:</b> the read line uses <code>r.v</code>, the value the row actually carries. <b>Isolated:</b> <code>renderDebtService</code> is called behind its own try/catch and prints its own failure on the panel face, so the next panel-level throw costs one panel and not the dashboard.<br><br><b>New gate <code>debt.read</code>:</b> after render, the sparkline read line must contain a dated fiscal year and a share of GDP — asserting that the row shape and the read function agree, which is the exact seam that broke.<br><br><b>Data:</b> <code>debt_service.json</code> rebuilt from its committed FRED cache, 1947&ndash;2026, latest FY2026 at 4.11% of GDP, rank 80 of 80. No reading moved; the series is descriptive and feeds no leg.</td></tr>
@@ -1003,7 +982,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-11-05</td><td style="white-space:nowrap;vertical-align:top"><b>v3.99-preview</b></td><td style="vertical-align:top;line-height:1.72"><b>Restructure preview stood up on staging.</b> Standalone data-driven page reading the same data.json the live board does, so every figure except the accumulation flow panel is current. Prod untouched. En route the deploy exposed a stripped-exporter bug: deploy-cass.sh's exporter emits no mget and no generated keys, so the shape guard refused the push rather than ship a data.json with no model block. Carry list extended.</td></tr>
 </tbody></table></div>
 </details>
-<div class="note" style="margin-top:14px"><span class="ftver">v4.47</span> — staging preview build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
+<div class="note" style="margin-top:14px"><span class="ftver">v5.0.0-preview</span> — staging preview build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
 <h2 id="0">9 · What we learned from the old model — the belief ledger</h2>
 <div class="note" style="margin-top:0">The full record, kept at the foot of the page rather than the head of it. The plain-language summary sits in the intro; this is the evidence behind it: seven v1 claims, the test that moved each, and what the board says now. Nothing here is smoothed — where a claim died, the death is dated.</div>
 <details class="dr" id="beliefledger">
@@ -1076,6 +1055,9 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </details>
 
 <div class="note" style="margin-top:26px">Generated <span id="gstamp">–</span> from the canonical export. Preview page, staging only.</div>
+</section>
+
+</main>
 </div>
 <script>
 const ANCHORS={
@@ -2054,6 +2036,100 @@ fetch("chokepoint.json",{cache:"no-store"}).then(r=>r.json()).then(c=>{ try{ ren
   tr.innerHTML='<td>'+r[0]+'</td><td>'+(fired?'<b>'+r[1]+'</b>':'<span style="opacity:.6">none</span>')+'</td><td>'+r[2]+'</td><td>'+(r[2]==='restoration'?'<b>'+r[3]+'</b>':r[3])+'</td>';
   b.append(tr);
  });
+})();
+</script>
+
+<script>
+/* v5 tab shell: routing, state strip, T panel. No framework, no build step. */
+(function(){
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.tabbtn'));
+  var panes = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var ids = btns.map(function(b){ return b.dataset.tab; });
+  function activate(id, focus){
+    if (ids.indexOf(id) < 0) id = ids[0];
+    btns.forEach(function(b){
+      var on = b.dataset.tab === id;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+    });
+    panes.forEach(function(p){ p.hidden = (p.id !== 'tab-' + id); });
+    if (focus) {
+      var b = document.getElementById('tabbtn-' + id);
+      if (b) b.focus({preventScroll:true});
+    }
+  }
+  function fromHash(){
+    var h = (location.hash || '').replace('#','');
+    if (h.indexOf('tab-') === 0) return h.slice(4);
+    return null;
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      activate(b.dataset.tab, false);
+      history.replaceState(null, '', '#tab-' + b.dataset.tab);
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+    b.addEventListener('keydown', function(e){
+      var i = ids.indexOf(b.dataset.tab), n = null;
+      if (e.key === 'ArrowRight') n = (i + 1) % ids.length;
+      if (e.key === 'ArrowLeft')  n = (i - 1 + ids.length) % ids.length;
+      if (e.key === 'Home') n = 0;
+      if (e.key === 'End')  n = ids.length - 1;
+      if (n !== null){ e.preventDefault(); activate(ids[n], true);
+        history.replaceState(null, '', '#tab-' + ids[n]); }
+    });
+  });
+  /* Old #sec-2-4 style anchors and the in-page jump chips: switch tab first, then scroll.
+     This is what keeps every cross-reference written before the restructure working. */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (href.length < 2) return;
+    var t = document.getElementById(href.slice(1));
+    if (!t) return;
+    var pane = t.closest('.tab');
+    if (pane){ activate(pane.id.replace('tab-',''), false); history.replaceState(null,'', '#' + pane.id); }
+    e.preventDefault();
+    setTimeout(function(){ t.scrollIntoView({block:'start', behavior:'smooth'}); }, 30);
+  });
+  window.addEventListener('hashchange', function(){
+    var id = fromHash();
+    if (id) activate(id, false);
+  });
+  activate(fromHash() || 'daily', false);
+
+  /* readings strip + T panel: derived from data.json at load, never typed here. */
+  fetch('data.json', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+    var th = (d.mget && d.mget.threshold) || {}, legs = (d.mget && d.mget.legs) || [];
+    var by = {}; legs.forEach(function(l){ by[l.letter] = l; });
+    ['M','G','E','T'].forEach(function(k){
+      var l = by[k] || {}, b = document.getElementById('st'+k), s = document.getElementById('st'+k+'st');
+      if (b) b.textContent = (l.score == null ? '\u2013' : l.score);
+      if (s){ s.textContent = (l.state || '\u2013'); s.className = (l.state || ''); }
+    });
+    var f = document.getElementById('stFired');
+    if (f) f.textContent = (th.legs_fired != null ? th.legs_fired + ' of ' + th.of : '\u2013');
+    var p = document.getElementById('stPhase'), g = document.getElementById('stGate');
+    if (p) p.textContent = (th.phase || '\u2013').replace(/^Phase\s*/,'P');
+    if (g) g.textContent = (th.gate || '\u2013');
+    var dt = document.getElementById('stDate');
+    if (dt) dt.textContent = ((d.meta && d.meta.generated) || '\u2013');
+
+    var tp = document.getElementById('tPhase'); if (tp) tp.textContent = th.phase || '\u2013';
+    var tc = document.getElementById('tCloses'); if (tc) tc.textContent = th.phase_closes || '\u2013';
+    var tg = document.getElementById('tGate'); if (tg) tg.textContent = th.gate || '\u2013';
+    var td = document.getElementById('tDays');
+    if (td && th.phase_closes){
+      var days = Math.round((new Date(th.phase_closes + 'T00:00:00') - new Date()) / 86400000);
+      td.textContent = (days >= 0 ? days + ' days' : Math.abs(days) + ' days past');
+    }
+    var l = by['T'] || {};
+    var tl = document.getElementById('tLoad'); if (tl) tl.textContent = (l.score == null ? '\u2013' : l.score);
+    var ts = document.getElementById('tState'); if (ts) ts.textContent = l.state || '\u2013';
+    var tf = document.getElementById('tFired');
+    if (tf) tf.textContent = (th.legs_fired != null ? th.legs_fired + ' of ' + th.of : '\u2013');
+  }).catch(function(){});
 })();
 </script>
 </body></html>

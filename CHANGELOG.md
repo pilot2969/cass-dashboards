@@ -1,5 +1,15 @@
 # Changelog
 
+### v5.0.0-preview — the board becomes seven tabs, and T gets a tab of its own
+- **Why.** The board was organised by function — institutions, absorption, coverage, registers — so a reader who wanted to know what the M leg was doing had to know the model first. It is now organised the way the model is: one tab per leg, plus what happened, what we said, and the reference layer.
+- **The seven tabs.** 1 Daily Read and MGET scores · 2 M, cost of the base · 3 G, governance · 4 E, enforcement and absorption · 5 T and Structure · 6 The Record and the Ledger · 7 Reference. A **fixed reading strip** above every tab carries M / G / E / T, legs fired, phase, gate and data date, because tabs hide state as easily as they reveal it.
+- **T and Structure is the merge, not a new claim.** The phase clock, 2.2 anchors, the 3.6 instrument register, 2.5 digital substrate and 2.6 elite channel were five places answering one question — *what kind of moment is this*. They are one tab. **3.6 moved rather than being cut**; a pointer stays on the E tab where it used to sit.
+- **New: Known gaps** (reference tab). Each leg already prints its blind spot beside its reading; they are now collected so "where is this board blind?" has one answer.
+- **New: hash routing.** `#tab-m` is a citable address and every pre-tab anchor (`#sec-2-4`, `#0`) still lands — the handler switches tab, then scrolls.
+- **New gate `nav.integrity`:** tab buttons and panes match one for one, every pane reachable, headed and non-empty. A restructure can lose a section without breaking the JSON layer.
+- **Not built, and named on the page:** the resemblance panel. Computable at the pattern level now; not as a similarity score, because the leg series are modern-only and thin (Leg 1 n=5, Leg 3 n=2). Tab 1 carries a dashed placeholder with the work order.
+- No reading moved. Data layer untouched: 212 pass, 2 warn, 1 FAIL (source uncommitted, cleared by this commit).
+
 ### v4.47 — the strait goes on the board, and an anchor that contradicted its own data comes off
 - **New gauge: Hormuz tanker throughput.** Panel 2.1, built by `build_chokepoint.py` from IMF PortWatch daily chokepoint crossings, collected daily to `/rool-drive/data/chokepoints/` by `/rool-drive/tools/chokepoint-collector.py`. It reads **0.55 tanker crossings/day in November 2026 against a 48.2/day 2025 baseline — 1.1%**, latest print **2026-11-29** (5-day lag). World tanker crossings across all 28 chokepoints are **84.8%** of baseline, so the barrels were replaced rather than rerouted.
 - **The gauge's denominator is the correction.** Leg 1b measured tanker throughput against an **85/day all-vessel** baseline; the tanker baseline is **48.2/day**. The old figure is kept as the secondary series only.

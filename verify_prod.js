@@ -793,6 +793,28 @@ async function main(){
         (newestLog&&daysBetween(newestLog,today)>30)?fail('docs.changelog_fresh:'+f,`newest entry ${newestLog} — ${daysBetween(newestLog,today)}d behind`)
           :pass('docs.changelog_fresh',`newest change-log entry ${newestLog}`);
       }
+      // 10a. TAB SHELL INTEGRITY (2026-12-04). The v5 restructure made the page a
+      // seven-tab document. A tab that renders empty, a button pointing at a pane that
+      // does not exist, or a pane no button reaches all read as "the board lost a
+      // section" to anyone who clicks it, and none of them break the JSON layer, so
+      // nothing else in this gate would catch them. Skipped on a build with no tab shell.
+      if(doc.querySelector('.tabbtn[data-tab]')){
+        const btnEls=[...doc.querySelectorAll('.tabbtn[data-tab]')];
+        const paneEls=[...doc.querySelectorAll('.tab')];
+        const btns=new Set(btnEls.map(b=>b.getAttribute('data-tab')));
+        const panes=new Set(paneEls.map(p=>p.id.replace(/^tab-/,'')));
+        const orphans=[...btns].filter(t=>!panes.has(t));
+        const unreached=[...panes].filter(t=>!btns.has(t));
+        const empties=paneEls.filter(p=>txt(p.textContent).length<200).map(p=>p.id);
+        const headless=paneEls.filter(p=>!p.querySelector('h2,h3')).map(p=>p.id);
+        (orphans.length||unreached.length||empties.length||headless.length||btnEls.length!==paneEls.length)
+          ?fail('nav.integrity',`tabs ${btnEls.length} / panes ${paneEls.length}`
+              +(orphans.length?` | orphan button(s): ${orphans.join(',')}`:'')
+              +(unreached.length?` | unreached pane(s): ${unreached.join(',')}`:'')
+              +(empties.length?` | empty pane(s): ${empties.join(',')}`:'')
+              +(headless.length?` | no heading: ${headless.join(',')}`:''))
+          :pass('nav.integrity',`${btnEls.length} tabs, every pane reached, headed and non-empty`);
+      }
       continue;
     }
 
