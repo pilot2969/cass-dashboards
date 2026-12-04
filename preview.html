@@ -334,6 +334,13 @@ main#tabpanes{padding-top:18px}
 .tabhead{margin:26px 0 22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .tabnum{font:700 9.5px/1 ui-sans-serif;letter-spacing:.16em;color:var(--acc);opacity:.8;margin-bottom:7px}
 .tabtitle{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0;color:var(--ink);text-transform:none}
+
+.secwhat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:8px 0 12px;border:1px solid #1d2a38;border-radius:6px;overflow:hidden;background:#0b1219}
+.secwhat>div{padding:7px 11px 8px;border-left:1px solid #1d2a38}
+.secwhat>div:first-child{border-left:none}
+.secwhat b{display:block;font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#6ea6c6;margin-bottom:4px}
+.secwhat span{display:block;color:#b3c1d1;font-size:11.8px;line-height:1.42}
+@media (max-width:820px){.secwhat{grid-template-columns:1fr}.secwhat>div{border-left:none;border-top:1px solid #1d2a38}.secwhat>div:first-child{border-top:none}}
 .tabkick{color:var(--dim);font-size:13.5px;margin-top:7px}
 .tabwhat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:14px;border:1px solid #22303f;border-radius:6px;overflow:hidden;background:#0e1620}
 .tabwhat>div{padding:10px 14px 11px;border-left:1px solid #22303f}
@@ -394,9 +401,9 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </details>
 <h2 class="grp">MGET scores — the four readings</h2>
 <div class="subhead">2.1 Macro · model state</div>
+<div class="secwhat"><div><b>What this is</b><span>The four leg readings side by side: legs fired, enforcement flow, institutional pressure, withdrawals.</span></div><div><b>What it tells us</b><span>Whether pressure is being resisted — pressure in two boxes, the capacity to refuse in the other two.</span></div><div><b>Why we use it</b><span>It is the model's central claim in one row: pressure and resistance are separate, so a quiet row can hide a break.</span></div></div>
 <div class="secintro">
-  <p>Four numbers, four different questions — and they are not on the same scale, so they cannot be added, averaged or ranked against each other. Read them as a set, left to right: <b>how much of the model is firing</b> (a count out of four), <b>how hard the state is pressing</b> (enforcement events per hundred entries written), <b>how captured the institutions already are</b> (an average out of 100), and <b>how fast they are withdrawing their own standing</b> (withdrawals per month).</p>
-  <p>Higher is worse in all four, which is the one property they share. Beyond that they move on different clocks: the leg count changes only at phase boundaries, the enforcement rate moves month to month, the institutional average moves on a weekly review, and the withdrawal rate is a two-month level with no baseline behind it. <b>A reading in one box is not corroboration for a reading in another</b> — four numbers rising together in the same week is a coincidence until the windows are checked.</p>
+  <p>Four numbers, four different questions — and they are not on the same scale, so they cannot be added, averaged or ranked against each other. <b>Higher is worse in all four, which is the one property they share.</b> Beyond that they move on different clocks: the leg count changes only at phase boundaries, the enforcement rate moves month to month, the institutional average moves on a weekly review, and the withdrawal rate is a two-month level with no baseline behind it. <b>A reading in one box is not corroboration for a reading in another</b> — four numbers rising together in the same week is a coincidence until the windows are checked.</p>
   <p>What the row is for is a single question: <i>is the pressure being resisted?</i> Legs fired and enforcement flow describe the pressure. Institutional pressure and withdrawals describe what is left of the capacity to resist. The model's claim is that these separate. When enforcement is high and withdrawals are flat, the state is pressing and the institutions are complying. When withdrawals start climbing <i>while</i> enforcement climbs, the resistance has begun to show.</p>
 </div>
 <div class="grid4">
@@ -456,6 +463,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </div>
 <h2 class="grp">How the three rates are built</h2>
 <div class="subhead jtarget" id="sec-2-4">2.4 Flow · what the legs record, and how fast</div>
+<div class="secwhat"><div><b>What this is</b><span>Three rates: enforcement events per month, institutional withdrawals per month, and material input cost.</span></div><div><b>What it tells us</b><span>How fast each thing is moving against a controlled denominator, rather than where it stands.</span></div><div><b>Why we use it</b><span>Stocks say where things are. Only a rate says whether the direction changed since the last time we looked.</span></div></div>
 <div class="secintro">
   <p>Sections 2.1–2.3 print <b>stocks</b> — where the institutions stand today. This section prints <b>flows</b> — how fast the thing behind each score is actually moving. That distinction is the reason the section exists: a leg can read 80 and be going nowhere, and a rate can double while a score sits still.</p>
   <p><b>Three of the four legs can carry a rate. T cannot, and has no gauge by design — see Tab 5.</b> T fires on dated docking acts and its count is zero, so a series of zeros drawn beside a load of 82 invites exactly the wrong question. T's scoreboard is the four docking tests at 2.2, and it stays there.</p>
@@ -539,6 +547,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </div>
 <div class="note" id="flowDisc" style="margin-top:10px"></div>
 <div class="subhead jtarget" id="sec-2-3">2.3 Finest · institutional dials</div>
+<div class="secwhat"><div><b>What this is</b><span>One dial per institution — courts, agencies, elections, press — each with a score, a load and a band.</span></div><div><b>What it tells us</b><span>Which institutions sit at Critical or Warning, and which single dial is worst.</span></div><div><b>Why we use it</b><span>A composite can look stable while one load-bearing institution is already gone. This is what finds that one.</span></div></div>
 <div class="panel" style="margin-top:10px">
  <table><thead><tr><th>Dial</th><th class="num">Score</th><th class="barcell">Load · tick at 80</th><th>Band</th></tr></thead><tbody id="dialBody"></tbody></table>
  <div class="note" id="dialNote"></div>
@@ -619,14 +628,17 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </tbody></table></div>
 
 <div class="subhead">3.1 Rate — specimens per week</div>
+<div class="secwhat"><div><b>What this is</b><span>Weekly count of dehumanising specimens arriving in the feed, W38 to the present.</span></div><div><b>What it tells us</b><span>The arrival rate of the frame, and where it steps rather than drifts.</span></div><div><b>Why we use it</b><span>Absorption is a flow before it is a stock. On this instrument a fall is not a good sign.</span></div></div>
 <div class="wkchart" id="wkChart"><div class="wk"><div class="wkbar" style="height:9px"></div><div class="wkv">7</div><div class="wkl">W38</div></div><div class="wk"><div class="wkbar" style="height:18px"></div><div class="wkv">13</div><div class="wkl">W39</div></div><div class="wk"><div class="wkbar" style="height:53px"></div><div class="wkv">39</div><div class="wkl">W40</div></div><div class="wk"><div class="wkbar" style="height:88px"></div><div class="wkv">65</div><div class="wkl">W41</div></div><div class="wk"><div class="wkbar" style="height:46px"></div><div class="wkv">34</div><div class="wkl">W42</div></div><div class="wk"><div class="wkbar" style="height:26px"></div><div class="wkv">19</div><div class="wkl">W43</div></div><div class="wk"><div class="wkbar" style="height:11px"></div><div class="wkv">8</div><div class="wkl">W44</div></div><div class="wk"><div class="wkbar" style="height:45px"></div><div class="wkv">33</div><div class="wkl">W45</div></div></div>
 <div class="note" style="margin-top:2px">W45 is a partial week (through 2026-11-05) and is already second-highest. Read the ramp, not the point: 7 → 13 → 39 → 65, a fall to 8, then a step back to 33. <b>A fall is not a good sign on this instrument.</b> Post-defeat volume in the record is dominated by narrative repair and blame routing, which is absorption working, not absorption stopping.</div>
 
 <div class="subhead">3.2 Direction of the coded specimens</div>
+<div class="secwhat"><div><b>What this is</b><span>Which flank each coded specimen comes from, with the counting rule for each.</span></div><div><b>What it tells us</b><span>Whether the frame is aimed at out-groups, at institutions, or at holding a coalition together.</span></div><div><b>Why we use it</b><span>The rate says how much is arriving. Direction says what it is being used to do.</span></div></div>
 <div class="scroll"><table><thead><tr><th>Flank</th><th class="num">n</th><th class="num">Share of coded</th><th>Rule</th></tr></thead><tbody id="flankBody"></tbody></table></div>
 <div class="note" id="flankNote" style="margin-top:2px"></div>
 
 <div class="subhead">3.3 What work the frame is doing</div>
+<div class="secwhat"><div><b>What this is</b><span>Theme counts across the capture enum, with the function each theme performs.</span></div><div><b>What it tells us</b><span>Which jobs the frame is being used for. The largest bucket is unclassified, which is a backlog and not a finding.</span></div><div><b>Why we use it</b><span>Repair is cheap and it works. A repair-dominant corpus is absorbing losses, not contesting them.</span></div></div>
 <div class="scroll"><table><thead><tr><th>Theme (capture enum)</th><th class="num">n</th><th>Function</th></tr></thead><tbody>
 <tr><td>Other / unclassified</td><td class="num">67</td><td>Not yet assigned. The largest single bucket, which is a backlog, not a finding.</td></tr>
 <tr><td>Narrative repair</td><td class="num">53</td><td>Explaining a loss without changing anything. The dominant post-defeat mode.</td></tr>
@@ -636,6 +648,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </tbody></table></div>
 
 <div class="subhead">3.4 Against the model — is Absorption converting?</div>
+<div class="secwhat"><div><b>What this is</b><span>Absorption on a stock basis, read against the flow behind it.</span></div><div><b>What it tells us</b><span>Whether a stepped-up arrival rate returned to baseline, and so whether the frame actually converted.</span></div><div><b>Why we use it</b><span>The stock cannot express the combination. Only the pair shows the cheap version working after a defeat.</span></div></div>
 <div class="note" style="margin-top:0;color:#c3d2e6">The model reads Absorption at <b>76</b> on a stock basis. The flow says the rate stepped up 4× into the election and did not return to baseline after it. That combination is the one the stock cannot express: <b>high stock, rising flow</b> means the frame is being refreshed, not merely retained. It is the leading edge of the M reading, and it is the only reading on this page that updates daily.</div>
 
 <div class="note"><b>How to read it, plainly.</b> Big number, bad. Rising, worse. Rising after a defeat means the frame is being used to explain the defeat rather than to contest it — the cheap version, and it still works. Falling after a defeat is the repair succeeding. <b>The blind spot is on the panel, not hidden: capture is opportunistic.</b> Samuel captures what the feed serves him. The rate is indicative, not a census, and the direction split is trustworthy only because the watch is deliberately symmetric. Do not quote a specimen count as a percentage of anything.</div>
@@ -741,6 +754,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </div>
 
 <div class="subhead jtarget" id="sec-2-2">2.2 Micro · what feeds each leg</div>
+<div class="secwhat"><div><b>What this is</b><span>Four anchors per leg, each scored 0–5 on a written scale; load = (sum of anchors ÷ 4) × 20.</span></div><div><b>What it tells us</b><span>Which findable facts produce each leg's number, and where that number would move if they changed.</span></div><div><b>Why we use it</b><span>So a reading can be contested at the anchor that caused it, rather than argued at the aggregate.</span></div></div>
 <div class="panel">
  <div class="note" style="margin-top:0;color:#c3d2e6">Four anchors per leg, each scored 0 to 5 on one written scale, and <b>load = (sum of anchors ÷ 4) × 20</b>. An anchor is something you can go and find, not a judgement about how bad things feel. The legs read in model order: M, G, E, T.</div>
  <div class="grid2" style="margin-top:12px" id="legs-live"></div>
@@ -793,6 +807,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </div>
 </details>
 <h2 id="sec-2-5">2.5 · The digital substrate — outage base rate</h2>
+<div class="secwhat"><div><b>What this is</b><span>An independent outage tracker: frequency, severity, composition, legibility. Four readings, no dial, no composite.</span></div><div><b>What it tells us</b><span>Whether the digital substrate the whole apparatus now runs on is deteriorating.</span></div><div><b>Why we use it</b><span>It is a check the model cannot absorb — it never feeds M, G, E or T, by design, so it is free to contradict them.</span></div></div>
 <div class="note" style="margin-top:0;max-width:980px">Section 2 measures the country's <b>stocks</b> and its <b>flows</b>. This measures something neither can see: whether the digital substrate the whole apparatus now runs on is <b>deteriorating</b>. It is an <b>independent tracker</b> — four readings, <b>no dial and no composite</b>. It never feeds M, G, E or T, and the panel's reason for refusing is printed below so it can be argued with.</div>
 <div class="obs-stale" id="obsStale">Stale — the ledger codes provider-level outages only, at roughly 20 a year with a 2026 median gap of 12 days, so a quiet fortnight is normal rather than a warning. One event from the 13–19 November window was admitted to the series on review (FAA/FTI, 13 Nov); the rest remain archived in <i>Cluster 2026-11-13 to 2026-11-19</i>. This panel is showing an ageing picture, not a current one.</div>
 
@@ -851,6 +866,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
   <table><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody id="obsDoesNot"></tbody></table>
 </div>
 <h2 id="sec-2-6">2.6 · The elite channel — Leg 2, one column built and nothing claimed</h2>
+<div class="secwhat"><div><b>What this is</b><span>The numerator only: three credential series, 18, 45 and 45 points, fetched from NCES at build time.</span></div><div><b>What it tells us</b><span>Whether credentialed aspirants outrun the positions that absorb them — which this panel cannot yet answer.</span></div><div><b>Why we use it</b><span>Leg 2 decides whether stored pressure converts. It prints what exists and refuses to print the ratio that does not.</span></div></div>
 <div class="note" style="margin-top:0;max-width:980px">Leg 2 asks whether there are more credentialed aspirants than there are positions to absorb them, and whether the surplus stays unabsorbed. It is the leg that would decide whether stored pressure <b>converts</b>. It has read <b>unpopulated</b> for four weeks, because it was specified as one instrument doing two jobs — a historical ratio that carries the falsifier, and a live reading of the queue — and neither could be built, so it was reported as <i>thin</i> in every summary.</div>
 <div class="note" style="max-width:980px">This panel changes that in the only honest way available. It puts the <b>numerator</b> on the board: three credential series, 18, 45 and 45 points, fetched from the NCES Digest and computed at build time, so no figure here is typed. It does <b>not</b> publish a ratio, a band or a stage, and the leg still reports <b>unpopulated</b> — because a numerator with no denominator and no absorption term is a trajectory of civilisation, and level always rises.</div>
 <div class="obs-banner warn" id="l2Banner">Unpopulated — the leg has a numerator and nothing else. The v2 specification requires two complete channels (numerator, statutory denominator, absorption) before Leg 2 reads at all. Two of the three terms are unbuilt and are named below.</div>
