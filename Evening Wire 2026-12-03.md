@@ -120,3 +120,8 @@ CARD QUEUE  0 unexecuted card candidate(s)
 Both queues are workflow debts, not data gaps. An item here was already
 captured; what is missing is the decision to consume it. Do not re-research.
 ========================================================================
+
+Reading: both queues clean and both within SLA — the absorption backlog stands at 2 (3d and 1d old), no ADMIT-PENDING rows, no unexecuted card candidates. Nothing carried out of this run as workflow debt. The two open absorption items are both Citizens-related (page-shell/estate-and-venmo rail; sanctification-fear and removal order) and are due for consumption by 3 December and 5 December respectively.
+
+## PUBLICATION
+Sync + prod push at 18:02 ET. prepush 196 pass / 2 warn / 0 FAIL (after two gate catches: `schema.resolution_dates` on the newly resolved card, and `record.rows` — record.json is a hand-maintained panel, so resolving a card requires a row appended by hand; also `record.expiry_not_promoted`, which requires a RESOLVED HIT to close on the world rather than on the clock). postdeploy 207 pass / 2 warn / 0 FAIL, byte-identical on all 9 board pages. Live board verified independently: data.json carries 11 Daily Read cards, edition 2026-12-03, three new cards at the top. PUBLISHED.
