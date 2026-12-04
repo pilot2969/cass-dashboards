@@ -795,9 +795,9 @@ async function main(){
       // (c2) the entry count must be read off the table, never typed: it read
       //      "29 entries" against a 39-row table for weeks.
       const logN=doc.querySelectorAll('#changelog tbody tr.z12').length;
-      const cEl=doc.querySelector('#logcount');
+      const cEl=doc.querySelector('.logcount');
       !doc.querySelector('.tabbtn') ? pass('docs.logcount','not a tabbed board page — count rule not applied')
-      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span id="logcount">')
+      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span class="logcount">')
         : (+cEl.textContent.trim()===logN ? pass('docs.logcount',`change-log count reads ${logN} from the table`)
           : fail('docs.logcount',`change-log count says ${cEl.textContent.trim()}, table holds ${logN}`));
       }
@@ -1025,9 +1025,9 @@ async function main(){
       // (c2) the entry count must be read off the table, never typed: it read
       //      "29 entries" against a 39-row table for weeks.
       const logN=doc.querySelectorAll('#changelog tbody tr.z12').length;
-      const cEl=doc.querySelector('#logcount');
+      const cEl=doc.querySelector('.logcount');
       !doc.querySelector('.tabbtn') ? pass('docs.logcount','not a tabbed board page — count rule not applied')
-      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span id="logcount">')
+      : !cEl ? fail('docs.logcount','change-log heading types its own count; expected <span class="logcount">')
         : (+cEl.textContent.trim()===logN ? pass('docs.logcount',`change-log count reads ${logN} from the table`)
           : fail('docs.logcount',`change-log count says ${cEl.textContent.trim()}, table holds ${logN}`));
 
