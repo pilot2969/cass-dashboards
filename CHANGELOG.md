@@ -1,5 +1,14 @@
 # Changelog
 
+### v5.2.0-preview — the handover panel goes on the T tab, and the resemblance table does not
+- **Why.** The rebuild asked for an analogy panel: present state against the fourteen docking cases. Built and previewed internally, it failed its own test.
+- **The failure.** Every moment before a rupture has no docking register fired, so *any* pre-event day matches the control set at distance zero. The panel would have printed a nearest analogue every day until an act — reporting the calendar, not the condition. The base rate (1 of 8 fired cases surviving, 7 of 7 controls) is a property of how the corpus was assembled, not a frequency.
+- **What ships: sections D and E only, on Tab 5.** Neighbour table, distance ranking and base rate cut. What remains is the mechanism — *an act does not convert itself* — as two cells and an arrow, the right-hand cell carrying the live reading: **handover absent**. The act is not forecast; whether anything exists to receive it is.
+- **The second panel is the falsifier.** All three pre-registered trials (1993, 2017, 2018) tested a vanguard that had to *overcome* the state. Today the executive is the vanguard's patron — a configuration the corpus does not contain. Stated on the page, because it bounds what the trials can be cited for.
+- **One phrase rewritten for a public reader:** the internal "mirrored vanguard" reads on the board as a street vanguard adjacent to the state rather than opposed to it.
+- No reading moved. No renderer, id, fetch or number changed.
+
+---
 ### v5.1.0-preview — every section says what it is, what it tells you, and why it is here
 - **Why.** Each tab and section opened with a line of flavour text — *what happened, then what the instrument reads*. It set a tone and carried no information. The line is replaced by a **three-cell strip**: **What this is · What it tells us · Why we use it**.
 - **Two scales, one pattern.** The strip sits under the title of all seven tabs, and again at section scale (11.8px, dimmer border) on the ten numbered sections — 2.1–2.6 and 3.1–3.4. Stacks to one column under 820px.
