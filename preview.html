@@ -335,6 +335,12 @@ main#tabpanes{padding-top:18px}
 .tabnum{font:700 9.5px/1 ui-sans-serif;letter-spacing:.16em;color:var(--acc);opacity:.8;margin-bottom:7px}
 .tabtitle{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0;color:var(--ink);text-transform:none}
 .tabkick{color:var(--dim);font-size:13.5px;margin-top:7px}
+.tabwhat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:14px;border:1px solid #22303f;border-radius:6px;overflow:hidden;background:#0e1620}
+.tabwhat>div{padding:10px 14px 11px;border-left:1px solid #22303f}
+.tabwhat>div:first-child{border-left:none}
+.tabwhat b{display:block;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.13em;text-transform:uppercase;color:#7fb7d8;margin-bottom:6px}
+.tabwhat span{display:block;color:#c6d2df;font-size:12.5px;line-height:1.45}
+@media (max-width:820px){.tabwhat{grid-template-columns:1fr}.tabwhat>div{border-left:none;border-top:1px solid #22303f}.tabwhat>div:first-child{border-top:none}}
 h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);
  margin:34px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700}
 @media(max-width:700px){.tabbtn .ts{display:none}.strip{gap:12px}.navlabel{display:none}.tabbtn{padding:8px 11px 9px}}
@@ -371,7 +377,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </div>
 <main id="tabpanes">
 <section class="tab" id="tab-daily" role="tabpanel" aria-labelledby="tabbtn-daily">
-<div class="tabhead"><div class="tabnum">TAB 1</div><h2 class="tabtitle">Daily Read and MGET scores</h2></div>
+<div class="tabhead"><div class="tabnum">TAB 1</div><h2 class="tabtitle">Daily Read and MGET scores</h2></div><div class="tabwhat"><div><b>What this is</b><span>Today's news cards, and the four leg readings those events feed.</span></div><div><b>What it tells us</b><span>What happened today, and whether the instrument's flows moved in response.</span></div><div><b>Why we use it</b><span>The daily record is what gets scored later. Reading entries are the evidence trail for every forecast.</span></div></div>
 <details class="fold" id="aboutfold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">Explainer — What is MGET?</h2><span class="foldcue"></span></summary>
 <div class="foldbody">
 <div class="panel" id="mget-intro">
@@ -465,7 +471,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </section>
 
 <section class="tab" id="tab-m" role="tabpanel" aria-labelledby="tabbtn-m" hidden>
-<div class="tabhead"><div class="tabnum">TAB 2</div><h2 class="tabtitle">M — Material</h2><div class="tabkick">cost of the base</div></div>
+<div class="tabhead"><div class="tabnum">TAB 2</div><h2 class="tabtitle">M — Material</h2><div class="tabwhat"><div><b>What this is</b><span>Input costs, freight and transit, fuel, inventories, prices at the base of the economy.</span></div><div><b>What it tells us</b><span>Whether the material base is getting more expensive and harder to reach — strain on households before it reaches headline prices.</span></div><div><b>Why we use it</b><span>Material strain is the earliest-moving leg. Legitimacy contests follow cost-of-living shocks, not abstract grievance.</span></div></div></div>
 <div class="panel jtarget" id="sec-2-4-m" style="max-width:760px">
     <h3>M · Cost of the base <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-m-series" title="Jump to the weekly series and the weights">↓ the series</a></h3>
     <div class="big" id="mgBig">–</div>
@@ -502,7 +508,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </section>
 
 <section class="tab" id="tab-g" role="tabpanel" aria-labelledby="tabbtn-g" hidden>
-<div class="tabhead"><div class="tabnum">TAB 3</div><h2 class="tabtitle">G — Governance</h2><div class="tabkick">institutional pressure and withdrawals</div></div>
+<div class="tabhead"><div class="tabnum">TAB 3</div><h2 class="tabtitle">G — Governance</h2><div class="tabwhat"><div><b>What this is</b><span>What institutions actually do: rulings, appointments, refusals, withdrawals, tablings.</span></div><div><b>What it tells us</b><span>Whether institutions are absorbing pressure, or handing it off and stepping back from the contested ground.</span></div><div><b>Why we use it</b><span>Withdrawal and capture precede enclosure. A governance leg that moves first tells you which way a turning will run.</span></div></div></div>
 <div class="panel" style="max-width:760px">
     <h3>G · Institutional withdrawals <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-g" title="Jump to the G series, the institution composition and the disclosers">↓ the series</a></h3>
     <div class="big" id="ggBig">–</div>
@@ -571,7 +577,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 </section>
 
 <section class="tab" id="tab-e" role="tabpanel" aria-labelledby="tabbtn-e" hidden>
-<div class="tabhead"><div class="tabnum">TAB 4</div><h2 class="tabtitle">E — Enforcement</h2><div class="tabkick">what the state does, and how fast the frame is absorbed</div></div>
+<div class="tabhead"><div class="tabnum">TAB 4</div><h2 class="tabtitle">E — Enforcement</h2><div class="tabwhat"><div><b>What this is</b><span>Coercive and administrative acts, and how quickly the public frame around each one settles.</span></div><div><b>What it tells us</b><span>Whether enforcement is being normalised or is meeting resistance — the absorption velocity of each action.</span></div><div><b>Why we use it</b><span>Force without absorption is a legitimacy cost. That gap, not the act itself, is the turning signal.</span></div></div></div>
 <div class="panel" style="max-width:760px">
     <h3>E · Enforcement rate <span class="tag t-flow term" data-term="flow">FLOW</span><a class="jump" href="#sec-2-4-e" title="Jump to the month-by-month series and the recording control">↓ the series</a></h3>
     <div class="big" id="egBig">–</div>
@@ -713,7 +719,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </section>
 
 <section class="tab" id="tab-t" role="tabpanel" aria-labelledby="tabbtn-t" hidden>
-<div class="tabhead"><div class="tabnum">TAB 5</div><h2 class="tabtitle">T and Structure</h2><div class="tabkick">the phase clock, and the conditions underneath it</div></div>
+<div class="tabhead"><div class="tabnum">TAB 5</div><h2 class="tabtitle">T and Structure</h2><div class="tabwhat"><div><b>What this is</b><span>Dated catalysts and the gate calendar, above the long-run condition legs (1–4 and S).</span></div><div><b>What it tells us</b><span>Where in the turning we are, and what kind of moment this is structurally.</span></div><div><b>Why we use it</b><span>Timing without condition is doomscrolling; condition without timing is fatalism. The tab holds both.</span></div></div></div>
 <h2 class="grp">T status — the phase clock, and the structure underneath it</h2>
 <div class="secintro"><p>T is the only leg that is not a flow. It fires on dated acts, not on a rate, so it carries a <b>phase</b> and a <b>closing date</b> instead of a gauge — the board prints no number for T that would look like the other three. What would make it fire sits in the docking test at 3.6 below.</p></div>
 <div class="grid2">
@@ -870,7 +876,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </section>
 
 <section class="tab" id="tab-rec" role="tabpanel" aria-labelledby="tabbtn-rec" hidden>
-<div class="tabhead"><div class="tabnum">TAB 6</div><h2 class="tabtitle">The Record and the Ledger</h2><div class="tabkick">how the forecasts turned out, and every adjudication behind them</div></div>
+<div class="tabhead"><div class="tabnum">TAB 6</div><h2 class="tabtitle">The Record and the Ledger</h2><div class="tabwhat"><div><b>What this is</b><span>Every forecast card with its anchor, window, expiry and resolution; every adjudication and method ruling.</span></div><div><b>What it tells us</b><span>How right the model has been, and which way it errs — over-confident, late, or over-cautious.</span></div><div><b>Why we use it</b><span>Unfalsified forecasting is narrative. This is the tab that makes the rest checkable.</span></div></div></div>
 <h2>The record — how our forecasts have turned out</h2>
 <div class="secintro">
   <p>This board makes calls with dates on them. Here is what happened to every one that has closed. <b>Fourteen have closed. Seven were right, seven were wrong — but of those seven, only one was contradicted by the world; five simply ran out of time unanswered, and one could not be measured.</b> They are listed together, misses first and nothing softened, because a record that only shows the wins is a marketing page. Open any row to see the condition that decided it, in the words it was written in before the outcome was known.</p>
@@ -897,7 +903,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </section>
 
 <section class="tab" id="tab-ref" role="tabpanel" aria-labelledby="tabbtn-ref" hidden>
-<div class="tabhead"><div class="tabnum">TAB 7</div><h2 class="tabtitle">Reference</h2><div class="tabkick">dictionary, changelog, version, known gaps</div></div>
+<div class="tabhead"><div class="tabnum">TAB 7</div><h2 class="tabtitle">Reference</h2><div class="tabwhat"><div><b>What this is</b><span>Definitions, change history, version, and every declared blind spot.</span></div><div><b>What it tells us</b><span>What the words mean, and what the instrument cannot see.</span></div><div><b>Why we use it</b><span>Auditability. A reader should be able to check our terms and find the holes without being told where they are.</span></div></div></div>
 <details class="fold"><summary><h2 class="foldh2" style="margin:0;border:none;padding:0">7 · Data dictionary</h2><span class="foldcue"></span></summary>
 <div class="foldbody">
 <div class="panel">
