@@ -2097,7 +2097,19 @@ fetch("chokepoint.json",{cache:"no-store"}).then(r=>r.json()).then(c=>{ try{ ren
     var id = fromHash();
     if (id) activate(id, false);
   });
-  activate(fromHash() || 'daily', false);
+  /* Deep link straight to a pre-tab anchor (#sec-2-4-m, #0): open the tab that
+     holds the target, then scroll to it. A citation written before the restructure
+     has to keep landing, not just a link that is clicked after the page opens. */
+  var startId = fromHash();
+  if (!startId && location.hash.length > 1){
+    var target = document.getElementById(location.hash.slice(1));
+    if (target){
+      var pane = target.closest('.tab');
+      if (pane) startId = pane.id.replace('tab-','');
+      setTimeout(function(){ target.scrollIntoView({block:'start'}); }, 120);
+    }
+  }
+  activate(startId || 'daily', false);
 
   /* readings strip + T panel: derived from data.json at load, never typed here. */
   fetch('data.json', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
