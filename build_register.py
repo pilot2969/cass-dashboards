@@ -369,7 +369,7 @@ def build():
 
 def main():
     src = open(SHELL, encoding="utf-8").read()
-    m = re.search(r"<h2>What we[^<]*tracking[^<]*</h2>", src)
+    m = re.search(r"<h2>(?:The record — how our forecasts have turned out|What we[^<]*tracking[^<]*)</h2>", src)
     if not m:
         sys.exit("FATAL: register header not found in Internal Telemetry.html")
     start = m.start()
