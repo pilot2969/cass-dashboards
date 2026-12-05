@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-05",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-05T12:51 ET"
+  "generated_stamped": "2026-12-05T12:54 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -8878,6 +8878,21 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-05",
+   "time_et": "13:05",
+   "track": "The public record thins at three levels at once: testimony, prosecution, and the count",
+   "mget_legs_tested": [
+    "G: can institutions still produce decisions anyone accepts",
+    "T: procedural disclosure \u2014 whether a duty reaches a document",
+    "G: whether a sanctioned act is carried through or withdrawn"
+   ],
+   "verdict": "strains",
+   "reasoning": "Three items from one morning, each a retreat of the record rather than an advance of power.\n\n(1) Huang's questioning moved from a public hearing to a closed-door interview that left, per Reuters, 'many questions unanswered'. The Senate Banking Committee has authorised a subpoena for the Commerce Secretary and is considering one for Nvidia's board. Nothing was suppressed: a closed session is a normal instrument of oversight. What changed is the artefact. A public hearing produces a transcript that a court, a journalist or a later Congress can use; a closed interview produces members' characterisations. The committee still has capacity \u2014 it can compel a witness and it is doing so \u2014 and the capacity is being exercised away from the record.\n\n(2) DOJ moved to dismiss all sixteen Minnesota ICE protester cases whose mugshots the Attorney General had posted. That is the mirror image of the 2 December Epstein read: there, Congress built a plaintiff because the executive would not release a document. Here the executive announced a prosecution as a public exhibit and then could not carry it into a courtroom. The sanction that fired was the post; the sanction that failed was the charge. That is enforcement by announcement, and its withdrawal is not reported at the level its announcement was.\n\n(3) In Ohio the county certified the corrected count. The arithmetic is stable and the remedy worked. It is the one item of the three in which a public instrument produced a decision that can be checked \u2014 and it is being absorbed into a frame in which the correction and the accusation are the same sentence.\n\nThe G reading: institutions can still decide. The Senate can subpoena; a county board can reconcile; a US Attorney can drop a case it cannot win. What is thinning is the part of the decision that survives as a record anyone can inspect. This is not a break of the leg. It is the ordinary way a leg wears: not by refusing to decide, but by deciding in rooms and in filings that leave nothing behind.",
+   "forward_signal": "1) Whether the closed-door Huang interview is transcribed and released, and whether Lutnick appears on 17 December or is subpoenaed. 2) Whether the sixteen Minnesota dismissals are followed by any statement from the Attorney General, or pass silently. 3) Whether a second district withdraws a publicised prosecution in the same month \u2014 that would make enforcement-by-announcement a pattern rather than an embarrassment. 4) Whether the Ohio reconciliation report is published before January. 5) Whether the Hormuz crash produces a named mission or only competing claims, the same test one level down.",
+   "confidence_moves": "Press-secretary card resolved MISS on timing (leg 1), leg 2's terminal NO met by the Waltz appointment. No other card repriced on the day; same-day self-assessment ban holds.",
+   "basename": "2026-12-05-public-record-thins"
+  },
+  {
    "date": "2026-12-02",
    "time_et": "23:25",
    "track": "Congressional access to the executive record / rule by enforcement clause",
@@ -16873,7 +16888,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 165,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -19343,7 +19358,7 @@
       "raw": 1,
       "per_100_journal": 33.3,
       "journal": 3,
-      "ledger": 1,
+      "ledger": 2,
       "days_covered": 4
      }
     ],
@@ -19462,7 +19477,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-05 17:51Z",
+  "generated": "2026-12-05 17:54Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
