@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-05",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-05T12:58 ET"
+  "generated_stamped": "2026-12-05T23:59 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -8874,6 +8874,408 @@
    "close_cell": null,
    "basename": "succession-72h-staged-tree",
    "confidence": 18
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 1: a court holds the 25% chips exaction unlawful before 2027-06-30",
+   "statement": "FIRING CONDITION ONLY, no principal. Realised if, on or before 2027-06-30, any court of competent jurisdiction enters a judgment or order holding Proclamation 11,002's 25% ad valorem tariff on advanced computing chips unlawful, in whole or as applied to China-bound chips - on any ground (Section 232 authority, ECRA s.4815's fee prohibition, the Export Clause, or administrative-law defect). A preliminary injunction counts. A denial of certiorari, a dismissal for lack of standing, or a settlement that leaves the exaction in force does NOT count. A ruling that merely narrows an exemption does not count.\n\nWHY THIS AND NOT THE CARD I OFFERED AT 15:42: I offered 'will the 25% appear in a published rule by 31 March'. It already has - Proclamation 11,002, Federal Register 20 Jan 2026. Registering that card would have scored a visible outcome. The live question is not whether the toll is formal, it is whether any organ of the state can undo it. That is the falsifier of the 'extraordinary but durable' reading, and it is the one the record has not yet answered.",
+   "card_class": "EVENT",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "a judgment or order invalidating the exaction; any court of competent jurisdiction",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow - whether a legal constraint is an operating constraint or a decorative one",
+   "p_substance": 0.25,
+   "p_timing": 0.48,
+   "threshold_definition": "A judgment or order (including a preliminary injunction) holding the 25% chips exaction unlawful in whole or as applied to China-bound chips, entered on or before 2027-06-30.",
+   "falsifier": "No such judgment or order by 2027-06-30; or the only adverse rulings are dismissals on standing, or rulings that leave the exaction collecting. Any of these resolves MISS.",
+   "evidence_confirmed": [
+    "CRS LSB11409 (23 Mar 2026) sets out three independent grounds: Section 232 is 'adjust the imports' authority and the proclamation exempts domestic-use chips, corroborating that the tariff exacts a fee rather than adjusts imports; ECRA s.4815 bars any fee 'in connection with' a licence application; the Export Clause bars taxes on articles exported, and an ad valorem charge is not a user fee.",
+    "The 25% proclamation issued one day before the BIS rule that relaxed the licence the tariff attaches to - contemporaneity is the strongest single fact for the challengers.",
+    "The Supreme Court held in Learning Resources v. Trump (20 Feb 2026) that IEEPA does not authorise tariffs, showing this Court is willing to strike a presidential tariff on statutory-authority grounds; that pushes the load onto Section 232, the next weak link.",
+    "Two Nvidia shareholders sued in Delaware in January 2026 expressly on the theory that ECRA prohibits payments connected to an export licence.",
+    "Section 232 obligations to publish the Secretary's report: CRS notes the semiconductor report was not publicly available, which is a procedural handle independent of the merits."
+   ],
+   "evidence_contradicted": [
+    "STANDING is the binding constraint. The importer of record is Nvidia, whose export licence depends on not suing. CRS says companies 'might lack an interest in filing lawsuits' because the government 'could potentially deny export licenses.' A challenger needs a party that pays and does not need the licence.",
+    "Section 232 tariffs have been upheld for decades and courts give the President deference (Algonquin, 1976, expressly permits monetary exactions including 'license fees' under Section 232 - a bad precedent for this challenge specifically).",
+    "The proclamation's domestic-use exemptions give the government a merits argument that the tariff does adjust imports; and chips made in the US for export to China avoid it entirely.",
+    "So far the only litigation is a books-and-records action, which cannot nullify anything. No merits challenge is on file in the corpus."
+   ],
+   "forward_watchlist": [
+    "An importer-of-record other than Nvidia paying the tariff (distributor, ODM, cloud reseller) - that party has standing and no licence to lose",
+    "Any cert petition or new federal complaint naming the proclamation",
+    "A Commerce/CBP ruling on collection mechanics for China-bound chips - operational documents surface the split",
+    "H.R. 6875 or any appropriations rider touching the arrangement",
+    "Whether the 50% TPP cap is raised - relaxation reduces the chance anyone is harmed enough to sue"
+   ],
+   "confidence_rationale": "12. Substance 0.25 x timing 0.48. The legal case is strong on the merits - CRS is unusually blunt - and the timing half is where the card falls: a merits judgment by 30 June 2027 requires a filing in the first half of 2027 by a party that does not yet exist in the record. I price the doctrine higher than the docket. Note the asymmetry being measured: if I am wrong here I am wrong in the direction of over-rating legal constraint, which is the error this corpus has made before.",
+   "base_rate_numeric": 0.1,
+   "base_rate_source": "Merits invalidation of a Section 232 action: essentially none since 1976; Algonquin upheld monetary exactions under the same statute. Aggregate presidential-tariff invalidations: Learning Resources (Feb 2026) is the first modern instance and it concerned IEEPA, a different statute with an express-limitation argument.",
+   "base_rate_tier": "weak",
+   "base_rate_frozen_date": "2026-12-05",
+   "anchor_source": "End of the Supreme Court's October Term 2026; a merits ruling in a challenge filed during 2026 would ordinarily land by then. No statutory deadline exists.",
+   "window_basis": "Conventional truncation, not constitutive: litigation has no deadline. Six months is the horizon in which a newly filed challenge could plausibly reach judgment or injunction; beyond it the card becomes a bet on the docket rather than on the arrangement.",
+   "tracking_state": "PRE-REGISTERED 2026-12-05 16:20 ET at 12. Node 1 of the chips-fee tree. Children 2A-2D inert; Node 3 restoration inert.",
+   "correlation_flag": "Shares a driver with 2026-12-02-govern-by-executive-action-post-defeat: if executive instruments are durable because courts and Congress do not reach them, both cards fail together. Not independent.",
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "close_cell": null,
+   "basename": "2026-12-05-chips-fee-node1-court-strikes",
+   "confidence": 12
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 2A: the exaction falls on Section 232 authority, not the fee bar",
+   "statement": "2A: the first adverse holding is that the 25% exceeds the President's Section 232 power to 'adjust the imports' - the tariff imposes a licence fee rather than regulating imports, and the domestic-use exemptions prove the purpose. The Algonquin line is distinguished rather than overturned.",
+   "card_class": "MECHANISM",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "the ground stated in the judgment's holding",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node 1 hitting: the holding in the first judgment or order invalidating the exaction rests predominantly on this ground.",
+   "falsifier": "Conditional on Node 1 hitting: the first adverse judgment rests predominantly on a different ground. If Node 1 misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet."
+   ],
+   "forward_watchlist": [
+    "The first complaint's cause-of-action list"
+   ],
+   "quarantine_reason": "Child node. Inert until /space/prediction/2026-12-05-chips-fee-node1-court-strikes resolves hit; void if Node 1 misses.",
+   "tracking_state": "PRE-REGISTERED INERT. Branches 2A-2D sum to 1.00 at registration.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "basename": "2026-12-05-chips-fee-node2a-section232-authority",
+   "confidence": 40
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 2B: the exaction falls on ECRA's prohibition on licence fees",
+   "statement": "2B: the first adverse holding is that 50 U.S.C. 4815 bars a fee 'in connection with' a licence application and reaches a fee imposed under another statute for the same transaction. This is the ground the Nvidia shareholders already pleaded.",
+   "card_class": "MECHANISM",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "the ground stated in the judgment's holding",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node 1 hitting: the holding in the first judgment or order invalidating the exaction rests predominantly on this ground.",
+   "falsifier": "Conditional on Node 1 hitting: the first adverse judgment rests predominantly on a different ground. If Node 1 misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet."
+   ],
+   "forward_watchlist": [
+    "The first complaint's cause-of-action list"
+   ],
+   "quarantine_reason": "Child node. Inert until /space/prediction/2026-12-05-chips-fee-node1-court-strikes resolves hit; void if Node 1 misses.",
+   "tracking_state": "PRE-REGISTERED INERT. Branches 2A-2D sum to 1.00 at registration.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "basename": "2026-12-05-chips-fee-node2b-ecra-fee-bar",
+   "confidence": 30
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 2C: the exaction falls on the constitutional Export Clause",
+   "statement": "2C: the first adverse holding is that the 25% is a tax on articles exported from a state, collected at importation of chips that cross the border only to be exported, and ad valorem rather than a user fee.",
+   "card_class": "MECHANISM",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "the ground stated in the judgment's holding",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node 1 hitting: the holding in the first judgment or order invalidating the exaction rests predominantly on this ground.",
+   "falsifier": "Conditional on Node 1 hitting: the first adverse judgment rests predominantly on a different ground. If Node 1 misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet."
+   ],
+   "forward_watchlist": [
+    "The first complaint's cause-of-action list"
+   ],
+   "quarantine_reason": "Child node. Inert until /space/prediction/2026-12-05-chips-fee-node1-court-strikes resolves hit; void if Node 1 misses.",
+   "tracking_state": "PRE-REGISTERED INERT. Branches 2A-2D sum to 1.00 at registration.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "basename": "2026-12-05-chips-fee-node2c-export-clause",
+   "confidence": 15
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 2D: the exaction falls on a procedural defect, not on the merits",
+   "statement": "2D: the first adverse holding is procedural - the Secretary's Section 232 report not published, inadequate findings, or an APA-type defect - so the arrangement survives the reasoning and could be reissued.",
+   "card_class": "MECHANISM",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "the ground stated in the judgment's holding",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node 1 hitting: the holding in the first judgment or order invalidating the exaction rests predominantly on this ground.",
+   "falsifier": "Conditional on Node 1 hitting: the first adverse judgment rests predominantly on a different ground. If Node 1 misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet."
+   ],
+   "forward_watchlist": [
+    "The first complaint's cause-of-action list"
+   ],
+   "quarantine_reason": "Child node. Inert until /space/prediction/2026-12-05-chips-fee-node1-court-strikes resolves hit; void if Node 1 misses.",
+   "tracking_state": "PRE-REGISTERED INERT. Branches 2A-2D sum to 1.00 at registration.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "basename": "2026-12-05-chips-fee-node2d-procedural",
+   "confidence": 15
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:20",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run, and on any filed challenge",
+   "revision_log": [
+    "Registered 2026-12-05 16:20 ET. Tree of 1. No branch outcome visible."
+   ],
+   "title": "Chips fee Node 3: the exaction is restored, in some vehicle, within 90 days of being struck",
+   "statement": "FIRING CONDITION: no principal, no vehicle named. On the assumption Node 1 hits, realised if a US exaction on the same chips at a rate of 20% or more is again in force and collecting within 90 days of the date of the invalidating order - by new proclamation, new rule, new statute, or a stay pending appeal that permits collection. This is the resilience test: whether invalidation ends the practice or only relocates the vehicle. This node separates 'the arrangement lost' from 'the state lost a vehicle'.",
+   "card_class": "PERSISTENCE",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "any US instrument at >=20% ad valorem on the same chip class, in force and collecting",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node 1 hitting: an exaction of 20% or more on the same chip class is in force and collecting within 90 days of the invalidating order's date.",
+   "falsifier": "Conditional on Node 1 hitting: no exaction at or above 20% is collecting 90 days after the order, on any vehicle. If Node 1 misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible.",
+    "Historical: the practice of adapting vehicle after invalidation is the observed pattern for this administration's tariff programme - Learning Resources struck the IEEPA route in Feb 2026 and the load moved to Section 232."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet."
+   ],
+   "forward_watchlist": [
+    "A new proclamation issued within days of any adverse order",
+    "A stay pending appeal permitting continued collection"
+   ],
+   "quarantine_reason": "Child node of Node 1. Inert until /space/prediction/2026-12-05-chips-fee-node1-court-strikes resolves hit; void if Node 1 misses.",
+   "tracking_state": "PRE-REGISTERED INERT at 80. The point of the card is that invalidation is cheap to survive; this is the branch where the 'extraordinary' reading makes a real bet rather than a rhetorical one.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-fee-tree-2026-12-05",
+   "basename": "2026-12-05-chips-fee-node3-restored-within-90-days",
+   "confidence": 80
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:25",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run",
+   "revision_log": [
+    "Registered 2026-12-05 16:25 ET. Separate from the chips-fee tree; not a child of it."
+   ],
+   "title": "Ratchet Node A: a chip class superior to the H200 is authorised for sale to China before 2027-06-30",
+   "statement": "FIRING CONDITION: any US authorisation - licence policy change, rule, proclamation, or official permission to named customers - permitting export to China or Macau of an advanced computing chip whose performance exceeds the H200 class covered by 91 FR 1684 (e.g. Blackwell-class, or any successor above the TPP and DRAM-bandwidth thresholds in that rule). The H2 2026 reporting is that H200s are permitted and Blackwell is not. This card asks only whether the ceiling moves. Rate and conditions are Node B.",
+   "card_class": "EVENT",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "a licence-policy change or official authorisation raising the permitted chip class",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "p_substance": 0.6,
+   "p_timing": 0.9,
+   "threshold_definition": "An official US authorisation for export to China/Macau of a chip class above the 91 FR 1684 thresholds, on or before 2027-06-30.",
+   "falsifier": "No such authorisation by 2027-06-30; H200-class remains the ceiling. Resolves MISS.",
+   "evidence_confirmed": [
+    "Huang told lawmakers Nvidia would 'of course comply' if the government requested the same 25% fee on Blackwell - the company is preparing for the next class, which is evidence the conversation is live.",
+    "The Chips Arrangement was announced as applying to 'the same approach' for AMD, Intel and other companies (CRS), i.e. designed as a regime rather than a one-off permission.",
+    "Precedent inside this arrangement: the H20 was barred in April 2025 and permitted again months later at 15%; the direction of travel on class has been upward.",
+    "The 50% TPP cap in 91 FR 1684 is a ratio, not an absolute ceiling - it scales automatically as US shipments of superior chips grow, so a superior class can be admitted without amending the rule."
+   ],
+   "evidence_contradicted": [
+    "Blackwell is the frontier product and the national-security argument against it is stronger than against the H200; the January 2026 rule went to considerable length to keep the ceiling at H200-class with third-party testing to prove it.",
+    "The Huang hearing was politically damaging; a further relaxation inside six months would hand Meeks and Warren a second scandal.",
+    "Congress has live vehicles (H.R. 6875) to block exactly this."
+   ],
+   "forward_watchlist": [
+    "BIS rule revision touching the TPP/bandwidth thresholds",
+    "Any named-customer Blackwell authorisation",
+    "Commerce statement on 'the same approach' extended",
+    "H.R. 6875 floor action"
+   ],
+   "confidence_rationale": "55. The regime is built to scale and the company is pre-committed to the fee, which is what makes the ceiling move; politics is the brake. Timing high conditional on substance because a rule change is a discrete act inside the window.",
+   "base_rate_numeric": null,
+   "base_rate_tier": "insufficient",
+   "base_rate_source": "No base-rate series: the H200/Blackwell distinction exists only under this arrangement (one prior instance, H20->H200, in one year).",
+   "base_rate_frozen_date": "2026-12-05",
+   "anchor_source": "Owner review date; no statutory deadline.",
+   "window_basis": "One policy cycle. The January 2026 rule took ten months from announcement to rule; six months is enough for one revision and short enough that a miss means the ceiling held through a full cycle.",
+   "tracking_state": "PRE-REGISTERED 2026-12-05 16:25 ET at 55. Node A of the ratchet pair; Node B inert.",
+   "correlation_flag": "Shares a driver with the chips-fee tree: both are bets on whether revenue interest or security interest sets the policy. A and Node 1 can both hit; they are not competing.",
+   "verdict": null,
+   "batch_id": "chips-ratchet-2026-12-05",
+   "close_cell": null,
+   "basename": "2026-12-05-ratchet-nodeA-superior-class-authorised",
+   "confidence": 55
+  },
+  {
+   "date_made": "2026-12-05",
+   "time_et": "16:25",
+   "window_opens": "2026-12-05",
+   "window_closes": "2027-06-30",
+   "anchor_type": "calendar",
+   "anchor_grade": "C",
+   "expiry_date": "2027-06-30",
+   "grace_locked": false,
+   "grace_horizon": "none",
+   "deadline_type": "conventional",
+   "public_status": "internal",
+   "skill_eligible": true,
+   "max_lifespan": "2027-06-30",
+   "review_cadence": "monthly with wire run",
+   "revision_log": [
+    "Registered 2026-12-05 16:25 ET. Separate from the chips-fee tree; not a child of it."
+   ],
+   "title": "Ratchet Node B: if a superior class is authorised, the rate attached is 25% or more",
+   "statement": "FIRING CONDITION, no principal: conditional on Node A hitting, realised if the rate, fee or exaction attached to the superior class is 25% or more ad valorem (or the same ad valorem form at a higher figure). If the superior class is admitted at a rate below 25%, resolves MISS - that would mean the price was traded down to buy the expansion, which is a different mechanism from the toll rising with capability.",
+   "card_class": "MECHANISM",
+   "resolution": "unresolved",
+   "status": "pending",
+   "instrument": "the rate stated in or applied to the superior-class authorisation",
+   "leg_primary": "G",
+   "leg_basis": "legitimation flow",
+   "threshold_definition": "Conditional on Node A hitting: rate >=25% ad valorem attached to the superior class.",
+   "falsifier": "Conditional on Node A hitting: the superior class is authorised at a rate below 25%, or with no exaction at all. If Node A misses, resolves void.",
+   "evidence_confirmed": [
+    "Registered inert 2026-12-05 16:25, before any Node A outcome is visible.",
+    "Huang: Nvidia would 'of course comply' with 25% on Blackwell - the company expects the rate to hold, not to fall."
+   ],
+   "evidence_contradicted": [
+    "No branch has an observation yet.",
+    "Precedent points the other way: the H20 round was 15% and the H200 round 25% only after a 50% opening bid; a straight extension at 25% would be the first round in which the rate did not require a negotiation."
+   ],
+   "forward_watchlist": [
+    "Whether any announcement of a superior class names a rate",
+    "The gap between the opening ask and the landing, per round"
+   ],
+   "quarantine_reason": "Child node. Inert until /space/prediction/2026-12-05-ratchet-nodeA-superior-class-authorised resolves hit; void if Node A misses.",
+   "tracking_state": "PRE-REGISTERED INERT at 85. The card that tests whether the toll is a rate on capability or a one-off.",
+   "correlation_flag": null,
+   "verdict": null,
+   "batch_id": "chips-ratchet-2026-12-05",
+   "basename": "2026-12-05-ratchet-nodeB-rate-at-least-25",
+   "confidence": 85
   }
  ],
  "mget_ledger": [
@@ -16838,22 +17240,22 @@
    "trigger": "The process-holder configuration is already built \u2014 a chief of staff whose first act was to reorganise authority \u2014 so the only coherent node at the moment of severance is the desk "
   },
   {
-   "time": "2026-12-03 18:45 ET (evening wire)",
-   "ref": "Huang appears before Senate Banking on 3 December, in public",
-   "change": "confidence 68 \u2014 status confirmed",
-   "trigger": "2026-12-03: PUBLIC SESSION HELD. Huang testified before Senate Banking for ~3 hours, televised, sole witness. Confirmer satisfied by the event."
+   "time": "2026-12-05",
+   "ref": "Chips fee Node 1: a court holds the 25% chips exaction unlawful before 2027-06-30",
+   "change": "confidence 12 \u2014 status pending",
+   "trigger": "Section 232 obligations to publish the Secretary's report: CRS notes the semiconductor report was not publicly available, which is a procedural handle independent of the merits."
   },
   {
-   "time": "2026-12-03",
-   "ref": "The lethality-gated register: attention prices only the top rung",
-   "change": "confidence 55 \u2014 status emergent",
-   "trigger": "Loganville institutional response did NOT decay: 4-hour council hearing, interfaith speakers for the mosque, CAIR-GA, burglary/arson investigation, Warnock same-day"
+   "time": "2026-12-05",
+   "ref": "Chips fee Node 2A: the exaction falls on Section 232 authority, not the fee bar",
+   "change": "confidence 40 \u2014 status pending",
+   "trigger": "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
   },
   {
-   "time": "2026-12-02",
-   "ref": "Governance by executive action as the post-defeat substitution regime",
-   "change": "confidence 68 \u2014 status emergent",
-   "trigger": "Administration has already run this channel at scale since January 2025: tariffs, immigration enforcement, workforce reduction, and the Iran war without new authorisation"
+   "time": "2026-12-05",
+   "ref": "Chips fee Node 2B: the exaction falls on ECRA's prohibition on licence fees",
+   "change": "confidence 30 \u2014 status pending",
+   "trigger": "Registered inert 2026-12-05 16:20, before any Node 1 outcome is visible."
   }
  ],
  "daily_read": {
@@ -16861,6 +17263,26 @@
   "watching": [],
   "date": "2026-12-05",
   "cards": [
+   {
+    "title": "[23:52] The Fort Hood Shooter Was Executed by Firing Squad, and the Country Was Told in Advance",
+    "html": "<p>\n<b>What happened.</b> Nidal Hasan, the Army major who killed thirteen soldiers and wounded more than thirty at Fort Hood in 2009, was executed by firing squad on Saturday. It is the first execution by the United States military since 1961, and the first by firing squad since 1945. Nine news organisations carried the story by Saturday night, making it the most-covered item of the day. The execution had been announced publicly in advance by the Secretary of Defense, on his own account, in a post that named the base by its pre-2023 name and identified the condemned man by his religion rather than by his name.\n</p>\n<p>\n<b>Why it matters.</b> There are two separate questions here and it is worth keeping them apart. The first is whether the sentence was lawful, and on the record it was: a court-martial convicted Hasan, the appeals ran out, and a military execution was carried out under the Uniform Code of Military Justice. The second question is what it means that the announcement came first, from a cabinet officer, with a schedule, and in a form built for circulation. A sentence is the state acting through its courts. A preview of a sentence, posted hours ahead with the method and the hour attached, is the state acting through its audience. Both happened on Saturday and only one of them required a court.\n</p>\n<p>\n<b>The pattern.</b> When a punishment is announced before it is carried out, the audience is being invited to attend rather than to judge. That is not new in American politics \u2014 public hangings were the norm for a century and a half \u2014 but it had been in abeyance for a reason. Executions became private precisely so that the legitimacy of the act would rest on the process rather than on the crowd. The instrument to watch is not the execution but the format of the announcement: whether the condemned is named, whether the crime is stated, whether the office speaks in its own voice. Each of those is a choice, and each choice points the same way.\n</p>\n<p>\n<b>What history says.</b> The last American military execution was John Bennett, hanged in 1961 for rape and attempted murder. Before him, the Second World War produced the largest single use of the military death penalty in American history, including the 1945 execution of Private Eddie Slovik for desertion \u2014 the only American soldier shot for that offence since the Civil War. Slovik's case became a byword for the difference between a lawful sentence and a just one, and it was fought over for forty years after the war ended. In each of these cases the record that mattered afterwards was the paperwork, not the announcement: who ordered it, who reviewed it, and whether the review was real.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the transcript of the proceedings and the review chain are published, and whether the government releases its own account of the execution rather than leaving the record to reporters who were not permitted to witness it. Whether any named official other than the Secretary speaks about it, and in what register. And whether the next scheduled execution \u2014 if there is one \u2014 is announced in the same way, because a format used once is an event and a format used twice is a policy.\n</p>\n<p>\nSources: Reuters; AP; and eight further outlets in Saturday's sweep.\n</p>"
+   },
+   {
+    "title": "[23:47] Six Days to a Funding Deadline, and the War Is Now the Named Reason",
+    "html": "<p>\n<b>What happened.</b> The federal government's current funding authority expires on 11 December. On Saturday the Associated Press reported that Democrats see new leverage to restrict the president's war in Iran as a possible shutdown approaches, and a separate wire line described Congress as having \"just days to avert a fourth government shutdown of the second Trump term, the Iran war at issue.\" The United States has been at war with Iran for roughly nine months. A third aircraft carrier is in the region.\n</p>\n<p>\n<b>Why it matters.</b> A funding deadline is the one place in the American system where a minority can force a vote it could never schedule. The party that lost last month's midterms cannot stop the war by resolution \u2014 the Senate has now blocked war-powers resolutions more than once \u2014 but it can refuse to fund it, and it can attach the refusal to a bill that must pass or the government closes. That converts an argument the opposition keeps losing into a deadline the majority cannot avoid. It also puts the president in the position of choosing between his war and his government, on a date certain, with the public watching.\n</p>\n<p>\n<b>The pattern.</b> Wars do not usually end by losing. They end when the money runs out, or when a coalition partner leaves, or when the cost of continuing exceeds the cost of stopping. Congress has no army, but it has the power of the purse, and every American war that ended in the last fifty years ended with an appropriations fight somewhere in the chain. The tell is not the rhetoric on Saturday, it is the shape of the bill: a short extension keeps the fight alive every few weeks, a long one parks it until autumn, and a severed war title ends it.\n</p>\n<p>\n<b>What history says.</b> The Vietnam War's funding ended in 1973 when Congress cut off money for combat operations in Southeast Asia, after the Paris accords, having failed for years to end it any other way. In 2011 the dispute that produced a government shutdown was over health funding, not war, and the shutdown did not change the policy \u2014 a reminder that leverage is only leverage if the other side prefers funding to the alternative. In 2013 a sixteen-day shutdown over the health law achieved nothing for the party that forced it. In 2019 a thirty-five-day shutdown over border-wall money also failed to deliver the money, though it did change the politics.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the war funding is severed from the continuing resolution or rides on it, which is the single discriminating fact. Whether leadership signals a short extension of weeks or a long one into 2027 \u2014 short keeps the gate live, long makes it furniture. Whether the Senate can assemble sixty votes for anything. And whether the deadline slips without a vote, which is the most common outcome and the least reported.\n</p>\n<p>\nSources: AP; Reuters; wire reporting carried by The Hill and Just The News.\n</p>"
+   },
+   {
+    "title": "[23:43] Two Prosecutions Were Withdrawn in One Day, and Neither One Lost in Court",
+    "html": "<p>\n<b>What happened.</b> The Justice Department moved to dismiss all sixteen cases against Minnesota protesters whose booking photographs the Attorney General had posted publicly on social media. Nine Minnesota outlets carried the story on Saturday; no national outlet in the day's sweep did. In the same day, in California, the Justice Department dropped pre-election subpoenas that had been issued to election officials. Both actions had been announced loudly when they began. Neither was withdrawn by a court.\n</p>\n<p>\n<b>Why it matters.</b> A prosecution that is dismissed by a judge produces a ruling, a record and a reason. A prosecution that is dropped by the prosecutor produces nothing at all \u2014 the file closes, the defendant is free, and no institution has said whether the case was ever sound. The second kind is cheaper to do and much harder to detect, because there is no event to cover: no hearing, no decision, no one to interview. The Bondi cases are the clearer example because the launch was unusually public. The attorney general named people on social media; the department then walked it back quietly in state courts.\n</p>\n<p>\n<b>The pattern.</b> This is what a high-profile enforcement action looks like when it fails: it is not overturned, it is abandoned. The public phase was the point \u2014 the photographs, the names, the announcement \u2014 and once the demonstration had served its purpose, the underlying cases became a liability rather than an asset. Watch for the same shape elsewhere. A crackdown announced at a podium followed by quiet dismissals in the districts is not a crackdown that was stopped; it is a message that was delivered and then withdrawn before it could be tested.\n</p>\n<p>\n<b>What history says.</b> The 2010 New Black Panther Party case ended the same way: a default judgment obtained, then sharply reduced on appeal, then effectively abandoned, with the dispute living on in memos rather than in rulings. During the Palmer raids of 1919-20, thousands were arrested and the cases largely collapsed, but the deportation machinery built alongside them stayed. The lesson repeats: the announcement is the durable part, the case is not. That is why the record of what was dropped matters more than the record of what was charged.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the California subpoenas are reissued, narrowed, or simply left to expire. Whether the Minnesota dismissals come with a written explanation or a one-line motion. Whether any of the sixteen defendants seeks a finding that the cases were brought without basis, which would turn a withdrawal into a judgment. And whether the pattern appears a third time, in a third state \u2014 twice is a coincidence, three times is a method.\n</p>\n<p>\nSources: <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQWl9SY3FCMzQ5b01xSy1PQkEtbm4zLXBtWU9lOWtaQnU0aGVHaGFaUUJEVmxQWGdYdmR0NWgwSHVCckx3aWRaY05uWFRQQUUwN3A0OWQ4X2NlOTd5QTJIc3pyZldTbmVwQU9VWTVLcFcxd2RKZDV\">California: DOJ drops pre-election subpoenas of election officials</a>; Minnesota reporting via nine state outlets, including immigration-analytics.com and NBC affiliate coverage.\n</p>"
+   },
+   {
+    "title": "[23:39] Iran Says Five Tankers Have Burned, and the Shipping Chart Has Not Moved",
+    "html": "<p>\n<b>What happened.</b> Iranian state media claimed on Saturday that five oil tankers have exploded, reported by AP in its Middle East round-up. It is the third tanker claim in four days. On 2 December two tankers were reported to have struck mines in the eastern Strait of Hormuz; Iran said they were running dark in a prohibited area. The American military says it has disabled another ship attempting to breach the naval blockade on Iranian ports. The Strait of Hormuz remains effectively closed: the latest independent tracking print puts transits near the floor.\n</p>\n<p>\n<b>Why it matters.</b> A claim that tankers have exploded is not a shipping fact until someone counts the ships. The number that matters is not the number in the claim but the number of hulls that actually stop moving, and that number is produced by insurers, port authorities and satellite tracking rather than by any navy. This is the difference between an event and a condition. The condition \u2014 the strait being shut \u2014 has been true for weeks and is measured. The event \u2014 five tankers burning \u2014 is asserted and unverified, and the two are being reported in the same sentence.\n</p>\n<p>\n<b>The pattern.</b> In a blockade, both sides have an interest in exaggerating. The blockading power wants the deterrent effect of a closed lane; the blockaded power wants the appearance that it can still bite. Neither has an incentive to correct the record. That is why physical readouts matter more than statements: the count of ships, the price of freight, the insurance premium. Those numbers are expensive to fake and cheap to observe.\n</p>\n<p>\n<b>What history says.</b> The Tanker War of 1984-88 followed exactly this shape. Hundreds of ships were attacked, both sides claimed far more than neutral shipping records could confirm, and the escalation was eventually contained by reflagging and convoying rather than by any claim being settled. Oil markets moved on the physical threat to the lane, not on the announcements. The 2019 attacks off Fujairah and in the Gulf of Oman produced competing accounts that were never resolved, and the price effect faded within weeks each time, because the ships kept sailing.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the next independent transit print moves at all \u2014 it is the one number in this story that no government produces. Whether a named insurer or shipping association confirms any of the five. Whether a flag state or crew nationality is given, which would make a claim checkable. And whether the war reaches its ninth month without a named campaign, which would make the blockade the strategy rather than a stage of it.\n</p>\n<p>\nSources: AP (Middle East round-up); Reuters; IRGC statements as reported.\n</p>"
+   },
+   {
+    "title": "[23:35] California Opened a Second Front on Nvidia While Washington Kept Its Door Closed",
+    "html": "<p>\n<b>What happened.</b> The California Attorney General issued a subpoena to Nvidia over alleged diversion of chips to China, and the California Department of Justice opened a probe into Nvidia's chip sales. In Washington on the same day, the company's chief executive was answering lawmakers behind closed doors, and Reuters reported that the session left many questions unanswered. It was the second day of coverage on the closed-door format, with CNN asking why the executive did not know his own security-clearance status.\n</p>\n<p>\n<b>Why it matters.</b> A state attorney general can investigate what a federal agency declines to, and can subpoena documents that a congressional committee can only request. That matters most when the federal tool is itself contested. Our own reporting this week established that the administration's arrangement with chipmakers is being collected as a tariff, because a direct licence fee would not survive a legal challenge. If the federal instrument is legally fragile, the state instrument becomes the durable one \u2014 a consumer-protection or diversion statute does not depend on an emergency declaration, and it survives a change of administration.\n</p>\n<p>\n<b>The pattern.</b> Power migrates to whichever level of government can still act. When a federal programme is tied up in litigation or built on a contested legal theory, states with their own statutes and their own prosecutors become the enforcement frontier. That is how tobacco, securities and environmental enforcement actually worked in the last three decades: the federal government set the frame and the states did the suing, or the reverse when Washington stalled.\n</p>\n<p>\n<b>What history says.</b> The tobacco master settlement of 1998 came from state attorneys general, not from Congress or a federal agency, after decades of federal inaction. Securities enforcement against Wall Street after 2008 ran through the New York attorney general's office under the Martin Act while federal regulators settled. California's own vehicle-emissions waiver fight with Washington was fought as a state authority question and outlasted two administrations. In each case the state action was slower to start, harder to reverse, and more durable than the federal announcement it shadowed.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the California subpoena produces documents or a settlement. Whether a second state follows, which would turn a single prosecutor into a multistate effort. Whether the federal Commerce Department's licensing regime is challenged in court, which is the event that would make the state route the only route. And whether the Senate forces the Commerce Secretary to appear on 17 December, because a public transcript is the one thing no closed-door session can produce.\n</p>\n<p>\nSources: <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNSERkMlQ2QUZPSlExQjBocVVDOWYwZFM1TXpDTzVYbnNwOTBsUEdHak11UFJLbjh2WVVSZUVfRVNVSGlTN0g1Q1A2dXo4b2hIb21NeHVZSEdNclZmekdVR09OVlhlT1ZZS3pGWDBJQ3dsS1NYMGs\">California subpoena to Nvidia over alleged chip diversion</a>; <a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydmgxSl9tYi00Zmt1ZTljbUNRa09WNHR4Rl9zYXd3Y1JTczk5TTVtZVJSaXlFRjl4Q1NKUmlWWi1ZRldCZXIybEgzbUE3c29LQ0d3SjQ4QmwwWnV1NjBpS2lLN0tXdGM?oc=5\">California DOJ probe into Nvidia chip sales</a>; Reuters.\n</p>"
+   },
    {
     "title": "[13:10] A US Fighter Went Down Over the Strait of Hormuz, and Both Sides Changed Their Story in a Day",
     "html": "<p>\n<b>What happened.</b> An American F-16 fighter jet went down over the Strait of Hormuz on Saturday. A drone boat took part in rescuing the pilot, and the aircrew's condition is not established in the reporting we hold. Iran's military said the crash was the result of friendly fire. Mehr, an Iranian news agency, first reported that Iran had shot the jet down, then retracted that claim. Eight news organisations carried the story, and it was the third most-covered item on the morning wires \u2014 behind only a press appointment and the Fort Hood execution.\n</p>\n<p>\n<b>Why it matters.</b> The strait is the one place in the world where a single aircraft loss can be three different events at once: an accident, a shootdown, or a message. Each version carries a different price. If it was friendly fire, the American air campaign is losing aircraft to its own tempo in the busiest waterway on earth. If Iran brought it down, the war has produced its first publicly acknowledged American combat loss in the air, and the administration must answer for it. If it was a message, then the ambiguity is the product \u2014 a claim made and withdrawn within hours leaves every reader holding a question, and questions are cheaper than commitments. What is not ambiguous is the water. The strait is still effectively closed: the latest international tracking print puts tanker crossings at about half a vessel a day against a pre-crisis baseline of forty-eight. Whatever happened to the jet, the shipping lane has not opened.\n</p>\n<p>\n<b>The pattern.</b> When an incident happens in a place where two militaries are operating inside each other's sensor range, the first 24 hours produce claims, and the second 24 hours produce retractions. The retraction is the informative half. An agency that walks back a boast is either correcting an error or obeying a decision that the boast cost more than it bought \u2014 and the second is a signal about how much room the leadership thinks it has. Watch what is not said: no Iranian official has claimed the kill, and no American official has described the mission the jet was flying.\n</p>\n<p>\n<b>What history says.</b> In July 1988 the USS Vincennes shot down Iran Air flight 655 in these same waters, killing 290 people, and the United States explained it as a misidentification in a combat zone. In 1987 an Iraqi missile hit the USS Stark and killed 37 sailors, and the American response was to keep the escort mission running. Both incidents were absorbed without a change in strategy, and both became arguments that outlived the administrations that made them. The pattern is consistent: an ambiguous loss in the Gulf rarely changes policy at the moment it happens. It changes the record, and the record is used later by people who were not there.\n</p>\n<p>\n<b>What we're watching next.</b> Whether the Pentagon names the mission and the aircraft's role. Whether Tehran repeats or abandons the shootdown claim. Whether a second carrier group moves toward the theatre, which would be a decision rather than an accident. Whether the pilot's account is published. And whether next week's shipping print moves off the floor \u2014 the one number in this story that cannot be spun.\n</p>"
@@ -16888,8 +17310,8 @@
   ]
  },
  "counts": {
-  "items_today": 1,
-  "tracked_predictions": 165,
+  "items_today": 0,
+  "tracked_predictions": 173,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -16963,7 +17385,7 @@
     "prev_score": 86
    }
   ],
-  "age_days": 3,
+  "age_days": 4,
   "review_note": "7-day hand review of 2026-12-02 (due date; previous review 2026-11-24). SCOPE DISCLOSED: the evidence base read for this review is the 2026-12-01 Morning Wire (covering 11-30 to 12-01 12:05 ET) and the 2026-12-02 Morning Wire (covering 12-01 12:05 to 12-02 09:00 ET); the 11-24 to 11-30 segment was not re-read for this pass and no score is moved on inference from it. Deltas are against 2026-11-24. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
  },
  "mget": {
@@ -17063,16 +17485,16 @@
    }
   ],
   "register_load": {
-   "total": 143,
+   "total": 151,
    "by_leg": {
     "T": 49,
     "E": 14,
     "N": 8,
-    "G": 50,
+    "G": 58,
     "M": 22
    }
   },
-  "age_days": 31,
+  "age_days": 32,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -19477,7 +19899,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-05 17:58Z",
+  "generated": "2026-12-06 04:59Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -19828,7 +20250,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2026-12-05",
+   "generated": "2026-12-06",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
