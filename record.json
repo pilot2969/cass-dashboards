@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "rows": [
   {
    "t": "Mid-August Oil Price Shock",
@@ -42,11 +42,11 @@
    "res": "miss",
    "leg": "G",
    "mech": "partial",
-   "mechnote": "The enforcement frame migrated to El-Sayed \u2014 instrument confirmed, named target missed",
+   "mechnote": "The enforcement frame migrated to El-Sayed — instrument confirmed, named target missed",
    "window": "clock",
    "date": "2026-11-03",
    "falsifier": "MISSES if no formal DOJ citizenship action against Rep. Omar is filed on or before 2026-11-03 23:59 ET.",
-   "note": "No formal DOJ citizenship-strip action against Rep. Omar was filed on or before 2026-11-03 23:59 ET. The enforcement frame migrated to El-Sayed instead (Iowa rally 'jihadist' line, 11-01) \u2014 an adjacent instrument aimed at a different target, which does not confirm this card. Resolved by Rule 1 at window close.",
+   "note": "No formal DOJ citizenship-strip action against Rep. Omar was filed on or before 2026-11-03 23:59 ET. The enforcement frame migrated to El-Sayed instead (Iowa rally 'jihadist' line, 11-01) — an adjacent instrument aimed at a different target, which does not confirm this card. Resolved by Rule 1 at window close.",
    "conf": 45
   },
   {
@@ -70,23 +70,23 @@
    "window": "world",
    "date": "2026-09-14",
    "falsifier": "The Strait reopens to sustained pre-war transit volumes (>=100 vessels/day for 2+ consecutive weeks) with CENTCOM confirming safe commercial passage; OR a formal US-Iran de-escalation agreement re-opening the waterway takes effect and holds for 30 days without violation.",
-   "note": "CONFIRMED IN-WINDOW 2026-09-14: routing-sovereignty threshold fired at 75% vs ~60% (Kpler, Sept 4-6: 21/28 transits), matching the confirmer pre-registered on 2026-07-20 as forward_watchlist item 1. Falsifier did not fire: neither prong \u2014 (a) sustained >=100 vessels/day for 2+ consecutive weeks with CENTCOM confirming safe commercial passage, nor (b) a formal US-Iran de-escalation taking effect and holding 30 days \u2014 occurred before window close on 2026-10-01. evidence_contradicted empty at close. Fitch recorded 'longer-than-expected effective closure' as of the close. PROCESS DEFECT (not an outcome defect): the card carried resolution='holding' from a 2026-10-01 F1 instrument-auditor pass until 2026-11-02, leaving a card that had already been adjudicated CONFIRMED with a null resolution_date for seven weeks. Corrected 2026-11-02 by owner ruling. The defect is logged in the calibration le",
+   "note": "CONFIRMED IN-WINDOW 2026-09-14: routing-sovereignty threshold fired at 75% vs ~60% (Kpler, Sept 4-6: 21/28 transits), matching the confirmer pre-registered on 2026-07-20 as forward_watchlist item 1. Falsifier did not fire: neither prong — (a) sustained >=100 vessels/day for 2+ consecutive weeks with CENTCOM confirming safe commercial passage, nor (b) a formal US-Iran de-escalation taking effect and holding 30 days — occurred before window close on 2026-10-01. evidence_contradicted empty at close. Fitch recorded 'longer-than-expected effective closure' as of the close. PROCESS DEFECT (not an outcome defect): the card carried resolution='holding' from a 2026-10-01 F1 instrument-auditor pass until 2026-11-02, leaving a card that had already been adjudicated CONFIRMED with a null resolution_date for seven weeks. Corrected 2026-11-02 by owner ruling. The defect is logged in the calibration le",
    "conf": 98
   },
   {
-   "t": "Democrats take the US House \u2014 control test",
+   "t": "Democrats take the US House — control test",
    "res": "hit",
    "leg": "G",
    "mech": "confirmed",
    "mechnote": "Aggregate polling called the chamber correctly",
    "window": "world",
    "date": "2026-11-03",
-   "falsifier": "Republicans retain the House majority. A Democratic popular-vote win paired with a Republican majority is a MISS on this card and simultaneously confirms the redistricting leg \u2014 the two must be reported together, not as a moral victory.",
+   "falsifier": "Republicans retain the House majority. A Democratic popular-vote win paired with a Republican majority is a MISS on this card and simultaneously confirms the redistricting leg — the two must be reported together, not as a moral victory.",
    "note": "",
    "conf": 70
   },
   {
-   "t": "Ohio Governor \u2014 Acton wins",
+   "t": "Ohio Governor — Acton wins",
    "res": "hit",
    "leg": "G",
    "mech": "confirmed",
@@ -98,7 +98,7 @@
    "conf": 45
   },
   {
-   "t": "Democrats take the US Senate \u2014 control test",
+   "t": "Democrats take the US Senate — control test",
    "res": "hit",
    "leg": "G",
    "mech": "confirmed",
@@ -110,7 +110,7 @@
    "conf": 48
   },
   {
-   "t": "Texas Senate \u2014 Talarico wins",
+   "t": "Texas Senate — Talarico wins",
    "res": "hit",
    "leg": "G",
    "mech": "confirmed",
@@ -150,11 +150,11 @@
    "res": "hit",
    "leg": "M",
    "mech": "confirmed",
-   "mechnote": "Board formally reversed its 12 November position and reinstated Huang as CEO, 2026-11-23 \u2014 the card's stated confirmer, satisfied on the board's own action",
+   "mechnote": "Board formally reversed its 12 November position and reinstated Huang as CEO, 2026-11-23 — the card's stated confirmer, satisfied on the board's own action",
    "window": "world",
    "date": "2026-11-23",
    "falsifier": "Falsifier was '15 January 2027 passes with Colette Kress or another acting arrangement still in place and no permanent CEO named.' Not fired: the board acted on day 5 of an open window.",
-   "note": "Registered 2026-11-18 at 25 against a unanimous on-record board statement that it did not intend to reinstate Huang. Reversal four days later; AP attributes it to President Trump. A low-confidence call against the formal authority's own words \u2014 the register should keep both facts: the score was low because the board had ruled it out, and the board's ruling was the least reliable evidence in the case.",
+   "note": "Registered 2026-11-18 at 25 against a unanimous on-record board statement that it did not intend to reinstate Huang. Reversal four days later; AP attributes it to President Trump. A low-confidence call against the formal authority's own words — the register should keep both facts: the score was low because the board had ruled it out, and the board's ruling was the least reliable evidence in the case.",
    "conf": 25
   },
   {
@@ -162,7 +162,7 @@
    "res": "miss",
    "leg": "T",
    "mech": "not-fired",
-   "mechnote": "The mechanism named in the test \u2014 a second outlet with its own sourcing, or an on-record agency or congressional confirmation \u2014 never ran. Every item traced to the same seven anonymous officials.",
+   "mechnote": "The mechanism named in the test — a second outlet with its own sourcing, or an on-record agency or congressional confirmation — never ran. Every item traced to the same seven anonymous officials.",
    "window": "clock",
    "date": "2026-12-01",
    "falsifier": "2026-12-01 arrives with no outlet reporting its own sourcing and no on-record agency or congressional confirmation. Re-reporting of the CNN story, anonymous restatements of the same seven officials, and general 'threats are common' commentary do NOT satisfy the test. A public repudiation of the assessment by an agency also fails it.",
@@ -178,7 +178,7 @@
    "window": "clock",
    "date": "2026-11-30",
    "falsifier": "If the next El-Sayed specimen is rhetorical or visual with no procedural shell, the ladder describes three samples rather than a sequence and this card MISSes. If no further specimen appears by 2026-11-30, the sequence ended at three and the ladder reading is dead.",
-   "note": "Expired unanswered, and absence here is corpus-observed rather than world-proven: the specimen stream is human-carried and the window closed on a zero-specimen day. Reads as a three-sample description \u2014 word, image, record \u2014 not an escalation series.",
+   "note": "Expired unanswered, and absence here is corpus-observed rather than world-proven: the specimen stream is human-carried and the window closed on a zero-specimen day. Reads as a three-sample description — word, image, record — not an escalation series.",
    "conf": 42
   },
   {
@@ -186,7 +186,7 @@
    "res": "hit",
    "leg": "M",
    "mech": "confirmed",
-   "mechnote": "Fired and confirmed: ISW's 24 November assessment records a drone violation of Moldovan airspace on 23 November, and Moldovan authorities reported a further incursion on 28 November \u2014 both inside the card's window",
+   "mechnote": "Fired and confirmed: ISW's 24 November assessment records a drone violation of Moldovan airspace on 23 November, and Moldovan authorities reported a further incursion on 28 November — both inside the card's window",
    "window": "world",
    "date": "2026-12-01",
    "falsifier": "No third-party-confirmed Russian violation or strike on Moldovan territory by 2026-12-01. FALSIFIED IN WINDOW: ISW recorded a 23 November incursion and Moldovan Air Operations Center a further one on 28 November.",
@@ -210,23 +210,23 @@
    "res": "miss",
    "leg": "T",
    "mech": "not-fired",
-   "mechnote": "No detonation and no detection ladder: no CTBTO seismic or radionuclide event in Iran, no state acknowledgement, and no NPT withdrawal announcement. The rung the card needed was never reached \u2014 the three weeks were silent.",
+   "mechnote": "No detonation and no detection ladder: no CTBTO seismic or radionuclide event in Iran, no state acknowledgement, and no NPT withdrawal announcement. The rung the card needed was never reached — the three weeks were silent.",
    "window": "clock",
    "date": "2026-11-03",
    "falsifier": "RESOLVES NEGATIVE on 2026-11-03 23:59 ET with no confirmed Iranian nuclear detonation (no CTBTO seismic/radionuclide event in Iran, no state acknowledgement, no second detonation). Secondary falsifier: an Iranian NPT withdrawal announcement before Nov 3 would count as a ladder-rung confirmation even absent a detonation.",
-   "note": "Closed 2026-12-04 by expiry. EXPIRED UNANSWERED \u2014 a date-locked catalyst where the window is the mechanism, so the window resolves it; not a late arrival, because 'before the midterms' cannot be satisfied after them. Kept at the registered probability. No tracking note was ever written on this card, which is itself the process defect.",
+   "note": "Closed 2026-12-04 by expiry. EXPIRED UNANSWERED — a date-locked catalyst where the window is the mechanism, so the window resolves it; not a late arrival, because 'before the midterms' cannot be satisfied after them. Kept at the registered probability. No tracking note was ever written on this card, which is itself the process defect.",
    "conf": 7
   },
   {
    "t": "House passes the Massie privileged resolution on Hegseth on or before 2026-11-12",
    "res": "miss",
-   "leg": "\u2014",
+   "leg": "—",
    "mech": "not-fired",
-   "mechnote": "The floor mechanism did not deliver: a motion to refer carried 211-204 \u2014 a recorded vote, and with it the resolution died. The four Republicans the card counted on to reach 218 did not materialise.",
+   "mechnote": "The floor mechanism did not deliver: a motion to refer carried 211-204 — a recorded vote, and with it the resolution died. The four Republicans the card counted on to reach 218 did not materialise.",
    "window": "world",
    "date": "2026-11-12",
-   "falsifier": "HIT if the resolution receives 218 or more yeas, or is adopted by any recorded vote, on or before 2026-11-12. MISS if it fails a recorded vote or is not brought to a vote by then \u2014 a tabled or referred motion ends the card as MISS.",
-   "note": "CORRECTED 2026-12-04 under the close protocol. Carried as 'late' since 11-12, which is wrong on the card's own terms: a motion to refer carried 211-204, a recorded vote, and the resolution is dead. Classification CONTRADICTED \u2014 the world went the other way \u2014 not expired and not late. Second instance of a mislabelled close in the register; both logged.",
+   "falsifier": "HIT if the resolution receives 218 or more yeas, or is adopted by any recorded vote, on or before 2026-11-12. MISS if it fails a recorded vote or is not brought to a vote by then — a tabled or referred motion ends the card as MISS.",
+   "note": "CORRECTED 2026-12-04 under the close protocol. Carried as 'late' since 11-12, which is wrong on the card's own terms: a motion to refer carried 211-204, a recorded vote, and the resolution is dead. Classification CONTRADICTED — the world went the other way — not expired and not late. Second instance of a mislabelled close in the register; both logged.",
    "conf": 23
   },
   {
@@ -234,12 +234,24 @@
    "res": "miss",
    "leg": "G",
    "mech": "not-fired",
-   "mechnote": "The vacancy did not collapse into personal management by the chief of staff. Michael Waltz was named press secretary on 2026-12-05, ending a 50-day vacancy by appointment. The mechanism the card was built to test \u2014 an unfilled podium absorbed into the CoS office \u2014 was live for five days and was not demonstrated. Timing failed by five days.",
+   "mechnote": "The vacancy did not collapse into personal management by the chief of staff. Michael Waltz was named press secretary on 2026-12-05, ending a 50-day vacancy by appointment. The mechanism the card was built to test — an unfilled podium absorbed into the CoS office — was live for five days and was not demonstrated. Timing failed by five days.",
    "window": "clock",
    "date": "2026-12-05",
    "falsifier": "LEG 1: a permanent White House press secretary publicly named on or before 2026-11-30 resolves YES. LEG 2 (triggered if 30 Nov passes vacant): resolves NO on the earlier of a permanent successor being named after 30 Nov, or 2027-03-09 with no successor ever named. Acting designations, rotating podium duty and comms absorbed into the CoS office do not count as a successor.",
    "note": "MISS on timing and NO on the mechanism. Waltz appointed 2026-12-05 (Reuters, nine outlets). Scored on the card's own terminal condition; the record does not support the vacuum-absorption reading, and the card should not be cited for it.",
    "conf": 55
+  },
+  {
+   "t": "Houthi attacks on Saudi territory reach three separate strike events by 2026-12-31",
+   "res": "hit",
+   "leg": "—",
+   "mech": "confirmed",
+   "mechnote": "The expansion vector ran through the Gulf states, not only the Red Sea. Third strike event on Saudi territory inside the window: a drone exploded against the east face of Al Faisaliah Tower in central Riyadh on 2026-12-06, claimed by the Houthis a day after they named the tower, limited material damage, no casualties. Earlier events 2026-11-08 (Riyadh, debris damage) and 2026-11-29 (missiles claimed at Riyadh airport and energy sites, intercepted) had already made two.",
+   "window": "world",
+   "date": "2026-12-06",
+   "falsifier": "MISSES if fewer than three separate Houthi-attributed strike events on Saudi territory are recorded between 2026-11-06 and 2026-12-31, or if any announced Houthi-Saudi de-escalation holds for 30+ consecutive days inside the window.",
+   "note": "Resolved HIT on 2026-12-06, 25 days early. Mechanism note: the strikes are on a prestige/commercial target in the capital rather than on energy capacity, which shifts the vector from resource denial toward coercive signalling — the card anticipated the geography, not the target class. A fourth candidate event (2026-12-03 naval base, contested attribution) was not counted and is not needed.",
+   "conf": 70
   }
  ]
 }
