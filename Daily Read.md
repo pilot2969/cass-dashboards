@@ -1,6 +1,6 @@
-# The Daily Read — 2026-12-06
+# The Daily Read — 2026-12-07
 
-DATE: 2026-12-06
+DATE: 2026-12-07
 
 **Rolling edition — stories stack as the wire runs all day. Archived at the start of the next day.**
 
@@ -8,120 +8,96 @@ DATE: 2026-12-06
 
 <details open>
 <summary>
-[16:35] A Drone Hit a Riyadh Skyscraper, and the Gulf War Has a New Map
+[09:55] The Jet Over Hormuz Was Shot Down by an American
 </summary>
 <p>
-<b>What happened.</b> On Sunday evening a drone flew low over central Riyadh and exploded against the east face of Al Faisaliah Tower, the golden-globed skyscraper that is the city's most recognisable building. Saudi civil defence reported limited material damage and no casualties. The Houthis claimed the attack, and had named that tower as a target a day earlier. The strike came after a weekend in which the Saudi-led coalition announced a "decisive military response," struck targets across six Yemeni provinces, and ordered a fuel facility west of Sanaa evacuated before hitting it.
+<b>What happened.</b> A United States official confirmed on Sunday that the F-16 that went down near the Strait of Hormuz on Friday was hit by another American F-16 — an "incorrect targeting" error by United States forces. The pilot ejected and was recovered. The correction came after two days in which the explanation moved through three different stories: the Pentagon was reported to suspect an Iranian missile, Iran's semi-official Mehr agency claimed its air defences had done it, and then Mehr withdrew the claim.
 </p>
 <p>
-<b>Why it matters.</b> For two years the story of this war was told through ships: a chokepoint, a blockade, insurance rates, a hull turned away. Sunday's attack is not that story. It is a strike on a commercial landmark in the capital of the most important Arab partner in the coalition, carried out by a movement that most models treat as a naval nuisance at the mouth of the Red Sea. The Houthis have demonstrated that they can reach a capital skyline. That changes the price of the war for Riyadh, and it changes what the Saudis will ask of Washington.
+<b>Why it matters.</b> The attribution order here is the reverse of everything else this month. When a Russian nuclear research site blew up, the sponsor said accident and the surrounding reporting said attack. When a Houthi drone hit a Saudi naval base, the sponsor claimed and the host called it an exercise accident. In this case the host — the United States — took the reputational loss onto itself and said plainly that its own aircraft did it, while the suspected adversary retracted a claim it could have kept. That is the behaviour of a military that would rather be embarrassed than be lied to, and it is worth recording precisely because it is not the pattern we have been documenting.
 </p>
 <p>
-<b>The pattern.</b> We have a long record of tracking the vectors we can see. Our own instruments watched the water because the water was where the attacks had been. The expansion we could not see was into the air over the Gulf states, and it took eleven months to arrive. This is the ordinary failure of monitoring: the thing you measure becomes the thing you think exists. What the tower strike shows is not that the Houthis are stronger than we thought, but that the geography of the war is wider than the geography of the coverage.
+<b>The pattern.</b> What the correction also does is describe the war honestly. A force flying interdiction over a chokepoint at the tempo required to enforce a blockade of Iran's ports, while also fighting in the air over the Gulf, is a force operating close enough to its own weapons that one of its fighters can be mistaken for a target. In the same sweep, American forces fired on a tanker trying to run that blockade. Neither of those is an escalation by Iran. Both are the cost of a condition that has become permanent enough to be routine.
 </p>
 <p>
-<b>What history says.</b> Proxy forces that acquire reach almost always use it on the enemy's prestige targets before they use it on the enemy's military ones. The 2019 strike on Saudi Arabia's Abqaiq processing facility is the closest case: a drone and cruise missile attack on the infrastructure at the centre of the kingdom's export capacity, which briefly removed half of Saudi output and produced no military response at all. Prestige targets are chosen because they are deniable, visible, and cheap. The lesson of Abqaiq was that the kingdom absorbed it rather than escalate. The lesson of Sunday is not yet written.
+<b>What history says.</b> Friendly-fire losses cluster where the tempo is high and identification is hard: the Gulf of Sidra in 1986, the no-fly zones over Iraq through the 1990s, and the Patriot fratricides of 2003 — in each case, the machine of air control was running faster than the identification chain could support. The honest reading of a friendly-fire event is rarely about individual error. It is a measurement of how hard the system is being asked to work. The 1905 Dogger Bank incident, when a Russian fleet heading for a war shot at British fishing trawlers in the North Sea, is the canonical case of a force so primed for an attack that it manufactured one.
 </p>
 <p>
-<b>What we're watching next.</b> Whether Riyadh answers in kind, and whether the answer is aimed at Yemen or at Iran. The first tells us the war stays regional. The second tells us the war has found its principal. Also watch whether the tanker claims out of Hormuz — three in four days now, none independently confirmed — start to be believed by the shipping market rather than only by the news. A market that believes a claim does not need the claim to be true.
+<b>What we're watching next.</b> Whether the blockade of Iran's ports produces a second self-inflicted loss, which would say the tempo is unsustainable rather than unlucky. Whether the Iranian claim is revived if a second aircraft goes down. And whether this becomes the incident that domestic opponents of the war cite, because a friendly-fire death is the one thing an administration cannot blame on an adversary.
 </p>
 <p>
-<i>Sources:</i> <a href="https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/">Reuters</a>, <a href="https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c">AP</a>, <a href="https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/">The National</a>, <a href="https://understandingwar.org/research/middle-east/iran-update-december-5-2026/">ISW</a>
+<i>Sources:</i> <a href="https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting">The Guardian</a>, <a href="https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916">NBC News</a>, <a href="https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/">Air &amp; Space Forces Magazine</a>, <a href="https://www.bbc.com/news/articles/ck868y92xjy6o">BBC</a>
 </p>
 </details>
 
 <details open>
 <summary>
-[16:28] Israel Has a New Prime Minister, in the Middle of a War
+[09:50] Israel Killed the Head of Hamas's Army Four Days Before Swearing In a New Government
 </summary>
 <p>
-<b>What happened.</b> Gadi Eisenkot, the former army chief who has led the opposition, told Israel's president on Sunday that he has assembled a government and will bring it to the Knesset for a confidence vote this week. It would be the 38th government in the country's history and it would end Benjamin Netanyahu's tenure as prime minister.
+<b>What happened.</b> An overnight Israeli strike on Gaza City killed Nafez Sbeih, the commander of Hamas's armed wing, along with at least three other people, according to the Israeli military and local officials. It is the latest in a run of senior Hamas figures killed since the ceasefire, and it landed in the gap between Gadi Eisenkot telling Israel's president on Sunday that he has assembled a coalition and the Knesset confidence vote expected this week.
 </p>
 <p>
-<b>Why it matters.</b> Israel is the only country in this war whose government has just changed hands by ordinary political process, mid-conflict, without a coup or a crisis. That is worth stating plainly, because the rest of this year's reporting has been about institutions under strain. Here the institution worked: an election produced an outcome, a coalition was assembled under a deadline, and a leader who had held power for a very long time is preparing to leave it. The mechanism is not the story; the timing is. A war is being handed over.
+<b>Why it matters.</b> Two things are happening at once and they point in opposite directions. A caretaker government is decapitating the other side's military leadership, and an incoming government is preparing to take office on a promise of change. Whoever runs the next phase inherits a war that was escalated in the days when nobody owned it. That is the specific danger of a transition in wartime: decisions taken while a government is forming have no author to hold responsible for them, and the successor inherits the consequences anyway.
 </p>
 <p>
-<b>The pattern.</b> When a war outlasts the leader who began it, the successor inherits two different things: the war, and the reason for it. Usually the successor can keep the first and quietly discard the second, which is how wars end without anyone admitting they were wrong. The tell is in the first month, in the vocabulary. If the new government describes the war as a necessity, the war continues. If it describes the war as an inheritance, the war has a horizon.
+<b>The pattern.</b> A leadership decapitation is not a battlefield event, it is a succession event, and its effect depends entirely on what the organisation's replacement mechanism looks like. Groups with a deep bench and a flat command structure replace a commander in weeks and change nothing. Groups built around a single figure fracture or radicalise. Hamas has now lost several senior commanders in succession and has replaced each one, which tells you the bench exists. What it does not tell you is whether the men who inherit are more willing to accept a ceasefire than the men they replaced, or less.
 </p>
 <p>
-<b>What history says.</b> The clearest modern case is Britain in 1940, when Churchill replaced Chamberlain and did not end the war but changed what it was for. The nearer case is Israel in 1974, when Yitzhak Rabin took over from Golda Meir after the Yom Kippur War and the government fell not on the battlefield but on the inquiry. In both, the successor's first act was to change the story of why the country was fighting, and the fighting continued under a different justification. A change of leader is rarely a change of war. It is a change of war's alibi.
+<b>What history says.</b> Israel has killed the head of Hamas's military wing before, twice, and each time the organisation reconstituted around someone more hardline or more pragmatic depending on the political moment. The 2004 killings of Sheikh Ahmed Yassin and then Abdel Aziz al-Rantisi did not end Hamas; they accelerated its takeover of Gaza. The 2024 killing of Ismail Haniyeh in Tehran removed a negotiator at the moment negotiations existed. Decapitation works as a military tactic and is unreliable as a political one: it removes the person you were talking to as readily as the person you were fighting.
 </p>
 <p>
-<b>What we're watching next.</b> The Knesset vote, and then the first cabinet statement on Iran. Whether the new government keeps the previous one's red lines or quietly redraws them. Whether the coalition's smallest parties hold the defence portfolio hostage. And, most revealing, whether Washington's read of Jerusalem changes before Jerusalem's read of Washington does.
+<b>What we're watching next.</b> Who is named to replace Sbeih, and whether that name appears before or after the Knesset vote. Whether the new government's first statement on Gaza describes the ceasefire as a constraint it inherited or an obstacle it intends to clear. And whether the pace of strikes rises or falls in the first fortnight of a government that ran on change.
 </p>
 <p>
-<i>Sources:</i> <a href="https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165">AP</a>, <a href="https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu">Axios</a>, <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230">Jerusalem Post</a>, <a href="https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change">The Guardian</a>
+<i>Sources:</i> <a href="https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/">Reuters</a>, <a href="https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25">AP</a>, <a href="https://www.bbc.com/news/articles/cmkgk17zkgqeo">BBC</a>, <a href="https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza">NPR</a>
 </p>
 </details>
 
 <details open>
 <summary>
-[16:20] The Incoming Majority Leader Says He Won't Fight the Next Election
+[09:45] Four Days From a Shutdown, the Fight Is Over What Rides on the Bill
 </summary>
 <p>
-<b>What happened.</b> Senator Chuck Schumer of New York announced on Sunday morning that he will not seek re-election in 2028. Five days earlier he had won a secret-ballot vote of Senate Democrats to remain their leader, defeating Chris Van Hollen, and he is now the majority leader-designate of a chamber his party just won. His statement gave three reasons and closed with a line about passing the torch.
+<b>What happened.</b> The continuing resolution that funds the federal government expires at midnight on Friday, 11 December. Both chambers returned last week with no funding text filed. As of Sunday evening, the dispute had narrowed to a procedural question rather than a number: whether the annual defence bill is attached to the stopgap, so that defence spending is settled on the same vote that keeps the government open.
 </p>
 <p>
-<b>Why it matters.</b> A party that has just won an election has chosen to keep a leader who has announced he will not be there for the next one. That is a specific arrangement, and it does two things at once. It gives the caucus continuity in the job that requires the most institutional knowledge — running the floor with a one- or two-seat margin — and it opens a Senate seat and a leadership post simultaneously, which is the strongest possible invitation to a succession fight. The fight does not have to happen now. It only has to be known that it will.
+<b>Why it matters.</b> Since the fight began, the stated obstacle has been the war with Iran — Senate Democrats wanted the funding bill to be the place where offensive operations could be throttled, and a group of them said publicly they were willing to risk a lapse to do it. Moving the defence bill onto the stopgap dissolves that option. A vote against the package would then be a vote to shut the government and defund the troops at once. The vehicle is the policy.
 </p>
 <p>
-<b>The pattern.</b> In a legislature, a leader with no future election is not a weak leader; he is a leader whose currency has changed. He can no longer trade endorsements, money, or campaign help, because he is not running. What he can still trade is the floor, the committee assignments, and the order of business. That makes him, for a short period, unusually willing to spend institutional capital on things that do not pay at the ballot box. The last two years of a retiring leader are often the most interesting ones, and sometimes the most reckless.
+<b>The pattern.</b> This is what a shutdown deadline looks like when it is being used rather than survived. Budget deadlines are usually resolved by the fudge — another short extension, everyone votes, nobody changes anything. The tell that a deadline is live rather than furniture is not the size of the fight, it is whether the fight has attached itself to something that cannot be removed. If the defence bill becomes part of the must-pass bill, the war stops being severable, and the deadline has been converted into a ratchet.
 </p>
 <p>
-<b>What history says.</b> Tip O'Neill's last term as Speaker, after he announced he would not run again, was the term in which he moved hardest on tax reform and Social Security, precisely because he no longer needed to protect a margin. Mitch McConnell's final stretch as Republican leader, once he announced he would step down, was similarly the period in which he was most willing to break with his own conference. The pattern is not that retiring leaders become brave. It is that they stop paying for the future, and the future is what usually disciplines them.
+<b>What history says.</b> The 2013 shutdown was fought over the Affordable Care Act and resolved by removing the demand, not by attaching it. The 2018-19 lapse was fought over border wall money and was resolved only when the demand was moved into a separate emergency declaration — the same manoeuvre in reverse, taking a contested item off the must-pass vehicle so the vehicle could pass. The 1995-96 lapses were the last time a faction was willing to absorb a long closure to change policy, and it lost. Attaching a contested bill to a shutdown vehicle is an attempt to win a policy fight without owning the closure; the historical record of that manoeuvre is poor, mostly because the public assigns the failure to whoever is seen holding the government shut.
 </p>
 <p>
-<b>What we're watching next.</b> Who starts raising money for the seat, and whether they do it before Schumer is sworn in again. Whether Van Hollen, who lost on 1 December, is offered a committee chairmanship that buys his silence. And whether the majority leader's first floor fight is about Iran war funding — because a leader who is leaving is the one person in the chamber with nothing to lose by forcing that vote.
+<b>What we're watching next.</b> Whether any funding text is filed before Thursday. Whether the defence vehicle is attached in the House or added in the Senate, since the two routes carry different blame. And, if a lapse does happen, whether agencies treat furlough guidance as optional — that is the first observable in a long time of whether an administration will execute appropriations law it disagrees with.
 </p>
 <p>
-<i>Sources:</i> <a href="https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028">NPR</a>, <a href="https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/">The Hill</a>, <a href="https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/">CBS News</a>, <a href="https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307">ABC News</a>
+<i>Sources:</i> <a href="https://political.org/2026/12/06/congress-has-days-to-avert-shutdown-as-fight-grows-over-whether-to-add-defense-bill-to-stopgap/">Political.org</a>, <a href="https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/">The Hill</a>, <a href="https://www.fedmanager.com/news/congress-returns-with-10-days-to-reach-government-funding-deal">FEDmanager</a>, <a href="https://gov.house/government-shutdown/">GOV.HOUSE</a>
 </p>
 </details>
 
 <details open>
 <summary>
-[16:10] Six Days to a Shutdown, and the War Is the Bill
+[09:40] A US Citizen Was Rammed and Detained, and the People Who Watch Were Raided Too
 </summary>
 <p>
-<b>What happened.</b> The law currently funding the federal government, a continuing resolution passed in the autumn, expires on Friday 11 December. The stated obstacle to replacing it is not domestic spending but the war in Iran: Senate Democrats have made restrictions on war funding their price for a new resolution, with Senator Van Hollen saying plainly that "we should not continue funding the war in Iran." This weekend the administration used the Reagan National Defense Forum to defend its record and press for more defense spending.
+<b>What happened.</b> On 3 December federal immigration agents rammed a car near a library in Denver and detained the driver, José Gutiérrez, a 31-year-old United States citizen who works as an outreach worker for the Colorado Coalition for the Homeless. He was handcuffed and questioned about his status. The same week, federal agents raided a home in Colorado Springs and seized electronics belonging to immigration volunteers, and hunger strikes were reported at eight detention centres. Separately, a five-newsroom ProPublica investigation found that during the Minnesota enforcement surge most detainees were moved out of state within 48 hours, and many could no longer be traced.
 </p>
 <p>
-<b>Why it matters.</b> This is the first vote since the November election in which the war has a price attached to it by the opposition, and the first time the opposition has a chamber of Congress to attach it in. A continuing resolution is normally the least controversial object in American politics — a promise to keep the lights on. Turning it into the vehicle for a war-powers argument means the war is now load-bearing for the routine functioning of the government. That is a much heavier thing to carry than a separate war-funding bill.
+<b>Why it matters.</b> The ProPublica findings and the Denver detention describe the same machine from two ends. An out-of-state transfer inside 48 hours takes a person out of reach of their lawyer, their family, and the local reporter who would otherwise have written about them. That is why these stories are carried by metro outlets and not by national wires: the national wire covers the announcement, and there is no announcement. A citizen detained after a collision is not a separate scandal from a detainee who vanished from a roster; both are what a throughput system looks like when the record-keeping is not the point.
 </p>
 <p>
-<b>The pattern.</b> When an unpopular war meets a routine deadline, the deadline becomes the leverage and the war becomes the hostage. The side that wants to constrain the war does not need to win an argument about the war; it needs only to be willing to let the deadline pass. The side that wants the war does not need to defend the war; it needs only to be willing to keep the government open. Both sides can be sincere, and the outcome depends on which one blinks, which is a bad way to decide anything important. This is the arrangement the model has been pointing at all autumn.
+<b>The pattern.</b> The enforcement machinery has stopped being aimed only at people with cases and now includes the people who help them. A volunteer whose electronics are seized is not the target of an immigration action; he is the support layer around it. Pressing on that layer produces the silence that lets a throughput system run without a public record — the lawyers, neighbours and outreach workers who would otherwise make each case visible are themselves having cases opened on them. The instrument is not deportation. It is the removal of witnesses.
 </p>
 <p>
-<b>What history says.</b> The 2013 shutdown over the Affordable Care Act is the cleanest recent case of a routine deadline used as leverage and failing: sixteen days, a damaged party, and a policy that survived intact. The 2018-19 shutdown over border wall funding is the case where the same manoeuvre half-worked, producing a longer shutdown and a reallocated appropriation rather than a legislative win. In both, the constraint achieved less than the fight cost. The 1970s war-funding amendments are the counter-case: Congress constrained a war through the appropriations process, but slowly, over years, and through standing legislation rather than a threat.
+<b>What history says.</b> Mass removal systems have always generated their own invisibility, and the record has usually survived because someone local kept it. The 1954 Operation Wetback was reported as a triumph of logistics and its human cost was documented years later, largely by regional papers. The internment of Japanese Americans was recorded at the time by a handful of local reporters while the national press covered the policy. In each case the mechanism that preserved the truth was a newsroom within driving distance. That mechanism is the thing being pressed on now.
 </p>
 <p>
-<b>What we're watching next.</b> Whether war funding is severed from the resolution or rides on it. Whether the parties agree to a short extension that pushes the whole question into January, which is the outcome most likely and the one that tells us the constraint has failed without anyone having to lose. And whether the first floor vote a departing majority leader forces is this one.
+<b>What we're watching next.</b> Whether the Gutiérrez detention produces a federal court challenge — a Colorado judge has already held the agency in contempt once this autumn for re-arresting people it had been ordered to release, so the courthouse is the live venue. Whether any national outlet picks up the Metro Surge investigation. And whether the seizure of volunteers' electronics produces a named legal basis, because "material support" and "obstruction" are very different instruments and only one of them reaches lawful advocacy.
 </p>
 <p>
-<i>Sources:</i> <a href="https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html">AP</a>, <a href="https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland">WJLA</a>, <a href="https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war">CFR</a>, <a href="https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/">GOV.HOUSE</a>
-</p>
-</details>
-
-<details open>
-<summary>
-[16:00] The Fence That Doesn't Need a Crisis to Stay Up
-</summary>
-<p>
-<b>What happened.</b> The National Park Service has closed a ring of parkland around the White House for the third consecutive month: E Street and Pennsylvania Avenue between 15th and 17th, Sherman Park, First Division Park, and the interior of Lafayette Park. The order runs from 1 December to 31 December. It is signed by the Park Service's liaison to the White House at the request of the Secret Service, and it cites "sensitive intelligence" as the reason that lesser measures will not suffice. No threat, incident, or piece of intelligence is described.
-</p>
-<p>
-<b>Why it matters.</b> The order is issued under a regulation that lets the Park Service skip the normal public rulemaking process, on one condition: that the closure is not of a "highly controversial nature." The agency certifies that itself. For three months running, through a period in which these closures were publicly contested, the same sentence has been filed: not of a highly controversial nature. That self-certification, not the height of any barrier, is the thing worth looking at. It is the difference between a government that must persuade the public and a government that may simply decide for it.
-</p>
-<p>
-<b>The pattern.</b> Emergency powers rarely end by being repealed. They end by being renewed, and then renewed again, until the renewal is the ordinary way the government works. The expiry date in this story is not a limit; it is a hinge. Each month-end is a fresh decision, and each month-end is being answered the same way, with the same words, without a public record of the answer. A permanent fence is also proposed for Lafayette Park — eight to ten feet, black steel, still at the design stage and not yet open for public comment. But the wall is the smaller story. The habit is the one that lasts.
-</p>
-<p>
-<b>What history says.</b> Lafayette Park was enclosed by a metal fence from 1853 until 1889 — thirty-six years. It did not come down because the emergency ended. It came down because a different generation decided the enclosure had become the problem. The lesson is not that the park will be fenced forever. It is that these arrangements outlive the reasons given for them, and are undone by a later political decision rather than by the disappearance of the threat. When the reason for a fence is a piece of intelligence the public cannot see, there is no way for the public to know when the reason has gone.
-</p>
-<p>
-<b>What we're watching next.</b> Whether a January closure order is issued at all, and in what words. If the inauguration perimeter absorbs the function and the monthly order lapses, that tells us the closure still needs an occasion. If an identical order appears on 1 January with the same sentences, the closure has stopped needing one. And, on the permanent fence, whether an environmental assessment opens for comment — the first point at which the public can formally object.
-</p>
-<p>
-<i>Sources:</i> <a href="https://www.nps.gov/whho/learn/management/rod_dec26.htm">NPS Record of Determination, December 2026</a>, <a href="https://www.nps.gov/whho/learn/management/rod_nov26.htm">NPS, November 2026</a>, <a href="https://www.nps.gov/whho/learn/management/rod_oct26.htm">NPS, October 2026</a>, <a href="https://www.ncpc.gov/docs/actions/2026September/8802_Lafayette_Park_Security_Improvements_Staff_Report_Sep2026.pdf">NCPC File 8802</a>
+<i>Sources:</i> <a href="https://coloradosun.com/2026/12/07/ice-detained-us-citizen-denver/">The Colorado Sun</a>, <a href="https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared">ProPublica</a>, <a href="https://www.mprnews.org/story/2026/12/01/minnesota-ice-metro-surge-disappeared">MPR News</a>, <a href="https://coloradosun.com/2026/11/19/colorado-judge-holds-ice-in-contempt-for-rearresting-immigrants-ordered-freed/">The Colorado Sun (contempt ruling)</a>
 </p>
 </details>
