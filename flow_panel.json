@@ -68,9 +68,9 @@
     {
      "month": "2026-12",
      "raw": 1,
-     "per_100_journal": 33.3,
-     "journal": 3,
-     "ledger": 2,
+     "per_100_journal": 25.0,
+     "journal": 4,
+     "ledger": 3,
      "days_covered": 6
     }
    ],
@@ -84,7 +84,7 @@
      "2026-09": 176,
      "2026-10": 189,
      "2026-11": 36,
-     "2026-12": 3
+     "2026-12": 4
     },
     "note": "journal volume is this machine's attention, which reacts to the events it records. The denominator is endogenous: neither number is the true one, the pair is the reading."
    },

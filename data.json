@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-07",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-07T20:25 ET"
+  "generated_stamped": "2026-12-07T20:26 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9280,6 +9280,21 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-07",
+   "time_et": "20:30",
+   "track": "The shutdown fight becomes a vehicle for a decision already made \u2014 and the actor named for the closure is not the actor blocking the bill",
+   "mget_legs_tested": [
+    "T: procedural disclosure \u2014 whether a duty reaches a document, or the document is the instrument",
+    "G: can institutions still produce decisions anyone accepts",
+    "D1: whether an executive declines to perform a lawful function it controls"
+   ],
+   "verdict": "strains",
+   "reasoning": "Two facts from one evening, and they are about sequence rather than magnitude.\n\n(1) The Hegseth memo obtained by The Hill suspends all Pentagon support to Ukraine and begins redeploying from Europe on a government lapse, citing as its authority 'the fifth option provided by the U.S. European Command on September 18, 2026'. The option is eleven weeks older than the deadline. A department writing a genuine contingency plan for a shutdown describes what it is forbidden to do; this document names a preferred posture decision and attaches a date on which it becomes available. The published DoD guidance for a lapse in appropriations, dated January 2026, states that operations continue worldwide as necessary for the safety of human life or the protection of property \u2014 it does not name Europe as a cost. So the memo's operative claim ('the Department is obligated to take corrective action to meet the nation's highest defense priorities') is a ranking in the grammar of obligation. This is the Washington Monument strategy moved from closed memorials to an alliance commitment: at a deadline the executive chooses which costs are visible, and the choice is the message.\n\n(2) The blame sentence and the blocking actor have come apart. The president's post assigns the shutdown to Democrats; as of Monday night both chambers' plans are Republican, the Senate assembling a megabill (CR plus healthcare plus NDAA plus farm bill with a two-year SNAP delay plus hemp delay) and the House pushing a narrow CR to 19 March with none of it, the Freedom Caucus calling the Senate product a 'mega-omnibus mess', and a House member saying on the record he would 'rather the government be closed'. Senate Democrats remain a necessary 60-vote party and the Iran war-funding restriction is the live dispute, so the attribution is not invented \u2014 it is simply aimed at the wrong fraction of the obstruction while the larger one is internal.\n\nThe T reading is what moves. The memo is not hidden; it was obtained, reported, and its existence is being used. What thins is the intermediate record: no movement orders, no identification of the option's content, no statement of whether the 76,000-troop floor is a constraint or an obstacle to be argued around. The document substitutes for the procedure. That is the same shape as the 5 December closed-door interview: capacity exercised, artefact withheld, and the withholding reported at a lower volume than the exercise.",
+   "forward_signal": "1) Whether the 18 September EUCOM option is described in substance by anyone \u2014 the five options, what the fifth is, and whether State or NATO was consulted. 2) Whether any EUCOM movement, recall or suspension order issues before Friday midnight, as distinct from a signed memo. 3) Whether the Ukraine/Europe suspension survives a passed CR: if it evaporates, the memo was messaging and should be recorded as such. 4) Which vehicle passes \u2014 Senate megabill or House narrow CR \u2014 and whether the NDAA rides on it, because an attached defence bill makes the war non-severable while a narrow CR leaves it contestable in March. 5) Whether the 76,000 floor is named by the Pentagon at all before Friday.",
+   "confidence_moves": "No card repriced. /space/prediction/divided-government-funding-lapse-2027 keeps its window opening 2027-01-20 \u2014 a December lapse is this administration's fourth and does not score that card. Gate fy2027-cr-expiry held at 18.",
+   "basename": "2026-12-07-shutdown-vehicle-ukraine-memo"
+  },
+  {
    "date": "2026-12-05",
    "time_et": "13:05",
    "track": "The public record thins at three levels at once: testimony, prosecution, and the count",
@@ -17286,7 +17301,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 173,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -19756,7 +19771,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 2,
+      "ledger": 3,
       "days_covered": 6
      }
     ],
@@ -19875,7 +19890,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-08 01:25Z",
+  "generated": "2026-12-08 01:26Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
