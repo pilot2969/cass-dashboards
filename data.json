@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-08",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-08T10:06 ET"
+  "generated_stamped": "2026-12-08T10:09 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9447,6 +9447,21 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-08",
+   "time_et": "10:20",
+   "track": "Morning wire \u2014 the morning after a midterm landslide, the majority fights itself and the foreign firewall breaks",
+   "mget_legs_tested": [
+    "G: can institutions still produce decisions anyone accepts (CSTEs definition, the German state vote, the Senate's omnibus)",
+    "T: procedural disclosure \u2014 whether a duty reaches a document (the withheld arch memo, the classified Nvidia testimony)",
+    "D1: whether an executive declines to perform a lawful function it controls (Hegseth memo, intelligence sharing)"
+   ],
+   "verdict": "strains",
+   "reasoning": "Three legs, three different mechanisms, all pointing at the same failure of the decision function.\n\n(1) GERMANY. The far right takes a state premiership for the first time since 1945, three seats short of a majority, on a secret ballot that leaves no identifiable defector. The firewall was a convention, not a law, and conventions are broken by whichever procedural door is nearest. This does not strain the thesis \u2014 it supplies the foreign leg: the configuration that produced the 1930s requires a conservative right that decides the extremists are cheaper inside the tent, and a secret ballot is the cheapest possible way to test that.\n\n(2) THE MAJORITY AGAINST ITSELF. Three days from a lapse, no text in either chamber, and the binding constraint is not the opposition. The House Appropriations chair and ranking member \u2014 opposite parties \u2014 both call the Senate package too large; the Freedom Caucus attacks it from the right; the first cloture vote was pulled rather than lost. The administration has simultaneously published what it will make visibly painful: Ukraine aid, intelligence sharing and troops in Europe. This is the Washington Monument strategy relocated to an alliance. It strains G in a specific way: institutions can produce decisions, but only by attaching every decision to a hostage.\n\n(3) THE DOCUMENT NOT SHOWN. The White House confirms $300m of a children's-privacy settlement is paying for the arch; DOJ says a memo justifies it and will not release it. Nvidia's general counsel testified behind closed doors and House members released the transcript themselves. In both cases the procedural duty attaches to a document that the actor controls, and the disclosure arrives from a leak or a committee rather than from the duty. That is leg T failing in its ordinary mode: not concealment of the fact, concealment of the reasoning.\n\nWHAT DOES NOT STRAIN. Iran: Vance's 'not a stage of major combat operations' is an explicit legal ceiling asserted while activity accelerates, and Node 1 does not fire. Markets: the AI-credit story is moving on its own schedule and touches no leg.\n\nONE INSTRUMENT FAILURE, REPORTED. vanguard_churn read 0.0% this morning \u2014 dead \u2014 on the day the AfD entered a state government. The gauge's vocabulary is US personnel churn ('fired', 'resigns', 'ousted') and does not match a foreign party entering office. Vocabulary gap, not a quiet world; same class as the opacity gauge's near-zero floor.",
+   "forward_signal": "Whether the shutdown is resolved by a narrow CR (fight retired) or by the Senate omnibus (fight kept alive to March). Whether any Christian Democrat is ever named as the AfD's fifth vote \u2014 if nobody is, the precedent is reusable. Whether the arch memo surfaces without a leak. And the gauge repair: vanguard_churn needs a non-US entry condition before the next foreign vanguard event, or it will report silence again.",
+   "confidence_moves": "No numeric moves this run; iran-escalation-node1-fires held at 56, 2026-11-12-iran-escalation-lame-duck held at 30, cr-lapse card held at 57 with the window now three days out.",
+   "basename": "2026-12-08-morning-wire-firewall-and-hostage"
+  },
+  {
    "date": "2026-12-07",
    "time_et": "20:30",
    "track": "The shutdown fight becomes a vehicle for a decision already made \u2014 and the actor named for the closure is not the actor blocking the bill",
@@ -17480,7 +17495,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 176,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -19940,7 +19955,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 3,
+      "ledger": 4,
       "days_covered": 7
      }
     ],
@@ -20059,7 +20074,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-08 15:06Z",
+  "generated": "2026-12-08 15:09Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

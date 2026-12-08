@@ -7,8 +7,7 @@ DATE: 2026-12-08
 <!--parser markers above; collapsible cards below-->
 
 <details open>
-<summary>
-[07:40] Germany's Far Right Has a State Government for the First Time Since 1945
+<summary>[07:40] Germany's Far Right Has a State Government for the First Time Since 1945
 </summary>
 <p>
 <b>What happened.</b> Lawmakers in Saxony-Anhalt elected Ulrich Siegmund, the state leader of the far-right Alternative for Germany, as minister-president on Tuesday. He won 44 votes in a secret ballot — five more than his own party holds — after the AfD finished three seats short of a majority in September with nearly 44 per cent. National party leaders Alice Weidel and Tino Chrupalla watched from the public gallery. Some deputies walked out as he was sworn in; others turned their backs; a fire alarm sounded in the chamber while more than a thousand protesters gathered outside in Magdeburg.
@@ -31,8 +30,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[08:05] Ocasio-Cortez Chooses the Senate, and the 2028 Field Changes Shape
+<summary>[08:05] Ocasio-Cortez Chooses the Senate, and the 2028 Field Changes Shape
 </summary>
 <p>
 <b>What happened.</b> Alexandria Ocasio-Cortez announced on Tuesday that she intends to run for the United States Senate in 2028, for the New York seat Chuck Schumer is vacating. The announcement came in a short video and a single sentence on social media. It ends two years of speculation about a presidential bid and moves the most prominent figure of the Democratic left into a race for a seat rather than for the White House.
@@ -55,8 +53,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[08:30] Three Days From a Shutdown, the Fight Is Inside the Majority
+<summary>[08:30] Three Days From a Shutdown, the Fight Is Inside the Majority
 </summary>
 <p>
 <b>What happened.</b> Federal funding expires at midnight on Friday. Neither chamber has filed text. Senate Republicans are assembling one large year-end package: a continuing resolution into March, language restricting money for offensive operations against Iran, defence and air-traffic-control funding, the annual defence policy bill, a 1,370-page farm bill, renewal of a lapsed surveillance authority, and a delay to a hemp ban that also expires Friday. Monday's first procedural vote was pulled to buy time. The House Appropriations chairman and its ranking member — from opposite parties — both say the package is too big to pass. The Freedom Caucus is attacking it from the right.
@@ -79,8 +76,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[09:00] The Pentagon Says the Memo Is Not a Threat
+<summary>[09:00] The Pentagon Says the Memo Is Not a Threat
 </summary>
 <p>
 <b>What happened.</b> The draft directive prepared by Defense Secretary Pete Hegseth is now confirmed by multiple outlets rather than carried by one: it would suspend "all activities in support of Ukraine" through European Command and direct the command to "begin redeployment" of troops based in Europe. It names no units, no numbers and no countries; roughly 80,000 to 100,000 American personnel are stationed on the continent. A senior Pentagon official said the president's warning was "not a scare tactic, this is reality," and that a lapse would mean no support to Ukraine "whatsoever — including intelligence sharing."
@@ -103,8 +99,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[09:20] A Fine for Violating Children's Privacy Is Paying for the President's Arch
+<summary>[09:20] A Fine for Violating Children's Privacy Is Paying for the President's Arch
 </summary>
 <p>
 <b>What happened.</b> The White House confirmed that $300 million paid by TikTok to settle a Justice Department case over children's privacy is being used to build the president's triumphal arch and other Washington construction projects. The money was deposited in September into a National Park Service account, shortly after the $400 million settlement was announced; the administration had refused for two months to say where it came from. Trump, asked about it, said: "I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington." The Justice Department says an internal memo justifies the transfer and has declined to release it.
@@ -127,8 +122,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[09:35] The Supreme Court Takes Up the Count
+<summary>[09:35] The Supreme Court Takes Up the Count
 </summary>
 <p>
 <b>What happened.</b> The justices hear arguments on Tuesday in a case testing two Arizona provisions: a requirement that people registering on state forms produce documentary proof of citizenship for federal elections, and a law requiring officials to compare voter rolls monthly against government databases and begin removing suspected non-citizens. Lower courts found both violate the National Voter Registration Act — the first because state forms must ask only for what is necessary, the second because the law bars systematic removals in the 90 days before an election. A Ninth Circuit panel called the requirements "unlawful measures of voter suppression." The administration is backing the state.
@@ -151,8 +145,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[09:50] The Epidemiologists Wrote a Definition Because the Agency Would Not Count
+<summary>[09:50] The Epidemiologists Wrote a Definition Because the Agency Would Not Count
 </summary>
 <p>
 <b>What happened.</b> The Council of State and Territorial Epidemiologists voted on Monday to define what counts as a measles death: a death within 30 days of rash onset or a positive test, including fatalities from documented measles encephalitis or pneumonia. State and CDC representatives helped draft it. The vote followed a public dispute in which the Health Secretary accused Pennsylvania's governor of possibly fabricating the state's first measles deaths; the CDC did not add the first state-reported deaths to its official tally until September, and has acknowledged 12 of the 17 deaths states have reported this year. Roughly 7,000 infections have been recorded, and the United States lost its measles elimination status in November.
@@ -175,8 +168,7 @@ DATE: 2026-12-08
 </details>
 
 <details open>
-<summary>
-[10:00] The War Is Whatever the Government Says It Is
+<summary>[10:00] The War Is Whatever the Government Says It Is
 </summary>
 <p>
 <b>What happened.</b> Vice-President JD Vance said on Monday that the loss of an Air Force F-16 near the Strait of Hormuz last week reflected "an acceleration of activity in the region" but that the United States is "not in a stage of major combat operations." The jet was brought down by another American F-16 — an identification error, confirmed after the Pentagon had initially suspected an Iranian missile and an Iranian agency had claimed the kill and then withdrawn the claim. Separately, Iran said four "non-compliant" tankers struck mines and caught fire in the strait over 24 hours, and a British naval monitor reported an LNG tanker hit by an unknown projectile.
