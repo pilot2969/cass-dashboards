@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CASS header — options</title>
+<style>
+:root{--bg:#0e1420;--panel:#151d2b;--line:#2c3a52;--ink:#e6ecf5;--dim:#8fa1bb;
+--hot:#e2564d;--warm:#d99a3c;--ok:#4fae7c;--acc:#5b9bd5;--vio:#8a7fd0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",ui-sans-serif,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:34px 22px 70px}
+.pagehead h1{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.pagehead p{color:var(--dim);font-size:13.5px;margin:0 0 30px;max-width:80ch}
+.opt{margin:0 0 40px}
+.lab{font:600 11px/1 ui-monospace,SFMono-Regular,monospace;letter-spacing:.22em;color:var(--warm);margin:0 0 10px}
+.note{color:var(--dim);font-size:13px;line-height:1.62;margin:11px 0 0;max-width:82ch}
+.note b{color:#c4d2e4;font-weight:600}
+.stage{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+
+/* ---------- shared type ---------- */
+.mark{font-weight:800;letter-spacing:-.025em;line-height:.92}
+.exp{text-transform:uppercase;color:#9db0c9}
+.exp .amp{color:var(--warm);font-weight:600}
+
+/* ---------- 1 · MASTHEAD ---------- */
+.m1{padding:30px 26px 20px}
+.m1 .row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.m1 .mark{font-size:52px}
+.m1 .right{text-align:right;font:500 10.5px/1.7 ui-monospace,SFMono-Regular,monospace;letter-spacing:.12em;color:#7e8fa8;text-transform:uppercase;padding-bottom:4px}
+.m1 .right b{color:#b9c8dc;font-weight:600}
+.m1 .exp{font-size:12px;letter-spacing:.42em;margin:9px 0 0;font-weight:600}
+.m1 .rule{height:1px;margin:18px 0 0;background:linear-gradient(90deg,var(--warm) 0 46px,rgba(217,154,60,.25) 46px,#22304a 120px,rgba(44,58,82,.15))}
+
+/* ---------- 2 · LOCK-UP ---------- */
+.m2{padding:28px 26px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.m2 .bar{width:3px;align-self:stretch;min-height:76px;border-radius:2px;
+ background:linear-gradient(180deg,var(--warm),rgba(217,154,60,.15))}
+.m2 .lock{display:flex;flex-direction:column;gap:7px}
+.m2 .mark{font-size:42px}
+.m2 .exp{font-size:13px;letter-spacing:.2em;font-weight:600}
+.m2 .sub{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6f8099;font-family:ui-monospace,SFMono-Regular,monospace}
+.m2 .readings{margin-left:auto;display:flex;gap:22px;padding-left:24px}
+.m2 .r{display:flex;flex-direction:column;gap:5px;min-width:52px}
+.m2 .r span{font:600 9.5px/1 ui-monospace,monospace;letter-spacing:.2em;color:#7e8fa8}
+.m2 .r b{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.m2 .r i{font-style:normal;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6f8099}
+.m2 .stem{display:flex;align-items:flex-end;gap:3px;height:10px;margin-top:2px}
+.m2 .stem u{display:block;width:4px;border-radius:1px;text-decoration:none}
+
+/* ---------- 3 · INITIALS ON A RULE ---------- */
+.m3{padding:32px 26px 0}
+.m3 .grid{display:grid;grid-template-columns:repeat(4,max-content);column-gap:40px;align-items:end}
+.m3 .cell{display:flex;flex-direction:column;gap:9px}
+.m3 .cell b{font:700 27px/0.9 ui-sans-serif;letter-spacing:.02em;color:var(--warm)}
+.m3 .cell i{font-style:normal;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#8fa1bb;font-weight:600}
+.m3 .base{height:1px;background:#22304a;position:relative;margin-top:12px}
+.m3 .base::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:calc(100% - 40px);
+ background:linear-gradient(90deg,var(--warm),rgba(217,154,60,.06))}
+
+@media(max-width:720px){
+ .m1 .mark{font-size:38px}.m1 .right{display:none}
+ .m2{padding:22px 20px}.m2 .readings{margin:6px 0 0;padding:0;width:100%;gap:16px}
+ .m3{padding:24px 20px 0}.m3 .grid{column-gap:20px}.m3 .cell b{font-size:26px}
+ .m1 .exp,.m2 .exp{font-size:10.5px;letter-spacing:.24em}
+}
+</style></head>
+<body><div class="wrap">
+<div class="pagehead">
+<h1>CASS header — three directions</h1>
+<p>Same words, same expansion, three different weights. All three are plain CSS in the board's own palette, so they can drop into <code>preview.html</code> as markup, scale with the page, and go dark or light with the rest of it. Sized to the 1080 px board column.</p>
+</div>
+
+<div class="opt"><div class="lab">OPTION 1 · MASTHEAD</div>
+<div class="stage"><div class="m1">
+ <div class="row"><div class="mark">CASS</div>
+  <div class="right">Vol. 5 · seven-tab board<br><b>v5.4.0</b> · as of 2026-12-08</div></div>
+ <div class="exp">Corruption <span class="amp">&amp;</span> Authoritarian Stability Score</div>
+ <div class="rule"></div>
+</div></div>
+<p class="note"><b>A newspaper masthead.</b> The name in one weight, the expansion as a single readable line instead of four stacked fragments, and a warm rule that starts at the left edge and fades out. The right side carries the version and as-of date so the header holds something true rather than decorative.</p></div>
+
+<div class="opt"><div class="lab">OPTION 2 · INSTRUMENT LOCK-UP</div>
+<div class="stage"><div class="m2">
+ <div class="bar"></div>
+ <div class="lock"><div class="mark">CASS</div>
+  <div class="exp">Corruption <span class="amp">&amp;</span> Authoritarian Stability Score</div>
+  <div class="sub">Model state · four legs · turning phase</div></div>
+ <div class="readings">
+  <div class="r"><span>M</span><b>96.6</b><i>cost of base</i></div>
+  <div class="r"><span>G</span><b>4.5</b><i>grievance</i></div>
+  <div class="r"><span>E</span><b>11.8</b><i>enclosure</i></div>
+  <div class="r"><span>T</span><b>82</b><i>turning</i></div>
+ </div>
+</div></div>
+<p class="note"><b>The instrument identifies itself.</b> A warm spine, the name and expansion locked to it, and the four live readings sitting in the header where they can be wired to <code>data.json</code> instead of typed. Heaviest of the three; it earns its weight by showing what the board measures.</p></div>
+
+<div class="opt"><div class="lab">OPTION 3 · INITIALS ON A RULE</div>
+<div class="stage"><div class="m3">
+ <div class="grid">
+  <div class="cell"><b>C</b><i>Corruption</i></div>
+  <div class="cell"><b>A</b><i>Authoritarian</i></div>
+  <div class="cell"><b>S</b><i>Stability</i></div>
+  <div class="cell"><b>S</b><i>Score</i></div>
+ </div>
+ <div class="base"></div>
+</div></div>
+<p class="note"><b>The current idea, corrected.</b> Keeps the initial-to-word alignment but makes the letters carry weight and colour instead of sitting as 11 px footnotes above 11 px words. Four letters big enough to read as the name, one baseline rule under them, no <b>&amp;</b> hanging in the gap. Quietest of the three, closest to what is there now.</p></div>
+
+</div></body></html>

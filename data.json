@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-08",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-08T10:09 ET"
+  "generated_stamped": "2026-12-08T13:37 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9443,6 +9443,106 @@
    "confidence": 35,
    "grace_horizon": "0 days \u2014 grace not pre-registered",
    "grace_locked": false
+  },
+  {
+   "title": "Feed step: two consecutive captures at or above 35% political-of-the-moment through January, spanning the seating of the 120th Congress",
+   "date_made": "2026-12-08",
+   "time_et": "10:52 ET",
+   "statement": "The claim: the quiet interval that began after the chief-of-staff appointment ends in a step in the feed's political content, arriving before the electoral count, and the step is visible as composition rather than as a single loud session. Scored on the existing capture series: the political-of-the-moment share of a continuous blind-scroll render rises to 35% or more on two consecutive captures, each of at least 100 posts, using the coding rule already used across sessions 12-03, 12-04, 12-05 and 12-07. The claim is NOT 'something happens in December', which is near-certain on the gate calendar and would score as a hit on noise. It is that the surge is measurable in this series' own denominator before the count, which the count cannot cause. Registration context: the owner's 2026-12-08 read, logged at /space/observation/2026-12-08-operator-read-quiet-since-miller-surge-expected.json, and his agreement that this channel is measurable with the routine feed grabs already running.",
+   "evidence_confirmed": [
+    "12-05 capture: 40% political-of-the-moment on a 20-post probe, the only session above 35% in five (/space/observation/2026-12-05-feed-baseline-late-night-blind-scroll.json)",
+    "12-07 capture: 21% on 107 posts, above the 20% anchor and below 12-04's 27%; commerce at 64%, the highest measured, nostalgia at 15%, the lowest (/space/observation/2026-12-07-feed-control-morning-blind-scroll.json)",
+    "Operator first-hand read 2026-12-08 10:41 ET: the regime has been quiet since the Miller appointment, with monument, golf-course and fence coverage carrying volume and no heavily covered policy update",
+    "Public-record thinning across the same interval at three levels, testimony, prosecution and the count (/space/mget_ledger/2026-12-05-public-record-thins.json): a quiet feed and a quiet record are concurrent here, which is the state the card is registered inside",
+    "Pre-legitimation object climbing in the captures: the 20-ft fence render at r93 on 12-04 and r66 on 12-07, with its date anchor moving from the holiday onto the 120th Congress convening"
+   ],
+   "evidence_contradicted": [
+    "The direction that had been climbing flattened on the largest n: 21% on 107 posts is indistinguishable from the 20% anchor at the series' own interval",
+    "The 11-08 file's own downgrade: the post-defeat surge was recorded as consistent with ordinary demoralisation-then-catharsis, which predicts intensity without a composition step",
+    "The 12-05 40% reading was a 20-post probe, so the only in-series value above threshold comes from the smallest denominator measured; treating it as a precursor is the weakest available inference",
+    "No heavily covered policy update is itself ambiguous evidence: the 12-05 ledger read the same interval as instruments moving off the record rather than activity ceasing, which predicts low salience without low output",
+    "Three of four captures measured zero foreign policy against a wire led by foreign policy, so the feed's composition has been stable across a period in which the news agenda was not; a composition measure may be insensitive to the thing the operator is sensing"
+   ],
+   "falsifier": "No pair of consecutive captures at >=35% before 2027-01-31 = MISS. A single session at or above 35% followed by a return to baseline (the 12-05 shape: 40% then 21%) is explicitly NOT a hit and scores as MISS; the 12-05 session is the positive control for the single-spike error and is why the threshold requires a pair. AMENDED 2026-12-08 10:55 ET on the owner's call: the window runs to 2027-01-31 rather than stopping at the count, on the reasoning that a surge would arrive around and following the seating of the 120th Congress. The cost of the extension is stated and accepted: after 2027-01-03 a step is no longer attributable to the quiet interval, because the seating supplies its own cause. A pair landing wholly after 2027-01-03 therefore scores as HIT-SEATING, logged separately from a HIT in the quiet interval, and is not allowed to double-count any gate-calendar card. It is a hit on the owner's read in the weak sense (a surge arrived when he said it would) and a miss on the strong sense (the interval produced it). Both readings are recorded.",
+   "forward_watchlist": [
+    "Capture cadence: at least four in-window renders are needed for the pair test to have a chance; fewer than four and the instrument ran short, logged as INSTRUMENT failure, not model failure",
+    "The political-of-the-moment denominator: has the class definition drifted between sessions, or is the rise carried by one repeated unit",
+    "Whether any rise is domestic-enforcement-coded or foreign-policy-coded; the series has measured zero foreign policy in three of four sessions, so a foreign-led rise would be a second finding",
+    "Whether a paid-unit share above 25% depresses the organic denominator and manufactures a percentage shift",
+    "Whether the fence / pre-legitimation object keeps climbing in rank across captures (r93 on 12-04, r66 on 12-07)",
+    "SURGE-WINDOW STATE (registered 2026-12-08 10:58 ET, not a scoring limb): the pair threshold scores the quiet-interval claim; it does NOT detect a surge of unanticipated shape. A separate state indicator opens a surge window when PICKUP and EMERGENCE co-occur within 10 days, where PICKUP = any single capture >=35% political-of-the-moment (n>=100) and EMERGENCE = a class absent from the frozen baseline inventory (12-03, 12-04, 12-05, 12-07 coding) appearing on two consecutive captures at >=8% of posts or >=2 of the top 10 ranks (n>=100 both). While open, the window is carried by pacing, not expiry, and a surge lead card is registered if one does not exist. Both signals are recorded on every capture independently so a null decomposes to no-step / step-without-emergence / cadence-short.",
+    "Candidate handoff to operator per /space/protocol/emergence-candidate-confirmation.json: described by content, never named after the hypothesis; answers logged verbatim before the next capture; corrections queued to window close.",
+    "NO-TEXT SHARE as a standing series: caption-less posts as a fraction of each capture (12-04 16%, 12-05 20%, 12-07 19%). A rise in no-text share alongside flat political share is the signature of a media-led surge that the political-of-the-moment measure cannot see; such captures get a contact-sheet read before any class is filed non-political.",
+    "Capture-unit honesty: record bytes, wall-clock seconds, entries, feed responses and n on every capture. Expected yield is ~2 posts/sec; a capture well under that rate is media-dense, and a capture under 45 seconds is a SHORT-GRAB and is not scored."
+   ],
+   "status": "emergent",
+   "confirmer": "Two consecutive in-window captures at >=35% political-of-the-moment, each n>=100 posts, with the class definition checked against prior sessions' coding and the paid-unit share under 25% on both. A pair carried by one repeated unit or by a single author's run does not confirm.",
+   "confirmer_base_rate": "Not estimable from n=5. Reported as unset rather than guessed; the pairing requirement is the only defensible control available.",
+   "confirmation_window": "2026-12-08 through 2027-01-31",
+   "last_moved": "2026-12-08",
+   "outcome_direction": "positive",
+   "base_rate_numeric": 12,
+   "resolution_note": null,
+   "baseline_retrofit": null,
+   "confidence_rationale": "Below a coin flip and stated as such. The measured base rate inside this series is one read above 35% in five sessions (12-05, 40%) and it did not persist; the next render was 21%. Requiring a pair cuts the naive rate materially, roughly a 10-15% class rate on four subsequent correlated sessions. Raised to 22 only for two structural reasons: the operator's read is first-hand and he called one tempo shape correctly before (the 11-08 post-election trough-then-surge, seen at the time rather than reconstructed); and the quiet interval is now four weeks, longer than the interval the 11-08 model implied, and a longer build-up is consistent with a larger release. Held low because the same file that produced the cadence model recorded that the post-defeat surge was indistinguishable from ordinary demoralisation-then-catharsis, and demoralisation does not produce a composition step while the class definition stays fixed. AMENDED 2026-12-08: the window was extended from 2027-01-06 to 2027-01-31, which adds roughly three weeks of correlated captures and mechanically raises the chance of a pair. Held at 22 rather than raised, and the extension is not treated as new evidence for the claim: the operator's reasoning is about when a surge would land, not evidence that one will. Recorded as a known inflation on the probability, not a revision of it.",
+   "trial_case": null,
+   "verdict": null,
+   "correlation_flag": "Correlated with the operator-read observation 2026-12-08 and with 2026-11-08-post-election-silence-then-surge, whose cadence model is the hypothesis under test. The extension to 2027-01-31 moves the window over the seating (2027-01-03) and the count (2027-01-06), so overlap with gate-calendar cards is now possible; the HIT-SEATING split exists to prevent a post-seating step being scored both as this card's hit and as a calendar card's outcome.",
+   "revision_log": [
+    "2026-12-08 10:52 ET registered. Threshold at 35% on a pair, set from the series' +/-8pt band on n~107; window closed at the count so the calendar cannot be the cause.",
+    "2026-12-08 10:55 ET amended on the owner's call: window_closes and expiry_date moved 2027-01-06 -> 2027-01-31 to cover the seating of the 120th Congress and the month after it. No in-window capture existed at amendment, so no outcome was visible. Added HIT vs HIT-SEATING split at 2027-01-03 to keep a post-seating step attributable to the seating. Confidence held at 22 with the inflation noted.",
+    "2026-12-08 11:55 ET: no-change entry. 12-07 12:42 ET HAR classified PARTIAL CAPTURE (comment pagination, 360 comments, one post); excluded from the scroll series under A7(1), so the pair test still has no in-window reading.",
+    "2026-12-08 10:58 ET added the SURGE-WINDOW STATE as a forward_watchlist indicator rather than changing the scoring rule. Rationale: the owner's concern is under-predicting (a surge in a shape the 35% floor cannot see), and tightening the scoring gate would move the instrument the wrong way. Detection and scoring are separated: floor+pair scores, PICKUP+EMERGENCE opens a window. No scoring limb added; no outcome visible (still zero in-window captures).",
+    "2026-12-08 10:57 ET operator offered to confirm/decline candidate new classes against his own read of the feed. Registered as /space/protocol/emergence-candidate-confirmation.json and linked. It files candidates, it does not score them: a CONFIRM-NEW does not satisfy the two-capture emergence requirement, and a DECLINE does not close a window that coded evidence opened.",
+    "2026-12-08 11:02 ET threshold amended: 'each n>=100 posts' withdrawn, replaced by the operator's actual volume rule (~50MB) with bytes and n recorded per capture and a >=45MB / VOLUME-SHORT skip test. Reason: posts-per-MB varies ~7x across the series (0.86 to 6.0 MB/post), so a post-count floor discards media-dense sessions, which are precisely where a media-led surge would appear. Also adds no-text share (~16-20% of every session) as a standing series, since caption-less posts are uncodable and a media-led surge reads as flat. No outcome visible; still zero in-window captures.",
+    "2026-12-08 11:06 ET corrected an error in the 11:02 entry, which explained 12-05's 20 posts as a media-dense session at 6.0 MB/post. Wrong: 12-05 was a 10.35-second grab against 12-04's 56 seconds. Bytes do not predict n (113.6MB -> 132 posts; 120.1MB -> 20 posts); wall clock does (~2 posts/sec across all three measured runs). The 11:02 MB/post framing is withdrawn; the adequacy test is now a 45-second wall-clock floor with bytes recorded only as the trigger the operator can observe. The 12-05 40% reading remains the weakest in the series, and its status as a single-spike control is now firmer, for a stronger reason than was given at 11:02.",
+    "2026-12-08 11:10 ET: first in-window capture received and coded \u2014 SHORT-GRAB (11.55 s), not scored, 17% political, no pickup. Recorded a structural defect against threshold_definition: the byte trigger is consumed by page-load JavaScript, so it terminates sessions on load cost rather than scroll distance. No threshold change made; a capture-unit change mid-window needs the owner's ruling and is not taken unilaterally. Object: /space/observation/2026-12-08-feed-mid-morning-short-grab.json",
+    "2026-12-08 11:15 ET: capture withdrawn from scoring \u2014 TRUNCATED-CAPTURED (entries stop at 11.55 s of a 45 s timed session; file cut mid-entry at 84.7 MB). SHORT-GRAB classification withdrawn; the scroll met the time floor. Pair counter remains at 0. Awaiting the size comparison that separates an export cap from a transfer cut. /space/observation/2026-12-08-feed-mid-morning-short-grab.json",
+    "2026-12-08 11:05 ET: truncation cause resolved \u2014 TRANSFER ceiling near 85 MB (local export 145 MB, received 84.7 MB, 41.6% dropped). Export path cleared; browser stop condition cleared. Pair counter remains 0. Capture stays UNSCORED.",
+    "2026-12-08 11:20 ET: capture 1 of 2 coded and SCORED from the complete re-export (128 posts, 10.9% political \u2192 no pickup, no step). Emergence candidates from the load phase (gaming 13.3%, foreign 6.7-10%) both withdrawn as preload artefacts: full-scroll figures 3.1% and 2.3%. Caption-less 29.7% recorded as the binding instrument constraint, not a candidate. A18 issued: no transfer ceiling, no compression, never code a partial capture.",
+    "2026-12-08 11:35 ET: contact-sheet pass on 38 text-empty posts (34 images downloaded from HAR URIs, OCR'd). Political 10.9% -> 17.2% strict / 19.5% loose. Still no pickup against 35%. Scoring unchanged; instrument corrected. A19: contact-sheet is mandatory before reporting composition."
+   ],
+   "card_class": "EVENT",
+   "resolution": "unresolved",
+   "resolution_date": null,
+   "window_closes": "2027-01-31",
+   "grace_horizon": "none",
+   "grace_locked": false,
+   "skill_eligible": true,
+   "quarantine_reason": null,
+   "public_status": "internal",
+   "instrument": "v2 (class, anchor grade, expiry and threshold declared at registration)",
+   "window_opens": "2026-12-08",
+   "anchor_type": "external_capture",
+   "anchor_source": "Routine HAR blind-scroll captures coded from the derived post sets under /rool-drive/capture/2026-*, captured rather than recalled, dated at capture and not amendable by this board. Graded B rather than A because the denominator is one account and one feed: external to the analyst, not to the subject.",
+   "anchor_grade": "B",
+   "window_basis": "Registered 2026-12-08 10:52 ET with no in-window capture yet taken; amended 10:55 ET, still with no in-window capture, so no outcome was visible at amendment and the window-anchoring lock is intact. Originally closed at the count, on the reasoning that the count is the last point at which a step can still be attributed to the quiet interval rather than to the institutional event. The owner extended it to 2027-01-31 on 2026-12-08, on the reasoning that a surge arrives around and following the seating of the next Congress. The extension concedes attribution after 2027-01-03 and buys coverage of the post-seating release he expects; the date split in threshold_definition keeps the two readings apart rather than blending them.",
+   "expiry_date": "2027-01-31",
+   "expiry_basis": "Extended to 2027-01-31 by the owner on 2026-12-08, one month past the seating of the 120th Congress (2027-01-03) and the electoral count (2027-01-06), on his read that a surge follows the seating. Per the owner's 2026-11-20 pacing ruling this is a direction card, so crossing the date unresolved is recorded as a PACING ENTRY and stays open; the window is not amendable once an outcome is visible.",
+   "threshold_definition": "HIT = two consecutive captures, each a routine blind scroll terminated on the operator's volume rule (~50MB transferred) AND running at least 45 seconds of wall clock, each coded at political-of-the-moment share >=35%, both inside window_opens..window_closes (2026-12-08 .. 2027-01-31). AMENDED AGAIN 2026-12-08 11:06 ET. The post-count floor (n>=100) was withdrawn at 11:02 because post count is an output of capture length, not a standard. It is now replaced by a wall-clock floor, because wall clock is what actually predicts n in this series: posts/sec is 2.36 (12-04, 132 in 56s), 2.02 (12-07, 107 in 53s), 1.93 (12-05, 20 in 10.35s). Transferred bytes do NOT predict n: 113.6MB in 56s yielded 132 posts while 120.1MB in 10.35s yielded 20, so bytes track preload and pagination payload rather than scroll distance. A capture under 45 seconds is a SHORT-GRAB: skipped, does not break the pair, and is not scored. Both readings must come from the routine volume-terminated blind scroll, not an operator-drawn sample. Seated on the series' class definition (political-of-the-moment: a named actor, office or live policy controversy; excludes nostalgia-traditionalism, commerce and paid units). Split by date: a pair falling at least partly before 2027-01-03 = HIT (quiet-interval attributable). A pair falling wholly on or after 2027-01-03 = HIT-SEATING, recorded separately.",
+   "max_lifespan": "Through 2027-01-31",
+   "review_cadence": "Every routine feed grab; re-read at each capture, at the weekly wire close, and at 2027-01-03 when the date split takes effect",
+   "tracking_state": "registered 2026-12-08 10:52 ET before any in-window capture; amended 10:55 (window to 2027-01-31), 11:02/11:06 (capture unit: 45-second wall-clock floor), 11:15-11:20 (capture 1 recovered complete after a truncated first transfer). CAPTURE 1 OF 2 = 2026-12-08 11:00 ET, 128 posts over ~47 s, 152.7 MB export. Political-of-the-moment 17.2% after contact-sheet OCR of the 38 text-empty posts (loose 19.5%); text-only had read 10.9%. ANCHOR-LIKE, NO PICKUP, NO STEP. Not a HIT and not a MISS \u2014 the pair needs a second capture. Caption-less 29.7% (band was 16.7-20%) \u2014 above the 25% threshold that invalidates text-only composition until a contact-sheet read is done. Gaming/tabletop 3.1% and foreign/security 2.3%, both below the 8% emergence bar; the gaming 'candidate' seen in the load phase was a preload artefact and is withdrawn. Surge window closed/not opened. Pair counter 1 of 2. Contact-sheet pass complete 11:35 ET: 30 of 38 'caption-less' posts were image macros; OCR recovered 8 political items (Miller/ICE, Confederate monuments, gun policy, Massie/AI, Mamdani tax, Blackburn/Hill, John Wayne airport). Capture 1 stands ANCHOR-LIKE at 17.2%. A19 issued: every future capture gets the contact-sheet pass before composition is reported.",
+   "grace_locked_date": null,
+   "grace_locked_note": null,
+   "base_rate_source": "Capture series political-of-the-moment share: anchor 20%, 12-03 18%, 12-04 27%, 12-05 40%, 12-07 21%. A sustained-pair rate is not identifiable from five sessions; 12% is the conservative estimate pending two more renders.",
+   "base_rate_frozen_date": "2026-12-08",
+   "base_rate_tier": "measured, own series (n=5)",
+   "derivation_gap": "Five sessions, one account. The series cannot fully separate a composition step from a capture-timing effect: only 12-04 and 12-07 are full runs of ~55 seconds; 12-05 is a 10.35-second grab and 12-03 is shorter still, so probe length was not constant across readings. A wall-clock floor now binds future captures; the historical readings keep their original length and are not re-weighted. The series' own noise band on n~107 is about +/-8 points, which puts 35% at the top of the 27% reading's interval and inside the 40% reading's. The threshold is set just above the band for that reason, not at 45%, which would be unfalsifiable inside the window. Capture length is endogenous to the content being measured: media-heavy sessions compress post yield per second as well as per byte. Political coding also cannot touch caption-less posts, ~16-20% of every session measured (12-04 21/132, 12-05 4/20, 12-07 20/107), so a video-led or image-led surge would present as a flat political share on a shrunken n plus a rising no-text share, not as a rise. The no-text share is recorded as its own series so that failure is observable rather than silent.",
+   "p_substance": 40,
+   "p_timing": 55,
+   "deadline_type": "constitutive",
+   "post_expiry_confirmation": null,
+   "successor_card": null,
+   "falsifier_shape_audit": "Read aloud: 'two consecutive captures at 35% or more before the count' has no name in it. Screened against /space/protocol/staged-branch-tree-predictions.json rule (0) on 2026-12-08: no attribution limb exists, so the exemption applies and is stated here rather than assumed. The question of WHY a step occurred (organic salience, frame-setting lag, or queued release) is a separate claim, deliberately not registered as a child node, because its three branches are not distinguishable inside this instrument; the 11-08 file records exactly that a feed read cannot separate producer withdrawal from ranking, and a child the instrument cannot discriminate would manufacture a branch that can never resolve. Difficulty: the card can fail by quiet, which is the point; the 12-05 single-spike case is written in as an explicit non-hit so a lone loud session cannot be laundered into one.",
+   "leg_primary": "E",
+   "leg_secondary": [
+    "T"
+   ],
+   "leg_basis": "Enclosure primary: the claim is about the movement of a narrative surface, the feed's composition, which is that leg's observable rather than a governance instrument. T secondary: whether the interval produces an inspectable artefact at all is the 2026-12-05 ledger finding, and a surge that leaves only posts and no documents is that finding one level down.",
+   "batch_id": null,
+   "basename": "2026-12-08-feed-step-political-share-before-count",
+   "confidence": 22
   }
  ],
  "mget_ledger": [
@@ -17395,6 +17495,12 @@
  ],
  "movers": [
   {
+   "time": "2026-12-08",
+   "ref": "Feed step: two consecutive captures at or above 35% political-of-the-moment through January, spanning the seating of the 120th Congress",
+   "change": "confidence 22 \u2014 status emergent",
+   "trigger": "Pre-legitimation object climbing in the captures: the 20-ft fence render at r93 on 12-04 and r66 on 12-07, with its date anchor moving from the holiday onto the 120th Congress conv"
+  },
+  {
    "time": "2026-12-07",
    "ref": "Iran: a new escalatory phase opens before the 120th Congress is seated (Cenk step 2)",
    "change": "confidence 30 \u2014 status pending",
@@ -17447,12 +17553,6 @@
    "ref": "Succession 72h child B1: the successor speaks publicly before the chief of staff",
    "change": "confidence 50 \u2014 status pending",
    "trigger": "A process-holder who speaks first is the functional sovereign at severance; a successor who speaks first has claimed the root."
-  },
-  {
-   "time": "2026-12-05 00:18 ET",
-   "ref": "Succession 72h child B2: acting officials are kept rather than sent for confirmation within 7 days",
-   "change": "confidence 50 \u2014 status pending",
-   "trigger": "Retention is codification continuing under a new name; nomination is the restoration act."
   }
  ],
  "daily_read": {
@@ -17496,7 +17596,7 @@
  },
  "counts": {
   "items_today": 1,
-  "tracked_predictions": 176,
+  "tracked_predictions": 177,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -17670,10 +17770,10 @@
    }
   ],
   "register_load": {
-   "total": 151,
+   "total": 152,
    "by_leg": {
     "T": 49,
-    "E": 14,
+    "E": 15,
     "N": 8,
     "G": 58,
     "M": 22
@@ -20074,7 +20174,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-08 15:09Z",
+  "generated": "2026-12-08 18:37Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

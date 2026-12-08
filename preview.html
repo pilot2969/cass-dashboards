@@ -16,12 +16,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system
 .mockbar span{font-weight:400;opacity:.9}
 .mockbar a{color:#a9ddec}
 h1{font-size:27px;line-height:1.2;margin:26px 0 4px;letter-spacing:-.01em}
-.acr{display:grid;grid-template-columns:auto auto auto auto auto;justify-content:start;align-items:start;column-gap:14px;margin:2px 0 9px}
-.acr .cell{display:flex;flex-direction:column;gap:2px}
-.acr .cell b{font:600 11px/1 ui-monospace,SFMono-Regular,monospace;color:var(--warm);letter-spacing:.2em}
-.acr .cell i{font-style:normal;font-size:11.5px;line-height:1.2;color:#93a5bd;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
-.acr .amp{align-self:end;color:#5f6e86;font-size:12px;line-height:1.15;padding-bottom:1px}
-@media(max-width:560px){.acr{grid-template-columns:auto auto auto;row-gap:7px;column-gap:16px}.acr .amp{display:none}}
+.mast{padding:22px 0 0}
+.mast .row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.mast .mark{font-weight:800;font-size:50px;line-height:.92;letter-spacing:-.025em}
+.mast .right{text-align:right;font:500 10.5px/1.75 ui-monospace,SFMono-Regular,monospace;letter-spacing:.12em;color:#7e8fa8;text-transform:uppercase;padding-bottom:3px}
+.mast .right b{color:#b9c8dc;font-weight:600}
+.mast .exp{font-size:12px;letter-spacing:.4em;margin:10px 0 0;font-weight:600;text-transform:uppercase;color:#9db0c9}
+.mast .exp .amp{color:var(--warm);font-weight:600;letter-spacing:0}
+.mast .rule{height:1px;margin:18px 0 0;background:linear-gradient(90deg,var(--warm) 0 46px,rgba(217,154,60,.25) 46px,#22304a 120px,rgba(44,58,82,.15))}
+@media(max-width:620px){.mast .mark{font-size:38px}.mast .right{display:none}.mast .exp{font-size:10.5px;letter-spacing:.24em}}
 .sub{color:var(--dim);font-size:14px;margin-bottom:26px}
 h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);
  margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700}
@@ -378,8 +381,12 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 <body>
 <div class="mockbar"><b>STAGING PREVIEW</b><span>v5 tab shell — seven tabs — rendered from the live data layer, not the live board.</span><a href="./index.html">← current live board</a></div>
 <div class="wrap">
-<h1>CASS</h1>
-<div class="acr" aria-label="CASS — Corruption &amp; Authoritarian Stability Score"><span class="cell"><b>C</b><i>Corruption</i></span><span class="amp">&amp;</span><span class="cell"><b>A</b><i>Authoritarian</i></span><span class="cell"><b>S</b><i>Stability</i></span><span class="cell"><b>S</b><i>Score</i></span></div>
+<header class="mast">
+ <div class="row"><div class="mark">CASS</div>
+  <div class="right">Vol. 5 · seven-tab board<br><b>v5.4.0</b> · as of <span id="asof">–</span></div></div>
+ <div class="exp">Corruption <span class="amp">&amp;</span> Authoritarian Stability Score</div>
+ <div class="rule"></div>
+</header>
 <div class="sub" id="stamp">Loading the data layer…</div>
 <div id="fail" class="err hidden"></div>
 <div class="topbar">
@@ -1826,6 +1833,7 @@ function render(data){
   const m=data.mget||{}, th=m.threshold||{}, legs=m.legs||[];
   const gen=(data.meta&&data.meta.generated)||data.generated||"unknown";
   $("stamp").innerHTML="Data layer generated "+gen+'<span class="staging-tag"> · this page reads the same data.json the live board does</span>.';
+  if($("asof")) $("asof").textContent=gen;
   $("gstamp").textContent=gen;
   $("legsBig").textContent=(th.legs_fired!=null?th.legs_fired:"–")+" of "+(th.of||4);
   $("gate").textContent=th.gate||"–"; $("phase").textContent=th.phase||"–"; $("closes").textContent=th.phase_closes||"–";
