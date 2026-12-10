@@ -1,73 +1,73 @@
 {
- "reviewed": "2026-12-02",
+ "reviewed": "2026-12-09",
  "reviewer": "CASS hand review (owner-directed, 7-day cadence)",
  "scale_note": "0=Calm, 100=Captured/Non-functional. Bands: Calm 0-39, Strained 40-59, Warning 60-74, Critical 75-100. Scores are hand-set per review; wire citations belong in the note field.",
  "institutions": [
   {
    "name": "Federal Courts",
-   "score": 84,
+   "score": 85,
    "band": "Critical",
-   "delta": 0,
-   "why": "Delta 0 from 84. Re-stated. The load kept arriving (cert granted on assault-rifle bans; a Medicaid frailty rule blocked; a Georgetown scholar held removable) and the Court answered each by procedure. Nothing in the read window changes the posture finding of the 11-24 review.",
+   "delta": 1,
+   "why": "Delta +1 from 84. Three institutional answers in the window, two of them procedural and one durable. The assault-weapons cases were argued and heard (12-02/03) with no leap past the transcript; the Hasan firing-squad execution was cleared through the ordinary appellate route (12-02); and a federal judge rejected the administration's Maine case on standing (12-03), which is the more constraining kind of loss because it governs the next case and not just this one. +1, not +2: hearing a case is not deciding one, and the 11-24 posture finding holds.",
    "prev_score": 84
   },
   {
    "name": "Congress",
-   "score": 81,
+   "score": 82,
    "band": "Critical",
    "delta": 1,
-   "why": "Delta +1 from 80. The chamber functioned as a legislature twice in one day: 249-176 for the permitting overhaul and 419-4 for the Epstein enforcement bill, the second compelled past the Speaker by a discharge threat. Against that, the state's only examination of the AI supply-chain scandal was held closed with no transcript commitment. Process when compelled, an actual majority when the votes are there — the score moves only because the majority produced two statutes in a day.",
-   "prev_score": 80
+   "why": "Delta +1 from 81. Oversight worked twice in the window: the Epstein enforcement bill passed 419-4 and unanimous in the Senate (12-02), and the Nvidia hearing moved the committee's anger from the supplier to the licensor (12-03), which is a committee reading its own record. +1, not +2, because the shutdown vehicle failed on the floor and the clock now runs to two days (12-08/09) — capacity demonstrated and capacity refused in the same week.",
+   "prev_score": 81
   },
   {
    "name": "Election Offices",
-   "score": 83,
+   "score": 82,
    "band": "Critical",
-   "delta": 0,
-   "why": "Delta 0 from 83. Re-stated. No election-administration event in the read window; the DOJ California grand-jury item that surfaced in the state sweep is dated 29-30 October and was stale, not new.",
+   "delta": -1,
+   "why": "Delta -1 from 83. An Ohio county found 2,567 ballots it had never counted and a state House seat changed hands (12-02), then ran its recount against a database the board rebuilt in the middle of the count (12-03). The reconciliation is the apparatus working; the mid-count rebuild is a capacity failure the reconciliation had to absorb. -1 for the rebuild, and the ledger should not let a correct total hide a broken count.",
    "prev_score": 83
   },
   {
    "name": "Health Agencies",
    "score": 81,
    "band": "Critical",
-   "delta": 1,
-   "why": "Delta +1 from 80. An RFK Jr. ally was installed as FDA commissioner on a temporary basis, which is the same technique logged elsewhere: the acting appointment that avoids a confirmation fight. One point, no more — a temporary commissioner is a placeholder, not a capture event.",
-   "prev_score": 80
+   "delta": 0,
+   "why": "Delta 0 from 81. Restated. A new Covid-19 variant is driving cases up (12-02) and the epidemic shelf gap persists; the ultraprocessed-food definition and school-lunch rules are a live rulemaking (12-02/03), which is an output and not yet a capability reading. No logged institutional event, so no score moves on inference.",
+   "prev_score": 81
   },
   {
    "name": "Civil Service",
-   "score": 91,
+   "score": 90,
    "band": "Critical",
-   "delta": 0,
-   "why": "Delta 0 from 91. Re-stated. No Senate-confirmed departure logged in the read window.",
+   "delta": -1,
+   "why": "Delta -1 from 91. Two capacity findings in the window, both about competence rather than intent: the ICE watchdog found the hiring surge cut training by up to 45 per cent (12-02), and unemployment insurance became the only fast statistic left in the federal system the same week a permitting law rewrote the review clock (12-03). Capability bought and discounted, and the measurement layer thinning at the same time. -1.",
    "prev_score": 91
   },
   {
    "name": "Military Leadership",
    "score": 79,
    "band": "Critical",
-   "delta": 1,
-   "why": "Delta +1 from 78. An Army inquiry found that an Iranian drone killed six US soldiers in Kuwait after evading US defences. A single failure of air defence is not a command crisis, but it is a live finding against the uniformed chain in theatre, and it is the first in the read window.",
-   "prev_score": 78
+   "delta": 0,
+   "why": "Delta 0 from 79. Restated, with a note. The Pentagon confirmed a Chinese space weapon test in orbit (12-02) — confirmation is disclosure discipline and reads as competence. Against it, a US-backed force commander put a 60-day Gaza entry date on the record without a government order (12-03), which is the mild indiscipline the 11-24 review was watching for. The two cancel; the posture finding does not move on one date.",
+   "prev_score": 79
   },
   {
    "name": "Dollar & Credit",
    "score": 75,
    "band": "Critical",
    "delta": 0,
-   "why": "Delta 0 from 75. Re-stated. Nvidia moved to reassure investors amid executive turmoil and tighter export controls; the permitting bill is a capacity measure whose credit effect is not yet observable; the death of Warren Buffett opens a succession at Berkshire but no repricing was visible. Held.",
+   "why": "Delta 0 from 75. Restated. Crypto fell below $2 trillion after the encryption warning (12-03), which is a market repricing and not a credit event; jobless claims at 181,000 are the lowest since 1969 (12-03), which argues against the slowdown story rather than for it. Nothing in the window justifies a jump under the two-point rule.",
    "prev_score": 75
   },
   {
    "name": "Department of Education",
-   "score": 87,
+   "score": 89,
    "band": "Critical",
-   "delta": 1,
-   "why": "Delta +1 from 86. Senators demanded an investigation into the department's diminished oversight of campus sexual assault, which is a third-party finding of a protection removed rather than a new action. One point.",
-   "prev_score": 86
+   "delta": 2,
+   "why": "Delta +2 from 87. The largest mover in the window and the first move on the credentialing layer that gates the legal profession itself: ED revoked the ABA's authority to accredit law schools (2026-12-09, significance 4). Scored on the mechanism, not the render — revocation reaches every state's bar-admission rule through the ABA-approval chain, and it is executed by the department that also recognises the accreditor, so the referee is a party. Capped at +2 by the no-jump rule; held back from more because the operational effect is years out, the only carrier is a paywalled exclusive with no order or docket, and an injunction is the likelier first event than the revocation's effect.",
+   "prev_score": 87
   }
  ],
  "age_days": 0,
- "review_note": "7-day hand review of 2026-12-02 (due date; previous review 2026-11-24). SCOPE DISCLOSED: the evidence base read for this review is the 2026-12-01 Morning Wire (covering 11-30 to 12-01 12:05 ET) and the 2026-12-02 Morning Wire (covering 12-01 12:05 to 12-02 09:00 ET); the 11-24 to 11-30 segment was not re-read for this pass and no score is moved on inference from it. Deltas are against 2026-11-24. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
+ "review_note": "7-day hand review of 2026-12-09 (due date; previous review 2026-12-02). SCOPE DISCLOSED: the evidence base read for this review is the Evening Wire 2026-12-02, the Morning and Evening wires of 2026-12-03, the Morning and Evening wires of 2026-12-05, the Afternoon Wire 2026-12-06 and the Morning Wire 2026-12-08, plus the /space objects filed in the window (ICE mass-monitoring claim 12-02, encryption/industry convergence 12-03, Huang hearing turn 12-03, Handala 12-04, public record thins 12-05, shutdown vehicle and Ukraine memo 12-07, ED revokes ABA accreditation 12-09). GAP DECLARED: no wire was filed for 2026-12-04 or 2026-12-07, and the 2026-12-09 evening wire was still being written at the time of this review; those days were read from the ledger objects only, and no score is moved on inference from them. Deltas are against 2026-12-02. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
 }

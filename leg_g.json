@@ -11,11 +11,11 @@
   "days": 97
  },
  "totals": {
-  "withdrawals": 13,
+  "withdrawals": 14,
   "grants": 1,
-  "weighted": 22.0,
-  "per_month": 4.1,
-  "events_total": 14
+  "weighted": 26.0,
+  "per_month": 4.4,
+  "events_total": 15
  },
  "series": [
   {
@@ -44,6 +44,15 @@
    "journal": 36,
    "per_100_journal": 13.9,
    "days_covered": 30
+  },
+  {
+   "month": "2026-12",
+   "withdrawals": 1,
+   "grants": 0,
+   "weighted": 4.0,
+   "journal": 4,
+   "per_100_journal": 25.0,
+   "days_covered": 8
   }
  ],
  "composition": [
@@ -61,6 +70,11 @@
    "institution": "certification_body",
    "event_type": "credentialed_official_resigns_protest",
    "n": 1
+  },
+  {
+   "institution": "credentialing_body",
+   "event_type": "institution_withdraws_standing",
+   "n": 1
   }
  ],
  "by_institution": [
@@ -70,7 +84,7 @@
   },
   {
    "institution": "credentialing_body",
-   "n": 4
+   "n": 5
   },
   {
    "institution": "certification_body",
