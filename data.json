@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-11",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-11T21:14 ET"
+  "generated_stamped": "2026-12-11T21:16 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9547,6 +9547,21 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-11",
+   "time_et": "21:20",
+   "track": "Evening wire \u2014 the first state emergency over AI-assisted attacks, a swastika at a mosque, and a stopgap that defers the war",
+   "mget_legs_tested": [
+    "leg_1_complexity_cap: the state's own systems exceed its capacity to maintain them, and emergency authority is the workaround",
+    "leg_3_enclosure_mutation: provision withdrawn (grant funding for web security), emergency provision supplied in its place",
+    "leg_4_vanguard_alignment: does a legitimate grievance route into an armed, uniformed, self-broadcasting actor (Milwaukee)"
+   ],
+   "verdict": "confirms",
+   "reasoning": "Four items, one architecture.\n\n(1) THE CYBER WAVE. Seventeen-plus states had unemployment portals degraded over six days; Maryland's governor became the first to declare an emergency over a cyberattack, suspending the state's UI portal entirely and deploying National Guard cyber personnel. Two facts sit either side of that declaration and are not in the same paragraph of any story: AP reports many states have lost the federal grant funding that paid for web security on exactly these systems. Provision withdrawn, then emergency substituted \u2014 leg 3 in its cleanest form, and with the additional feature that the instrument grants authority to 'adapt rules and regulations quickly', which is a change of procedure rather than of budget. The governor also used the declaration to demand federal AI regulation. A state taking emergency power over a surface while asking Washington to rule on the same surface is the same move in two directions.\n\n(2) CAPACITY, NOT ATTRIBUTION. 'AI-driven' is the government's characterisation and no agency has named an actor, a country or an IOC set. That does not weaken the leg-1 reading; it is the point. The system failed at a volume the operators could not distinguish from ordinary load, and the first public confirmation came six days after the first portal went dark. Detection was the constraint, not defence.\n\n(3) MILWAUKEE. One killed, one wounded, attacker in ballistic armor with a swastika, livestreaming, stopped by a civilian with a gun. Leg 4 has a specific prediction about which response dominates and it is not yet decidable: protective (hate-crime opening, protection detail, condemnations) and repressive (surveillance of congregations, status scrutiny of attendees) are both live and neither has fired within the first eight hours. The livestream is the part the meme-spread program owns \u2014 an atrocity broadcast is a recruitment artifact independent of the response, and it belongs in absorption, not in the repression tracker.\n\n(4) THE STOPGAP. Senate passes the House CR 82-14, funds government to 19 March, drops the Iran war-funding limit the Senate had been assembling. Leg T (procedural disclosure) does not strain here, it is simply deferred: the NDAA that blocks the Department of War rebranding and demands Iran war details is now the only vehicle left with teeth, and the date the fight resumes lands inside the primary calendar.\n\nWHAT DOES NOT MOVE. Eisenkot unseating Netanyahu is a change of who owns the war's record, not of the war; no leg moves. The Nigeria migration-database publication is a disclosure-as-leverage event with no US target and no operational purpose; no leg moves. Keep both out of the legs rather than stretching them in.\n\nINSTRUMENT NOTE. opacity_and_secrecy read DEAD (1 story, 0.2%) on a day whose lead story is a government confirming an intrusion it cannot attribute, and whose fifth story is a state declaring emergency powers by executive order. Vocabulary gap again, not a quiet world \u2014 third sighting of this gauge failing on its own subject matter.",
+   "forward_signal": "Whether a second governor declares emergency within 14 days (template test, /space/watch/2026-12-11-state-portal-wave-protection-or-enclosure.json). Whether any state attaches new identity-proofing to benefit claims as its 'security' fix (enclosure branch). Whether a federal instrument cites these incidents to mandate AI registration or licensing (pretext branch). Whether any agency names an actor. Milwaukee: whether a hate-crime case opens within 72h, and whether any inquiry opens into a congregation rather than into the attacker.",
+   "confidence_moves": "No numeric moves. lethality-gated-register held at 55 (the saturated rung fired; the thesis is about the response lag, which cannot be scored for weeks). state-portal watch opened high/expire 2027-03-19.",
+   "basename": "2026-12-11-evening-cyber-wave-milwaukee"
+  },
+  {
    "date": "2026-12-08",
    "time_et": "10:20",
    "track": "Morning wire \u2014 the morning after a midterm landslide, the majority fights itself and the foreign firewall breaks",
@@ -17599,7 +17614,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 177,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -20093,7 +20108,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 4,
+      "ledger": 5,
       "days_covered": 10
      }
     ],
@@ -20212,7 +20227,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-12 02:14Z",
+  "generated": "2026-12-12 02:16Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {

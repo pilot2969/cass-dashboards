@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "generator": "build_flow_panel.py",
  "note": "Every number here is derived from /space at generate time. Nothing is hand-set. If a series is absent, the panel shows a blind spot, not a filler.",
  "panels": [
@@ -70,8 +70,8 @@
      "raw": 1,
      "per_100_journal": 25.0,
      "journal": 4,
-     "ledger": 4,
-     "days_covered": 8
+     "ledger": 5,
+     "days_covered": 10
     }
    ],
    "control": {
