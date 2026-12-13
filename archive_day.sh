@@ -40,6 +40,6 @@ git push -q origin main 2>/dev/null && git push -q prod main 2>/dev/null \
 # keys on a literal "DATE: YYYY-MM-DD" line, so a freshly reset file read as
 # "edition MISSING" at 08:20 for three mornings running -- the reset itself created
 # the failure it was blamed for. Write the machine-readable stamp in the template.
-printf '# The Daily Read — %s\n\nDATE: %s\n\n**Rolling edition — stories stack as the wire runs all day. Archived at the start of the next day.**\n\n(no sections filed yet — first wire run of the day writes the morning edition)\n' "$T" "$T" > "Daily Read.md"
+printf '# The Daily Read — %s\n\nDATE: %s\nSUMMARY:\nWATCHING:\n\n<!--parser markers above; collapsible cards below-->\n**CARD STACK** (newest first)\n\n---\n\n(no cards yet — first wire run of the day prepends below this marker)\n' "$T" "$T" > "Daily Read.md"
 touch "$MARK"
 DAYROLL=1 ./sync_data.sh "day-roll $INSIDE archived; Daily Read reset for $T"
