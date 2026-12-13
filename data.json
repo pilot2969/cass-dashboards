@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-13",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-13T12:23 ET"
+  "generated_stamped": "2026-12-13T12:24 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9595,7 +9595,8 @@
    "base_rate_source": "4 of 4 prior production equalisers in the capitalist proprietorship context consolidated. Unfrozen: n=4, non-independent.",
    "confidence_rationale": "Historical pattern unanimous but four cases from one family and one institutional setting; open-weight distribution is a novel countervailing mechanism with no precedent. 70% rather than 85%. Legible in 2036, so it can be lost.",
    "basename": "2026-12-13-generative-tooling-equaliser-consolidation",
-   "confidence": 70
+   "confidence": 70,
+   "grace_horizon": "0 days - grace not pre-registered"
   }
  ],
  "mget_ledger": [
@@ -20257,7 +20258,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-13 17:23Z",
+  "generated": "2026-12-13 17:24Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
