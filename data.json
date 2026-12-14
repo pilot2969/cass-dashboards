@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-13",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-13T12:24 ET"
+  "generated_stamped": "2026-12-13T23:33 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -17740,7 +17740,7 @@
     "prev_score": 87
    }
   ],
-  "age_days": 4,
+  "age_days": 5,
   "review_note": "7-day hand review of 2026-12-09 (due date; previous review 2026-12-02). SCOPE DISCLOSED: the evidence base read for this review is the Evening Wire 2026-12-02, the Morning and Evening wires of 2026-12-03, the Morning and Evening wires of 2026-12-05, the Afternoon Wire 2026-12-06 and the Morning Wire 2026-12-08, plus the /space objects filed in the window (ICE mass-monitoring claim 12-02, encryption/industry convergence 12-03, Huang hearing turn 12-03, Handala 12-04, public record thins 12-05, shutdown vehicle and Ukraine memo 12-07, ED revokes ABA accreditation 12-09). GAP DECLARED: no wire was filed for 2026-12-04 or 2026-12-07, and the 2026-12-09 evening wire was still being written at the time of this review; those days were read from the ledger objects only, and no score is moved on inference from them. Deltas are against 2026-12-02. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
  },
  "mget": {
@@ -17849,7 +17849,7 @@
     "M": 22
    }
   },
-  "age_days": 39,
+  "age_days": 40,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -17886,11 +17886,11 @@
  },
  "generated": "2026-11-04",
  "flank": {
-  "generated": "2026-11-06 21:01",
-  "total": 224,
+  "generated": "2026-12-14 04:33",
+  "total": 280,
   "span": [
    "2025-08-28",
-   "2026-11-05"
+   "2026-12-13"
   ],
   "weeks": [
    {
@@ -17983,27 +17983,69 @@
    },
    {
     "wk": "W45",
-    "n": 33,
+    "n": 58,
     "split": {
-     "right": 27,
-     "structure": 5,
+     "right": 49,
+     "structure": 7,
+     "mixed": 1,
+     "left": 1
+    }
+   },
+   {
+    "wk": "W46",
+    "n": 17,
+    "split": {
+     "right": 6,
+     "left": 9,
+     "structure": 1,
+     "mixed": 1
+    }
+   },
+   {
+    "wk": "W47",
+    "n": 2,
+    "split": {
+     "right": 2
+    }
+   },
+   {
+    "wk": "W48",
+    "n": 1,
+    "split": {
+     "right": 1
+    }
+   },
+   {
+    "wk": "W49",
+    "n": 9,
+    "split": {
+     "right": 7,
+     "left": 1,
+     "mixed": 1
+    }
+   },
+   {
+    "wk": "W50",
+    "n": 2,
+    "split": {
+     "structure": 1,
      "mixed": 1
     }
    }
   ],
   "split": {
-   "right": 170,
-   "left": 6,
-   "mixed": 9,
-   "structure": 39,
+   "right": 208,
+   "left": 17,
+   "mixed": 12,
+   "structure": 43,
    "uncoded": 0
   },
-  "coded": 185,
+  "coded": 237,
   "themes": {
-   "other": 67,
-   "narrative_repair": 53,
-   "institutional": 51,
-   "scapegoat_redirect": 45,
+   "institutional": 90,
+   "other": 80,
+   "narrative_repair": 56,
+   "scapegoat_redirect": 46,
    "premature_victory": 8
   },
   "rows": {
@@ -18854,9 +18896,199 @@
      "theme": "other"
     },
     {
+     "b": "2026-11-05-dc-guard-buildup-referent-for-patriots-in-control",
+     "d": "2026-11-05",
+     "theme": "institutional"
+    },
+    {
      "b": "2026-11-05-trump-alaska-vote-transfer-demand",
      "d": "2026-11-05",
      "theme": "institutional"
+    },
+    {
+     "b": "2026-10-13-templar-decree-crusader-imagery-uptick",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-ag-blanche-declares-doj-as-miller-counsel",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-crenshaw-double-down-acceleration-branch",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-edwards-58-days-miller-countdown",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-eric-walls-towel-head-muslim-count",
+     "d": "2026-11-06",
+     "theme": "scapegoat_redirect"
+    },
+    {
+     "b": "2026-11-06-gaetz-turnout-anomaly-presupposed-baseline",
+     "d": "2026-11-06",
+     "theme": "narrative_repair"
+    },
+    {
+     "b": "2026-11-06-hegseth-patriots-in-control-miller-cooccurrence",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-martyrdom-register-hudelson-bryan",
+     "d": "2026-11-06",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-06-miller-chief-of-staff-promotion",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-miller-hype-video-rupture-candidacy",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-million-crusader-cross-march-jan-3-2027",
+     "d": "2026-11-06",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-07-citizens-us-eo13848-flag-or-fight",
+     "d": "2026-11-07",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-07-gaetz-engleman-20-million-voters-fraud",
+     "d": "2026-11-07",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-07-miller-habeas-suspension-agitation",
+     "d": "2026-11-07",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-07-task-force-iron-gate",
+     "d": "2026-11-07",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-08-beck-foreign-opponents-opening",
+     "d": "2026-11-08",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-08-beck-mercy-frame-settle-or-inward-turn",
+     "d": "2026-11-08",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-08-miller-journalist-arrest-plan",
+     "d": "2026-11-08",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-08-prince-private-deportation-plan-recirculated",
+     "d": "2026-11-08",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-08-trump-too-tough-dosage-concession",
+     "d": "2026-11-08",
+     "theme": "narrative_repair"
+    },
+    {
+     "b": "2026-11-08-walsh-neurodivergence-not-real",
+     "d": "2026-11-08",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-09-elsayed-fabricated-clearance-exclusion",
+     "d": "2026-11-09",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-09-trump-election-honesty-predicate",
+     "d": "2026-11-09",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-10-hooser-political-hit-job-presser-clip",
+     "d": "2026-11-10",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-10-jordan-elected-gop-minority-leader",
+     "d": "2026-11-10",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-11-noahs-ark-wood-fragments-cavern-drip",
+     "d": "2026-11-11",
+     "theme": "other"
+    },
+    {
+     "b": "2026-11-12-trump-vance-blue-state-corruption-tasking",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-18-pentagon-monthly-prayer-wilson-pulpit",
+     "d": "2026-11-18",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-21-doj-de-references-aba",
+     "d": "2026-11-21",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-23-christ-church-dc-official-congregation",
+     "d": "2026-11-23",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-30-citizens-us-page-shell-estate-and-venmo-rail",
+     "d": "2026-11-30",
+     "theme": "other"
+    },
+    {
+     "b": "2026-12-02-citizens-us-sanctification-fear-and-removal-order",
+     "d": "2026-12-02",
+     "theme": "other"
+    },
+    {
+     "b": "2026-12-03-loganville-mosque-pig-desecration",
+     "d": "2026-12-03",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-12-03-storm-coming-trigger-prophecy-fence-claim",
+     "d": "2026-12-03",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-12-05-antrim-72-virgin-goats-hasan-meme",
+     "d": "2026-12-05",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-12-05-hegseth-firing-squad-dead-islamist",
+     "d": "2026-12-05",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-12-06-mike-murphy-zombies-not-humans",
+     "d": "2026-12-06",
+     "theme": "other"
     }
    ],
    "mixed": [
@@ -18904,6 +19136,21 @@
      "b": "2026-11-04-webbon-vader-book-burning",
      "d": "2026-11-04",
      "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-grok-jfk-name-only-evidence-laundering",
+     "d": "2026-11-12",
+     "theme": "narrative_repair"
+    },
+    {
+     "b": "2026-12-02-morning-feed-baseline",
+     "d": "2026-12-02",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-12-13-left-flank-slugger-violence-solicitation",
+     "d": "2026-12-13",
+     "theme": "other"
     }
    ],
    "left": [
@@ -18935,6 +19182,61 @@
     {
      "b": "2026-10-21-democrats-election-officials-lawsuit-vanguard",
      "d": "2026-10-21",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-07-miller-nspm7-cair-florida-docking",
+     "d": "2026-11-07",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-10-copp-pentagon-briefing-room-removal-threat",
+     "d": "2026-11-10",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-10-florida-dsa-foreign-funding-subpoena",
+     "d": "2026-11-10",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-10-hopkins-quietest-power-grab-sequence-assembly",
+     "d": "2026-11-10",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-11-scharf-letter-criminal-oversight-threat",
+     "d": "2026-11-11",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-09-huffman-preservation-letters-36-custodians",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-blanche-criticism-becomes-threat",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-cenk-uygur-five-step-israeli-plan",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-schumer-answers-van-hollen",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-van-hollen-schumer-leadership-challenge",
+     "d": "2026-11-12",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-30-investigation-18-grand-jury-unmasking-conversion",
+     "d": "2026-11-30",
      "theme": "institutional"
     }
    ],
@@ -19133,6 +19435,26 @@
      "b": "2026-11-04-vader-meme-body-armor-ad-pairing",
      "d": "2026-11-04",
      "theme": "other"
+    },
+    {
+     "b": "2026-11-06-doj-three-exits-amid-doj-as-miller-counsel",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-06-iran-security-alert-ordered-departure-discriminator",
+     "d": "2026-11-06",
+     "theme": "institutional"
+    },
+    {
+     "b": "2026-11-12-degree-unemployment-crossover-retail-media",
+     "d": "2026-11-12",
+     "theme": "other"
+    },
+    {
+     "b": "2026-12-09-aba-accreditation-revocation",
+     "d": "2026-12-09",
+     "theme": "institutional"
     }
    ]
   },
@@ -19302,13 +19624,13 @@
  "watch": {
   "generated": "2026-12-13",
   "counts": {
-   "active": 67,
+   "active": 68,
    "fired": 36,
    "expired": 38,
    "retired": 12,
    "active_no_expiry": 0,
    "active_past_expiry": 4,
-   "high_open": 39
+   "high_open": 40
   },
   "next": "2026-12-08",
   "next_days": -5,
@@ -19732,6 +20054,16 @@
     "status": "active",
     "check": "Quorum Report (Scott Braddock), Texas Tribune, Dallas Morning News, Texas Scorecard. Track: (1) whether the 11/4 caucus meeting yields a formal proposal or dies as discussion; (2) whether a majority-leader position is created with powers TRANSFERRED to it, or created as a shell while committee assignment stays with the LG; (3) whether the change is adopted by rule at session open in January 2027 or earlier in a called session; (4) whether Goodwin is denied committee referral, calendar control, or the Senate presidency's statutory duties; (5) whether any Republican senator breaks ranks publicly \u2014 the only observable constraint on a caucus vote. Also: whether other statewide winners lose funct",
     "action": "Log to mget_ledger with verdict; if a rule is adopted, it is a CONFIRMATION of the authoritarian-turn thesis and must score. Check whether national coverage frames it as procedure or as nullification \u2014 the framing IS the legitimacy tell."
+   },
+   {
+    "title": "Fourth Turning vocabulary entering Christian-nationalist / armed-readiness lane (first render 2026-12-13)",
+    "added": "2026-12-13",
+    "expire": "2027-02-01",
+    "days_left": 50,
+    "priority": "high",
+    "status": "active",
+    "check": "Weekly sweep of the two lanes separately (Lane A readiness/CoTUS; Lane B NFP revolutionary-patriot). Count posts per lane per week that (a) name the Fourth Turning or saeculum, (b) attach it to a date or a war expectation, (c) sit alongside religious/militaristic framing. Report as rate per lane per week, never as a specimen count. Baseline: 0 of 842 CoTUS posts 2026-06-30 to 2026-11-30; 0 renders in the NFP series to 2026-11-11.",
+    "action": "Second independent capture of the conjunction (a) + (b) + (c) in either lane, or one dated action announced inside it: elevate specimen from ELEVATED to EXTRAORDINARY, run movement tests 1-6 again, and check whether the account is a node in CoTUS' American Patriot National Network (11-28 call). Do not treat a second post from the same account as independence."
    },
    {
     "title": "Democratic instrument order: first subpoena or first bill?",
@@ -20258,7 +20590,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-13 17:24Z",
+  "generated": "2026-12-14 04:33Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -20609,7 +20941,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2026-12-13",
+   "generated": "2026-12-14",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
