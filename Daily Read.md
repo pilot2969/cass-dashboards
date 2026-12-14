@@ -10,8 +10,7 @@ WATCHING: Whether the NDAA moves with war-limits language attached. Whether the 
 ---
 
 <details>
-<summary>
-Four tankers are burning in Hormuz while Washington argues over whether the war can be stopped
+<summary>[10:31] Four tankers are burning in Hormuz while Washington argues over whether the war can be stopped
 </summary>
 <p>
 <b>What happened.</b> Iran's navy said on Monday that four oil tankers caught fire after striking mines in the eastern Strait of Hormuz, on top of five it said were hit on Sunday and three on 7 December. The United States denies the mining claim outright. The strait has been effectively closed to commercial shipping for 288 days: roughly two ships transited on 6 December against a normal rate near 85 a day. Brent crude is around $86, and the cost of moving a tanker of Gulf crude to China has reached about a quarter of the oil's own price. On Sunday, at his golf club outside Miami, President Trump said he may veto the annual defence bill if Congress restricts military action against Iran, that the United States may "go offensive and just finish it all off", and that efforts to end the war are "unpatriotic".
@@ -40,8 +39,7 @@ Four tankers are burning in Hormuz while Washington argues over whether the war 
 </p>
 </details>
 <details>
-<summary>
-The White House is building a legal wall against the Congress that has not been sworn in yet
+<summary>[10:29] The White House is building a legal wall against the Congress that has not been sworn in yet
 </summary>
 <p>
 <b>What happened.</b> Reuters reported on Monday, citing three people involved, that the White House is designing a strategy to blunt investigations by the incoming Democratic-controlled Congress: contesting subpoenas in court, centralising how federal agencies answer lawmakers, and trying to stop private companies from handing over sensitive information. One person described the aim plainly — to delay legal fights, potentially until the president's term ends in January 2029. Chief of Staff Stephen Miller, himself a likely target, is shaping the strategy with the White House Counsel's Office.
@@ -66,8 +64,7 @@ The White House is building a legal wall against the Congress that has not been 
 </p>
 </details>
 <details>
-<summary>
-The bar association loses its power to say which law schools count
+<summary>[10:27] The bar association loses its power to say which law schools count
 </summary>
 <p>
 <b>What happened.</b> The Education Department has ended the American Bar Association's role as the federally recognised accreditor of law schools, in a letter from under secretary Nicholas Kent that cites the association's promotion of diversity and what he called its excessive influence over its own accrediting council. Schools have 18 months to find a new accreditor before students lose access to federal loans. In practice two schools are exposed — Ave Maria in Naples, Florida, and Appalachian in Grundy, Virginia, together about 500 students — because the other 198 are accredited through a university or a regional body. The ABA is appealing to Education Secretary Linda McMahon.
@@ -92,8 +89,7 @@ The bar association loses its power to say which law schools count
 </p>
 </details>
 <details>
-<summary>
-Israel's new prime minister orders the October 7 reckoning his predecessor refused
+<summary>[10:25] Israel's new prime minister orders the October 7 reckoning his predecessor refused
 </summary>
 <p>
 <b>What happened.</b> Prime Minister Gadi Eisenkot's cabinet is set to approve a state inquiry into the security failures of the 7 October 2023 attack, a commission whose terms reach both his predecessor, Benjamin Netanyahu, and Eisenkot himself, who was a senior commander at the time. President Trump will host Eisenkot in Florida next week, after the G20 summit, according to American officials. Israel's new foreign minister said relations with the Palestinians are "not a zero-sum game", and Trump has again pressed Saudi Arabia to normalise relations with Israel.
@@ -120,8 +116,7 @@ Israel's new prime minister orders the October 7 reckoning his predecessor refus
 </p>
 </details>
 <details>
-<summary>
-The immigration court's release valve has been closed
+<summary>[10:23] The immigration court's release valve has been closed
 </summary>
 <p>
 <b>What happened.</b> On 11 December the attorney general, Todd Blanche, decided Matter of F-B- and held that immigration judges have no general authority to administratively close or terminate removal cases. The practical effect is that judges lose the two routine tools they used to take a case off an active docket — a pause for a pending application, a hardship, a change in circumstances — without an order removing someone. The decision was carried by immigration trade publications and local aggregators, and it did not appear in the national wires.
@@ -148,8 +143,7 @@ The immigration court's release valve has been closed
 </p>
 </details>
 <details>
-<summary>
-The last two House seats settle, and the majority is 260 to 175
+<summary>[10:21] The last two House seats settle, and the majority is 260 to 175
 </summary>
 <p>
 <b>What happened.</b> Republicans won both Louisiana runoffs on Saturday, the final congressional contests of the midterms. Gabe Firment held the 5th District, succeeding Julia Letlow, who was elected to the Senate; Miguez won the 6th. With those results the House stands at 260 Democrats to 175 Republicans, the largest Democratic majority since 2008.
