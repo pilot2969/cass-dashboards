@@ -783,6 +783,44 @@ async function main(){
         }
       }
 
+      // 2.4d housing by tenure (2026-12-14): TWO descriptive series, and the gate holds
+      // them to it. The owner series is a payment (it moves with the rate); the renter
+      // series is a rent (it does not appear in a sale price at all). The failure this
+      // guards is the one that has already happened twice on this board: a descriptive
+      // panel quietly promoted into a signal, or a number that drifts from its file.
+      {
+        const hs=dd.m_flow&&dd.m_flow.housing;
+        if(hs&&hs.owner&&hs.renter){
+          const wPay=hs.owner.payment_income.latest.payment_income.toFixed(1)+'%';
+          const wRent=hs.renter.rent_income.latest.rent_income.toFixed(1)+'%';
+          const sPay=txt(gid('hwBig')?.textContent||''), sRent=txt(gid('hrBig')?.textContent||'');
+          (sPay===wPay&&sRent===wRent)?pass('housing.service:'+f,`panel ${sPay} / ${sRent} = housing.json`)
+            :fail('housing.service',`panel prints "${sPay}" / "${sRent}", housing.json says "${wPay}" / "${wRent}"`);
+          const bPay=q('#hwSpark b').length, bRent=q('#hrSpark b').length;
+          (bPay===hs.owner.payment_income.series.length&&bRent===hs.renter.rent_income.series.length)
+            ?pass('housing.series:'+f,`${bPay} owner bars / ${bRent} renter bars, both equal to the export`)
+            :fail('housing.series',`${bPay}/${bRent} bars vs ${hs.owner.payment_income.series.length}/${hs.renter.rent_income.series.length} points`);
+          const rPay=txt(gid('hwRead')?.textContent||''), rRent=txt(gid('hrRead')?.textContent||'');
+          (/(19|20)[0-9]{2}/.test(rPay)&&/%/.test(rPay)&&/(19|20)[0-9]{2}/.test(rRent)&&/%/.test(rRent))
+            ?pass('housing.read:'+f,'both read lines carry a dated year and a percentage')
+            :fail('housing.read',`read lines carry no dated year/percent: "${rPay.slice(0,50)}" / "${rRent.slice(0,50)}"`);
+          const panel=txt(gid('hwBig')?.closest('.panel')?.textContent||'');
+          const noDial=/no dial/i.test(panel), noLeg=/moves the M score|feeds no leg|moves no leg score/i.test(panel);
+          (noDial&&noLeg)?pass('housing.nodial:'+f,'panel states it carries no dial and moves no leg')
+            :fail('housing.nodial',`panel must say it carries no dial (${noDial}) and moves no leg (${noLeg})`);
+          // the renter and owner ratios are separate readings: a single composite would
+          // collapse two populations into one number and neither side would be described
+          const composite=JSON.stringify(hs).match(/"composite"\s*:/i);
+          !composite?pass('housing.split','no composite is exported across the two tenures')
+                    :fail('housing.split','housing.json carries a composite across tenures — the two populations are not one series');
+          const cited=(dd.predictions||[]).filter(x=>/rent_income|payment_income/.test(JSON.stringify(x))).length;
+          !cited?pass('housing.noleg','no forecast card reads the housing series'):
+                 fail('housing.noleg',`${cited} prediction card(s) cite housing — the series is descriptive`);
+        } else {
+          fail('housing.service','housing.json missing from data layer (m_flow.housing)');
+        }
+      }
+
       // version in the footer must appear in the change log
       {
         const ver=txt(doc.querySelector('.ftver')?.textContent);
