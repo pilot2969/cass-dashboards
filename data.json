@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-14",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-14T16:02 ET"
+  "generated_stamped": "2026-12-14T16:31 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -20607,7 +20607,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-14 21:02Z",
+  "generated": "2026-12-14 21:31Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -23665,5 +23665,257 @@
    "falsifier": "If payment_income sits at or above the 80th percentile of its own history for two consecutive complete years while the E and G panels do not move, the claim that housing cost transmits into regime pressure for this corpus is wrong, and the panel stays descriptive permanently.",
    "kill_condition": "Retire the owner ratio if numerator and denominator stop covering the same population (a BLS income coverage break, or a sales-price revision that moves the 2022 peak by more than 0.2); retire the renter ratio if ACS changes the B25064 or B25119 definition."
   }
+ },
+ "relief": {
+  "generated": "2026-12-14",
+  "relief": [
+   {
+    "institution": "Civil Service",
+    "pressure": "Administrative throughput",
+    "lever": "headcount, delegated authority, institutional memory",
+    "authority": "yes",
+    "throughput": "the throughput IS the institution",
+    "incidence": "universal",
+    "latency": "continuous",
+    "ratchet": "neutral",
+    "owns_outcome": true,
+    "note": "90 / Critical. The highest reading of the eight and the one whose relief is least substitutable \u2014 there is no alternate body that can process a queue.",
+    "source": "data.json institutions (reviewed 2026-12-09)",
+    "_basename": "civil-service-throughput"
+   },
+   {
+    "institution": "Congress",
+    "pressure": "State fiscal squeeze and debt service",
+    "lever": "taxing, appropriations, debt issuance, statutory ceilings",
+    "authority": "yes",
+    "throughput": "annual cycle; shutdown as the failure mode",
+    "incidence": "national, not household",
+    "latency": "quarters to years",
+    "ratchet": "negative",
+    "owns_outcome": true,
+    "note": "Holds the lever outright and exercises it late or not at all. Relief purchased by borrowing is the same belt as the bill it defers. 82 / Critical.",
+    "source": "data.json institutions (reviewed 2026-12-09)",
+    "_basename": "congress-fiscal-squeeze"
+   },
+   {
+    "institution": "Congress",
+    "pressure": "Cost of the base \u2014 shelter",
+    "lever": "housing vouchers, LIHTC, FHA insurance, mortgage interest deduction",
+    "authority": "partial",
+    "throughput": "appropriated and rationed; queues, not capacity",
+    "incidence": "low \u2014 vouchers are rationed, most waiting lists closed",
+    "latency": "years",
+    "ratchet": "negative",
+    "owns_outcome": false,
+    "note": "Every lever Congress holds here is demand-side, so it relieves the flow and bids up the denominator. Relief and ratchet are the same mechanism, and this row is where that is most visible.",
+    "source": "instrument-construction: lever classification",
+    "_basename": "congress-shelter-flow"
+   },
+   {
+    "institution": "Federal Courts",
+    "pressure": "Enforcement and coercion load",
+    "lever": "habeas corpus, appellate review, injunctive relief",
+    "authority": "partial",
+    "throughput": "case-by-case; dockets bound, not the load",
+    "incidence": "low \u2014 reaches the individual litigant, never the class",
+    "latency": "months to years",
+    "ratchet": "neutral",
+    "owns_outcome": true,
+    "note": "The only body that can convert an unlawful enforcement act into a reversible one. It is also the only one whose relief arrives after the harm it reviews. 85 / Critical.",
+    "source": "data.json institutions (reviewed 2026-12-09)",
+    "_basename": "courts-enforcement-load"
+   },
+   {
+    "institution": "Election Offices",
+    "pressure": "Information integrity",
+    "lever": "certification, recount, reconciliation",
+    "authority": "partial",
+    "throughput": "per jurisdiction, per cycle",
+    "incidence": "statewide or county-level",
+    "latency": "weeks",
+    "ratchet": "neutral",
+    "owns_outcome": true,
+    "note": "Relieves on the record's own timeline: a reconciliation after a count does not undo the count. 82 / Critical.",
+    "source": "data.json institutions (reviewed 2026-12-09)",
+    "_basename": "election-offices-integrity"
+   },
+   {
+    "institution": "Dollar & Credit (Fed / GSEs / FHA)",
+    "pressure": "Household debt service",
+    "lever": "policy rate, credit supply, underwriting standards (DTI, term)",
+    "authority": "partial",
+    "throughput": "continuous; weekly credit supply",
+    "incidence": "high on the payment, low on the asset",
+    "latency": "days to quarters",
+    "ratchet": "negative",
+    "owns_outcome": false,
+    "note": "Prices the pressure; it does not relieve it. 2020-21 is the clean experiment: rate to 2.96%, payment/income flat near 21.8%, price ratio 4.66x to 5.41x. Relief on the flow capitalised straight into the denominator. No housing mandate \u2014 shelter enters through CPI, as a reader of the cost, not a manager of it. 75 / Critical.",
+    "source": "build_housing.py series; data.json institutions",
+    "_basename": "fed-household-debt"
+   },
+   {
+    "institution": "Health Agencies",
+    "pressure": "Epidemic and health system load",
+    "lever": "rulemaking, licensure, stockpiles, guidance",
+    "authority": "partial",
+    "throughput": "rulemaking-bound; output is not capability",
+    "incidence": "population-level, untargeted",
+    "latency": "months",
+    "ratchet": "neutral",
+    "owns_outcome": true,
+    "note": "81 / Critical, restated at zero on no logged event. A rulemaking is an output; the panel keeps the distinction.",
+    "source": "data.json institutions (reviewed 2026-12-09)",
+    "_basename": "health-agencies-epidemic"
+   },
+   {
+    "institution": "HUD",
+    "pressure": "Cost of the base \u2014 shelter",
+    "lever": "Section 8 voucher administration, public housing stock",
+    "authority": "partial",
+    "throughput": "administrative; funding-bound",
+    "incidence": "low \u2014 serves a fraction of eligible households",
+    "latency": "years",
+    "ratchet": "negative",
+    "owns_outcome": false,
+    "note": "Administers relief it does not fund and does not decide the volume of. The queue is the instrument; it measures demand, not relief.",
+    "source": "lever classification",
+    "_basename": "hud-vouchers"
+   },
+   {
+    "institution": "Local government (aggregate)",
+    "pressure": "Cost of the base \u2014 shelter",
+    "lever": "zoning, permitting, land use, minimum lot sizes",
+    "authority": "yes",
+    "throughput": "~20,000 separate jurisdictions, none accountable to a national aggregate",
+    "incidence": "high where it is used, zero where it is not",
+    "latency": "5 to 10 years",
+    "ratchet": "neutral",
+    "owns_outcome": false,
+    "note": "The only lever that acts on the STOCK, and it is held by the least coordinated body in the table. This is the structural reason the pressure cannot discharge: the relief that would work has no national holder.",
+    "source": "instrument-construction",
+    "_basename": "local-zoning"
+   },
+   {
+    "institution": "Military Leadership",
+    "pressure": "Elite coordination (internal)",
+    "lever": "command chain, refusal, obedience",
+    "authority": "partial",
+    "throughput": "one chain, one order at a time",
+    "incidence": "the officer corps only",
+    "latency": "days",
+    "ratchet": "negative",
+    "owns_outcome": true,
+    "note": "79 / Critical. The only institution whose relief valve and whose failure mode are the same act \u2014 a refusal relieves internal strain and, at volume, is the strain. This is what leg 4 is built to read.",
+    "source": "data.json institutions; leg 4 docking test",
+    "_basename": "military-elite-coordination"
+   },
+   {
+    "institution": "Press",
+    "pressure": "Information integrity",
+    "lever": "publication, refusal, access",
+    "authority": "no",
+    "throughput": "continuous",
+    "incidence": "indiscriminate",
+    "latency": "days",
+    "ratchet": "neutral",
+    "owns_outcome": false,
+    "note": "Holds no lever and is the load-bearing relief on the fastest pressure. Not in the eight dials and does not need to be: its relief is the one thing that cannot be administered.",
+    "source": "MGET E leg anchors (press-access enclosure)",
+    "_basename": "press-integrity"
+   },
+   {
+    "institution": "NOBODY",
+    "pressure": "Cost of the base (shelter + energy + food, in aggregate)",
+    "lever": "\u2014",
+    "authority": "no",
+    "throughput": "\u2014",
+    "incidence": "none",
+    "latency": "\u2014",
+    "ratchet": "negative",
+    "owns_outcome": false,
+    "note": "The largest line in a household budget has no institution whose mandate names it. Relief is split across six bodies holding one lever each, and none answers for the outcome. Pressure with an addressee converts into demand; pressure without one can only express as anti-system vote.",
+    "source": "2.4d; six-lever split",
+    "_basename": "unclaimed-cost-of-base"
+   },
+   {
+    "institution": "NOBODY",
+    "pressure": "Household debt service",
+    "lever": "\u2014",
+    "authority": "no",
+    "throughput": "\u2014",
+    "incidence": "none",
+    "latency": "\u2014",
+    "ratchet": "negative",
+    "owns_outcome": false,
+    "note": "Same belt as the state's own bill (2.4c), seen from the household end. The Fed prices it, the GSEs underwrite it, nobody relieves it. The default response \u2014 extend the term \u2014 is deferral wearing a relief costume: a 40-year mortgage cuts the monthly ~10% and adds a decade of interest.",
+    "source": "2.4c; 2.4d",
+    "_basename": "unclaimed-household-debt"
+   }
+  ],
+  "pressure": [
+   {
+    "name": "Carrier formation",
+    "kind": "judgement",
+    "reading": "Is any institution willing to be the vehicle for the grievance? A chamber, a state, a court, a faction. The triad without a carrier is a mood; the triad with one is a rupture.",
+    "falsifier": "If a rupture occurs with all three pressures present and no carrier ever identifiable in the record, the carrier is retrospective narrative and should be dropped.",
+    "counterexample": "1937: cost and legitimacy shock present, Congress refused to be the vehicle. The order survived.",
+    "status": "judgement \u2014 no standing read yet",
+    "_basename": "carrier-formation"
+   },
+   {
+    "name": "Cost-shock breadth",
+    "kind": "computed",
+    "reading": "Share of the household budget under stress simultaneously. Shelter 29.1% (owner payment) and 32.8% (renter); energy and food tracked on M. The triad needs BREADTH, not depth.",
+    "falsifier": "If a cost shock confined to one budget line \u2014 however deep \u2014 produces a turning event without the others moving, breadth is not the discriminator and this monitor should be withdrawn.",
+    "counterexample": "1951: inflation and a loyalty demand, and the order survived. Cost alone did not carry it.",
+    "status": "live; housing leg measured, energy and food not yet assembled into a single breadth reading",
+    "_basename": "cost-shock-breadth"
+   },
+   {
+    "name": "Elite exemption visibility",
+    "kind": "judgement",
+    "reading": "A rule that binds the base and visibly does not bind the elite. The housing relief problem generates these structurally: relief qualifies exist, and the two thirds holding pre-2022 paper are enriched by the shock the remaining third absorbs.",
+    "falsifier": "If a turning event arrives in a period where no rule visibly exempted the elite, visibility is not a precondition.",
+    "counterexample": "1998-99: visible elite misconduct, and the order survived \u2014 the exemption was prosecuted rather than tolerated. Direction depends on whether the exemption is adjudicated.",
+    "status": "judgement \u2014 no standing read yet",
+    "_basename": "elite-exemption-visibility"
+   },
+   {
+    "name": "Generalising act",
+    "kind": "computed",
+    "reading": "A discrete enforcement action naming a broad class rather than an individual. This is the spark, not the fuel \u2014 it matters only when breadth, successor and carrier are already live.",
+    "falsifier": "If a generalising act fires with none of the other conditions present and produces a turning event on its own, the ordering is wrong and the act should be promoted to a primary monitor.",
+    "counterexample": "1951 MacArthur: a generalising act around a class (the officer corps) and the order survived. The successor was the institutional chain itself.",
+    "status": "live; see /space/repression_event",
+    "_basename": "generalising-act"
+   },
+   {
+    "name": "Loyalty demand frequency",
+    "kind": "computed",
+    "reading": "Orders asking subordinates to break a standing norm. High base rate, low conversion \u2014 the signal is not the demand but the REFUSAL pattern.",
+    "falsifier": "If refusals accumulate across institutions without a single docking test firing, refusal is not a precursor and this monitor is noise.",
+    "counterexample": "Cat. 2018 Mattis and the sticks clause: a refusal at the top, and leg 4 coded absent. Refusal without D1-D4 is not docking.",
+    "status": "live; coded through /space/repression_event and /space/legitimation_event",
+    "_basename": "loyalty-demand-frequency"
+   },
+   {
+    "name": "Successor availability",
+    "kind": "judgement",
+    "reading": "Does a legitimate replacement for the current order exist INSIDE it? Vice president, a chamber, a court, a rival elite faction. Strongest single discriminator in the register and the one that decides direction rather than occurrence.",
+    "falsifier": "If a rupture arrives while an internal successor was plainly available and the order still failed to restore, successor availability does not discriminate and 1974 is not a base rate.",
+    "counterexample": "1974: cost shock, legitimacy shock, available alternative elite \u2014 and the order RESTORED. n=1, flagged as such in the leg 4 limit clause.",
+    "status": "judgement \u2014 no standing read yet",
+    "_basename": "successor-availability"
+   }
+  ],
+  "counts": {
+   "rows": 13,
+   "owned": 11,
+   "unclaimed": 2,
+   "negative_ratchet": 5,
+   "computed": 3,
+   "judgement": 3
+  },
+  "composite": null
  }
 }

@@ -821,6 +821,41 @@ async function main(){
         }
       }
 
+      // 2.6 relief capacity (2026-12-14): a matrix, not a dial. The gates hold it to
+      // five things it must never do — drift from the file, lose a parameter, export a
+      // composite, hide an unclaimed pressure, or start feeding a leg.
+      {
+        const rl=dd.relief;
+        if(rl&&rl.relief&&rl.relief.length){
+          const rows=q('#rlBody tr').length;
+          rows===rl.relief.length?pass('relief.service:'+f,`${rows} matrix rows = relief.json`)
+            :fail('relief.service',`${rows} matrix row(s) rendered vs ${rl.relief.length} in relief.json`);
+          const REQ=['authority','throughput','incidence','latency','ratchet'];
+          const thin=rl.relief.filter(r=>REQ.some(k=>!r[k]||String(r[k]).trim()==='')).map(r=>r.institution);
+          !thin.length?pass('relief.vector:'+f,`all ${rl.relief.length} rows carry the five parameters`)
+            :fail('relief.vector',`row(s) missing a parameter: ${thin.join(', ')}`);
+          const comp=(rl.composite!==null&&rl.composite!==undefined)||/"composite"\s*:\s*[^n]/i.test(JSON.stringify(rl.relief));
+          !comp?pass('relief.nocomposite','no pooled score is exported — the matrix stays text')
+               :fail('relief.nocomposite','relief.json exports a composite across heterogeneous parameters');
+          const unclaimed=rl.relief.filter(r=>r.institution==='NOBODY');
+          const rendered=txt(gid('rlBody')?.textContent||'');
+          (unclaimed.length&&unclaimed.every(r=>rendered.includes(r.pressure)))
+            ?pass('relief.unclaimed:'+f,`${unclaimed.length} unclaimed pressure(s) printed in the matrix`)
+            :fail('relief.unclaimed','an unclaimed pressure (institution NOBODY) is not printed — the absence of a holder is the finding');
+          const cited=(dd.predictions||[]).filter(x=>/relief_capacity|relief\.json|owns_outcome/.test(JSON.stringify(x))).length;
+          !cited?pass('relief.noleg','no forecast card reads the relief matrix'):
+                 fail('relief.noleg',`${cited} prediction card(s) cite relief capacity — it moves no leg`);
+          const panel=txt(gid('rlBody')?.closest('.panel')?.textContent||'');
+          (/no dial/i.test(panel)&&/moves no leg/i.test(panel))?pass('relief.nodial:'+f,'panel states it carries no dial and moves no leg')
+            :fail('relief.nodial','panel must say it carries no dial and moves no leg');
+          const cards=q('#rlComputed .rl-card').length+q('#rlJudgement .rl-card').length;
+          cards===rl.pressure.length?pass('relief.monitors:'+f,`${cards} monitor cards = ${rl.pressure.length} exported`)
+            :fail('relief.monitors',`${cards} monitor card(s) vs ${rl.pressure.length} in relief.json`);
+        } else {
+          fail('relief.service','relief.json missing from data layer (relief)');
+        }
+      }
+
       // version in the footer must appear in the change log
       {
         const ver=txt(doc.querySelector('.ftver')?.textContent);
