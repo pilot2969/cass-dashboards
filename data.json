@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-14",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-14T15:59 ET"
+  "generated_stamped": "2026-12-14T16:00 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -19645,7 +19645,7 @@
    "fired": 36,
    "expired": 42,
    "retired": 12,
-   "active_no_expiry": 1,
+   "active_no_expiry": 0,
    "active_past_expiry": 0,
    "high_open": 42
   },
@@ -20023,6 +20023,16 @@
     "action": "If closure threat: substrate choke event, confidence move consideration"
    },
    {
+    "title": "Eisenkot government moves against its own security flank: does enforcement split the command chain, or restore it",
+    "added": "2026-12-14",
+    "expire": "2027-01-31",
+    "days_left": 48,
+    "priority": "high",
+    "status": "active",
+    "check": "PRIORITY NODE, two-sided. The premise is verified: Knesset approved the Eisenkot government 58-50 on Thu 10 Dec (our card watch/2026-12-08-netanyahu-office-exit-thursday-vote FIRED PASS \u2014 on schedule, no Likud petition, no quorum sabotage). Today's wire adds an inquiry into 7 Oct security lapses (Reuters, AP) and an Eisenkot-Trump meeting in Florida this month. The post's specific claim \u2014 measures prepared against Jewish extremist violence \u2014 is now VERIFIED and the wire is ahead of the post: 'Israel's New National Security Minister Labels West Bank Settler Violence \"Terrorism\"' (Knesset), the cabinet approving a state inquiry into 7 Oct that Netanyahu had refused for three years, and \u2014 the p",
+    "action": "On (a) or (b): open a docking test against 1861 command-split and 1933 Reichstag, because a state process against its own security carrier is the transfer shape, and regrade the restoration read. On (c) or (d): record as friction, no docking test. Every outcome logged with delta, no window amended after the fact. Feed lane below runs daily regardless."
+   },
+   {
     "title": "Habeas suspension: does the float become an instrument?",
     "added": "2026-11-07",
     "expire": "2027-01-31",
@@ -20321,16 +20331,6 @@
     "status": "active",
     "check": "Whether an organized anti-program political force openly adopts the Oct 2026 French protest movement (RN-LFI realignment, cross-bloc budget coalition, national-salvation figure). Signposts: RN/LFI co-leading protest demands; cross-bloc no-confidence or alternative-budget coalition; military/police refusal signals; emergency constitutional change.\n\n[R3 AUDIT 2026-11-12 NO-CARD] PERSISTENCE question about a realignment with no dated gate; scored as a thesis by the mget ledger.",
     "action": "Upgrade leg_4_vanguard_alignment in western-sweep-2026-france.json toward rupture-candidate scoring; write journal entry."
-   },
-   {
-    "title": "Eisenkot government moves against its own security flank: does enforcement split the command chain, or restore it",
-    "added": "2026-12-14",
-    "expire": "",
-    "days_left": null,
-    "priority": "high",
-    "status": "active",
-    "check": "PRIORITY NODE, two-sided. The premise is verified: Knesset approved the Eisenkot government 58-50 on Thu 10 Dec (our card watch/2026-12-08-netanyahu-office-exit-thursday-vote FIRED PASS \u2014 on schedule, no Likud petition, no quorum sabotage). Today's wire adds an inquiry into 7 Oct security lapses (Reuters, AP) and an Eisenkot-Trump meeting in Florida this month. The post's specific claim \u2014 measures prepared against Jewish extremist violence \u2014 is now VERIFIED and the wire is ahead of the post: 'Israel's New National Security Minister Labels West Bank Settler Violence \"Terrorism\"' (Knesset), the cabinet approving a state inquiry into 7 Oct that Netanyahu had refused for three years, and \u2014 the p",
-    "action": "On (a) or (b): open a docking test against 1861 command-split and 1933 Reichstag, because a state process against its own security carrier is the transfer shape, and regrade the restoration read. On (c) or (d): record as friction, no docking test. Every outcome logged with delta, no window amended after the fact. Feed lane below runs daily regardless."
    }
   ],
   "high": [
@@ -20607,7 +20607,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-14 20:59Z",
+  "generated": "2026-12-14 21:00Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
