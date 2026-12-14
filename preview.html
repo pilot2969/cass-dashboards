@@ -377,6 +377,53 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
  margin:34px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700}
 @media(max-width:700px){.tabbtn .ts{display:none}.strip{gap:12px}.navlabel{display:none}.tabbtn{padding:8px 11px 9px}}
 @media print{.topbar{display:none}.tab[hidden]{display:block}}
+.rl-note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);
+ border-radius:6px;padding:11px 14px;font-size:12.5px;color:var(--dim);margin:12px 0 0;line-height:1.6}
+.rl-note b{color:var(--ink)}
+.rl-note.crit{border-left-color:var(--hot)}
+.rl-tscroll{overflow-x:auto;margin-top:12px}
+table.rlm{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);
+ border-radius:8px;overflow:hidden;font-size:12px}
+table.rlm th{text-align:left;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);
+ background:rgba(127,127,127,.06);padding:8px 9px;border-bottom:1px solid var(--line);font-weight:700}
+table.rlm td{padding:9px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink);line-height:1.5}
+table.rlm tr:last-child td{border-bottom:none}
+table.rlm td.inst{font-weight:650;white-space:nowrap}
+table.rlm td.inst small{display:block;font-weight:400;color:var(--dim);font-size:10.5px;white-space:normal;line-height:1.45;margin-top:2px}
+.rl-pill{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 6px;border-radius:4px;border:1px solid}
+.rl-pill.yes{color:var(--ok);border-color:#4fae7c55;background:#4fae7c12}
+.rl-pill.partial{color:var(--warm);border-color:#d99a3c55;background:#d99a3c12}
+.rl-pill.no{color:var(--hot);border-color:#e2564d55;background:#e2564d12}
+table.rlm tr.unclaimed td{background:#e2564d0a}
+table.rlm tr.unclaimed td.inst{color:var(--hot);letter-spacing:.05em}
+.rl-lever{color:var(--dim);font-size:11px;line-height:1.45}
+.rl-owns{color:var(--dim);font-size:10.5px}
+.rl-two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+@media(max-width:760px){.rl-two{grid-template-columns:1fr}}
+.rl-k{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-bottom:8px}
+.rl-stack{display:flex;flex-direction:column;gap:11px}
+.rl-card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);
+ border-radius:8px;padding:12px 14px}
+.rl-card.computed{border-left-color:var(--acc)}
+.rl-card.judgement{border-left-color:var(--vio)}
+.rl-card .kk{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:700}
+.rl-card h4{font-size:12.5px;margin:2px 0 0;color:var(--ink)}
+.rl-card p{margin:7px 0 0;font-size:11.5px;color:var(--dim);line-height:1.55}
+.rl-card p b{color:var(--ink)}
+.rl-card .f{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:11px;color:var(--dim);line-height:1.55}
+.rl-flag{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--warm)}
+@media(max-width:700px){
+ table.rlm{border:none;background:none}
+ table.rlm thead{display:none}
+ table.rlm tbody,table.rlm tr,table.rlm td{display:block;width:100%}
+ table.rlm tr{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:10px 12px}
+ table.rlm td{border:none;padding:2px 0}
+ table.rlm td.inst{white-space:normal;font-size:13px}
+ table.rlm td[data-l]::before{content:attr(data-l);display:block;font-size:9px;letter-spacing:.08em;
+   text-transform:uppercase;color:var(--dim);font-weight:700;margin-top:7px}
+}
+
 </style></head>
 <body>
 <div class="mockbar"><b>STAGING PREVIEW</b><span>v5 tab shell — seven tabs — rendered from the live data layer, not the live board.</span><a href="./index.html">← current live board</a></div>
@@ -567,7 +614,7 @@ h2.grp{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 <div class="subhead jtarget" id="sec-2-6">2.6 · Relief — who can absorb what the legs measure</div>
 <div class="panel">
   <h3>Relief capacity, by pressure <span class="tag t-flow">STRUCTURE</span></h3>
-  <div class="rl-note" style="margin-top:0">The eight dials at 2.3 read <b>state</b>: 0 calm to 100 captured, can this body still produce a decision anyone accepts. Relief is a different property. An institution can read 90 and be the only lever that exists, or read 40 and hold a lever the wrong size. For each pressure the legs measure, this asks who holds the lever, whether they can process at the rate it arrives, whether the relief reaches the households carrying the burden, how long until it lands, and — the parameter missing everywhere else — <b>whether using it creates new pressure</b>. <b>No score, no shading, no composite. This panel moves no leg.</b></div>
+  <div class="rl-note" style="margin-top:0">The eight dials at 2.3 read <b>state</b>: 0 calm to 100 captured, can this body still produce a decision anyone accepts. Relief is a different property. An institution can read 90 and be the only lever that exists, or read 40 and hold a lever the wrong size. For each pressure the legs measure, this asks who holds the lever, whether they can process at the rate it arrives, whether the relief reaches the households carrying the burden, how long until it lands, and — the parameter missing everywhere else — <b>whether using it creates new pressure</b>. <b>No score, no shading, no dial, no composite. This panel moves no leg.</b></div>
   <div class="rl-tscroll"><table class="rlm" id="rlMtx"><thead><tr><th>Institution</th><th>Pressure</th><th>Authority</th><th>Throughput</th><th>Incidence</th><th>Latency</th><th>Ratchet</th></tr></thead>
   <tbody id="rlBody"></tbody></table></div>
   <div class="rl-note crit" id="rlReading"></div>
@@ -1698,52 +1745,6 @@ function renderDebtService(ds){
    NOBODY rows are the finding rather than a gap to fill. No shading anywhere: a colour
    ramp here is a composite, and a composite pooling authority with latency is the
    claim the 2.4c dial already died of. */
-.rl-note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);
- border-radius:6px;padding:11px 14px;font-size:12.5px;color:var(--dim);margin:12px 0 0;line-height:1.6}
-.rl-note b{color:var(--ink)}
-.rl-note.crit{border-left-color:var(--hot)}
-.rl-tscroll{overflow-x:auto;margin-top:12px}
-table.rlm{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);
- border-radius:8px;overflow:hidden;font-size:12px}
-table.rlm th{text-align:left;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);
- background:rgba(127,127,127,.06);padding:8px 9px;border-bottom:1px solid var(--line);font-weight:700}
-table.rlm td{padding:9px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink);line-height:1.5}
-table.rlm tr:last-child td{border-bottom:none}
-table.rlm td.inst{font-weight:650;white-space:nowrap}
-table.rlm td.inst small{display:block;font-weight:400;color:var(--dim);font-size:10.5px;white-space:normal;line-height:1.45;margin-top:2px}
-.rl-pill{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
- padding:2px 6px;border-radius:4px;border:1px solid}
-.rl-pill.yes{color:var(--ok);border-color:#4fae7c55;background:#4fae7c12}
-.rl-pill.partial{color:var(--warm);border-color:#d99a3c55;background:#d99a3c12}
-.rl-pill.no{color:var(--hot);border-color:#e2564d55;background:#e2564d12}
-table.rlm tr.unclaimed td{background:#e2564d0a}
-table.rlm tr.unclaimed td.inst{color:var(--hot);letter-spacing:.05em}
-.rl-lever{color:var(--dim);font-size:11px;line-height:1.45}
-.rl-owns{color:var(--dim);font-size:10.5px}
-.rl-two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
-@media(max-width:760px){.rl-two{grid-template-columns:1fr}}
-.rl-k{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-bottom:8px}
-.rl-stack{display:flex;flex-direction:column;gap:11px}
-.rl-card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);
- border-radius:8px;padding:12px 14px}
-.rl-card.computed{border-left-color:var(--acc)}
-.rl-card.judgement{border-left-color:var(--vio)}
-.rl-card .kk{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:700}
-.rl-card h4{font-size:12.5px;margin:2px 0 0;color:var(--ink)}
-.rl-card p{margin:7px 0 0;font-size:11.5px;color:var(--dim);line-height:1.55}
-.rl-card p b{color:var(--ink)}
-.rl-card .f{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:11px;color:var(--dim);line-height:1.55}
-.rl-flag{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--warm)}
-@media(max-width:700px){
- table.rlm{border:none;background:none}
- table.rlm thead{display:none}
- table.rlm tbody,table.rlm tr,table.rlm td{display:block;width:100%}
- table.rlm tr{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:10px 12px}
- table.rlm td{border:none;padding:2px 0}
- table.rlm td.inst{white-space:normal;font-size:13px}
- table.rlm td[data-l]::before{content:attr(data-l);display:block;font-size:9px;letter-spacing:.08em;
-   text-transform:uppercase;color:var(--dim);font-weight:700;margin-top:7px}
-}
 /* 2.4d — owner and renter cost of the base. Two sparklines, one panel, no composite.
    The denominator on each side is a median, so every read line states which median it
    is and what year it belongs to. The owner side is a payment, not a price: same house,
