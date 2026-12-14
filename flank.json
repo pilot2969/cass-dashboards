@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-06 21:01",
- "total": 224,
+ "generated": "2026-12-14 04:33",
+ "total": 280,
  "span": [
   "2025-08-28",
-  "2026-11-05"
+  "2026-12-13"
  ],
  "weeks": [
   {
@@ -96,27 +96,69 @@
   },
   {
    "wk": "W45",
-   "n": 33,
+   "n": 58,
    "split": {
-    "right": 27,
-    "structure": 5,
+    "right": 49,
+    "structure": 7,
+    "mixed": 1,
+    "left": 1
+   }
+  },
+  {
+   "wk": "W46",
+   "n": 17,
+   "split": {
+    "right": 6,
+    "left": 9,
+    "structure": 1,
+    "mixed": 1
+   }
+  },
+  {
+   "wk": "W47",
+   "n": 2,
+   "split": {
+    "right": 2
+   }
+  },
+  {
+   "wk": "W48",
+   "n": 1,
+   "split": {
+    "right": 1
+   }
+  },
+  {
+   "wk": "W49",
+   "n": 9,
+   "split": {
+    "right": 7,
+    "left": 1,
+    "mixed": 1
+   }
+  },
+  {
+   "wk": "W50",
+   "n": 2,
+   "split": {
+    "structure": 1,
     "mixed": 1
    }
   }
  ],
  "split": {
-  "right": 170,
-  "left": 6,
-  "mixed": 9,
-  "structure": 39,
+  "right": 208,
+  "left": 17,
+  "mixed": 12,
+  "structure": 43,
   "uncoded": 0
  },
- "coded": 185,
+ "coded": 237,
  "themes": {
-  "other": 67,
-  "narrative_repair": 53,
-  "institutional": 51,
-  "scapegoat_redirect": 45,
+  "institutional": 90,
+  "other": 80,
+  "narrative_repair": 56,
+  "scapegoat_redirect": 46,
   "premature_victory": 8
  },
  "rows": {
@@ -967,9 +1009,199 @@
     "theme": "other"
    },
    {
+    "b": "2026-11-05-dc-guard-buildup-referent-for-patriots-in-control",
+    "d": "2026-11-05",
+    "theme": "institutional"
+   },
+   {
     "b": "2026-11-05-trump-alaska-vote-transfer-demand",
     "d": "2026-11-05",
     "theme": "institutional"
+   },
+   {
+    "b": "2026-10-13-templar-decree-crusader-imagery-uptick",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-ag-blanche-declares-doj-as-miller-counsel",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-crenshaw-double-down-acceleration-branch",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-edwards-58-days-miller-countdown",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-eric-walls-towel-head-muslim-count",
+    "d": "2026-11-06",
+    "theme": "scapegoat_redirect"
+   },
+   {
+    "b": "2026-11-06-gaetz-turnout-anomaly-presupposed-baseline",
+    "d": "2026-11-06",
+    "theme": "narrative_repair"
+   },
+   {
+    "b": "2026-11-06-hegseth-patriots-in-control-miller-cooccurrence",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-martyrdom-register-hudelson-bryan",
+    "d": "2026-11-06",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-06-miller-chief-of-staff-promotion",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-miller-hype-video-rupture-candidacy",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-million-crusader-cross-march-jan-3-2027",
+    "d": "2026-11-06",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-07-citizens-us-eo13848-flag-or-fight",
+    "d": "2026-11-07",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-07-gaetz-engleman-20-million-voters-fraud",
+    "d": "2026-11-07",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-07-miller-habeas-suspension-agitation",
+    "d": "2026-11-07",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-07-task-force-iron-gate",
+    "d": "2026-11-07",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-08-beck-foreign-opponents-opening",
+    "d": "2026-11-08",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-08-beck-mercy-frame-settle-or-inward-turn",
+    "d": "2026-11-08",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-08-miller-journalist-arrest-plan",
+    "d": "2026-11-08",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-08-prince-private-deportation-plan-recirculated",
+    "d": "2026-11-08",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-08-trump-too-tough-dosage-concession",
+    "d": "2026-11-08",
+    "theme": "narrative_repair"
+   },
+   {
+    "b": "2026-11-08-walsh-neurodivergence-not-real",
+    "d": "2026-11-08",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-09-elsayed-fabricated-clearance-exclusion",
+    "d": "2026-11-09",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-09-trump-election-honesty-predicate",
+    "d": "2026-11-09",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-10-hooser-political-hit-job-presser-clip",
+    "d": "2026-11-10",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-10-jordan-elected-gop-minority-leader",
+    "d": "2026-11-10",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-11-noahs-ark-wood-fragments-cavern-drip",
+    "d": "2026-11-11",
+    "theme": "other"
+   },
+   {
+    "b": "2026-11-12-trump-vance-blue-state-corruption-tasking",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-18-pentagon-monthly-prayer-wilson-pulpit",
+    "d": "2026-11-18",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-21-doj-de-references-aba",
+    "d": "2026-11-21",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-23-christ-church-dc-official-congregation",
+    "d": "2026-11-23",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-30-citizens-us-page-shell-estate-and-venmo-rail",
+    "d": "2026-11-30",
+    "theme": "other"
+   },
+   {
+    "b": "2026-12-02-citizens-us-sanctification-fear-and-removal-order",
+    "d": "2026-12-02",
+    "theme": "other"
+   },
+   {
+    "b": "2026-12-03-loganville-mosque-pig-desecration",
+    "d": "2026-12-03",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-12-03-storm-coming-trigger-prophecy-fence-claim",
+    "d": "2026-12-03",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-12-05-antrim-72-virgin-goats-hasan-meme",
+    "d": "2026-12-05",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-12-05-hegseth-firing-squad-dead-islamist",
+    "d": "2026-12-05",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-12-06-mike-murphy-zombies-not-humans",
+    "d": "2026-12-06",
+    "theme": "other"
    }
   ],
   "mixed": [
@@ -1017,6 +1249,21 @@
     "b": "2026-11-04-webbon-vader-book-burning",
     "d": "2026-11-04",
     "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-grok-jfk-name-only-evidence-laundering",
+    "d": "2026-11-12",
+    "theme": "narrative_repair"
+   },
+   {
+    "b": "2026-12-02-morning-feed-baseline",
+    "d": "2026-12-02",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-12-13-left-flank-slugger-violence-solicitation",
+    "d": "2026-12-13",
+    "theme": "other"
    }
   ],
   "left": [
@@ -1048,6 +1295,61 @@
    {
     "b": "2026-10-21-democrats-election-officials-lawsuit-vanguard",
     "d": "2026-10-21",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-07-miller-nspm7-cair-florida-docking",
+    "d": "2026-11-07",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-10-copp-pentagon-briefing-room-removal-threat",
+    "d": "2026-11-10",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-10-florida-dsa-foreign-funding-subpoena",
+    "d": "2026-11-10",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-10-hopkins-quietest-power-grab-sequence-assembly",
+    "d": "2026-11-10",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-11-scharf-letter-criminal-oversight-threat",
+    "d": "2026-11-11",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-09-huffman-preservation-letters-36-custodians",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-blanche-criticism-becomes-threat",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-cenk-uygur-five-step-israeli-plan",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-schumer-answers-van-hollen",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-van-hollen-schumer-leadership-challenge",
+    "d": "2026-11-12",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-30-investigation-18-grand-jury-unmasking-conversion",
+    "d": "2026-11-30",
     "theme": "institutional"
    }
   ],
@@ -1246,6 +1548,26 @@
     "b": "2026-11-04-vader-meme-body-armor-ad-pairing",
     "d": "2026-11-04",
     "theme": "other"
+   },
+   {
+    "b": "2026-11-06-doj-three-exits-amid-doj-as-miller-counsel",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-06-iran-security-alert-ordered-departure-discriminator",
+    "d": "2026-11-06",
+    "theme": "institutional"
+   },
+   {
+    "b": "2026-11-12-degree-unemployment-crossover-retail-media",
+    "d": "2026-11-12",
+    "theme": "other"
+   },
+   {
+    "b": "2026-12-09-aba-accreditation-revocation",
+    "d": "2026-12-09",
+    "theme": "institutional"
    }
   ]
  },

@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-13",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-13T23:33 ET"
+  "generated_stamped": "2026-12-13T23:34 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9600,6 +9600,21 @@
   }
  ],
  "mget_ledger": [
+  {
+   "date": "2026-12-13",
+   "time_et": "23:45",
+   "track": "Evening \u2014 Milwaukee aftermath: the frame produced three times and refused three times, a mayor endorsing the expulsion, and a Gulf claim received as an event",
+   "mget_legs_tested": [
+    "leg_4_vanguard_alignment: does a legitimate grievance route into an armed, uniformed, self-broadcasting actor, and does the response legitimate the exclusion",
+    "leg_g_legitimation_flow: whether official voice supplies the licence an anonymous frame solicits",
+    "leg_1_complexity_cap: whether an ongoing foreign exchange is received as a surprise rupture"
+   ],
+   "verdict": "strains",
+   "reasoning": "Three items, and the leg-4 reading is the one that moves.\n\n(1) THE FRAME REFUSED. Within 30 hours of the Milwaukee mosque shooting, the exclusion frame was carried at three distinct carrier levels \u2014 an anonymous page (ConservativeWilly, 'mass invasion'), a sitting congressman (Rulli, 'defend the West from the radical Islamic takeover'), an ordinary profile (Johnson, 'why are they arming inside mosques'). All three were defeated on their own threads by their own audience: 2A universality ('did the Second Amendment get repealed?', 9.4K likes against a 3.9K post), derision, and technical in-group policing (Cz Scorpion, not an AK). Comment-to-share ratios 25:1, 39:1, 43:1 \u2014 argued, not endorsed. By the board's own standard the absorption failed: supply ran ahead of the frame's ability to identify the object in its own photograph. Leg 4's strong version \u2014 that the frame must land to be dangerous \u2014 strains here, and the strain is the finding, not a footnote.\n\n(2) BUT THE ELITE VOICE SUPPLIED WHAT THE ANONYMOUS FRAME COULD NOT. Milwaukee mayor Cavalier Johnson, on 'UPFRONT', endorsed the outcome of a violent expulsion: 'the people in this city stood up to that hatred and they chased him out of this city. And I commend them for chasing him out of this city', with a disclaimer against injury attached. That is legitimation at institutional register 24 hours after a massacre, in the same city, aimed at the same man whose beating was photographed the day before \u2014 and an anonymous post then solicited a repetition of that beating with a named weapon ('a Louisville Slugger right across the nose', 849 reactions, comment:share 5.7:1, liked rather than argued). Leg G confirms at the top and the audience refused at the bottom. The asymmetric reading is the honest one: the licence flows downward from office, and the frame's failure was a failure of craft, not of permission.\n\n(3) A CLAIM RECEIVED AS AN EVENT. The Kuwait/Ali Al Salem item reached the record as a partisan aggregator post headed 'surprise attack on US military bases'. The IRGC did claim a strike on a drone command-and-control centre, and Kuwait's army did confirm interceptions \u2014 but no US or Kuwaiti statement confirms a hit, Kuwait has been intercepting drones for months, and this is month ten of an open war in which the same base has been struck before. The stated causality is also inverted: the IRGC names a US strike on a Hengam Island communications tower as its trigger, not Trump's remarks. Leg 1 does not strain on the event; it strains on the reception. A routine round in a continuous exchange arrives in the record as a rupture because the carrier wrote the headline, and our own wire holds zero objects on this theatre across nine months, so there was nothing to check it against.\n\nINSTRUMENT NOTE, and this one is ours. The section-3 flank generator was five weeks stale: flank.json had not been rebuilt since 2026-11-06, holding 224 specimens to 11-05 while /space held 280 to 12-13. Rebuilt tonight (280; right 208 / left 17 / mixed 12 / structure 43; span 2025-08-28 to 2026-12-13). Two cautions now printed with it: the count is flank of PRODUCTION AND CARRIAGE, not of dehumanisation frames \u2014 the dehumanization_frame flag is still 78 true / 141 false and inconsistent, so the legacy out-group-targeted split cannot be recomputed; and most of the 17 'left' rows are left-flank institutional critique carried by left actors, not left-produced frames. Of the 17, two are left-flank dehumanisation specimens. The rate series reproduced exactly across the rebuild: W44 8, W45 58, W46 17, W47 2, W48 1, W49 9, W50 2.",
+   "forward_signal": "Whether a second institutional voice endorses the expulsion rather than the grievance (mayor, governor, member of Congress). Whether any assault on Lang follows and whether the 'slugger' formulation precedes it in a thread naming him. Whether the mosque-arming frame is carried a fourth time after three defeats \u2014 a fourth carrier would show the frame is being supplied faster than it is being corrected. Kuwait theatre: whether any US or Kuwaiti statement confirms damage at Ali Al Salem, and whether a second round arrives in the record as an event rather than as a communique.",
+   "confidence_moves": "No numeric moves. Milwaukee (C) row: legitimation carrier FIRED three times at three carrier levels, carried in none. Strait card unchanged at CRITICAL (2/85 transits); tonight's exchange does not alter the reading.",
+   "basename": "2026-12-13-evening-frame-refused-and-claim-unconfirmed"
+  },
   {
    "date": "2026-12-11",
    "time_et": "21:20",
@@ -20471,7 +20486,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 5,
+      "ledger": 6,
       "days_covered": 12
      }
     ],
@@ -20590,7 +20605,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-14 04:33Z",
+  "generated": "2026-12-14 04:34Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
