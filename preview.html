@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CASS v5.4.0 — Seven-tab board</title>
+<title>CASS v5.7.0 — Seven-tab board</title>
 <style>
 :root{
 --bg:#0e1420; --panel:#151d2b; --line:#2c3a52; --ink:#e6ecf5; --dim:#8fa1bb;
@@ -430,7 +430,7 @@ table.rlm tr.unclaimed td.inst{color:var(--hot);letter-spacing:.05em}
 <div class="wrap">
 <header class="mast">
  <div class="row"><div class="mark">CASS</div>
-  <div class="right">Vol. 5 · seven-tab board<br><b>v5.4.0</b> · as of <span id="asof">–</span></div></div>
+  <div class="right">Vol. 5 · seven-tab board<br><b>v5.7.0</b> · as of <span id="asof">–</span></div></div>
  <div class="exp">Corruption <span class="amp">&amp;</span> Authoritarian Stability Score</div>
  <div class="rule"></div>
 </header>
@@ -1248,6 +1248,252 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 </details>
 <div class="note">Not dropped. The ledger is the running record of what the wire said against each leg — every entry is a dated observation with a verdict, and it is the only place the model can be caught being wrong on a Tuesday. Collapsed by default because it is <span id="ledN">487</span> entries and grows by roughly ten a day, and <b>grouped by age</b> so an old entry can never pose as a new one: last 7 days, last 30, older. Twelve per group, newest first, with a count on every group header. Full run stays on the live board.</div>
  <div class="note"><b>How to read a row.</b> The right-hand stamp is when it was filed. The label on the left is derived from the entry itself, not from the track name — <i>genre</i> is what the wire was carrying (oil, courts, media), <i>subject</i> is what the entry is about, and the NAME chip is a named actor only when the entry names one. The scraped track string is kept in the tooltip, where it cannot be read as a claim. Entries with no time filed show a date alone; an entry with no time is not a claim about the morning.</div>
+<h2 id="sec-lanemap" class="jtarget">6.1 · Narrative lane map — rise and fall over time <span class="tag t-state">PREVIEW</span></h2>
+<div class="secintro">
+  <p>Every dated object we have written since 1 September, assigned one primary narrative lane and bucketed by week. <b id="lmLead">Loading…</b> The chart is each lane's <b>share</b> of that week's objects, because week size swings sevenfold and a raw count would draw our attention rather than the world. Play it, or drag the scrubber.</p>
+</div>
+<div class="panel" id="lmPanel">
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <div id="lmSeg" style="display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden">
+      <button data-mode="share" class="lmbtn on">Share of week</button>
+      <button data-mode="count" class="lmbtn">Raw count</button>
+    </div>
+    <button id="lmPlay" class="lmbtn" style="border:1px solid var(--line);border-radius:7px">▶ Play time</button>
+    <input id="lmScrub" type="range" min="0" max="15" value="15" step="1" style="flex:1;min-width:160px;accent-color:var(--acc)">
+    <span id="lmWeek" style="font:600 11.5px/1 ui-sans-serif;letter-spacing:.02em;color:var(--dim);min-width:150px;font-variant-numeric:tabular-nums"></span>
+  </div>
+  <div id="lmDate" style="font-size:30px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;margin:10px 0 4px 2px"></div>
+  <div id="lmChartWrap" style="position:relative">
+    <svg id="lmChart" viewBox="0 0 1100 640" style="width:100%;height:auto;display:block"></svg>
+    <div id="lmTip" style="position:fixed;pointer-events:none;background:#0b111c;border:1px solid var(--line);border-radius:6px;padding:7px 9px;font:500 11.5px/1.45 ui-sans-serif;opacity:0;z-index:50;box-shadow:0 6px 22px rgba(0,0,0,.45)"></div>
+  </div>
+  <div id="lmRace" style="position:relative;height:196px;margin-top:8px"></div>
+  <div id="lmLegend" style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font:500 11px/1.4 ui-sans-serif"></div>
+  <div class="note" id="lmNote"></div>
+</div>
+<style>
+#lmPanel .lmbtn{appearance:none;background:#1a2436;color:var(--dim);border:0;border-bottom:1px solid var(--line);font:600 11.5px/1 ui-sans-serif;padding:7px 11px;cursor:pointer}
+#lmPanel .lmbtn.on{background:var(--acc);color:#08101c}
+#lmPanel .lmbtn:hover{color:var(--ink)}
+#lmPanel .lmbtn.on:hover{color:#08101c}
+#lmRace .rrow{position:absolute;left:0;right:0;height:24px;display:flex;align-items:center;gap:8px;font-size:12.5px;transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .3s}
+#lmRace .rname{width:150px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lmRace .rtrack{flex:1;height:14px;background:rgba(255,255,255,.05);border-radius:4px;overflow:hidden}
+#lmRace .rfill{height:100%;border-radius:4px;transition:width .22s linear}
+#lmRace .rval{width:62px;text-align:right;font-variant-numeric:tabular-nums;color:var(--dim)}
+#lmLegend .lg{cursor:pointer;color:var(--dim);user-select:none}
+#lmLegend .lg b{font-weight:600;color:#b9c8dc}
+#lmLegend .lg.sel b{color:#fff}
+#lmLegend .lg.dim{opacity:.35}
+#lmLegend .lg .sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
+#lmLegend .lg .n{opacity:.6;font-variant-numeric:tabular-nums}
+</style>
+<script>
+(function(){
+var LM={data:null,mode:"share",sel:null,cur:0,playing:false,timer:null,nodes:{},palette:null};
+var SVGNS="http://www.w3.org/2000/svg";
+function col(i){return LM.palette[i%LM.palette.length];}
+function fmtWeek(w){var d=new Date(w+"T00:00:00");return d.toLocaleDateString("en-US",{month:"short",day:"numeric"});}
+
+function drawChart(){
+  var svg=document.getElementById("lmChart"); if(!LM.data) return;
+  svg.innerHTML="";
+  var D=LM.data,W=1100,H=640,ML=54,MR=16,MT=16,MB=46;
+  var pw=W-ML-MR, ph=H-MT-MB, wks=D.weeks, lanes=D.lanes, n=wks.length;
+  function val(l,i){var c=D.series[l][i]; if(LM.mode==="count") return c; return c/(D.totals[i]||1);}
+  var maxStack=0;
+  wks.forEach(function(w,i){var s=0; lanes.forEach(function(l){ if(!LM.sel||LM.sel===l) s+=val(l,i); }); if(s>maxStack) maxStack=s;});
+  if(maxStack<=0) maxStack=1;
+  var x=function(i){return ML+(n===1?0:(i/(n-1))*pw);};
+  var yv=function(v){return MT+ph-(v/maxStack)*ph;};
+  var ticks=LM.mode==="share"?[0,25,50,75,100]:niceTicks(maxStack);
+  ticks.forEach(function(t){
+    var y=yv(LM.mode==="share"?t/100:t);
+    var g=document.createElementNS(SVGNS,"line");
+    g.setAttribute("x1",ML);g.setAttribute("x2",W-MR);g.setAttribute("y1",y);g.setAttribute("y2",y);
+    g.setAttribute("stroke","rgba(255,255,255,.08)");svg.appendChild(g);
+    var tx=document.createElementNS(SVGNS,"text");
+    tx.setAttribute("x",ML-8);tx.setAttribute("y",y+4);tx.setAttribute("text-anchor","end");
+    tx.setAttribute("font-size","11");tx.setAttribute("fill","#7e8fa8");
+    tx.textContent=LM.mode==="share"?t+"%":t;svg.appendChild(tx);
+  });
+  var defs=document.createElementNS(SVGNS,"defs");
+  defs.innerHTML='<clipPath id="lmReveal"><rect id="lmRevealRect" x="'+ML+'" y="0" width="'+pw+'" height="'+H+'"/></clipPath>';
+  svg.appendChild(defs);
+  var g=document.createElementNS(SVGNS,"g"); g.setAttribute("clip-path","url(#lmReveal)"); svg.appendChild(g);
+  var base=[],cum=0;
+  for(var i=0;i<n;i++){
+    var segs={},y0=0;
+    lanes.forEach(function(l){
+      if(LM.sel&&LM.sel!==l) return;
+      var v=val(l,i);
+      var lo=yv(y0), hi=yv(y0+v); y0+=v;
+      segs[l]={lo:lo,hi:hi,base:hi,top:lo};
+    });
+    base.push(segs);
+    if(i>0) cum+=0;
+    lanes.forEach(function(l){
+      if(!segs[l]) return;
+      var pts="";
+      // polygon from previous week's bounds to this week's
+    });
+  }
+  // build paths per lane
+  lanes.forEach(function(l,li){
+    if(LM.sel&&LM.sel!==l) return;
+    var top=[],bot=[];
+    for(var i=0;i<n;i++){ var s=base[i][l]; top.push(s?s.top:null); bot.push(s?s.base:null); }
+    if(top.every(function(v){return v===null;})) return;
+    var dTop="",dBot="";
+    var started=false;
+    for(var i=0;i<n;i++){
+      if(top[i]===null) continue;
+      dTop+=(started?"L":"M")+x(i).toFixed(1)+" "+top[i].toFixed(1)+" ";
+      started=true;
+    }
+    var rev=[];
+    for(var i=n-1;i>=0;i--){ if(bot[i]!==null) rev.push(x(i).toFixed(1)+" "+bot[i].toFixed(1)); }
+    var d=dTop+"L"+rev.join(" L")+" Z";
+    var p=document.createElementNS(SVGNS,"path");
+    p.setAttribute("d",d);p.setAttribute("fill",col(li));p.setAttribute("opacity",".82");
+    p.setAttribute("stroke","#0e1420");p.setAttribute("stroke-width",".6");
+    p.style.cursor="pointer";
+    p.addEventListener("mousemove",function(ev){showTip(ev,l,li);});
+    p.addEventListener("mouseleave",hideTip);
+    p.addEventListener("click",function(){toggle(l);});
+    g.appendChild(p);
+    // label
+    var mi=Math.floor(n/2), s=base[mi][l];
+    if(s && (s.base-s.top)>16){
+      var t=document.createElementNS(SVGNS,"text");
+      t.setAttribute("x",x(mi)+6);t.setAttribute("y",(s.top+s.base)/2+4);
+      t.setAttribute("font-size","10.5");t.setAttribute("fill","#fff");t.setAttribute("pointer-events","none");
+      t.textContent=l.replace(/-/g," ");g.appendChild(t);
+    }
+  });
+  wks.forEach(function(w,i){
+    if(i%2===0){
+      var t=document.createElementNS(SVGNS,"text");
+      t.setAttribute("x",x(i));t.setAttribute("y",H-22);t.setAttribute("text-anchor","middle");
+      t.setAttribute("font-size","10.5");t.setAttribute("fill","#7e8fa8");t.textContent=fmtWeek(w);svg.appendChild(t);
+    }
+  });
+  var ph2=document.createElementNS(SVGNS,"line");
+  ph2.setAttribute("id","lmPlayhead");ph2.setAttribute("y1",MT);ph2.setAttribute("y2",H-MB);
+  ph2.setAttribute("stroke","#e6ecf5");ph2.setAttribute("stroke-width","1.5");ph2.setAttribute("opacity","0");
+  svg.appendChild(ph2);
+  LM.geom={x:x,ML:ML,pw:pw,n:n};
+  applyScrub();
+}
+function toggle(l){LM.sel=(LM.sel===l?null:l);drawChart();drawLegend();}
+function applyScrub(){
+  if(!LM.data) return;
+  var n=LM.data.weeks.length;
+  LM.cur=Math.max(0,Math.min(n-1,LM.cur));
+  var i0=Math.floor(LM.cur), fr=LM.cur-i0, x=LM.geom.x;
+  var xr=x(i0)+fr*((i0<n-1?x(i0+1):x(i0))-x(i0));
+  var r=document.getElementById("lmRevealRect"); if(r) r.setAttribute("width",Math.max(0,xr-LM.geom.ML));
+  var ph=document.getElementById("lmPlayhead");
+  if(ph){ if(LM.cur>=n-1) ph.setAttribute("opacity","0");
+    else { ph.setAttribute("x1",xr);ph.setAttribute("x2",xr);ph.setAttribute("opacity","1"); } }
+  document.getElementById("lmScrub").value=LM.cur;
+  var iC=Math.round(LM.cur);
+  var d0=new Date(LM.data.weeks[iC]+"T00:00:00"), d1=new Date(d0.getTime()+6*864e5);
+  function fmt(d){return d.toLocaleDateString("en-US",{month:"short",day:"numeric"});}
+  document.getElementById("lmWeek").textContent="Week of "+fmtWeek(LM.data.weeks[iC])+" ("+fmt(d0)+"–"+fmt(d1)+") · "+(iC+1)+"/"+n;
+  var cur=new Date(d0.getTime()+fr*6*864e5);
+  document.getElementById("lmDate").textContent=cur.toLocaleDateString("en-US",{year:"numeric",month:"short",day:"numeric"});
+  drawRace();
+}
+function drawRace(){
+  var el=document.getElementById("lmRace"); if(!el||!LM.data) return;
+  var D=LM.data,n=D.weeks.length,i0=Math.floor(LM.cur),i1=Math.min(n-1,i0+1),fr=LM.cur-i0;
+  var lerp=function(a,b){return a*(1-fr)+b*fr;};
+  var tot=lerp(D.totals[i0]||1,D.totals[i1]||1)||1;
+  var vals=D.lanes.map(function(l){return [l,lerp(D.series[l][i0],D.series[l][i1])];});
+  vals.sort(function(a,b){return b[1]-a[1];});
+  var mx=Math.max(1,vals[0][1]),ROW=28,VIS=7;
+  vals.forEach(function(pair,rank){
+    var l=pair[0],c=pair[1];
+    var row=LM.nodes[l];
+    if(!row){
+      var d=document.createElement("div");d.className="rrow";
+      d.innerHTML='<div class="rname">'+l.replace(/-/g," ")+'</div><div class="rtrack"><div class="rfill" style="background:'+col(D.lanes.indexOf(l))+'"></div></div><div class="rval"></div>';
+      el.appendChild(d);
+      row=LM.nodes[l]={el:d,fill:d.querySelector(".rfill"),val:d.querySelector(".rval")};
+    }
+    if(rank<VIS){
+      row.el.style.opacity=1;
+      row.el.style.transform="translateY("+(rank*ROW)+"px)";
+      row.fill.style.width=(c/mx*100).toFixed(1)+"%";
+      row.val.textContent=Math.round(c)+" · "+((c/tot)*100).toFixed(0)+"%";
+    } else { row.el.style.opacity=0; row.el.style.transform="translateY("+(VIS*ROW)+"px)"; }
+  });
+}
+function niceTicks(m){
+  var raw=[1,2,5,10,20,25,50,100,200,500],t=[],s;
+  for(var k=0;k<raw.length;k++){ if(m/raw[k]<=5.5){ s=raw[k]; for(var v=0;v<=m+1e-9;v+=s) t.push(v); return t; } }
+  s=Math.pow(10,Math.floor(Math.log10(m))); for(var v=0;v<=m;v+=s) t.push(v); return t;
+}
+function showTip(ev,lane,li){
+  var tip=document.getElementById("lmTip");
+  var r=document.querySelector("#lmChart").getBoundingClientRect();
+  var sx=(ev.clientX-r.left)/r.width*1100;
+  var n=LM.data.weeks.length, ML=54,pw=1100-54-16;
+  var i=Math.max(0,Math.min(n-1,Math.round(((sx-ML)/pw)*(n-1))));
+  var c=LM.data.series[lane][i], t=LM.data.totals[i]||1;
+  tip.innerHTML="<b>"+lane+"</b><br>"+fmtWeek(LM.data.weeks[i])+": "+c+" objects ("+((c/t)*100).toFixed(1)+"% of "+t+")";
+  tip.style.opacity=1;
+  tip.style.left=Math.min(ev.clientX+12,window.innerWidth-280)+"px";
+  tip.style.top=(ev.clientY+12)+"px";
+}
+function hideTip(){document.getElementById("lmTip").style.opacity=0;}
+function drawLegend(){
+  var el=document.getElementById("lmLegend"); el.innerHTML="";
+  LM.data.lanes.forEach(function(l,i){
+    var d=document.createElement("div");
+    d.className="lg"+(LM.sel===l?" sel":LM.sel&&LM.sel!==l?" dim":"");
+    d.innerHTML='<i class="sw" style="background:'+col(i)+'"></i><b>'+l.replace(/-/g," ")+'</b> <span class="n">'+LM.data.total_by_lane[l]+'</span>';
+    d.onclick=function(){toggle(l);};
+    el.appendChild(d);
+  });
+}
+function startPlay(){
+  if(LM.cur>=LM.data.weeks.length-1) LM.cur=0;
+  LM.playing=true;document.getElementById("lmPlay").textContent="❚❚ Pause";
+  var last=performance.now();
+  function tick(now){
+    if(!LM.playing) return;
+    var dt=(now-last)/1000; last=now;
+    LM.cur+=dt*0.935; // ~1.07 s per week (slowed 15% 2026-12-14)
+    if(LM.cur>=LM.data.weeks.length-1){ LM.cur=LM.data.weeks.length-1; stopPlay(); applyScrub(); return; }
+    applyScrub(); requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+function stopPlay(){LM.playing=false;document.getElementById("lmPlay").textContent="▶ Play time";}
+
+fetch("lane-map.json").then(function(r){return r.json();}).then(function(D){
+  LM.data=D;
+  LM.palette=["#4f9dd9","#2f8f7a","#c96a4a","#8a7fd0","#c24a6a","#5aa85f","#c9a227","#4a8fa8","#8a6fc0","#d08a4a","#4a6fa8","#7fae4a","#c96f9a","#6a8f7a","#a86a4a","#7a8fd0","#5fa8a0","#b0783a","#9a7a5a","#5f8fb8","#8fae6a","#a86f9a","#6f9f9f","#9b8f4a"];
+  document.getElementById("lmLead").textContent=D.meta.n.toLocaleString()+" dated objects, "+D.weeks.length+" weeks, "+D.lanes.length+" lanes ("+D.meta.spec+").";
+  document.getElementById("lmNote").innerHTML="<b>What this measures:</b> our dated writing, not the world and not the feed. Week size ranges from "+Math.min.apply(null,D.totals)+" to "+Math.max.apply(null,D.totals)+" objects, which is why the default is share. Lanes are assigned by a keyword pass (spec "+D.meta.spec+", <code>/rool-drive/Tools/narrative-lane-map/lanes.json</code>) — draft, with a few percent boundary error. <b>Facebook captures are in only as their session write-ups</b>: each of the six feed-session observations counts as one object; its 87 per-post units do not, so the feed baseline is not yet a series here (stage 3, when N of sessions is enough).";
+  document.getElementById("lmSeg").addEventListener("click",function(ev){
+    var b=ev.target.closest("button"); if(!b) return;
+    LM.mode=b.dataset.mode;
+    Array.prototype.forEach.call(this.querySelectorAll("button"),function(x){x.classList.toggle("on",x===b);});
+    drawChart();
+  });
+  document.getElementById("lmPlay").onclick=function(){LM.playing?stopPlay():startPlay();};
+  document.getElementById("lmScrub").oninput=function(e){LM.cur=+e.target.value;applyScrub();};
+  LM.cur=D.weeks.length-1;
+  drawChart(); drawLegend(); applyScrub();
+}).catch(function(e){
+  document.getElementById("lmLead").textContent="Lane map data not loaded (lane-map.json missing from this folder).";
+  console.error(e);
+});
+})();
+</script>
 </section>
 
 <section class="tab" id="tab-ref" role="tabpanel" aria-labelledby="tabbtn-ref" hidden>
@@ -1309,6 +1555,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 <div class="note" style="margin-top:0">Every build that changed a reading, a claim or a panel’s meaning, newest first — <span class="logcount">40</span> entries. This is the audit trail rather than board content, so it is folded: open it when you want to know what moved and why.</div>
 <details class="fold" id="changelog"><summary><h3 class="subhead" style="margin:0">8.1 · Full change log — <span class="logcount">39</span> entries, newest first</h3><span class="foldcue"></span></summary>
 <div class="scroll"><table><thead><tr><th style="width:11%">Date</th><th style="width:13%">Version</th><th>What changed</th></tr></thead><tbody>
+<tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.7.0</b></td><td style="vertical-align:top;line-height:1.72"><b>A longitudinal narrative map arrives on Tab 6, as a preview, and the lane taxonomy is coded rather than typed.</b><br><br><b>What it is.</b> Section 6.1, <i>Narrative lane map</i>, sits under the wire ledger on the Record tab. Every dated object since 1 September &mdash; <b>1,680 objects across observation, absorption, mget_ledger, prediction, watch and journal, bucketed into 16 weeks</b> &mdash; is assigned one primary lane out of 24 and drawn as a stacked streamgraph of <b>share of that week</b>, with a ranked bar chart beneath it that grows, shrinks and reorders as a playhead scrubs or the animation runs. Controls: share / raw count, play / pause, scrubber, per-lane isolate by clicking a band or the legend.<br><br><b>Why share and not count.</b> Week size ranges from 12 to 213 objects, a factor of eighteen; raw counts would mostly draw how much was written. The panel prints that caveat on its face, together with the real limit: this measures <b>our dated writing</b>, not the world and not the feed.<br><br><b>What is counted, and what is not.</b> The six Facebook feed-session observations are in the corpus, but each session counts as <b>one object</b> (its write-up); the per-post units do not enter the map. So the feed baseline is not a series here. <b>Stage 3</b> &mdash; share of what was actually served, overlaid as an independent benchmark &mdash; stays staged until the session count is large enough (suggest N &ge; 20).<br><br><b>The taxonomy is now a file, not a function of a script.</b> Lane definitions live in <code>/rool-drive/Tools/narrative-lane-map/lanes.json</code> (v1.0, 23 regex lanes plus <i>other</i>), with the classification rule written out: the lane with the most case-insensitive regex hits over that collection's text fields <b>wins</b>; ties go to the earlier lane in the list; no hit is <i>other</i>. <code>build_lanes.py</code> reads that file and writes both the preview JSON and <code>lane-map.json</code> in this folder; nothing else defines a lane. A rebuild from the spec gives 1,680 objects, 59 <i>other</i> (3.5%), against 67 in the earlier draft pass &mdash; the exact tie rule is why the two differ.<br><br><b>Version drift fixed.</b> The page title and the masthead still read <b>v5.4.0</b> while the footer and the change log read v5.6.0 (2.6 relief panel). Both now read v5.7.0 with the footer and this entry.<br><br><b>No reading moved.</b> M, G, E and T are untouched; the panel carries no dial, no composite and no leg input. It is labelled PREVIEW because the lane taxonomy is a draft keyword pass, not a hand-curated coding.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.6.0</b></td><td style="vertical-align:top;line-height:1.72"><b>A new section 2.6 asks who can absorb what the legs measure, and refuses to score it.</b><br><br><b>Why it exists, and why it is not under 2.1.</b> Sections 2.1&ndash;2.5 read <i>scale</i>: the hierarchy from country to event to institution to flow to substrate. Relief is an orthogonal axis &mdash; <b>absorption</b>. Filing it under macro state would have said it was another way of reading the model, when it answers a different question about the same objects. It sits after 2.4 for the same reason 2.4 does: it is generated, cross-cutting, and fans out to the legs rather than belonging to one.<br><br><b>The claim it makes.</b> The eight institutional dials at 2.3 read <b>state</b> &mdash; 0 calm to 100 captured, can this body still produce a decision anyone accepts. Relief is a different property. An institution can read 90 and be the only lever that exists, or read 40 and hold a lever the wrong size. The matrix therefore carries five parameters per institution-pressure pair as <b>text</b>: <i>authority</i> (does it hold the lever at all), <i>throughput</i> (can it process at the rate the pressure arrives), <i>incidence</i> (does the relief reach the households carrying the burden), <i>latency</i>, and <i>ratchet</i> &mdash; the parameter missing from every other panel on this board, because an instrument that shows authority, throughput and incidence without it will rate every expedient as effective.<br><br><b>Two rows have no institution, and that is the finding.</b> Cost of the base, and household debt service: <b>11 pairs hold a lever, 2 pressures have no holder at all</b>. Relief for the largest line in a household budget is split across six bodies &mdash; Congress holds demand-side subsidy, HUD administers vouchers it does not fund, the Fed prices credit without a housing mandate, the GSEs underwrite the term, the courts allocate loss after the fact, and zoning &mdash; the only lever that acts on the <b>stock</b> rather than the flow &mdash; is held by roughly twenty thousand local governments that answer to no national aggregate. None of them answers for the outcome. Pressure with an addressee converts into demand; pressure without one can only express as anti-system vote. The two unclaimed rows are rendered in the critical tone because the absence of a holder is the reading, not a gap to be filled later.<br><br><b>5 of 11 pairs carry a negative ratchet.</b> Using the lever creates new pressure of the same kind. The clean experiment is 2020&ndash;21: the policy rate at 2.96%, the payment share flat near 21.8%, and the price ratio rising 4.66&times; to 5.41&times; &mdash; relief on the flow capitalised straight into the denominator. Term extension is the same mechanism from the household end: a 40-year mortgage cuts the monthly by about a tenth and adds a decade of interest. Relief by term is debt-service deferral wearing a relief costume.<br><br><b>Six monitors, split, each with the counterexample attached.</b> From the 14-case register &mdash; 7 fired, 7 controls &mdash; every candidate pressure also appears in the survivals, so a pressure list on its own is worthless. Three are <b>computed</b> (cost-shock breadth, loyalty-demand frequency, generalising act) and three are <b>judgement</b> (successor availability, carrier formation, elite-exemption visibility), and the two kinds are rendered in separate columns because a judgement printed in a panel cell is a hand-set number pretending to be a reading. Each card carries its falsifier <i>and</i> the control-set case that showed it failing to discriminate: 1951 for breadth, 1937 for carrier, 1974 for successor, 2018 Mattis for loyalty demand. That pairing is the point &mdash; a monitor without its counterexample is a horoscope.<br><br><b>What it deliberately does not do.</b> No dial, no composite, no heatmap, no leg input. Five heterogeneous parameters are never pooled into a colour ramp; the composite test that retired the 2.4c dial applies on this face and was not rerun to rescue this panel. <b>No reading moved.</b> M, G, E and T are unchanged.<br><br><b>Six gates:</b> <code>relief.service</code> (row count equals the export), <code>relief.vector</code> (every row carries all five parameters), <code>relief.nocomposite</code> (nothing pooled is exported), <code>relief.unclaimed</code> (every NOBODY pressure is printed &mdash; hiding one would hide the finding), <code>relief.noleg</code> (no forecast card cites the matrix), <code>relief.monitors</code> (card count equals the export). The limits are printed on the panel: seven of fourteen cases Anglo-American, tests drafted knowing the outcomes, zero out-of-sample, 1974 the single restoration case. One row is an aggregate and says so on the page.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.5.0</b></td><td style="vertical-align:top;line-height:1.72"><b>Housing goes onto the M tab as two readings, and neither of them is &ldquo;the affordability number&rdquo;.</b><br><br><b>Why it belongs to M.</b> M is the leg that claims cost arrives in household budgets before it arrives in any statistic. Shelter is the largest line in a household budget, so a cost-of-base panel without it measures fuel and calls it the base. Section <b>2.4d</b> now carries housing, built by <code>build_housing.py</code> from a committed cache of public series.<br><br><b>It is published as two series, not one.</b> A single national &ldquo;house price over income&rdquo; number averages two populations that face different prices, and describes neither. The <b>owner</b> series is a <i>payment</i>: annual principal and interest on a median-priced house, 20% down, 30-year fixed at that year&rsquo;s average rate, over median household income. The <b>renter</b> series is median gross rent over median renter household income, from the Census ACS 1-year, with the burden distribution beside it.<br><br><b>What the two readings currently say, and why the panel needs both.</b> The owner payment is <b>29.1%</b> of median household income in 2025 &mdash; up from 21.8% in 2021, and the 28th of 42 complete years, against a 1984 peak of 40.2%. Over the same four years the price-to-income ratio <b>fell</b>, from 5.41&times; to 4.75&times;, which is the 25th of 42. The house got cheaper and the house got dearer at the same time, because the rate moved; a panel carrying only the ratio would have reported improvement every year of the shock. The renter reading is <b>32.8%</b> in 2024, against 33.5% in 2010 and a low of 31.0% in 2019, with <b>55.1%</b> of renter households paying 30% or more of income and <b>31.1%</b> paying half or more. Rental vacancy is 7.6% and rent of primary residence is running 3.0% year on year, down from 5.4% in 2024: the rental side is loosening while the ownership side stays expensive.<br><br><b>The population the price series cannot see is the point of the second panel.</b> Renters are 34.7% of households. They never appear in a sale price, they cannot capture appreciation, and a cost increase has nowhere to be absorbed &mdash; which is why the leg&rsquo;s transmission claim should be tested on them rather than on the national median. The owner panel carries its own blind spot on its face: most owners hold fixed-rate loans priced before 2022, so this is the cost of <i>entering</i>, not the cost of the base for the two thirds already inside it, and that is how a reading this high coexists with quiet politics.<br><br><b>Descriptive, and held to it.</b> No dial, no composite across the two tenures, no leg score: the panel prints that it moves nothing. The composite test that retired the 2.4c dial applies here and was not rerun to rescue this panel. The falsifier and the kill condition are in <code>housing.json</code> and the limits are printed on the panel: national medians, no metro distribution, no supply series, ACS a year behind and missing 2020 by design.<br><br><b>Six gates:</b> <code>housing.service</code> (both big numbers equal the file), <code>housing.series</code> (bar counts equal the exported series lengths), <code>housing.read</code> (both read lines carry a dated year and a percentage), <code>housing.nodial</code> (the panel says it carries no dial and moves no leg), <code>housing.split</code> (no composite is exported across the tenures), <code>housing.noleg</code> (no forecast card cites either series). <b>No other reading moved.</b></td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-04</td><td style="white-space:nowrap;vertical-align:top"><b>v5.4.0</b></td><td style="vertical-align:top;line-height:1.72"><b>CASS gets its acronym back, the resemblance placeholder comes off, and T explains its own central actor.</b><br><br><b>The header states the name.</b> The page has said <i>CASS</i> since it existed and never said what the letters were. They are <b>Corruption &amp; Authoritarian Stability Score</b>, the expansion the first dashboard carried on 2026-09-11 and the only one anywhere in the corpus. The h1 now sits above a four-cell expansion that lines each initial up with its word, so the name is readable rather than assumed.<br><br><b>The resemblance placeholder is gone.</b> Tab 1 carried a dashed box announcing a closest-historical-case panel that was never built. A placeholder that survives a rebuild stops being a work order and becomes furniture, so it is removed rather than carried forward. The work it described &mdash; coding <code>/space/mget_control</code> as a table and ranking cases by legs agreeing &mdash; is unchanged and still undone; what changed is that the board no longer promises it in the place a reader looks for results.<br><br><b>New on Tab 5: what the vanguard is, and how it drives the turning.</b> The board used the word in three panels and defined it in none. The new panel gives the definition (a parallel apparatus holding executive loyalty without independent command, able to act on its own initiative), the mechanism (the order is held up by that apparatus&rsquo;s compliance, so the turning is the moment it acts against the order it is inside), the four dated tests, and the second variable &mdash; direction, read from who the vanguard acted with, not from how the episode ended.<br><br><b>All fourteen registered cases are printed</b>, with the act cited, the test that fired, the direction and whether the order survived: 7 of 14 fired, 0 of 7 controls false-alarmed, and direction 5 replacement, 1 split, 1 restoration. The panel states in the same breath that this separation is a <b>specification, not a result</b> &mdash; the tests were drafted by someone who knew how every case ended, there is no out-of-sample case, and a clean split on n=1 for the restoration branch is a hypothesis. The kill condition is printed beside the counts.<br><br><b>A stale count corrected.</b> The instrument register still said <i>direction 6 replacement / 1 restoration</i>. The collection says 5 replacement, 1 split and 1 restoration &mdash; the split value was added on 2026-11-06 and the register&rsquo;s line was never re-counted. Both the register object and this page now read from the cases.<br><br><b>No reading moved.</b> M 96.6, G 4.5, E 11.8, T 82 load with the vanguard absent. Nothing in the model reads the header, the placeholder or the new panel.</td></tr>
@@ -1357,7 +1604,7 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-11-05</td><td style="white-space:nowrap;vertical-align:top"><b>v3.99-preview</b></td><td style="vertical-align:top;line-height:1.72"><b>Restructure preview stood up on staging.</b> Standalone data-driven page reading the same data.json the live board does, so every figure except the accumulation flow panel is current. Prod untouched. En route the deploy exposed a stripped-exporter bug: deploy-cass.sh’s exporter emits no mget and no generated keys, so the shape guard refused the push rather than ship a data.json with no model block. Carry list extended.</td></tr>
 </tbody></table></div>
 </details>
-<div class="note" style="margin-top:14px"><span class="ftver">v5.6.0</span> — release build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
+<div class="note" style="margin-top:14px"><span class="ftver">v5.7.0</span> — release build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
 <h2 id="0">9 · What we learned from the old model — the belief ledger</h2>
 <div class="note" style="margin-top:0">The full record, kept at the foot of the page rather than the head of it. The plain-language summary sits in the intro; this is the evidence behind it: seven v1 claims, the test that moved each, and what the board says now. Nothing here is smoothed — where a claim died, the death is dated.</div>
 <details class="dr" id="beliefledger">

@@ -1,5 +1,13 @@
 # Changelog
 
+### v5.7.0 — a longitudinal narrative map arrives on Tab 6 (preview), and the lane taxonomy is coded rather than typed
+- **What it is.** Section 6.1, *Narrative lane map*, sits under the wire ledger on the Record tab: every dated object since 1 September — **1,680 objects across observation, absorption, mget_ledger, prediction, watch and journal, 16 weekly buckets** — assigned one primary lane of 24, drawn as a stacked streamgraph of **share of that week**, with a bar-chart race beneath that grows, shrinks and reorders as the animation runs. Share / raw count, play / pause, scrubber, isolate a lane by clicking it.
+- **Share, not count.** Week size ranges 12–213 (×18); the panel prints that, and prints the real limit: this measures **our dated writing**, not the world and not the feed.
+- **What is counted.** The six Facebook feed-session observations are in the corpus as **one object each** (their write-ups). Their per-post units are not in the map. Stage 3 — share of what was served — stays staged until N ≥ ~20 sessions.
+- **Taxonomy is a file.** Lane regexes live in `/rool-drive/Tools/narrative-lane-map/lanes.json` (v1.0, 23 lanes + other), with the rule written out: most case-insensitive regex hits wins, ties to the earlier lane, no hit is *other*. `build_lanes.py` reads it and writes both preview JSON and `CASS Dashboard/lane-map.json`. Rebuild: 1,680 objects, 59 other (3.5%).
+- **Version drift fixed.** Title and masthead said v5.4.0 while footer and change log said v5.6.0; all now read v5.7.0.
+- **No reading moved.** M, G, E, T untouched; no dial, no composite, no leg input. Labelled PREVIEW: the taxonomy is a draft keyword pass.
+
 ### v5.4.0 — CASS gets its acronym back, the resemblance placeholder comes off, and T explains its own central actor
 - **The header states the name.** The page has said *CASS* since it existed and never said what the letters were. They are **Corruption & Authoritarian Stability Score** — the expansion the first dashboard carried on 2026-09-11, and the only one anywhere in the corpus. A four-cell expansion now sits under the h1, each initial aligned with its word.
 - **The resemblance placeholder is removed** from Tab 1. A placeholder that survives a rebuild stops being a work order and becomes furniture. The work it described (coding `/space/mget_control` as a table, ranking cases by legs agreeing) is unchanged and still undone; the board no longer promises it where a reader looks for results.
