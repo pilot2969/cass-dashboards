@@ -1,0 +1,74 @@
+# MORNING WIRE — 2026-12-15 (filed 09:40 ET, Tuesday)
+
+Coverage: 18:00 ET 12-14 to 09:35 ET 12-15
+
+Capture (Wire Sweep v2, scheduled run 12:50 UTC / 07:50 ET): 647 items clustered into 473 stories, 40 retained above the outlet-count floor. Tier 1 substrate OK (Federal Register newest-60 and rules; FEC; House Clerk — latest roll 357, H R 11373, passed 14-Dec). All required tier-2 channels returned; Reuters/AP/CNN/The Hill/Breitbart capped. Regional 129 kept across 17 metros; state programme 22 kept; blind spot 55; hemp lane 188 kept, 2 trigger hits.
+
+Gauges (g4, vs 12-14): legislative_action 6.1 (+0.5), court_and_injunction 4.0 (+1.4), repression_and_ban 3.4 (−0.1), military_action 2.1 (+1.0), enforcement_and_deportation 1.5 (+0.8), legitimacy_contest 1.3 (−0.2), vanguard_churn 0.4 (−0.7, DEAD at 2), opacity_and_secrecy 0.2 (+0.2, DEAD at 1).
+
+**`court_and_injunction` at 4.0 is the day's real gauge reading, and `military_action` is still the day's vocabulary failure.** The largest single move is courts: a third Comey case dismissed, a judge blocking billions in counterterrorism grants conditioned on election and immigration policy, 24 states suing the CFTC over prediction markets, and the Supreme Court declining the Ten Commandments cases. The military gauge rises to 2.1 in a week whose military content is a *settlement* — Putin's video address, a prisoner swap, three Russian-announced ceasefires, an S-400 deal and an oil deal — because the gauge still counts force-employment verbs and not the settlement register (fourth consecutive run). `vanguard_churn` is DEAD at 2 and `opacity_and_secrecy` at 1; the latter is still the gauge that would see an EO published on the visa channel, which today's Federal Register carries.
+
+## PASS 1 — TRACKED
+
+**TR-01 Comey — the third case is dismissed as out of time.** US District Judge Trevor McFadden (a Trump appointee) dismissed the Justice Department's October criminal information accusing James Comey of authorising a 2016 leak of classified information, holding that the ten-year limitations period required an indictment, not an information, and that the document is "a legal nullity". The judge left open a grand jury indictment on timely conduct; DOJ's response was one word, "onward". Comey's lawyer called it a vindictive prosecution; Trump, at the G20, said "it's impossible for us to win in Washington". This is the third failure: the Virginia case was dismissed over an illegally appointed prosecutor, and the "86 47" seashell indictment is still pending. Read against the oversight/retribution cards: the instrument is being exercised, and the courts are refusing the shortcut rather than the aim.
+
+**CH-01 Chips — Nvidia stops selling China the chips it is still allowed to sell.** Reuters exclusive, two sources: Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export rules. No reason given. Same morning: Trump says he is open to waiving executive privilege for Commerce Secretary Lutnick to testify on chip exports to China; a Commerce rule implementing controls on critical quantum and semiconductor technologies publishes in the Federal Register; Super Micro is reported to be stepping up lobbying amid chip-smuggling scrutiny. The chips-fee tree nodes (court-strikes, ECRA fee bar, ratchet) remain live and untouched by a company-side pause. Watchlist hit: the "distributor/ODM" and "named-customer" branches are not triggered by a suspension; the question is whether the pause is export-control caution, a licence condition, or a pricing move before a fee.
+
+**EL-01 Ten Commandments — the Supreme Court lets the Fifth Circuit stand.** The Court declined Monday to hear challenges to Texas and Louisiana laws requiring the Ten Commandments to be displayed in public school classrooms. The Fifth Circuit had upheld Texas 9-8, reasoning that *Lemon* was jettisoned and that a display must do something "establishments of religion" did at the founding; Louisiana's law was allowed to proceed on standing/ripeness grounds. *Stone v. Graham* (1980), which struck down a Kentucky classroom display, was not overruled — it was bypassed through Lemon's death. Texas AG Paxton defended the law; his Democratic successor Nathan Johnson, sworn 1 January, has said he will not defend it. Recorded as legitimation_event: a constitutional boundary moved by cert denial, not by opinion.
+
+**CV-01 Grants — second funding-condition refusal in three days.** A federal judge on Monday barred the administration from withholding billions in counterterrorism grants from Democratic-led states over their refusal to change election policies or cooperate with its immigration agenda. This is the same instrument the 12-14 wire logged in FEMA grants (Judge McElroy) and the week before in FMCSA and NOAA. Four courts, one instrument: the condition is being tested both ways, and so far the refusals are winning on the domestic-grant side while NOAA's compliance finding runs the other way.
+
+**PM-01 Prediction markets — 24 states sue the CFTC.** A bipartisan coalition of 24 state attorneys general, led by New York's Letitia James and Ohio's Andy Wilson, sued Monday to block the CFTC's newly finalised prediction-market rule, which the states read as opening sports betting through a federal market and displacing state gambling law. Same day, the New York City Council threatened a Polymarket subpoena over user data. This is the federal-preemption fight arriving on a novel asset class; no card, class Y (court_and_injunction is a gauge, not a shelf).
+
+**IR-01 Israel — the inquiry is approved.** Eisenkot's cabinet approved the state inquiry into the 7 October security failures; coverage (AP, NPR, Reuters) stresses that it breaks with Netanyahu and reaches the political echelon. This is the continuation of the 12-14 card, now an act rather than a plan. Trump hosts Eisenkot after the G20; the Saudi-normalisation condition remains the price.
+
+**IR-02 Iran / Hormuz — the blockade holds, the diplomacy moves.** The Saudi crown prince is absent from the G20 in Florida as Houthi attacks hurt the kingdom's economy; the Saudi coalition says it intercepted a Houthi ballistic missile over Riyadh; a boom was heard in the capital. No new mine or tanker claim today. Iran-escalation card holds at 30: the patron-side brake (Eisenkot calls, Vance's ceiling) is unchanged; the G20 gives the theatre a stage, not a new phase.
+
+**KP-01 North Korea — the target is named.** North Korea says it will revise its nuclear buildup plans and names Japan as the target. This is the first explicit target designation in the current cycle; no card, class Y (legitimation_event / military_action gauge).
+
+## PASS 2 — UNTRACKED
+
+Ordering inversion (positions 5–10 that pass 1 did not touch):
+- A cyberattack leaves shelves empty and halts online shopping at Woolworths grocery stores in Australia / AP rank 25 / a top-5 retailer's supply chain taken down in a week of state-portal and federal-agency attacks; class **Y** (cyber_operation exists; the cyber gauge is parallel-only until 30 days of baseline).
+- Trump signs a trade document with Vietnam's president Lam at the G20; India says its US trade deal will benefit textiles, drugs and farm exports; Trump says the US is working on a deal to send oil to China; Trump says Turkey made a deal to get rid of Russian S-400s / Reuters ranks 0-1, 37, 39 / the G20 is being used as a bilateral signing floor — trade has no shelf (fourth consecutive sweep logging the gap), and the oil-to-China and S-400 lines run through the same Iran/Russia settlement register the military gauge cannot see.
+- Putin tells the G20 by video that Russia is ready to work with Ukraine, the US and Europe on a peace settlement; Russia announces three holiday ceasefires and the largest-ever prisoner swap over two days / Reuters rank 10, AP 27, Reuters 15 / settlement choreography on a military gauge reading 2.1 — the same vocabulary failure logged above; class Y (a settlement-register lane is still missing).
+- Earthquake in northwest China kills dozens and leaves thousands in freezing temperatures; no contact with 50 miners trapped in India after a coal-mine blast for over 40 hours; residents return to a Serbian factory blast site as small detonations hinder access / AP 4, Reuters 6, AP 31 / three disasters in one cycle — disaster and industrial-accident shelves do not exist; class **N**, fourth consecutive.
+- Trump says he has not spoken with Biden recently; Rosie O'Donnell returns to the US after GOP midterm losses; Warren Buffett leaves money for family and longtime Berkshire employees; Chief Raoni of the Amazon dies at 94 / AP/Reuters / obituaries and personal items; class N (no shelf) except Raoni (legitimation_event if it becomes relevant).
+
+Investigations / local-to-national — the pass-2 catch is here:
+- **Hemp lane fires two triggers.** A federal judge rejected the hemp industry's bid to block the federal THC ban, and industry lawyers now see a "roadmap to victory"; Georgia's agriculture department says it will not enforce the federal ban, joining Kentucky, Indiana and Texas. The lane's origin note (12-14 federal hemp prohibition) predicted exactly this shape: a national structure enforced state-by-state. The triggers are a court action and named state enforcement refusals; both are reading instructions, not headlines. No card yet; class Y (the lane is a shelf, the trigger is the card candidate).
+- **Minnesota: FEMA disaster aid frozen amid the fraud investigation; DOJ announces sentences in the $250M Feeding Our Future case; finalists named for the state's new Office of Inspector General.** Carried in the state programme; the federal-fraud frame is now touching disaster money, which is the first move from benefit programmes to emergency funding. Class Y (legitimation_event), no card.
+- **Illinois: DOJ sues again over in-state tuition for noncitizen students; DOJ deploying 1,000 election monitors nationwide including Illinois counties.** Federal instruments in a Democratic state; continues the 12-12 federal-instrument card lineage. Class Y.
+- **California: DOJ moves to toss an immigration judge's bias suit; DOJ review of California death-row cases after Newsom's commutations; a federal judge to examine ICE arrest practices and warrant timing; ICE arrests spike in Ventura County as tactics shift.** The death-row review is the clearest new item: a federal executive reviewing state clemency decisions. Class Y (legitimation_event / court lineage).
+- **"How parts of Los Angeles became ghost towns after ICE raids"** returns in the LA metro query after appearing in the 11-09 regional read; the economic-substrate readout still has no shelf and no gauge. Class N.
+- **Detainees report hunger strikes at four Texas ICE facilities; a hunger strike at Newark's Delaney Hall; Krome detainees stage an "S.O.S." protest; federal immigration authorities targeting airports for arrests.** Carried regionally, no national lead. Class Y (repression_event).
+- **ICE flew detainees to Minnesota and released them far from home (Sahan Journal); a US citizen helping homeless people detained in Denver; a St. Paul man still seeking accountability months after a wrongful detention.** The wrongful-detention lineage is now a set of named cases. Class Y (repression_event).
+
+Class check: trade, disaster, industrial accident, trade/crony finance and international organisations have no shelves; five gaps logged, none built during the run, per the pass-2 disposition rule.
+
+## CYBER GAUGE (parallel — c1, baseline excluded, day 2 of 30)
+
+40 stories, 16 ransomware, 11 AI-assisted exploitation, 9 data theft, 6 exploitation, 1 DDoS. 11 stories carry an AI label; **0 carry any attribution** (vendor, government, researcher or reporter). The wave: AI-driven attacks using a recently disclosed Microsoft IIS flaw have hit NASA, the Energy Department, the Patent Office and nearly 80 federal, state and local agencies; over 300 organisations are reported globally. The gauge is doing what the 12-14 note said the old eight could not: it sees the cyber story, and reads it as a self-attributed AI-labelled wave with no named actor. The this-day story is still running: Reuters published the 80-agency exclusive on 12-14 at 12:40Z, after the scheduled sweep; today's run is the first to count it.
+
+## PROCEDURE LEG (W1)
+
+- *Federal executive*: the EO channel is live and quiet — Executive Order 14442 of 9 December (published 15 December) directs expanded visa and green-card screening for extremism, violence and fraud; a Commerce rule on critical quantum and semiconductor controls; an FSOC rule on nonbank supervision; an FDIC stablecoin rule; a CFPB mortgage-servicing rule. None has press pickup today; all are operative on publication. Appointment/removal: no move. Oversight: Lutnick privilege waiver is the first live bargaining signal on the chip-export testimony.
+- *Courts*: the day's centre — Comey dismissed (third case), counterterrorism grants blocked, 24 states sue CFTC, SCOTUS declines Ten Commandments, and the Fifth Circuit's 9-8 Lemon-bypass stands. The funding-condition instrument is contested four ways; the retribution instrument is failing on procedure, not on merits.
+- *States losing a majority*: Ohio lame-duck — no motion this sweep; Texas Senate rules — no motion; Minnesota — the fraud frame has reached FEMA disaster money, a motion inside the state losing a majority.
+- *Settlement channel*: G20 Doral is a bilateral signing floor — Vietnam trade document, India deal, oil to China, Turkey S-400; Putin by video says Russia is ready to talk; three holiday ceasefires and the largest prisoner swap announced. Ukraine is outside the room. The settlement register is still not a gauge.
+
+## WHAT I AM NOT WATCHING (W5)
+
+No PACER beyond what press cites; no state legislatures outside Ohio and Texas; no non-English feeds beyond two metros; no G20 draft communiqué or bilaterals beyond the podium; no court docket for the Comey status or the prediction-market suit; no primary documents for the Woolworths attack or the NemesIIS wave; the hemp lane reads 15 states but no state licensing board; the disaster items have no local-language feed for China or India.
+
+## PUBLIC CARDS
+Five cards prepended to Daily Read.md this run: the Supreme Court letting the Ten Commandments stay in Texas and Louisiana classrooms; the third Comey prosecution dismissed; Nvidia halting China sales of chips it is allowed to sell; 24 states suing the federal government over prediction markets; and an AI-driven attack on NASA and about 80 government agencies through a Microsoft flaw.
+
+## CLOSE
+`wire_close.py` executed, printed in full:
+
+```
+ABSORPTION BACKLOG  3 unabsorbed (SLA 72h) — all within SLA
+UNAPPLIED ADMISSIONS  0 ADMIT-PENDING — clean
+CARD QUEUE  0 unexecuted card candidate(s) — clean
+```
