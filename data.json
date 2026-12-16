@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-15",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-15T22:06 ET"
+  "generated_stamped": "2026-12-15T22:07 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9604,6 +9604,21 @@
  ],
  "mget_ledger": [
   {
+   "date": "2026-12-15",
+   "time_et": "20:29",
+   "track": "Evening \u2014 a federal agent charged for a killing in Metro Surge, disaster aid held to Minnesota, and a grand jury that would not indict Comey",
+   "mget_legs_tested": [
+    "leg_3_enforcement_funnel: whether the coercion apparatus is answerable to ordinary criminal process or operates outside it",
+    "leg_1_complexity_cap: whether an institution absorbs a contradiction or converts it into a grievance",
+    "leg_g_legitimation_flow: whether an official voice supplies the licence for a retributive act"
+   ],
+   "verdict": "strains",
+   "reasoning": "Three items and the leg-3 reading is the one that moves.\n\n(1) AN AGENT CHARGED. Hennepin County Attorney Mary Moriarty charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the 24 January shooting of Alex Pretti during Operation Metro Surge. A county prosecutor charging a federal agent is the ordinary process functioning \u2014 but the complaint notes Ochoa's whereabouts are unknown and a nationwide warrant was issued. The instrument exists; execution is the open variable. Leg 3 strains rather than confirms: the funnel points inward at its own personnel for the first time, and the test is whether custody follows.\n\n(2) MINNESOTA DISASTER AID HALTED, GOVERNOR CALLS IT RETRIBUTION. Disaster aid stopped abruptly for a named state. This is the federal-instrument watchlist item firing in the direction of the governor's name \u2014 punishment attached to a jurisdiction rather than a person. Leg 1 strains: the contradiction between disaster relief and political retribution is not absorbed, it is produced in public by the governor.\n\n(3) COMEY, GRAND JURY DECLINED. A fourth proceeding against Comey ends without indictment. Leg g: the official voice sought the licence and the grand jury declined to supply it. Undermines the expectation that the grand jury is a compliant instrument here.\n\nOff-pods: a 500-for-500 POW exchange, G20 rifts, Nvidia halting China shipments of chips that still meet export rules (a compliance over-correction, not a rule), Sherrod Brown sworn in cutting the GOP Senate majority.",
+   "forward_signal": "Whether Ochoa is taken into custody within 14 days and whether the case is removed to federal court (the removal motion would be the next instrument to read). Whether any other named state loses disaster funds. Whether a fifth Comey attempt is filed before the ten-year clock runs. Whether Nvidia's halt is formalised in a licence condition or stays a voluntary price move. Whether any Houthi missile intercepted over Riyadh is followed by a named Israeli strike \u2014 the fork's branches remain unobservable.",
+   "confidence_moves": "No confidence_score moves; six prediction cards closed MISS at 2026-12-15 expiry (disavowal motif, Gulf bypass acknowledgement, J5 Sylvia successor, C-002 and P15-T shared family, Houthi red-sea fork).",
+   "basename": "2026-12-15-evening-agent-charged-disaster-aid-held"
+  },
+  {
    "date": "2026-12-13",
    "time_et": "23:45",
    "track": "Evening \u2014 Milwaukee aftermath: the frame produced three times and refused three times, a mayor endorsing the expulsion, and a Gulf claim received as an event",
@@ -17659,7 +17674,7 @@
   ]
  },
  "counts": {
-  "items_today": 0,
+  "items_today": 1,
   "tracked_predictions": 178,
   "claims_tested": 29,
   "unscored_predictions": 0
@@ -20395,7 +20410,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 6,
+      "ledger": 7,
       "days_covered": 14
      }
     ],
@@ -20514,7 +20529,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-16 03:06Z",
+  "generated": "2026-12-16 03:07Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
