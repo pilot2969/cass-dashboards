@@ -1,0 +1,301 @@
+{
+ "spec": "wire-pressure-v1",
+ "source": "Wire Sweeps (gauge_version g4 only), 8 gauges, sum of share_pct",
+ "weeks": [
+  "2026-08-31",
+  "2026-09-07",
+  "2026-09-14",
+  "2026-09-21",
+  "2026-09-28",
+  "2026-10-05",
+  "2026-10-12",
+  "2026-10-19",
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-07",
+  "2026-12-14"
+ ],
+ "weekly_mean_pressure": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  17.09,
+  15.7,
+  15.51,
+  17.31,
+  18.6,
+  18.22
+ ],
+ "days_present": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  7,
+  7,
+  7,
+  7,
+  3
+ ],
+ "weekly_mean_stories": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  430,
+  460,
+  445,
+  438,
+  455,
+  476
+ ],
+ "daily": {
+  "2026-11-10": {
+   "pressure": 19.6,
+   "runs": 1,
+   "stories": 369,
+   "lanes": {}
+  },
+  "2026-11-11": {
+   "pressure": 19.63,
+   "runs": 3,
+   "stories": 424,
+   "lanes": {}
+  },
+  "2026-11-12": {
+   "pressure": 17.3,
+   "runs": 3,
+   "stories": 425,
+   "lanes": {}
+  },
+  "2026-11-13": {
+   "pressure": 17.17,
+   "runs": 3,
+   "stories": 442,
+   "lanes": {}
+  },
+  "2026-11-14": {
+   "pressure": 18.65,
+   "runs": 2,
+   "stories": 462,
+   "lanes": {}
+  },
+  "2026-11-15": {
+   "pressure": 10.2,
+   "runs": 1,
+   "stories": 458,
+   "lanes": {}
+  },
+  "2026-11-16": {
+   "pressure": 12.1,
+   "runs": 1,
+   "stories": 472,
+   "lanes": {}
+  },
+  "2026-11-17": {
+   "pressure": 19.6,
+   "runs": 1,
+   "stories": 426,
+   "lanes": {}
+  },
+  "2026-11-18": {
+   "pressure": 17.1,
+   "runs": 2,
+   "stories": 460,
+   "lanes": {}
+  },
+  "2026-11-19": {
+   "pressure": 15.7,
+   "runs": 1,
+   "stories": 457,
+   "lanes": {}
+  },
+  "2026-11-20": {
+   "pressure": 14.8,
+   "runs": 2,
+   "stories": 458,
+   "lanes": {}
+  },
+  "2026-11-21": {
+   "pressure": 16.9,
+   "runs": 1,
+   "stories": 480,
+   "lanes": {}
+  },
+  "2026-11-22": {
+   "pressure": 13.7,
+   "runs": 1,
+   "stories": 466,
+   "lanes": {}
+  },
+  "2026-11-23": {
+   "pressure": 14.7,
+   "runs": 1,
+   "stories": 460,
+   "lanes": {}
+  },
+  "2026-11-24": {
+   "pressure": 19.1,
+   "runs": 1,
+   "stories": 406,
+   "lanes": {}
+  },
+  "2026-11-25": {
+   "pressure": 19.0,
+   "runs": 1,
+   "stories": 442,
+   "lanes": {}
+  },
+  "2026-11-26": {
+   "pressure": 16.3,
+   "runs": 1,
+   "stories": 443,
+   "lanes": {}
+  },
+  "2026-11-27": {
+   "pressure": 12.15,
+   "runs": 4,
+   "stories": 473,
+   "lanes": {}
+  },
+  "2026-11-28": {
+   "pressure": 15.1,
+   "runs": 1,
+   "stories": 472,
+   "lanes": {}
+  },
+  "2026-11-29": {
+   "pressure": 12.2,
+   "runs": 1,
+   "stories": 416,
+   "lanes": {}
+  },
+  "2026-11-30": {
+   "pressure": 12.4,
+   "runs": 1,
+   "stories": 429,
+   "lanes": {}
+  },
+  "2026-12-01": {
+   "pressure": 17.85,
+   "runs": 2,
+   "stories": 440,
+   "lanes": {}
+  },
+  "2026-12-02": {
+   "pressure": 22.65,
+   "runs": 2,
+   "stories": 438,
+   "lanes": {}
+  },
+  "2026-12-03": {
+   "pressure": 19.27,
+   "runs": 3,
+   "stories": 434,
+   "lanes": {}
+  },
+  "2026-12-04": {
+   "pressure": 18.55,
+   "runs": 2,
+   "stories": 462,
+   "lanes": {}
+  },
+  "2026-12-05": {
+   "pressure": 16.5,
+   "runs": 1,
+   "stories": 424,
+   "lanes": {}
+  },
+  "2026-12-06": {
+   "pressure": 13.97,
+   "runs": 3,
+   "stories": 436,
+   "lanes": {}
+  },
+  "2026-12-07": {
+   "pressure": 14.5,
+   "runs": 1,
+   "stories": 459,
+   "lanes": {}
+  },
+  "2026-12-08": {
+   "pressure": 19.4,
+   "runs": 1,
+   "stories": 441,
+   "lanes": {}
+  },
+  "2026-12-09": {
+   "pressure": 21.1,
+   "runs": 1,
+   "stories": 438,
+   "lanes": {}
+  },
+  "2026-12-10": {
+   "pressure": 19.1,
+   "runs": 1,
+   "stories": 454,
+   "lanes": {}
+  },
+  "2026-12-11": {
+   "pressure": 22.0,
+   "runs": 1,
+   "stories": 475,
+   "lanes": {}
+  },
+  "2026-12-12": {
+   "pressure": 20.7,
+   "runs": 2,
+   "stories": 451,
+   "lanes": {}
+  },
+  "2026-12-13": {
+   "pressure": 13.4,
+   "runs": 1,
+   "stories": 468,
+   "lanes": {}
+  },
+  "2026-12-14": {
+   "pressure": 16.25,
+   "runs": 4,
+   "stories": 461,
+   "lanes": {}
+  },
+  "2026-12-15": {
+   "pressure": 19.0,
+   "runs": 1,
+   "stories": 473,
+   "lanes": {}
+  },
+  "2026-12-16": {
+   "pressure": 19.4,
+   "runs": 2,
+   "stories": 494,
+   "lanes": {}
+  }
+ },
+ "note": "Pressure begins 2026-11-10; g4 does not exist before that date. Days with several runs are averaged; weekly value is the mean of days present (partial weeks marked in days_present)."
+}

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CASS v5.7.0 — Seven-tab board</title>
+<title>CASS v5.8.0 — Seven-tab board</title>
 <style>
 :root{
 --bg:#0e1420; --panel:#151d2b; --line:#2c3a52; --ink:#e6ecf5; --dim:#8fa1bb;
@@ -430,7 +430,7 @@ table.rlm tr.unclaimed td.inst{color:var(--hot);letter-spacing:.05em}
 <div class="wrap">
 <header class="mast">
  <div class="row"><div class="mark">CASS</div>
-  <div class="right">Vol. 5 · seven-tab board<br><b>v5.7.0</b> · as of <span id="asof">–</span></div></div>
+  <div class="right">Vol. 5 · seven-tab board<br><b>v5.8.0</b> · as of <span id="asof">–</span></div></div>
  <div class="exp">Corruption <span class="amp">&amp;</span> Authoritarian Stability Score</div>
  <div class="rule"></div>
 </header>
@@ -1267,6 +1267,14 @@ TH.forEach(k=>{const cells=D.months.map(m=>(D.byt[m]||{})[k]||0);const all=D.the
     <svg id="lmChart" viewBox="0 0 1100 640" style="width:100%;height:auto;display:block"></svg>
     <div id="lmTip" style="position:fixed;pointer-events:none;background:#0b111c;border:1px solid var(--line);border-radius:6px;padding:7px 9px;font:500 11.5px/1.45 ui-sans-serif;opacity:0;z-index:50;box-shadow:0 6px 22px rgba(0,0,0,.45)"></div>
   </div>
+  <div id="lmPressWrap" style="margin-top:14px;border-top:1px solid var(--line);padding-top:8px">
+    <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font:600 11px/1.4 ui-sans-serif;color:var(--dim);margin:0 2px 2px">
+      <span>WIRE-SWEEP PRESSURE &nbsp;·&nbsp; sum of the 8 gauge shares, weekly mean &nbsp;·&nbsp; g4 from 10 Nov</span>
+      <span id="lmPressVal" style="color:var(--ink);font-variant-numeric:tabular-nums"></span>
+      <span style="font-weight:500;opacity:.75">Same week axis as the lane map above — the two shapes are meant to be read together. Sweep pressure is the WORLD (story intake); the lane map is OUR WRITING.</span>
+    </div>
+    <svg id="lmPress" viewBox="0 0 1100 190" style="width:100%;height:auto;display:block"></svg>
+  </div>
   <div id="lmRace" style="position:relative;height:196px;margin-top:8px"></div>
   <div id="lmLegend" style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font:500 11px/1.4 ui-sans-serif"></div>
   <div class="note" id="lmNote"></div>
@@ -1385,6 +1393,57 @@ function drawChart(){
   LM.geom={x:x,ML:ML,pw:pw,n:n};
   applyScrub();
 }
+function drawPressure(){
+  var svg=document.getElementById("lmPress"); if(!svg||!LM.data) return;
+  svg.innerHTML="";
+  var D=LM.data, P=LM.press; if(!P) return;
+  var W=1100,H=190,ML=54,MR=16,MT=14,MB=30, pw=W-ML-MR, ph=H-MT-MB, n=D.weeks.length;
+  var x=function(i){return ML+(n===1?0:(i/(n-1))*pw);};
+  var vals=P.weekly_mean_pressure, present=vals.filter(function(v){return v!==null;});
+  if(!present.length) return;
+  var lo=Math.floor(Math.min.apply(null,present))-1, hi=Math.ceil(Math.max.apply(null,present))+1;
+  var y=function(v){return MT+ph-((v-lo)/(hi-lo))*ph;};
+  [lo,(lo+hi)/2,hi].forEach(function(t){
+    var l=document.createElementNS(SVGNS,"line");
+    l.setAttribute("x1",ML);l.setAttribute("x2",W-MR);l.setAttribute("y1",y(t));l.setAttribute("y2",y(t));
+    l.setAttribute("stroke","rgba(255,255,255,.09)");svg.appendChild(l);
+    var tx=document.createElementNS(SVGNS,"text");tx.setAttribute("x",ML-6);tx.setAttribute("y",y(t)+3.5);
+    tx.setAttribute("text-anchor","end");tx.setAttribute("font-size","10");tx.setAttribute("fill","#7e8fa8");
+    tx.textContent=(Math.round(t*10)/10);svg.appendChild(tx);
+  });
+  // segments: break where a week is null
+  var seg=[],cur=[];
+  for(var i=0;i<n;i++){ if(vals[i]===null){ if(cur.length>1)seg.push(cur); cur=[]; } else cur.push(i); }
+  if(cur.length>1)seg.push(cur); else if(cur.length===1)seg.push(cur);
+  seg.forEach(function(s){
+    var d="M"+s.map(function(i){return x(i).toFixed(1)+" "+y(vals[i]).toFixed(1);}).join(" L");
+    var p=document.createElementNS(SVGNS,"path");
+    p.setAttribute("d",d);p.setAttribute("fill","none");p.setAttribute("stroke","#d9a441");p.setAttribute("stroke-width","2");
+    p.setAttribute("stroke-linejoin","round");svg.appendChild(p);
+  });
+  vals.forEach(function(v,i){
+    if(v===null) return;
+    var c=document.createElementNS(SVGNS,"circle");
+    c.setAttribute("cx",x(i));c.setAttribute("cy",y(v));c.setAttribute("r",P.days_present[i]<7?3:4.5);
+    c.setAttribute("fill",P.days_present[i]<7?"#0b111c":"#d9a441");c.setAttribute("stroke","#d9a441");c.setAttribute("stroke-width","1.6");
+    var ttl=document.createElementNS(SVGNS,"title");
+    ttl.textContent="week of "+D.weeks[i]+": "+v+" ("+P.days_present[i]+" day"+(P.days_present[i]===1?"":"s")+") ";
+    c.appendChild(ttl);svg.appendChild(c);
+    if(P.days_present[i]<7){
+      var n2=document.createElementNS(SVGNS,"text");
+      n2.setAttribute("x",x(i));n2.setAttribute("y",y(v)-11);n2.setAttribute("text-anchor","middle");
+      n2.setAttribute("font-size","9.5");n2.setAttribute("fill","#7e8fa8");n2.textContent=P.days_present[i]+"d";svg.appendChild(n2);
+    }
+  });
+  var lab=document.createElementNS(SVGNS,"text");
+  lab.setAttribute("x",W-MR);lab.setAttribute("y",H-8);lab.setAttribute("text-anchor","end");
+  lab.setAttribute("font-size","10");lab.setAttribute("fill","#7e8fa8");
+  lab.textContent="mean of days present; hollow dot = partial week (n<7)";svg.appendChild(lab);
+  var head=document.createElementNS(SVGNS,"line");
+  head.setAttribute("id","lmPressHead");head.setAttribute("y1",MT);head.setAttribute("y2",H-MB);
+  head.setAttribute("stroke","#e6ecf5");head.setAttribute("stroke-width","1.5");head.setAttribute("opacity","0");
+  svg.appendChild(head);
+}
 function toggle(l){LM.sel=(LM.sel===l?null:l);drawChart();drawLegend();}
 function applyScrub(){
   if(!LM.data) return;
@@ -1396,6 +1455,12 @@ function applyScrub(){
   var ph=document.getElementById("lmPlayhead");
   if(ph){ if(LM.cur>=n-1) ph.setAttribute("opacity","0");
     else { ph.setAttribute("x1",xr);ph.setAttribute("x2",xr);ph.setAttribute("opacity","1"); } }
+  var ph3=document.getElementById("lmPressHead");
+  if(ph3){ if(LM.cur>=n-1) ph3.setAttribute("opacity","0");
+    else { ph3.setAttribute("x1",xr);ph3.setAttribute("x2",xr);ph3.setAttribute("opacity","1"); } }
+  if(LM.cur>=n-3 && LM.press){ var iC=Math.round(LM.cur); var pv=LM.press.weekly_mean_pressure[iC];
+    var el=document.getElementById("lmPressVal");
+    if(el) el.textContent= (pv===null||pv===undefined)?"—":(""+pv); }
   document.getElementById("lmScrub").value=LM.cur;
   var iC=Math.round(LM.cur);
   var d0=new Date(LM.data.weeks[iC]+"T00:00:00"), d1=new Date(d0.getTime()+6*864e5);
@@ -1477,7 +1542,7 @@ fetch("lane-map.json").then(function(r){return r.json();}).then(function(D){
   LM.data=D;
   LM.palette=["#4f9dd9","#2f8f7a","#c96a4a","#8a7fd0","#c24a6a","#5aa85f","#c9a227","#4a8fa8","#8a6fc0","#d08a4a","#4a6fa8","#7fae4a","#c96f9a","#6a8f7a","#a86a4a","#7a8fd0","#5fa8a0","#b0783a","#9a7a5a","#5f8fb8","#8fae6a","#a86f9a","#6f9f9f","#9b8f4a"];
   document.getElementById("lmLead").textContent=D.meta.n.toLocaleString()+" dated objects, "+D.weeks.length+" weeks, "+D.lanes.length+" lanes ("+D.meta.spec+").";
-  document.getElementById("lmNote").innerHTML="<b>What this measures:</b> our dated writing, not the world and not the feed. Week size ranges from "+Math.min.apply(null,D.totals)+" to "+Math.max.apply(null,D.totals)+" objects, which is why the default is share. Lanes are assigned by a keyword pass (spec "+D.meta.spec+", <code>/rool-drive/Tools/narrative-lane-map/lanes.json</code>) — draft, with a few percent boundary error. <b>Facebook captures are in only as their session write-ups</b>: each of the six feed-session observations counts as one object; its 87 per-post units do not, so the feed baseline is not yet a series here (stage 3, when N of sessions is enough).";
+  document.getElementById("lmNote").innerHTML="<b>What this measures:</b> our dated writing, not the world and not the feed. Week size ranges from "+Math.min.apply(null,D.totals)+" to "+Math.max.apply(null,D.totals)+" objects, which is why the default is share. Lanes are assigned by a keyword pass (spec "+D.meta.spec+", <code>/rool-drive/Tools/narrative-lane-map/lanes.json</code>) — draft, with a few percent boundary error. <b>Facebook captures are in only as their session write-ups</b>: each of the six feed-session observations counts as one object; its 87 per-post units do not, so the feed baseline is not yet a series here (stage 3, when N of sessions is enough). <b>The strip beneath the chart is the other measurement:</b> wire-sweep pressure (sum of the 8 gauge shares, mean of days present per week, from 10 Nov when g4 began). It is a <i>story-intake</i> series, i.e. the world — so where the two diverge (weeks of 30 Nov–14 Dec: pressure 17.3 → 18.6 → 18.2, object count 77 → 46 → 12) the news is broadening while our writing thins. The lane map cannot see that on its own; that is what the strip is here for. Partial weeks are marked with their day count and total never implies a trend until all 7 days are in.";
   document.getElementById("lmSeg").addEventListener("click",function(ev){
     var b=ev.target.closest("button"); if(!b) return;
     LM.mode=b.dataset.mode;
@@ -1488,6 +1553,9 @@ fetch("lane-map.json").then(function(r){return r.json();}).then(function(D){
   document.getElementById("lmScrub").oninput=function(e){LM.cur=+e.target.value;applyScrub();};
   LM.cur=D.weeks.length-1;
   drawChart(); drawLegend(); applyScrub();
+  fetch("wire-pressure.json").then(function(r){return r.json();}).then(function(P){
+    LM.press=P; drawPressure(); applyScrub();
+  }).catch(function(e){ console.error("wire-pressure.json",e); });
 }).catch(function(e){
   document.getElementById("lmLead").textContent="Lane map data not loaded (lane-map.json missing from this folder).";
   console.error(e);
@@ -1552,9 +1620,10 @@ fetch("lane-map.json").then(function(r){return r.json();}).then(function(D){
 </div>
 
 <h2>8 · Change log</h2>
-<div class="note" style="margin-top:0">Every build that changed a reading, a claim or a panel’s meaning, newest first — <span class="logcount">40</span> entries. This is the audit trail rather than board content, so it is folded: open it when you want to know what moved and why.</div>
-<details class="fold" id="changelog"><summary><h3 class="subhead" style="margin:0">8.1 · Full change log — <span class="logcount">39</span> entries, newest first</h3><span class="foldcue"></span></summary>
+<div class="note" style="margin-top:0">Every build that changed a reading, a claim or a panel’s meaning, newest first — <span class="logcount">41</span> entries. This is the audit trail rather than board content, so it is folded: open it when you want to know what moved and why.</div>
+<details class="fold" id="changelog"><summary><h3 class="subhead" style="margin:0">8.1 · Full change log — <span class="logcount">41</span> entries, newest first</h3><span class="foldcue"></span></summary>
 <div class="scroll"><table><thead><tr><th style="width:11%">Date</th><th style="width:13%">Version</th><th>What changed</th></tr></thead><tbody>
+<tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-16</td><td style="white-space:nowrap;vertical-align:top"><b>v5.8.0</b></td><td style="vertical-align:top;line-height:1.72"><b>Section 6.1 gains a second axis: wire-sweep pressure under the lane map.</b><br><br><b>What was added.</b> A pressure strip on the same week grid: the weekly mean of the sum of the eight gauge shares (share_pct) from the g4 wire sweeps, starting 10 Nov 2026, when g4 began &mdash; there is no pressure reading before that date and the strip is blank to its left. Days with several runs are averaged; a week&rsquo;s value is the mean of the days present and is drawn hollow where fewer than seven days exist. Source: <code>wire-pressure.json</code>, built by <code>/rool-drive/Tools/lane-pressure-overlay/build.py</code> from the Wire Sweeps archive.<br><br><b>Why.</b> The lane map measures our writing; the strip measures story intake. Read together they show a divergence the lane map alone cannot: weeks of 30 Nov &rarr; 14 Dec read pressure 17.3, 18.6, 18.2 (rising to the highest readings since the sweeps started) while object count fell 77 &rarr; 46 &rarr; 12. The news broadens as our writing thins; the panel now prints that.<br><br><b>No reading moved.</b> No dial, no composite, no leg input; the lane chart, its controls and its data are unchanged. PREVIEW tag stands: the lane taxonomy is still a draft keyword pass.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.7.0</b></td><td style="vertical-align:top;line-height:1.72"><b>A longitudinal narrative map arrives on Tab 6, as a preview, and the lane taxonomy is coded rather than typed.</b><br><br><b>What it is.</b> Section 6.1, <i>Narrative lane map</i>, sits under the wire ledger on the Record tab. Every dated object since 1 September &mdash; <b>1,680 objects across observation, absorption, mget_ledger, prediction, watch and journal, bucketed into 16 weeks</b> &mdash; is assigned one primary lane out of 24 and drawn as a stacked streamgraph of <b>share of that week</b>, with a ranked bar chart beneath it that grows, shrinks and reorders as a playhead scrubs or the animation runs. Controls: share / raw count, play / pause, scrubber, per-lane isolate by clicking a band or the legend.<br><br><b>Why share and not count.</b> Week size ranges from 12 to 213 objects, a factor of eighteen; raw counts would mostly draw how much was written. The panel prints that caveat on its face, together with the real limit: this measures <b>our dated writing</b>, not the world and not the feed.<br><br><b>What is counted, and what is not.</b> The six Facebook feed-session observations are in the corpus, but each session counts as <b>one object</b> (its write-up); the per-post units do not enter the map. So the feed baseline is not a series here. <b>Stage 3</b> &mdash; share of what was actually served, overlaid as an independent benchmark &mdash; stays staged until the session count is large enough (suggest N &ge; 20).<br><br><b>The taxonomy is now a file, not a function of a script.</b> Lane definitions live in <code>/rool-drive/Tools/narrative-lane-map/lanes.json</code> (v1.0, 23 regex lanes plus <i>other</i>), with the classification rule written out: the lane with the most case-insensitive regex hits over that collection's text fields <b>wins</b>; ties go to the earlier lane in the list; no hit is <i>other</i>. <code>build_lanes.py</code> reads that file and writes both the preview JSON and <code>lane-map.json</code> in this folder; nothing else defines a lane. A rebuild from the spec gives 1,680 objects, 59 <i>other</i> (3.5%), against 67 in the earlier draft pass &mdash; the exact tie rule is why the two differ.<br><br><b>Version drift fixed.</b> The page title and the masthead still read <b>v5.4.0</b> while the footer and the change log read v5.6.0 (2.6 relief panel). Both now read v5.7.0 with the footer and this entry.<br><br><b>No reading moved.</b> M, G, E and T are untouched; the panel carries no dial, no composite and no leg input. It is labelled PREVIEW because the lane taxonomy is a draft keyword pass, not a hand-curated coding.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.6.0</b></td><td style="vertical-align:top;line-height:1.72"><b>A new section 2.6 asks who can absorb what the legs measure, and refuses to score it.</b><br><br><b>Why it exists, and why it is not under 2.1.</b> Sections 2.1&ndash;2.5 read <i>scale</i>: the hierarchy from country to event to institution to flow to substrate. Relief is an orthogonal axis &mdash; <b>absorption</b>. Filing it under macro state would have said it was another way of reading the model, when it answers a different question about the same objects. It sits after 2.4 for the same reason 2.4 does: it is generated, cross-cutting, and fans out to the legs rather than belonging to one.<br><br><b>The claim it makes.</b> The eight institutional dials at 2.3 read <b>state</b> &mdash; 0 calm to 100 captured, can this body still produce a decision anyone accepts. Relief is a different property. An institution can read 90 and be the only lever that exists, or read 40 and hold a lever the wrong size. The matrix therefore carries five parameters per institution-pressure pair as <b>text</b>: <i>authority</i> (does it hold the lever at all), <i>throughput</i> (can it process at the rate the pressure arrives), <i>incidence</i> (does the relief reach the households carrying the burden), <i>latency</i>, and <i>ratchet</i> &mdash; the parameter missing from every other panel on this board, because an instrument that shows authority, throughput and incidence without it will rate every expedient as effective.<br><br><b>Two rows have no institution, and that is the finding.</b> Cost of the base, and household debt service: <b>11 pairs hold a lever, 2 pressures have no holder at all</b>. Relief for the largest line in a household budget is split across six bodies &mdash; Congress holds demand-side subsidy, HUD administers vouchers it does not fund, the Fed prices credit without a housing mandate, the GSEs underwrite the term, the courts allocate loss after the fact, and zoning &mdash; the only lever that acts on the <b>stock</b> rather than the flow &mdash; is held by roughly twenty thousand local governments that answer to no national aggregate. None of them answers for the outcome. Pressure with an addressee converts into demand; pressure without one can only express as anti-system vote. The two unclaimed rows are rendered in the critical tone because the absence of a holder is the reading, not a gap to be filled later.<br><br><b>5 of 11 pairs carry a negative ratchet.</b> Using the lever creates new pressure of the same kind. The clean experiment is 2020&ndash;21: the policy rate at 2.96%, the payment share flat near 21.8%, and the price ratio rising 4.66&times; to 5.41&times; &mdash; relief on the flow capitalised straight into the denominator. Term extension is the same mechanism from the household end: a 40-year mortgage cuts the monthly by about a tenth and adds a decade of interest. Relief by term is debt-service deferral wearing a relief costume.<br><br><b>Six monitors, split, each with the counterexample attached.</b> From the 14-case register &mdash; 7 fired, 7 controls &mdash; every candidate pressure also appears in the survivals, so a pressure list on its own is worthless. Three are <b>computed</b> (cost-shock breadth, loyalty-demand frequency, generalising act) and three are <b>judgement</b> (successor availability, carrier formation, elite-exemption visibility), and the two kinds are rendered in separate columns because a judgement printed in a panel cell is a hand-set number pretending to be a reading. Each card carries its falsifier <i>and</i> the control-set case that showed it failing to discriminate: 1951 for breadth, 1937 for carrier, 1974 for successor, 2018 Mattis for loyalty demand. That pairing is the point &mdash; a monitor without its counterexample is a horoscope.<br><br><b>What it deliberately does not do.</b> No dial, no composite, no heatmap, no leg input. Five heterogeneous parameters are never pooled into a colour ramp; the composite test that retired the 2.4c dial applies on this face and was not rerun to rescue this panel. <b>No reading moved.</b> M, G, E and T are unchanged.<br><br><b>Six gates:</b> <code>relief.service</code> (row count equals the export), <code>relief.vector</code> (every row carries all five parameters), <code>relief.nocomposite</code> (nothing pooled is exported), <code>relief.unclaimed</code> (every NOBODY pressure is printed &mdash; hiding one would hide the finding), <code>relief.noleg</code> (no forecast card cites the matrix), <code>relief.monitors</code> (card count equals the export). The limits are printed on the panel: seven of fourteen cases Anglo-American, tests drafted knowing the outcomes, zero out-of-sample, 1974 the single restoration case. One row is an aggregate and says so on the page.</td></tr>
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-12-14</td><td style="white-space:nowrap;vertical-align:top"><b>v5.5.0</b></td><td style="vertical-align:top;line-height:1.72"><b>Housing goes onto the M tab as two readings, and neither of them is &ldquo;the affordability number&rdquo;.</b><br><br><b>Why it belongs to M.</b> M is the leg that claims cost arrives in household budgets before it arrives in any statistic. Shelter is the largest line in a household budget, so a cost-of-base panel without it measures fuel and calls it the base. Section <b>2.4d</b> now carries housing, built by <code>build_housing.py</code> from a committed cache of public series.<br><br><b>It is published as two series, not one.</b> A single national &ldquo;house price over income&rdquo; number averages two populations that face different prices, and describes neither. The <b>owner</b> series is a <i>payment</i>: annual principal and interest on a median-priced house, 20% down, 30-year fixed at that year&rsquo;s average rate, over median household income. The <b>renter</b> series is median gross rent over median renter household income, from the Census ACS 1-year, with the burden distribution beside it.<br><br><b>What the two readings currently say, and why the panel needs both.</b> The owner payment is <b>29.1%</b> of median household income in 2025 &mdash; up from 21.8% in 2021, and the 28th of 42 complete years, against a 1984 peak of 40.2%. Over the same four years the price-to-income ratio <b>fell</b>, from 5.41&times; to 4.75&times;, which is the 25th of 42. The house got cheaper and the house got dearer at the same time, because the rate moved; a panel carrying only the ratio would have reported improvement every year of the shock. The renter reading is <b>32.8%</b> in 2024, against 33.5% in 2010 and a low of 31.0% in 2019, with <b>55.1%</b> of renter households paying 30% or more of income and <b>31.1%</b> paying half or more. Rental vacancy is 7.6% and rent of primary residence is running 3.0% year on year, down from 5.4% in 2024: the rental side is loosening while the ownership side stays expensive.<br><br><b>The population the price series cannot see is the point of the second panel.</b> Renters are 34.7% of households. They never appear in a sale price, they cannot capture appreciation, and a cost increase has nowhere to be absorbed &mdash; which is why the leg&rsquo;s transmission claim should be tested on them rather than on the national median. The owner panel carries its own blind spot on its face: most owners hold fixed-rate loans priced before 2022, so this is the cost of <i>entering</i>, not the cost of the base for the two thirds already inside it, and that is how a reading this high coexists with quiet politics.<br><br><b>Descriptive, and held to it.</b> No dial, no composite across the two tenures, no leg score: the panel prints that it moves nothing. The composite test that retired the 2.4c dial applies here and was not rerun to rescue this panel. The falsifier and the kill condition are in <code>housing.json</code> and the limits are printed on the panel: national medians, no metro distribution, no supply series, ACS a year behind and missing 2020 by design.<br><br><b>Six gates:</b> <code>housing.service</code> (both big numbers equal the file), <code>housing.series</code> (bar counts equal the exported series lengths), <code>housing.read</code> (both read lines carry a dated year and a percentage), <code>housing.nodial</code> (the panel says it carries no dial and moves no leg), <code>housing.split</code> (no composite is exported across the tenures), <code>housing.noleg</code> (no forecast card cites either series). <b>No other reading moved.</b></td></tr>
@@ -1604,7 +1673,7 @@ fetch("lane-map.json").then(function(r){return r.json();}).then(function(D){
 <tr class="z12"><td class="num" style="white-space:nowrap;vertical-align:top;color:var(--mut)">2026-11-05</td><td style="white-space:nowrap;vertical-align:top"><b>v3.99-preview</b></td><td style="vertical-align:top;line-height:1.72"><b>Restructure preview stood up on staging.</b> Standalone data-driven page reading the same data.json the live board does, so every figure except the accumulation flow panel is current. Prod untouched. En route the deploy exposed a stripped-exporter bug: deploy-cass.sh’s exporter emits no mget and no generated keys, so the shape guard refused the push rather than ship a data.json with no model block. Carry list extended.</td></tr>
 </tbody></table></div>
 </details>
-<div class="note" style="margin-top:14px"><span class="ftver">v5.7.0</span> — release build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
+<div class="note" style="margin-top:14px"><span class="ftver">v5.8.0</span> — release build. The version in this footer appears in the entry above, which is the only way a reader can tell which build they are looking at.</div>
 <h2 id="0">9 · What we learned from the old model — the belief ledger</h2>
 <div class="note" style="margin-top:0">The full record, kept at the foot of the page rather than the head of it. The plain-language summary sits in the intro; this is the evidence behind it: seven v1 claims, the test that moved each, and what the board says now. Nothing here is smoothed — where a claim died, the death is dated.</div>
 <details class="dr" id="beliefledger">

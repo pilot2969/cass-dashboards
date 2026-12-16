@@ -1,5 +1,11 @@
 # Changelog
 
+### v5.8.0 — 6.1 gains a second axis: wire-sweep pressure under the lane map (staging only, awaiting approval)
+- **What was added.** A pressure strip on the same week grid as the lane map: weekly mean of the sum of the eight gauge shares (`share_pct`) from g4 wire sweeps, starting **10 Nov 2026** when g4 began — blank to the left of that date because no pressure reading exists. Days with several runs are averaged; a week is the mean of days present and is drawn hollow where fewer than 7 days exist.
+- **Source.** `wire-pressure.json`, built by `/rool-drive/Tools/lane-pressure-overlay/build.py` from `/rool-drive/Master Thesis/Wire Sweeps/`.
+- **Why.** The lane map measures *our writing*; the strip measures *story intake*. The divergence is the point: weeks of 30 Nov → 14 Dec read pressure 17.3, 18.6, 18.2 (the highest sustained readings since the sweeps began) while lane-map object count fell 77 → 46 → 12.
+- **No reading moved.** No dial, no composite, no leg input. Lane chart, controls and data unchanged. PREVIEW tag stands.
+
 ### v5.7.0 — a longitudinal narrative map arrives on Tab 6 (preview), and the lane taxonomy is coded rather than typed
 - **What it is.** Section 6.1, *Narrative lane map*, sits under the wire ledger on the Record tab: every dated object since 1 September — **1,680 objects across observation, absorption, mget_ledger, prediction, watch and journal, 16 weekly buckets** — assigned one primary lane of 24, drawn as a stacked streamgraph of **share of that week**, with a bar-chart race beneath that grows, shrinks and reorders as the animation runs. Share / raw count, play / pause, scrubber, isolate a lane by clicking it.
 - **Share, not count.** Week size ranges 12–213 (×18); the panel prints that, and prints the real limit: this measures **our dated writing**, not the world and not the feed.
