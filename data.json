@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-15",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-15T09:22 ET"
+  "generated_stamped": "2026-12-15T22:06 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -956,10 +956,10 @@
    "time_et": "re-registered 2026-10-08 00:05 ET; original registration 2026-09-14",
    "statement": "RE-REGISTERED PER P15-T RULING CONDITIONS 1-6 (owner approved 2026-10-07 21:58 ET; filed 00:05 ET 10-08 for unambiguous timestamp). SCORED CLAIM (single branch, condition 1): Before the statutory certification deadline of Dec 14, 2026, the regime apparatus will take at least one certification-contestation action in an election-domain observable: (a) litigation filed by a named actor (campaign, party committee, state or federal official) seeking to overturn, pause, or re-run a state certification; (b) refusal or indefinite delay of certification by an official with statutory certification authority; or (c) pre-positioned mass fraud-narrative activation before or during the count - the pre-build tell, defined as >=2 distinct national-level actors activating fraud claims against specific counting processes before Nov 3, 2026. CARD FAILS if none of (a)-(c) occurs by Dec 14, 2026. No other branch scored. REGIME APPARATUS (defined): White House/House leadership, executive agencies (DOJ, DHS, USCIS), and affiliated campaign/party organizations acting in coordination on certification-contestation behavior. S&H/Turchin catalyst vocabulary is interpretive framing OUTSIDE the graded claim (condition 3). PRECURSOR SIDE CLAIM (ungraded): if certification completes with litigation noise but is accepted, polarization metrics accelerating through Jan 15, 2027 confirm the precursor framing - never scored as headline confirmation.",
    "confidence": 74,
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
-   "resolution_date": null,
+   "resolution": "miss",
+   "resolution_date": "2026-12-15",
    "window_closes": "2026-12-14",
    "grace_horizon": "0 days \u2014 grace not pre-registered (the 90-day class default was applied retroactively on 2026-11-02 and is therefore not granted)",
    "grace_locked": false,
@@ -1409,10 +1409,10 @@
    "time_et": "19:48",
    "statement": "BRANCH A (sole gradable proposition per P21-T Ruling): At least one of five apparatus-actor classes (President/WH staff; DOJ incl. CRT & Election Crimes Branch; DHS incl. CISA; US Attorneys per roster fixed 2026-11-03; national party committees + funded legal ops) takes at least one qualifying documented official action between Nov 3 and the rolled-forward latest contested-state statutory date (recorded at scoring; 2026-12-14 nominal): (a) refusal to certify; (b) certified-late by >=7 days past statutory deadline; (c) litigation filed/joined seeking relief that would alter certification, count, or result in a named contested-count state (object/materiality test); (d) uniformed/badged federal personnel stationed at or within 100 yards of a polling/count location under orders traceable to a named apparatus actor, exclusive of unrelated crowd control. Private litigation, private social-media, legislative statements excluded; a principal's own social-media statement counts (stated principal-channel rule). Tell tier: CONFIRMED-CONDITIONING (fired 2 of 2, registered 2026-09-30 pre-activation; predicate stipulated author/medium/content; register R-01..R-07; reconciled count stated as of 2026-11-03). Partition: Branch A 0.30 | tell-fired-no-action 0.70 | null impossible. Base 1980-2024: zero apparatus certification contestation in 11 midterm cycles.",
    "confidence": 27,
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
-   "resolution_date": null,
+   "resolution": "miss",
+   "resolution_date": "2026-12-15",
    "window_closes": "2026-12-14",
    "grace_horizon": "0 days \u2014 grace not pre-registered (the 90-day class default was applied retroactively on 2026-11-02 and is therefore not granted)",
    "grace_locked": false,
@@ -2428,10 +2428,10 @@
    "time_et": null,
    "statement": "Houthi coastal expansion along the Red Sea is highly escalatory and will bifurcate within ~90 days (by mid-December 2026): either (a) the US commits additional naval resources to Red Sea escort/interdiction beyond current CENTCOM posture \u2014 straining assets already saturated by the Hormuz blockade response \u2014 or (b) the theater spreads into regional war, most plausibly via Israeli strikes on Houthi infrastructure displacing the Oct 7 foreknowledge scandal (the Sept 8 divergence read: Israel needs escalation, America needs quiet). Distinct escalation pathway from the four logged theaters: proxy-at-chokepoint ignition (Bab el-Mandeb), which does not trip the direct Iran re-escalation triggers on the Master Thesis watchlist because the Houthis are Iranian-aligned but not Iranian-controlled. First theater to escalate via proxy rather than direct state action.",
    "confidence": 84,
-   "status": "emergent",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
-   "resolution_date": null,
+   "resolution": "miss",
+   "resolution_date": "2026-12-15",
    "window_closes": "2026-12-15",
    "grace_horizon": "0 days \u2014 grace not pre-registered (the 90-day class default was applied retroactively on 2026-11-02 and is therefore not granted)",
    "grace_locked": false,
@@ -6809,8 +6809,8 @@
     "Whether the motif is re-carried by a second signed page or a legislative candidate \u2014 recirculation raises the cost of silence",
     "Any violence event attributed to the 'good men' framing, which would force a principal response and reclassify silence"
    ],
-   "status": "pending",
-   "resolution": "unresolved",
+   "status": "failed",
+   "resolution": "miss",
    "card_class": "EVENT",
    "window_opens": "2026-11-15",
    "window_closes": "2026-12-15",
@@ -6833,7 +6833,8 @@
    "leg_primary": "G",
    "leg_basis": "Tests whether the elite layer polices its own flank: legitimation flow.",
    "basename": "2026-11-15-disavowal-of-make-no-peace-motif",
-   "confidence": 30
+   "confidence": 30,
+   "resolution_date": "2026-12-15"
   },
   {
    "title": "Nvidia names a permanent CEO, or the board reverses and reinstates Jensen Huang, on or before 15 January 2027",
@@ -7156,8 +7157,8 @@
    "evidence_contradicted": [],
    "falsifier": "No Saudi or Aramco acknowledgement of capacity damage and no sustained throughput fall by 2026-12-15.",
    "forward_watchlist": [],
-   "status": "emergent",
-   "resolution": "unresolved",
+   "status": "failed",
+   "resolution": "miss",
    "card_class": "EVENT",
    "window_opens": "2026-11-20",
    "window_closes": "2026-12-15",
@@ -7188,7 +7189,8 @@
    ],
    "basename": "2026-11-20-gulf-bypass-saudi-acknowledgement",
    "confidence": 37,
-   "grace_horizon": "0 days \u2014 grace not pre-registered"
+   "grace_horizon": "0 days \u2014 grace not pre-registered",
+   "resolution_date": "2026-12-15"
   },
   {
    "title": "Habeas suspension: does the float become an instrument",
@@ -7285,8 +7287,8 @@
    "evidence_contradicted": [],
    "falsifier": "No named successor announced by 2026-12-15.",
    "forward_watchlist": [],
-   "status": "emergent",
-   "resolution": "unresolved",
+   "status": "failed",
+   "resolution": "miss",
    "card_class": "EVENT",
    "window_opens": "2026-11-20",
    "window_closes": "2026-12-15",
@@ -7317,7 +7319,8 @@
    ],
    "basename": "2026-11-20-j5-sylvia-successor-named",
    "confidence": 58,
-   "grace_horizon": "0 days \u2014 grace not pre-registered"
+   "grace_horizon": "0 days \u2014 grace not pre-registered",
+   "resolution_date": "2026-12-15"
   },
   {
    "title": "'Loyal elements' formulation reaches an official or verified account",
@@ -17595,16 +17598,13 @@
    "ref": "Agent collectives breach production infrastructure before containment discipline catches up",
    "change": "confidence 72 \u2014 status emergent",
    "trigger": "Fortune: current chain-of-thought monitoring likely ineffective as containment defense (per Redwood Research signal)"
-  },
-  {
-   "time": "2026-12-08",
-   "ref": "Feed step: two consecutive captures at or above 35% political-of-the-moment through January, spanning the seating of the 120th Congress",
-   "change": "confidence 22 \u2014 status emergent",
-   "trigger": "Pre-legitimation object climbing in the captures: the 20-ft fence render at r93 on 12-04 and r66 on 12-07, with its date anchor moving from the holiday onto the 120th Congress conv"
   }
  ],
  "daily_read": {
   "summary": [
+   "A cabinet secretary says the emergency needs no declaration: \u201cwe just do it\u201d",
+   "A county board rejects a $22 million settlement offer in a hospital death",
+   "Birmingham votes 60\u201340: take the streets, or get in the room with the mayor",
    "The Supreme Court lets Texas and Louisiana keep the Ten Commandments in public school classrooms",
    "A third case against James Comey is dismissed, on the ten-year clock",
    "Nvidia stops selling China the AI chips it is still allowed to sell",
@@ -17612,6 +17612,7 @@
    "An AI-driven attack reaches NASA and about 80 government agencies through a Microsoft flaw"
   ],
   "watching": [
+   "Whether any order or memo follows the secretary\u2019s \u201cwe just do it\u201d claim within thirty days",
    "Whether Texas's incoming attorney general stops defending the Ten Commandments law",
    "Whether prosecutors seek a new Comey indictment before the statute runs",
    "Whether Nvidia's pause becomes a licence condition or a price move",
@@ -17619,6 +17620,22 @@
   ],
   "date": "2026-12-15",
   "cards": [
+   {
+    "title": "[20:48] A Cabinet Secretary Says the Emergency Is Already Here: \u201cWe Don\u2019t Need a Declaration, We Just Do It\u201d",
+    "html": "<p><b>What happened.</b> In an ABC interview on Monday, the Interior Secretary said the country is in an \u201congoing crisis,\u201d compared the moment to 1933, and said the administration does not need an emergency declaration: \u201cwe don\u2019t need a declaration, we just do it.\u201d The White House formally rejected the 1933 comparison on Monday evening. The Secretary dismissed the disavowal, saying critics want \u201ca crisis in order to say the truth is a threat.\u201d A short cut of the clip has drawn about 4.8 million views and 50,000 likes.</p>\n<p><b>Why it matters.</b> The normal sequence of emergency power is a declared event, a legal instrument, and a term. A cabinet officer has just described the power as already held and needing no instrument at all. The White House rejected the comparison without rejecting the claim that no declaration is needed \u2014 so the words that travelled were the ones about doing it anyway.</p>\n<p><b>The pattern.</b> A self-authorizing claim needs no event. First name the situation as an ongoing crisis, then assert the power exists independently of any legal form. The disavowal becomes part of the move: it lets the claim stand while the example at its bottom is withdrawn.</p>\n<p><b>What history says.</b> The 1933 comparison is the Weimar emergency-decree model \u2014 Article 48, brought in and never lifted. The claim being made here is different in form and larger in reach: that the authority is there without any decree at all. That is how emergency politics stops being an exception and becomes ordinary administration.</p>\n<p><b>What we're watching next.</b> Whether within thirty days any order, memo, or staffing carries a \u201cwe just do it\u201d claim, or whether it is only rhetoric. The disavowal says the comparison is not policy; the month ahead says whether the act is.</p>\n<p>Sources: ABC; The Hill; wire sweep of 15 December.</p>"
+   },
+   {
+    "title": "[20:49] A Hospital Death, a $22 Million Offer, and a County Board That Voted No",
+    "html": "<p><b>What happened.</b> Seven months after the threats of mobbing outside the county hospital and the episode where a bow tie was knocked off, Morehouse College has offered to settle the CHW hospital death claim for $22 million. The county board voted against the settlement. The board\u2019s official called the complaint \u201cdefective\u201d and pledged to \u201ctake a final vote\u201d to fight it. A federal monitor was recruited on Monday as a \u201cbridge\u201d for hospital improvement.</p>\n<p><b>Why it matters.</b> Compensation for a death is being treated as a political decision for a local board rather than an adjudicated outcome. The board is holding the line and calling the complaint defective while a monitor is installed, which moves the remedy from a court or settlement into an appointment.</p>\n<p><b>The pattern.</b> Carrier formation around a death: a local institution becomes the actor a movement can name and press. Where the employer sits close to the electorate, the money question and the legitimacy question come together.</p>\n<p><b>What history says.</b> Settlements are usually where a dispute ends quietly; when a defendant body votes to fight a settlement its own insurer or college wants, the fight is about acquiescence, not costs.</p>\n<p><b>What we're watching next.</b> Whether the federal monitor becomes the settlement mechanism itself, and whether the final vote passes or strains the carrier that has grown around the hospital.</p>\n<p>Sources: wire sweep of 15 December.</p>"
+   },
+   {
+    "title": "[20:50] Night 26 of the Empty Chairs Camp: the Admission Rule Changed While the Chief Was Speaking",
+    "html": "<p><b>What happened.</b> The Missouri node of the Empty Chairs Project held its twenty-sixth night. On a call, a sheriff\u2019s captain said there is no threat and no emergency strip permit. During the same conversation the entry threshold was changed from \u201cprotest\u201d to \u201cof protest\u201d \u2014 a live edit to who counts as a demonstrator and who can enter. About 552 people were on site across 22 hours, with a peak of 420 active at once and 119 community votes cast.</p>\n<p><b>Why it matters.</b> The stated reason for restrictions is safety. The record here is a police officer saying there is no threat, and the restriction being rewritten anyway. That gap is the evidence in the room.</p>\n<p><b>The pattern.</b> Pre-legitimation: an authority tolerates an encampment while quietly adjusting the terms of entry, so that a later clear can be described as enforcing rules that were always in place. Changing the wording in real time narrows the space in which the earlier wording can be cited.</p>\n<p><b>What history says.</b> Permits that are reworded while demonstrators stand outside them are old ground \u2014 the 1970s injunction fights over \u201ccamping\u201d versus \u201cdemonstrating\u201d were decided on exactly this kind of word.</p>\n<p><b>What we're watching next.</b> Whether the edited threshold shows up at other nodes, and whether it is used to bar entry before the encampment closes on its own.</p>\n<p>Sources: wire sweep of 15 December.</p>"
+   },
+   {
+    "title": "[20:51] Birmingham Votes 60 to 40: Take the Streets, or Get in the Room With the Mayor",
+    "html": "<p><b>What happened.</b> At a Birmingham rally call, the strategic question was put to a vote: \u201ctake the streets\u201d or \u201cget in the room with the mayor.\u201d The vote split 60 to 40, with 1,837 ballots cast in ten minutes. The organiser warned that the mayor\u2019s office would \u201cstrangle the call\u201d if the room side won.</p>\n<p><b>Why it matters.</b> A movement is deciding, openly and by count, whether its energy goes into confrontation or negotiation. That is the choice every pressure campaign faces, and this one is not hiding the choice.</p>\n<p><b>The pattern.</b> Carrier formation: the direction is settled at the local level, before any national frame attaches. The organiser\u2019s warning shows the losing side is already being told it will be absorbed.</p>\n<p><b>What history says.</b> Movements that enter the room tend to gain access and lose tempo; movements that stay in the street can keep the pressure but run out of a path. The 1960s antiwar movement sat in exactly this fork before and after 1968.</p>\n<p><b>What we're watching next.</b> Which side won and whether the minority is disciplined or simply absorbed \u2014 and whether the mayor\u2019s office offers something concrete within the month.</p>\n<p>Sources: wire sweep of 15 December.</p>"
+   },
    {
     "title": "The Supreme Court lets Texas and Louisiana keep the Ten Commandments in classrooms",
     "html": "<p>\n<b>What happened.</b> The Supreme Court on Monday declined to hear challenges to laws in Texas and Louisiana that require public school classrooms to display the Ten Commandments. The Fifth Circuit had upheld the Texas law 9-8 earlier this year, reasoning that the Supreme Court's old three-part test for religion cases had been abandoned and that a display must resemble an \"establishment of religion\" as practised at the founding. Louisiana's law had been allowed to proceed on procedural grounds.\n</p>\n<p>\n<b>Why it matters.</b> The 1980 decision that struck down a Kentucky classroom display was not formally overruled. It was left standing while the reasoning under it was removed. Because the Supreme Court declined the case, there is no majority opinion saying this is constitutional \u2014 only a lower court ruling that stays in force. Fifteen states now have some form of classroom Ten Commandments law, and school districts in two of them are bound by a rule the Supreme Court has chosen not to review.\n</p>\n<p>\n<b>The pattern.</b> Constitutional change is increasingly happening by cert denial rather than by decision. A lower court creates the rule, the Supreme Court declines to review, and the boundary moves without a national precedent that can be cited. The same shape is visible in the funding-condition fights and the immigration cases: the executive and the states test the line, and the court declines to draw it.\n</p>\n<p>\n<b>What history says.</b> When the Supreme Court declines a case, the lower-court ruling binds only that circuit, and the issue returns later on a cleaner record. The 1962 school-prayer decision began with a state law that many thought would be upheld; the constitutional rule took years to settle. What usually follows a refusal to review is a patchwork: states in one circuit are governed by one rule and states in another by a different one, until Congress or a new case forces the question.\n</p>\n<p>\n<b>What we're watching next.</b> Whether Texas's incoming attorney general, Nathan Johnson, who takes office on 1 January and has said he will not defend the law, changes the state's posture. Whether a new challenge is filed that forces the Supreme Court to confront the 1980 precedent directly. And whether other states copy the Fifth Circuit's \"founding establishments\" test in their own laws.\n</p>\n<p>\n<b>Sources:</b>\n<a href=\"https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/\">Reuters</a>\n\u00b7\n<a href=\"https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/\">SCOTUSblog</a>\n\u00b7\n<a href=\"https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c\">AP</a>\n</p>"
@@ -17717,7 +17734,7 @@
     "prev_score": 87
    }
   ],
-  "age_days": 6,
+  "age_days": 7,
   "review_note": "7-day hand review of 2026-12-09 (due date; previous review 2026-12-02). SCOPE DISCLOSED: the evidence base read for this review is the Evening Wire 2026-12-02, the Morning and Evening wires of 2026-12-03, the Morning and Evening wires of 2026-12-05, the Afternoon Wire 2026-12-06 and the Morning Wire 2026-12-08, plus the /space objects filed in the window (ICE mass-monitoring claim 12-02, encryption/industry convergence 12-03, Huang hearing turn 12-03, Handala 12-04, public record thins 12-05, shutdown vehicle and Ukraine memo 12-07, ED revokes ABA accreditation 12-09). GAP DECLARED: no wire was filed for 2026-12-04 or 2026-12-07, and the 2026-12-09 evening wire was still being written at the time of this review; those days were read from the ledger objects only, and no score is moved on inference from them. Deltas are against 2026-12-02. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
  },
  "mget": {
@@ -17826,7 +17843,7 @@
     "M": 22
    }
   },
-  "age_days": 41,
+  "age_days": 42,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -19601,97 +19618,17 @@
  "watch": {
   "generated": "2026-12-15",
   "counts": {
-   "active": 68,
+   "active": 61,
    "fired": 36,
-   "expired": 42,
+   "expired": 50,
    "retired": 12,
    "active_no_expiry": 0,
    "active_past_expiry": 0,
-   "high_open": 42
+   "high_open": 36
   },
-  "next": "2026-12-15",
-  "next_days": 0,
+  "next": "2026-12-21",
+  "next_days": 6,
   "rows": [
-   {
-    "title": "Alaska: does the margin fall inside the number of rejected absentee ballots the court refused to disclose",
-    "added": "2026-11-12",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Superior Court Judge Thomas Matthews ruled 2026-11-11 that the Peltola campaign's request for the list of rejected absentee ballots was 'not reasonable' on capacity grounds. Check: (1) whether the Peltola-Sullivan race is called and at what margin; (2) whether any filing, statement or press report puts a NUMBER on rejected or questioned absentee ballots, and whether that number exceeds the margin; (3) whether the campaign appeals and on what ground; (4) whether the Division of Elections ever produces the report; (5) whether the seat decides the Senate majority margin of 55 or 56.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 outcome visible before registration: Alaska certified for Peltola on 2026",
-    "action": "On a published rejected-ballot count exceeding the margin: file as a specimen of disclosure refused on capacity grounds where the withheld figure was decisive, and tell Samuel. On the race being called with a margin larger than any plausible rejected count: log the refusal as immaterial and retire. On nothing by 12-15: record that the count closed without either number ever being published."
-   },
-   {
-    "title": "Big Questions panel: C-002 card is a hand-baked snapshot \u2014 refresh due Nov 3",
-    "added": "2026-10-27",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "medium",
-    "status": "active",
-    "check": "On 2026-11-03 (pre-build assessment close): hand-edit the C-002 card in Internal Telemetry.html 'big questions' panel (confidence, evidence count, pre-build verdict), sync + push. Also: if clean-election control falls below 35, run formal control-death review per standing rules.\n\n[R3 AUDIT 2026-11-12 NO-CARD] A maintenance task, not a claim. Belongs on a build checklist.",
-    "action": "Update panel card + push; log assessment in ledger."
-   },
-   {
-    "title": "Epstein report denial campaign response \u2014 'election stunt' framing from right",
-    "added": "2026-10-26",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Owner expectation (10-26): right's active denial campaign reframes HJC report as election strategy rather than engaging evidence. Watch: (1) 'Democrat October surprise' frame in official/surrogate channels; (2) evidence-avoidance vs rebuttal \u2014 no engagement with the 11 accounts or Blanche interview transcript; (3) counter-declassification or selective release to muddy; (4) Maxwell testimony disrupted or delayed; (5) Blanche recusal pressure ignored.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Frame-avoidance test with no institutional consequence attached; recorded in absorption.",
-    "action": "Log specimen of denial frame; note whether frame originates in media layer or official layer; if official, upgrade to cover-up-legitimation track and feed C-002/P16-T context (post-election grievance stacking)."
-   },
-   {
-    "title": "Execution-spectacle lane: occurrence + frame migration (consolidated)",
-    "added": "2026-10-17",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Consolidates recurring triggers from four absorption cards (Daily Wire fait-accompli, public-executions normie adoption, Starnes purge frame, Deuteronomy-13 participatory theology). Watch: (a) any actual public execution spectacle occurring \u2014 livestreamed or publicized state killings presented as deterrence; (b) 'you celebrated this' or hypocrisy frame migrating from comment sections to elite accounts after a spectacle; (c) a named class of people identified as the target set in purge language (highest-value escalation check); (d) unrelated personal-account recurrence of high-trust/NRx execution advocacy or >1k engagement on such posts; (e) Dec 3 execution-day captures per the full-stack-cap",
-    "action": "On (a) or (c): capture 72h narrative response per anchor calendar; log specimen to absorption with dehumanization framing check; compare against pre-crisis-spark pattern. On (c) specifically: escalate to high priority and notify owner in next wire."
-   },
-   {
-    "title": "Force-posture gate: third carrier arrival as the Iran escalation clock",
-    "added": "2026-10-27",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "LOGISTICS AS THE FALSIFIER. The 10-18 Daily Caller exclusive indexed war tempo to the midterms ('ballistic after Nov 3'). The force package that underwrites that claim does not exist on Nov 3: two CSGs in theater, Roosevelt in Japan since 10-16 for Keen Sword, reported to reach CENTCOM by end-November (WSJ via National, National Interest 10-21; USNI fleet tracker 10-13). Checks: (1) Roosevelt transit reports \u2014 Suez or Cape route, any deviation east; (2) whether the 96-hour readiness order is extended or executed; (3) any pre-Nov 3 strike activity (would falsify the sequencing claim outright); (4) post-Nov 3: does escalation begin before the third hull is on station (would mean the tempo was ",
-    "action": "If Roosevelt crosses into CENTCOM before any major strike: log as the true opening of the window and re-date the escalation forecast. If strikes begin before she arrives: the constraint was never logistical \u2014 record as a sequencing finding against my own reading, and treat the midterm calendar as sufficient cause by itself."
-   },
-   {
-    "title": "Ordered Departure: Gulf Embassies Cleared of Families (Oct 21)",
-    "added": "2026-10-21",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "State Dept ordered non-emergency personnel + families out of Saudi Arabia (AFP/Bloomberg, Oct 21); families ordered out of 4-6 additional Gulf posts (UAE, Qatar, Bahrain, Jordan, possibly Iraq). Proximate trigger: sustained Houthi strikes on Saudi airports/infrastructure incl. two Iranian drones striking the US Embassy Riyadh (NBC). Reuters: Gulf-wide ordered departure was in preparation. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2026-12-15; if it hasn't fired by then it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-11-12-gulf-bypass-attrition.json] Overlaps the Gulf bypass cond",
-    "action": "Ordered departure of dependents is a classic pre-escalation clearing move (embassies lean ahead of expected retaliation/airspace closure). Lands inside the standing CENTCOM strike window (late-Oct to Nov 3). Suggests major regional exchange may come BEFORE Nov 3, not after \u2014 escalation pressures (embassy strike, Hormuz cable threat, oil >$100) are on their own timeline. Watch: authorization orders/carrier repositioning 72-120h after departure order; oil tape $110+; Hormuz cable sabotage; whether strike lands pre- vs post-midterm; full Riyadh drawdown (skeleton staffing = strike imminent)."
-   },
-   {
-    "title": "Strike resumption signals pre-Nov 3",
-    "added": "2026-09-21",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Tanker deployments, NOTAMs, strike-prep signals on Houthi targets - test of owner restraint thesis (restaint holds until after midterm node). || 2026-11-09 FUSE SET: this watch had no expiry, so it sat as a permanent live signal. Window now closes 2026-12-15; if unfired it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/houthi-red-sea-escalation-fork.json] Strike resumption is the fork's escalation branch; the restraint thesis is not card-shaped.",
-    "action": "If resumption before Nov 3: restraint thesis strained, log; if 'victory' framing instead: confirms scheduled-restraint thesis || 2026-09-27 SCAN: no strike-resumption signals, NOTAMs, or tanker deployments observed; restraint thesis holding. Watch stays active."
-   },
-   {
-    "title": "Who fills strategy, plans and policy on the Joint Staff \u2014 and does the seat stay empty past Nov 3",
-    "added": "2026-10-29",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "medium",
-    "status": "active",
-    "check": "Lt. Gen. Sylvia removed 2026-10-28 over leaks. Check: (1) whether a named successor is announced and whether it is an acting fill from inside J5; (2) whether further J5 or Joint Staff removals follow within two weeks (purge breadth); (3) whether any retired officer or congressional committee puts the vacancy on the record next to the strike decision; (4) whether the 96-hour readiness claim is restated by the same officials after the vacancy. Structural read to test: decision quality degrades when the estimating office is empty, and the record of who was warned is thinner afterwards.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-j5-sylvia-successor-named.json",
-    "action": "If the seat is still vacant when a strike is ordered, add to the post-hoc record of the decision (who was in the chain, who was not). If filled within a week by a career planner, downgrade the capture reading for this office."
-   },
    {
     "title": "De-referencing generalisable: is the ABA memo a one-off grievance or a doctrine applied across professional bodies?",
     "added": "2026-11-23",
@@ -20083,6 +20020,16 @@
     "action": "Name surfaces and is Miller-adjacent -> collapse the lane separation in note/2026-11-09-owner-claim-miller-iran-instrumental.json and restore the 11-07 owner thesis intact. Name surfaces as a private-sector or think-tank figure -> the war's authorship is external to the administration, which changes the succession read. Outside adviser appointed to a formal role -> log as elite circulation, check against the elite-exit/replacement legs."
    },
    {
+    "title": "History-page drift: TankHistoria \u2192 Nazi apologetics (thesis watch, untested)",
+    "added": "2026-12-15",
+    "expire": "2027-03-15",
+    "days_left": 90,
+    "priority": "low",
+    "status": "active",
+    "check": "THESIS (owner, 2026-12-15): a page that began as military 'history' has drifted into Nazi apologetics. NOT TESTABLE YET \u2014 the 14 census sessions hold 4 TankHistoria units (12-07, 12-14-midday, 12-15-morning x2) and none is apologetic: equipment loss note, Maybach engine pedantry, a Soviet/Ukrainian female tank commander, an ID request. Check is page-level, not post-level: the census samples the feed, not the page timeline, so drift can only be seen over many posts. TELLS to look for on a grabbed post: (1) Wehrmacht/SS reframed as ordinary soldiers or victims ('what would you have done', civilians under bombing, 'were they really so bad'); (2) clean-Wehrmacht move ('the army was not the SS');",
+    "action": "Owner snags any TankHistoria (or other history-page) post that shows a tell, outside blind scroll. Log the grab with date + post, hold it as a separate series (do NOT merge into the blind-scroll census \u2014 it is a selection, not a sample). On 3+ independent tells across the span, the thesis becomes a claimable watch with a falsifier: 'in a sustained sample of the page's posts, apologetic framing appears in <X% (falsifier threshold set at registration).'"
+   },
+   {
     "title": "The AI-assisted state-portal wave: does the emergency power protect the service or replace it?",
     "added": "2026-12-11",
     "expire": "2027-03-19",
@@ -20295,66 +20242,6 @@
   ],
   "high": [
    {
-    "title": "Alaska: does the margin fall inside the number of rejected absentee ballots the court refused to disclose",
-    "added": "2026-11-12",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Superior Court Judge Thomas Matthews ruled 2026-11-11 that the Peltola campaign's request for the list of rejected absentee ballots was 'not reasonable' on capacity grounds. Check: (1) whether the Peltola-Sullivan race is called and at what margin; (2) whether any filing, statement or press report puts a NUMBER on rejected or questioned absentee ballots, and whether that number exceeds the margin; (3) whether the campaign appeals and on what ground; (4) whether the Division of Elections ever produces the report; (5) whether the seat decides the Senate majority margin of 55 or 56.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 outcome visible before registration: Alaska certified for Peltola on 2026",
-    "action": "On a published rejected-ballot count exceeding the margin: file as a specimen of disclosure refused on capacity grounds where the withheld figure was decisive, and tell Samuel. On the race being called with a margin larger than any plausible rejected count: log the refusal as immaterial and retire. On nothing by 12-15: record that the count closed without either number ever being published."
-   },
-   {
-    "title": "Epstein report denial campaign response \u2014 'election stunt' framing from right",
-    "added": "2026-10-26",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Owner expectation (10-26): right's active denial campaign reframes HJC report as election strategy rather than engaging evidence. Watch: (1) 'Democrat October surprise' frame in official/surrogate channels; (2) evidence-avoidance vs rebuttal \u2014 no engagement with the 11 accounts or Blanche interview transcript; (3) counter-declassification or selective release to muddy; (4) Maxwell testimony disrupted or delayed; (5) Blanche recusal pressure ignored.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Frame-avoidance test with no institutional consequence attached; recorded in absorption.",
-    "action": "Log specimen of denial frame; note whether frame originates in media layer or official layer; if official, upgrade to cover-up-legitimation track and feed C-002/P16-T context (post-election grievance stacking)."
-   },
-   {
-    "title": "Execution-spectacle lane: occurrence + frame migration (consolidated)",
-    "added": "2026-10-17",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Consolidates recurring triggers from four absorption cards (Daily Wire fait-accompli, public-executions normie adoption, Starnes purge frame, Deuteronomy-13 participatory theology). Watch: (a) any actual public execution spectacle occurring \u2014 livestreamed or publicized state killings presented as deterrence; (b) 'you celebrated this' or hypocrisy frame migrating from comment sections to elite accounts after a spectacle; (c) a named class of people identified as the target set in purge language (highest-value escalation check); (d) unrelated personal-account recurrence of high-trust/NRx execution advocacy or >1k engagement on such posts; (e) Dec 3 execution-day captures per the full-stack-cap",
-    "action": "On (a) or (c): capture 72h narrative response per anchor calendar; log specimen to absorption with dehumanization framing check; compare against pre-crisis-spark pattern. On (c) specifically: escalate to high priority and notify owner in next wire."
-   },
-   {
-    "title": "Force-posture gate: third carrier arrival as the Iran escalation clock",
-    "added": "2026-10-27",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "LOGISTICS AS THE FALSIFIER. The 10-18 Daily Caller exclusive indexed war tempo to the midterms ('ballistic after Nov 3'). The force package that underwrites that claim does not exist on Nov 3: two CSGs in theater, Roosevelt in Japan since 10-16 for Keen Sword, reported to reach CENTCOM by end-November (WSJ via National, National Interest 10-21; USNI fleet tracker 10-13). Checks: (1) Roosevelt transit reports \u2014 Suez or Cape route, any deviation east; (2) whether the 96-hour readiness order is extended or executed; (3) any pre-Nov 3 strike activity (would falsify the sequencing claim outright); (4) post-Nov 3: does escalation begin before the third hull is on station (would mean the tempo was ",
-    "action": "If Roosevelt crosses into CENTCOM before any major strike: log as the true opening of the window and re-date the escalation forecast. If strikes begin before she arrives: the constraint was never logistical \u2014 record as a sequencing finding against my own reading, and treat the midterm calendar as sufficient cause by itself."
-   },
-   {
-    "title": "Ordered Departure: Gulf Embassies Cleared of Families (Oct 21)",
-    "added": "2026-10-21",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "State Dept ordered non-emergency personnel + families out of Saudi Arabia (AFP/Bloomberg, Oct 21); families ordered out of 4-6 additional Gulf posts (UAE, Qatar, Bahrain, Jordan, possibly Iraq). Proximate trigger: sustained Houthi strikes on Saudi airports/infrastructure incl. two Iranian drones striking the US Embassy Riyadh (NBC). Reuters: Gulf-wide ordered departure was in preparation. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2026-12-15; if it hasn't fired by then it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-11-12-gulf-bypass-attrition.json] Overlaps the Gulf bypass cond",
-    "action": "Ordered departure of dependents is a classic pre-escalation clearing move (embassies lean ahead of expected retaliation/airspace closure). Lands inside the standing CENTCOM strike window (late-Oct to Nov 3). Suggests major regional exchange may come BEFORE Nov 3, not after \u2014 escalation pressures (embassy strike, Hormuz cable threat, oil >$100) are on their own timeline. Watch: authorization orders/carrier repositioning 72-120h after departure order; oil tape $110+; Hormuz cable sabotage; whether strike lands pre- vs post-midterm; full Riyadh drawdown (skeleton staffing = strike imminent)."
-   },
-   {
-    "title": "Strike resumption signals pre-Nov 3",
-    "added": "2026-09-21",
-    "expire": "2026-12-15",
-    "days_left": 0,
-    "priority": "high",
-    "status": "active",
-    "check": "Tanker deployments, NOTAMs, strike-prep signals on Houthi targets - test of owner restraint thesis (restaint holds until after midterm node). || 2026-11-09 FUSE SET: this watch had no expiry, so it sat as a permanent live signal. Window now closes 2026-12-15; if unfired it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/houthi-red-sea-escalation-fork.json] Strike resumption is the fork's escalation branch; the restraint thesis is not card-shaped.",
-    "action": "If resumption before Nov 3: restraint thesis strained, log; if 'victory' framing instead: confirms scheduled-restraint thesis || 2026-09-27 SCAN: no strike-resumption signals, NOTAMs, or tanker deployments observed; restraint thesis holding. Watch stays active."
-   },
-   {
     "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
     "added": "2026-11-12",
     "expire": "2026-12-21",
@@ -20373,6 +20260,66 @@
     "status": "active",
     "check": "STATUS: DECLARED SOURCE, NO ARTIFACTS YET. Owner announced 2026-11-23 15:54 ET that he intends to submit a corpus of this page's work 'at some point'. This object exists so the expectation is on the record BEFORE the material arrives. Do not code a class from this description; class is assigned from the artifact on submission, per the standing order.\n\nSOURCE. Facebook page 'Citizens of the United States'. Owner is a follower of the page and states he is INTENTIONALLY NOT ENGAGING with it. Discovery channel: algorithmic feed (he is served it as a follower), not search, not referral. Not a member of any group; spectator position only.\n\nOWNER'S CHARACTERISATION, near-verbatim: rhetoric 'is inte",
     "action": "On receipt: assign class from the artifact itself (expect 'new variant' given no shelf in 3,038 objects for armed-removal-of-Muslim-citizens advocacy; confirm, don't assume). Prompt for the four record fields. Then test H1/H2/H3 against timestamps before writing any finding. File under absorption with provenance grade per claim."
+   },
+   {
+    "title": "Violent Reddit rhetoric: step-change against a consistent baseline (habituated observer)",
+    "added": "2026-11-23",
+    "expire": "2026-12-21",
+    "days_left": 6,
+    "priority": "high",
+    "status": "active",
+    "check": "OWNER'S TARGET (2026-11-23 15:52 ET, near-verbatim): 'what I'm monitoring for now is a change in the violent Reddit rhetoric, the escalation... baseline-wise, it's been consistent the majority of my feed.'\n\nWHAT IS BEING MEASURED. Not the level of violent rhetoric - that level is the baseline and is already known to be high and steady across the majority of the feed. What is being measured is a DISCONTINUITY: a break in a baseline that has held for the observation window. This is a step-change watch, not a trend watch.\n\nWHY THIS IS THE RIGHT INSTRUMENT AND THE ONLY ONE AVAILABLE. From the same sitting: memes centred on guns and violent rhetoric no longer stand out to the owner - they have be",
+    "action": "Capture as a specimen with trigger coded as step-change-not-slope; cross-reference armed-formation-sponsorship-persistence, the armed-formation residue discriminator (/space/protocol/clandestine-mobilisation-residue-discriminator.json) and any 2027-01-06 / inauguration prediction carrying a mass-casualty or armed-presence node. Note explicitly that the pre-trigger baseline was habituated, so the delta is genre-only."
+   },
+   {
+    "title": "Case V-001 tender - Leg V blind round, dispatched to a sequestered rater",
+    "added": "2026-12-14",
+    "expire": "2026-12-22",
+    "days_left": 7,
+    "priority": "high",
+    "status": "active",
+    "check": "On the 2026-12-15 morning wire: state whether the Case V-001 tender has gone out, and to whom. The three artifacts are frozen and hashed: Leg V Codebook v1.0 (FROZEN), Case V-001 - Rater Sheet, Case V-001 - Rater Note, all under /rool-drive/docs/. If still undispatched, print that as the finding ('tender not sent, day 1') rather than leaving it unsaid - an absent check and a silent check look identical from outside, which is how the 2026-11-20 backlog happened. Also confirm the key is still sealed: /space/note/case-v001-constructor-key-SEALED.json, sha256 84c8289a...",
+    "action": "Rater sheets lodge -> open /space/note/case-v001-constructor-key-SEALED.json, record raw agreement on THROUGHPUT per vignette verbatim including every divergence, apply the three pre-registered failure conditions in /space/gauntlet/case-033-leg-v001-protocol-throughput-blind.json, then grade the case. V5 coding FORM-ONLY or NARROWING fails the instrument outright regardless of overall agreement. Shared-lineage raters recorded separately, never as independent. A rater reporting a case 'feels like a collapse' is reporting framing leakage in the sheet, not a coding error. The prosecution slot is briefed only after grading. This round is FALSIFICATION-ONLY; n=6 cannot validate anything and no di"
+   },
+   {
+    "title": "Black Sea drone strikes in NATO member waters (Bulgaria) - Article 5-adjacent escalation vs US silence",
+    "added": "2026-10-14",
+    "expire": "2026-12-31",
+    "days_left": 16,
+    "priority": "high",
+    "status": "active",
+    "check": "Oct 13: drones struck two merchant ships off the Bulgarian coast; one (Palau-flag grain carrier Able) sank, 11 sailors missing (7 Turkish, 7 Indian); second attack in a week. Bulgarian PM Radev attributes strikes to Russia, summons the Russian ambassador, calls it 'a flagrant violation of maritime law.' US response posture: none visible in coverage. Watch: (1) any further strikes inside NATO territorial waters; (2) whether NATO invokes consultations (Art 4) or stays silent; (3) whether the US admin distinguishes merchant strikes from the Ukraine-lane framing; (4) whether the Black Sea lane merges with the Hormuz/energy lane in price signals (grain + fertilizer + oil).\n\n[R3 QUEUE CLOSED 2026-",
+    "action": "On a further NATO-waters strike or Art 4 consultation, log as iran-war-analog spillover event; check whether US silence mirrors the Starlink/ally-infrastructure pattern (allied security treated as a private/deal-making matter)."
+   },
+   {
+    "title": "Polling Narrative Pre-Positioning Sweep - Standing",
+    "added": "2026-09-28",
+    "expire": "2026-12-31",
+    "days_left": 16,
+    "priority": "high",
+    "status": "active",
+    "check": "Per wire run: does the sweep surface new polling-delegitimation artifacts (poll-attacking, methodology attacks, 'suppressed' voter framings, likely-voter-model attacks) from regime-aligned messengers? || 2026-11-11 CLOSED-AND-REOPENED (ACTIVE to 2026-12-31): the vocabulary-shift tell fired. The pre-election sweep ran clean \u2014 no new polling-delegitimation artifact appeared in the midterm closing week that moved the catalyst card. The shift the trigger named (polls -> count) arrived after the vote, not before: Hyde-Smith's count refusal verified 11-11, the Alaska vote-transfer demand 11-05, and the count-frame dominance read 11-07. So the instrument's prediction was correct in mechanism and wr",
+    "action": "Log absorption or ledger entry per artifact; map messenger network each time (Heritage, Fox, personal channel, surrogates) - network diagram fills in with repetition; escalate confidence moves on midterms catalyst card only on vocabulary-shift tell (polls->count), not on frequency alone."
+   },
+   {
+    "title": "Three 'stolen election' claims in three countries inside one week \u2014 Brazil, Israel, and the US pre-build",
+    "added": "2026-10-28",
+    "expire": "2026-12-31",
+    "days_left": 16,
+    "priority": "high",
+    "status": "active",
+    "check": "Whether the theft claim, in all three cases, is made BY THE LOSING SIDE AFTER THE COUNT AND WITHOUT ARITHMETIC. The registered claim: the frame is a post-defeat move, not a pre-fraud finding. Three simultaneous instances make this a natural experiment rather than anecdote.\n\nINSTANCE 1 - BRAZIL (10-28): Flavio Bolsonaro, from US soil, issued a letter declaring himself 'the true elected president of Brazil', alleging the election was stolen, thanking Trump for refuge, comparing himself to Charles de Gaulle and Jose Marti, calling Brazil's Supreme Court 'a criminal organization', and claiming 60 million votes. He then DELETED the letter and reissued it with 'president-elect' replaced by 'leader",
+    "action": "If all three remain arithmetic-free through Dec 31, log as cross-national frame convergence in mget_ledger with post-defeat timing as the mechanism. If any claimant produces a reconciliation-grade discrepancy, register the counter-example explicitly and downgrade the thesis. If a US state-level claim copies Netanyahu's domestic-minority attribution pattern, that is tier-2 escalation: file absorption specimen same day. NEW ARM: on any pre-emptive theft claim, the operative test is whether the demanded remedy requires changing a field voters have already voted on. Removal of a printed candidate with absentee ballots cast is the strongest available marker that the claim targets the field rather"
+   },
+   {
+    "title": "Turnout projections put on the record: Georgia 1.4M, Maine midterm record, national VEP rate",
+    "added": "2026-11-03",
+    "expire": "2026-12-31",
+    "days_left": 16,
+    "priority": "high",
+    "status": "active",
+    "check": "Did Georgia reach Raffensperger's 1.4M? Did Maine break its midterm record as Bellows committed? Did national VEP clear 41.0% (the turnout-floor card threshold)? A Georgia miss >10% low is the first genuine turnout warning.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-midterm-turnout-floor.json] The 41.0% threshold asked here is the turnout-floor card.\n\n[EXTENDED 2026-11-17 RULE 1 REPAIR] Expiry moved 2026-11-14 -> 2026-12-31. This is alignment to the turnout-floor card's PRE-REGISTERED adjudication date (window_closes 2026-12-31), not a post-hoc amendment: the watch's own check asks for the certified national VEP rate, which cannot exist before certification, so the 11-14 date could",
+    "action": "Resolve the turnout-floor card on the VEP rate; log each official's public projection against the actual and add the miss rate to the calibration ledger."
    }
   ]
  },
@@ -20567,7 +20514,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-15 14:22Z",
+  "generated": "2026-12-16 03:06Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -20918,7 +20865,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2026-12-15",
+   "generated": "2026-12-16",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
@@ -21273,7 +21220,7 @@
    "note": "Net interest outlays over nominal GDP, fiscal year. No dial, no composite, no leg score: this panel does not move M, and M does not read it."
   },
   "housing": {
-   "generated": "2026-12-15",
+   "generated": "2026-12-16",
    "leg": "M",
    "label": "what the base costs a household, by tenure",
    "status": "descriptive",
