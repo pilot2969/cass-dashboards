@@ -822,7 +822,13 @@ git add data.json history.json preview.html "Daily Read.md" Daily\ Read\ 20*.md 
 # v3.11.1: the commit trailer asserted "(data-only)" on every run, including releases
 # that changed the footer version and the dictionary — a label that contradicts the
 # artifact it sits on. Derive it from the tree: shell/dictionary/README changed = release.
-if git diff --cached --name-only | grep -qE '^(Internal Telemetry\.html|index\.html|command\.html|archive\.html|README\.md|CHANGELOG\.md|style\.css|verify_prod\.js|sync_data\.sh|mget_state\.json|institutions\.json|build_outage\.py|outage_panel\.json|leg2_panel\.json|build_leg2\.py|leg2_law_series\.json|leg2_cache/)$'; then
+# 2026-12-16: preview.html was missing from the list, so a design release (v5.8.0:
+# 6.1 pressure strip — preview.html is where every panel and the footer version
+# live) committed with the trailer (data-only). "Release" = the source the live
+# board is generated from changed, or the changelog/dictionary/gate did.
+# leg2_cache/ also never matched: the old pattern anchored `$` after the slash and
+# no path inside a directory ends there — a cache refresh is data, so it is left out.
+if git diff --cached --name-only | grep -qE '^(Internal Telemetry\.html|index\.html|command\.html|archive\.html|preview\.html|README\.md|CHANGELOG\.md|style\.css|verify_prod\.js|sync_data\.sh|mget_state\.json|institutions\.json|build_outage\.py|outage_panel\.json|leg2_panel\.json|build_leg2\.py|leg2_law_series\.json)$'; then
   _KIND="release"
 else
   _KIND="data-only"
