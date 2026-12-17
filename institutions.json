@@ -1,31 +1,31 @@
 {
- "reviewed": "2026-12-09",
+ "reviewed": "2026-12-17",
  "reviewer": "CASS hand review (owner-directed, 7-day cadence)",
  "scale_note": "0=Calm, 100=Captured/Non-functional. Bands: Calm 0-39, Strained 40-59, Warning 60-74, Critical 75-100. Scores are hand-set per review; wire citations belong in the note field.",
  "institutions": [
   {
    "name": "Federal Courts",
-   "score": 85,
+   "score": 86,
    "band": "Critical",
    "delta": 1,
-   "why": "Delta +1 from 84. Three institutional answers in the window, two of them procedural and one durable. The assault-weapons cases were argued and heard (12-02/03) with no leap past the transcript; the Hasan firing-squad execution was cleared through the ordinary appellate route (12-02); and a federal judge rejected the administration's Maine case on standing (12-03), which is the more constraining kind of loss because it governs the next case and not just this one. +1, not +2: hearing a case is not deciding one, and the 11-24 posture finding holds.",
-   "prev_score": 84
+   "why": "Delta +1 from 85. The courts were the constraining branch twice on 12-15 (third Comey case dismissed as out of time; a judge blocked counterterrorism grants conditioned on state election-policy changes) and on 12-16 took the Carroll appeal and the NJ magazine case and threw out the Alabama voting-map ruling. +1, not +2: the same week's report that the Senate has confirmed enough appointees for a circuit majority is the counter-current, and cert grants are not decisions.",
+   "prev_score": 85
   },
   {
    "name": "Congress",
-   "score": 82,
+   "score": 83,
    "band": "Critical",
    "delta": 1,
-   "why": "Delta +1 from 81. Oversight worked twice in the window: the Epstein enforcement bill passed 419-4 and unanimous in the Senate (12-02), and the Nvidia hearing moved the committee's anger from the supplier to the licensor (12-03), which is a committee reading its own record. +1, not +2, because the shutdown vehicle failed on the floor and the clock now runs to two days (12-08/09) — capacity demonstrated and capacity refused in the same week.",
-   "prev_score": 81
+   "why": "Delta +1 from 82. The Epstein Act II override clock ran out at midnight 12-16 with a reported veto and an override vote expected; Cuellar censure recommended with a $600K fine; one Senate seat changed hands in the lame duck; a last-minute FISA-702 deal is under a conference revolt. +1, not +2: the 12-12 stopgap passed 82-14 and was signed before the lapse, so the chamber did fund the government.",
+   "prev_score": 82
   },
   {
    "name": "Election Offices",
    "score": 82,
    "band": "Critical",
-   "delta": -1,
+   "delta": 0,
    "why": "Delta -1 from 83. An Ohio county found 2,567 ballots it had never counted and a state House seat changed hands (12-02), then ran its recount against a database the board rebuilt in the middle of the count (12-03). The reconciliation is the apparatus working; the mid-count rebuild is a capacity failure the reconciliation had to absorb. -1 for the rebuild, and the ledger should not let a correct total hide a broken count.",
-   "prev_score": 83
+   "prev_score": 82
   },
   {
    "name": "Health Agencies",
@@ -39,9 +39,9 @@
    "name": "Civil Service",
    "score": 90,
    "band": "Critical",
-   "delta": -1,
+   "delta": 0,
    "why": "Delta -1 from 91. Two capacity findings in the window, both about competence rather than intent: the ICE watchdog found the hiring surge cut training by up to 45 per cent (12-02), and unemployment insurance became the only fast statistic left in the federal system the same week a permitting law rewrote the review clock (12-03). Capability bought and discounted, and the measurement layer thinning at the same time. -1.",
-   "prev_score": 91
+   "prev_score": 90
   },
   {
    "name": "Military Leadership",
@@ -63,11 +63,11 @@
    "name": "Department of Education",
    "score": 89,
    "band": "Critical",
-   "delta": 2,
+   "delta": 0,
    "why": "Delta +2 from 87. The largest mover in the window and the first move on the credentialing layer that gates the legal profession itself: ED revoked the ABA's authority to accredit law schools (2026-12-09, significance 4). Scored on the mechanism, not the render — revocation reaches every state's bar-admission rule through the ABA-approval chain, and it is executed by the department that also recognises the accreditor, so the referee is a party. Capped at +2 by the no-jump rule; held back from more because the operational effect is years out, the only carrier is a paywalled exclusive with no order or docket, and an injunction is the likelier first event than the revocation's effect.",
-   "prev_score": 87
+   "prev_score": 89
   }
  ],
  "age_days": 0,
- "review_note": "7-day hand review of 2026-12-09 (due date; previous review 2026-12-02). SCOPE DISCLOSED: the evidence base read for this review is the Evening Wire 2026-12-02, the Morning and Evening wires of 2026-12-03, the Morning and Evening wires of 2026-12-05, the Afternoon Wire 2026-12-06 and the Morning Wire 2026-12-08, plus the /space objects filed in the window (ICE mass-monitoring claim 12-02, encryption/industry convergence 12-03, Huang hearing turn 12-03, Handala 12-04, public record thins 12-05, shutdown vehicle and Ukraine memo 12-07, ED revokes ABA accreditation 12-09). GAP DECLARED: no wire was filed for 2026-12-04 or 2026-12-07, and the 2026-12-09 evening wire was still being written at the time of this review; those days were read from the ledger objects only, and no score is moved on inference from them. Deltas are against 2026-12-02. Institutions with no logged event in the read window are re-stated, not nudged. No jump exceeds 2 points."
+ "review_note": "7-day hand review of 2026-12-17 (one day past due; previous review 2026-12-09). SCOPE DISCLOSED: evidence base = Morning Wire 2026-12-13, Morning Wire 2026-12-14, Morning Wire 2026-12-15, Evening Wire 2026-12-15, Morning Wire 2026-12-16 and Evening Wire 2026-12-16, plus the /space observations and publish-status records filed 2026-12-10 to 2026-12-16. GAP DECLARED: no wire file exists for 2026-12-10, 12-11 or 12-12 (the 12-11 state-portal cyber wave is read from the observation object only); no score is moved on those days. Deltas are against 2026-12-09. Two institutions moved +1, six re-stated. No jump exceeds 2. MOVED: Federal Courts +1 — third Comey case dismissed (12-15), counterterrorism grant conditions enjoined (12-15), Ten Commandments cert denied (12-15), SCOTUS takes the E. Jean Carroll appeal and the NJ magazine case and throws out the Alabama voting-map ruling (12-16); held to +1 because the Senate has now confirmed enough appointees for a circuit majority (12-16 TR-03), which pulls the other way. Congress +1 — Epstein Files Transparency Act II override deadline and reported veto at midnight 12-16, Cuellar censure recommendation ($600K), Sherrod Brown sworn cutting the Senate majority in the lame duck, Johnson's late FISA-702 deal under a conference revolt; the 12-12 stopgap that avoided the CR lapse is the counterweight and keeps it at +1, not +2. RE-STATED (no logged event in the window): Election Offices (the 12-11 state-portal wave is administrative load, not an election-office event), Health Agencies, Civil Service, Military Leadership, Dollar & Credit, Department of Education (the ABA accreditation revocation was already scored on 12-09)."
 }
