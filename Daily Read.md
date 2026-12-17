@@ -1,18 +1,20 @@
-# The Daily Read — 2026-12-16
+# The Daily Read — 2026-12-17
 
-DATE: 2026-12-16
+DATE: 2026-12-17
 SUMMARY:
-- A federal agent is charged with murder in Minneapolis, and the warrant is nationwide
-- A grand jury refuses to indict James Comey — and the Justice Department doesn't tell the court
-- After a Senate vote, Trump appointees hold a majority of a federal appeals court
-- Zelenskiy says he would step down if it ended the war, on the second day of the largest prisoner swap
-- The federal hemp ban has no enforcement office — the states are deciding it
+- The Epstein files law is vetoed — and the House votes today on an override
+- A congressional probe asks whether the Justice Department and FBI shielded Nvidia's chief executive
+- The House rejects the annual defense bill for the first time, while a surveillance extension advances
+- The Supreme Court takes the Carroll appeal and a gun case — and throws out Alabama's voting-map ruling
+- An Israeli strike kills four UN peacekeepers in Syria, as the new cabinet opens the October 7 inquiry
+- Russia and Ukraine exchange a thousand prisoners, as strikes kill eight
 WATCHING:
-- Whether the agent is taken into custody within two weeks, or the case is moved to federal court
-- Whether a new Comey indictment is sought before the statute runs
-- Whether the new appeals-court majority is handed one of the administration's core cases
-- Whether Moscow responds to Zelenskiy's offer, and whether the prisoner swaps continue
-- Whether a payment processor cuts off a state-legal hemp retailer
+- Whether the override vote is actually scheduled today, and whether any Senate Republican breaks to sustain the veto
+- Whether the Nvidia probe issues subpoenas, and whether New York's attorney general opens a formal case
+- Whether a revised defense bill returns before the recess, and whether the surveillance extension survives 31 December
+- Whether the inquiry's terms of reference name serving officers with power to recommend action
+- Whether another prisoner swap follows, and whether Moscow answers Zelenskiy's offer
+- Whether anyone attributes the IIS exploitation wave, or names a victim beyond the single-source reports
 
 <!--parser markers above; collapsible cards below-->
 **CARD STACK** (newest first)
@@ -20,56 +22,67 @@ WATCHING:
 ---
 
 <details open>
-<summary>[09:41] A Federal Agent Is Charged With Murder, and the Warrant Is Nationwide
+<summary>[09:05] The Epstein Files Law Is Vetoed — and the House Votes Today on an Override
 </summary>
-<p><b>What happened.</b> A county attorney in Minneapolis has charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the January shooting of Alex Pretti during the federal enforcement surge in the city. A nationwide arrest warrant has been issued, and the agent's whereabouts are unknown.</p>
-<p><b>Why it matters.</b> For a year the machinery of deportation and street enforcement has been counted as heat on one side only. Now an ordinary county prosecutor has used ordinary criminal law against a federal agent for a killing that happened while he was on duty. The instrument exists. Whether it can be served is the whole question.</p>
-<p><b>The pattern.</b> When the state turns its own enforcement arm into a defendant, the first test is never the charge; it is custody. A warrant that circulates without an arrest is a statement of accountability, not accountability.</p>
-<p><b>What history says.</b> States and the federal government have collided over this before — from the nullification era to the civil rights prosecutions of the 1960s, the pattern repeats: a local process starts, the federal government claims the act was official, and the case is moved or fought over jurisdiction. The charge is the opening. The courtroom it lands in decides the meaning.</p>
-<p><b>What we're watching next.</b> Whether the agent is taken into custody within two weeks — and whether the Justice Department moves to remove the case to federal court, where the act would be tested as an official duty rather than a crime.</p>
-<p>Sources: CNN; Reuters; AP; wire sweep of 16 December.</p>
+<p><b>What happened.</b> President Trump vetoed the Epstein Files Transparency Act II late Wednesday, according to the Washington Post and Reuters. The bill had passed the House 419 to 4 and the Senate by unanimous consent. It would have given Congress full, unredacted access to the files, let Congress and state attorneys general sue the Justice Department over withheld material, and set criminal penalties for officials who interfered with release. The president told the House the bill was "unneeded and unnecessary." Rep. Thomas Massie says the House votes on an override today.</p>
+<p><b>Why it matters.</b> A near-unanimous Congress passed a transparency law, and the president refused it at the deadline. The question now is whether two-thirds of both chambers are still there — and what happens to the files if the veto stands.</p>
+<p><b>The pattern.</b> The override is the test of whether the consensus was real or ceremonial. The vote count from three weeks ago is on the record; today's vote is the second reading of the same number.</p>
+<p><b>What history says.</b> Congress has overridden roughly one in ten presidential vetoes since 1789, and the last successful override of a major transparency measure came after a long public campaign. In 1974, the vote to release the Nixon tapes was the moment the legislature found its majority. An override is possible only while the original majority holds — and a pocket veto cannot work while Congress is in session.</p>
+<p><b>What we're watching next.</b> Whether the override vote is actually scheduled today, whether any Senate Republican breaks to sustain the veto, and whether the Justice Department then complies or litigates over redactions.</p>
+<p>Sources: Reuters; Washington Post; wire sweep of 17 December.</p>
 </details>
 
 <details open>
-<summary>[09:42] A Grand Jury Refuses to Indict James Comey — and the Justice Department Doesn't Tell the Court
+<summary>[09:06] A Congressional Probe Asks Whether the Justice Department and FBI Shielded Nvidia's Chief Executive
 </summary>
-<p><b>What happened.</b> A grand jury rejected the Justice Department's bid to charge former FBI director James Comey over an alleged leak, two outlets reported. One report adds that the department did not tell the court about the refusal.</p>
-<p><b>Why it matters.</b> This follows a judge dismissing a separate case against him on the ten-year clock. The refusals are now coming from two different institutions — a judge and a grand jury — and the second one arrived with a procedural shadow: the court was not informed.</p>
-<p><b>The pattern.</b> A prosecution pushed from the top meets the ordinary check in the middle. One more attempt, one more refusal, and the record shows which parts of the system are still willing to say no.</p>
-<p><b>What history says.</b> Grand juries were designed as a shield against a prosecutor's preferred outcome; in the 1970s they were the instrument a special prosecutor used to reach a president's inner circle. A grand jury that says no is doing the job its designers assigned it — and the question is whether the refusal is accepted or pressed past.</p>
-<p><b>What we're watching next.</b> Whether a new indictment is sought before the statute of limitations runs, and whether the department explains why the court was not told.</p>
-<p>Sources: Reuters; CNN; wire sweep of 16 December.</p>
+<p><b>What happened.</b> A top congressional Democrat has opened a probe into whether the Justice Department and the FBI shielded Nvidia's chief executive in a chip-smuggling case, Reuters reports. On the same morning, the New York attorney general is investigating Nvidia, California police announced the recovery of more than $200 million in stolen Nvidia chips, and the commerce secretary testifies to a hostile Senate.</p>
+<p><b>Why it matters.</b> The fight over advanced chips began as an export-control question — who may sell what, and to whom. It now involves a question about the government's own law-enforcement arms: whether they protected the company's chief executive while a criminal case was open.</p>
+<p><b>The pattern.</b> When a scandal moves from policy to process, the question stops being "what does the rule say" and becomes "who was told to look away." The probes are still in their early stage; the subject is the conduct of the departments as much as the company.</p>
+<p><b>What history says.</b> Investigations that turn inward have historically been the ones that break open — Watergate began with a burglary and ended with a question about what the Justice Department was told. When Congress starts asking what prosecutors did and did not do, the answer tends to come from documents rather than testimony.</p>
+<p><b>What we're watching next.</b> Whether the probe issues subpoenas to the Justice Department and the FBI, whether New York's attorney general opens a formal case, and what the commerce secretary says under oath today.</p>
+<p>Sources: Reuters; AP; CNN; wire sweep of 17 December.</p>
 </details>
 
 <details open>
-<summary>[09:43] After a Senate Vote, Trump Appointees Hold a Majority of a Federal Appeals Court
+<summary>[09:07] The House Rejects the Annual Defense Bill for the First Time, While a Surveillance Extension Advances
 </summary>
-<p><b>What happened.</b> After a Senate vote, appointees of the President now hold the majority of active seats on a US court of appeals, Reuters reports.</p>
-<p><b>Why it matters.</b> Circuit courts are where federal policy is tested before the Supreme Court sees it. A majority changes who decides whether a case is heard, who writes the panel opinion, and which side has to clear the highest bar. It is the slow instrument — no headline moment, a lasting one.</p>
-<p><b>The pattern.</b> While the daily argument is about orders, enforcement and confrontation, the judiciary is quietly repopulated. The change is not measured in one ruling; it is measured in which arguments become litigable.</p>
-<p><b>What history says.</b> The 1980s and 1990s saw both parties use circuit confirmations as a long game; the 2013 and 2017 rule changes on judicial filibusters accelerated it. The party that holds the Senate over a term can shape a generation of law without ever winning a vote on the floor.</p>
-<p><b>What we're watching next.</b> Whether that court is handed one of the administration's core cases — the funding conditions, the removals, the Comey and Kelly appeals — and whether the majority shows up in the panels that hear them.</p>
-<p>Sources: Reuters; wire sweep of 16 December.</p>
+<p><b>What happened.</b> The House rejected the annual defense policy bill, raising concern that it may fail for the first time, Reuters reports. On the same morning, the House approved a short-term extension of a national security surveillance authority — a day after Speaker Johnson struck a deal with Democrats on spy powers as conservatives in his conference revolted.</p>
+<p><b>Why it matters.</b> The defense bill has passed every year for more than six decades, usually by wide margins; it carries military pay, procurement and policy. Its defeat, even temporary, is a sign that the usual arithmetic of the House no longer holds. The surveillance extension, meanwhile, passed only because the Speaker went around part of his own party.</p>
+<p><b>The pattern.</b> In a lame-duck House with a narrow majority, the must-pass bills stop being automatic. The coalition that passes the surveillance extension is not the coalition that passes the defense bill — and both are moving in the same week.</p>
+<p><b>What history says.</b> The defense authorization bill has been law every year since 1961. When the House has refused its own must-pass bills before — the 1995 and 2013 shutdown fights, the 2011 debt-limit crisis — the disputes were resolved only after the deadline, and the cost was paid by the agencies that had to wait.</p>
+<p><b>What we're watching next.</b> Whether a revised defense bill comes back before the recess, and whether the conservative revolt kills the surveillance extension before 31 December.</p>
+<p>Sources: Reuters; AP; CNN; The Hill; wire sweep of 17 December.</p>
 </details>
 
 <details open>
-<summary>[09:44] Zelenskiy Says He Would Step Down If It Ended the War — on the Second Day of the Largest Prisoner Swap
+<summary>[09:08] The Supreme Court Takes the Carroll Appeal and a Gun Case — and Throws Out Alabama's Voting-Map Ruling
 </summary>
-<p><b>What happened.</b> In an interview, Ukraine's President Zelenskiy said he would step down if it meant Russia would end the war. On the same day, Russia and Ukraine entered a second day of the largest prisoner exchange of the war. President Trump said his "gut" told him Zelenskyy does not want a deal but Putin does.</p>
-<p><b>Why it matters.</b> A leader naming his own departure as a possible price of peace is a rare move. It puts the question of who signs onto the table before any ceasefire exists — and it lands alongside the only machinery that has worked continuously in this war: the swap.</p>
+<p><b>What happened.</b> The Supreme Court agreed to hear the administration's appeal of the E. Jean Carroll civil verdict, and agreed to weigh New Jersey's ten-round magazine limit. It also threw out the ruling against Alabama Republicans in a voting-map dispute.</p>
+<p><b>Why it matters.</b> In a single morning the Court took up two of the administration's most consequential cases and cleared a lower-court decision on the state's maps. The Carroll appeal puts the question of whether a sitting president can be sued in state court before the justices; the magazine case tests how far the Second Amendment protects a limit on firearms.</p>
+<p><b>The pattern.</b> The docket is being used at two speeds: the administration's own cases and the culture-war cases get full briefing, while emergency applications leave state rules standing. The result is a Court that rarely rules quickly on the emergency track but is willing to hear the largest questions on the merits.</p>
+<p><b>What history says.</b> When the Supreme Court takes both a presidential-immunity question and a gun regulation case in one term, it has usually been willing to redraw the lines between the branches and the states. The 1970s Nixon-era cases and the 2008 and 2022 gun decisions each redefined that boundary; the cases granted today will be argued later this term.</p>
+<p><b>What we're watching next.</b> Whether the Court schedules the Carroll and magazine cases for argument this term, and whether the Alabama map ruling changes the lines for 2028.</p>
+<p>Sources: Reuters; AP; wire sweep of 17 December.</p>
+</details>
+
+<details open>
+<summary>[09:09] An Israeli Strike Kills Four UN Peacekeepers in Syria, as the New Cabinet Opens the October 7 Inquiry
+</summary>
+<p><b>What happened.</b> A deadly Israeli strike on a United Nations post in Syria killed four Nepalese peacekeepers and prompted mounting calls for an investigation, Reuters reports. On the same day, Israel's new cabinet approved the October 7 commission of inquiry that the previous government had resisted; the new foreign minister promised the European Union a crackdown on settler violence; and the cabinet advanced 3,028 settler homes in the West Bank.</p>
+<p><b>Why it matters.</b> The new government is doing two things at once: it is opening an inquiry into its predecessor's worst failure and trying to reset its relations with Europe, while its military operation in Syria is producing a new crisis with the United Nations.</p>
+<p><b>The pattern.</b> A new government inherits the old one's wars. The inquiry and the EU outreach are the restoration moves; the peacekeeper strike is the test of whether the military machine changes with the cabinet.</p>
+<p><b>What history says.</b> Israel has held commissions of inquiry after 1973 and after 2006, and each time the question was whether the commission could name serving officers — the commissions that could have been the ones that mattered. United Nations posts in the region have been struck before; each strike has produced a diplomatic crisis rather than a change in policy.</p>
+<p><b>What we're watching next.</b> Whether the inquiry's terms of reference name serving officers with power to recommend action, whether Europe acts on the settler-violence pledge, and whether the peacekeeper deaths draw a formal UN finding.</p>
+<p>Sources: Reuters; AP; Al Jazeera; wire sweep of 17 December.</p>
+</details>
+
+<details open>
+<summary>[09:10] Russia and Ukraine Exchange a Thousand Prisoners — the Largest Swap of the War — as Strikes Kill Eight
+</summary>
+<p><b>What happened.</b> Russia and Ukraine carried out the largest prisoner exchange of the war, swapping 1,000 prisoners with American envoys watching, according to AP and Reuters. In the same morning, Russian strikes on Zaporizhzhia and Kharkiv killed eight people. President Zelenskiy's offer to step down if it would end the war — made the day before — still stands.</p>
+<p><b>Why it matters.</b> The swap is the only piece of machinery that has worked continuously in this war. A thousand prisoners moving in one exchange is a small sign that both sides can still do business, even while the missiles fall.</p>
 <p><b>The pattern.</b> Settlement channels move while the fighting continues. The offer is conditional; the exchange is real. Watch which one the other side answers.</p>
-<p><b>What history says.</b> Peace terms that begin with a leader's departure have usually been a demand dressed as a plan — and the 1917–18 armistice discussions, where internal political change was the precondition, produced a peace that lasted twenty years. An offer by the person in office is different: it transfers the question to the other side's reply.</p>
-<p><b>What we're watching next.</b> Whether Moscow responds to the offer at all, and whether the prisoner swaps keep going now that they are on their second day.</p>
-<p>Sources: Reuters; AP; wire sweep of 16 December.</p>
-</details>
-
-<details open>
-<summary>[09:45] The Federal Hemp Ban Has No Enforcement Office — the States Are Deciding It
-</summary>
-<p><b>What happened.</b> The Drug Enforcement Administration says the federal ban on hemp THC creates no separate inspection or enforcement framework of its own. A judge has rejected the hemp industry's bid to block the ban, while lawyers for the industry now describe a "roadmap to victory" in his ruling. Georgia's agriculture department says it will not enforce the federal ban, joining Kentucky, Indiana and Texas.</p>
-<p><b>Why it matters.</b> A ban passed by Congress is being enforced state by state, or not at all. The law says one thing; what a store on a main street can sell depends on which state it is in.</p>
-<p><b>The pattern.</b> A national rule with no national enforcement office becomes fifty separate decisions. The fight then moves from Washington to the courts and state agriculture departments, where it is quieter and far slower.</p>
-<p><b>What history says.</b> Prohibition was the same shape: a federal amendment that depended on state and local enforcement, producing a patchwork of dry and wet counties and a decade of uneven application. When the enforcing agency says there is no enforcement framework, the burden lands on the states — and they split.</p>
-<p><b>What we're watching next.</b> Whether a payment processor or bank starts cutting off state-legal retailers — the first time the ban would be felt at the till — and whether the DEA ever names an enforcement mechanism.</p>
-<p>Sources: wire sweep of 16 December; regional coverage from 15 states.</p>
+<p><b>What history says.</b> Prisoner exchanges have often been the first sign of a thaw — Korea in 1953, Vietnam in 1973 — and just as often they have happened while the war went on for years. A swap is a signal of contact, not of peace.</p>
+<p><b>What we're watching next.</b> Whether another exchange follows, whether Moscow answers Zelenskiy's offer at all, and whether the strikes on Ukrainian cities change the terms of any talks.</p>
+<p>Sources: AP; Reuters; wire sweep of 17 December.</p>
 </details>
