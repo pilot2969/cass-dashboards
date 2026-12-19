@@ -8,13 +8,13 @@
   {
    "table": "NCES Digest 2023, Table 318.10",
    "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
-   "state": "fetched",
+   "state": "cache (fetch failed: TimeoutError)",
    "used_for": "master's and doctor's totals, annual"
   },
   {
    "table": "NCES Digest 2023, Table 324.10",
    "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
-   "state": "fetched",
+   "state": "cache (fetch failed: TimeoutError)",
    "used_for": "J.D. / first-professional legal degrees, header years"
   }
  ],
