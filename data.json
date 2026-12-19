@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-19",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-19T01:08 ET"
+  "generated_stamped": "2026-12-19T01:09 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9603,6 +9603,21 @@
   }
  ],
  "mget_ledger": [
+  {
+   "date": "2026-12-18",
+   "time_et": "23:55",
+   "track": "Evening \u2014 Congress overrides the Epstein veto and the fight moves to court, the farm bill passes with the hemp ban, Mangione sentenced",
+   "mget_legs_tested": [
+    "leg_3_enforcement_funnel: whether the coercion apparatus is answerable to ordinary criminal process or operates outside it",
+    "leg_g_legitimation_flow: whether an official voice supplies the licence for a retributive act",
+    "leg_1_complexity_cap: whether an institution absorbs a contradiction or converts it into a grievance"
+   ],
+   "verdict": "strains",
+   "reasoning": "Three items, and the override is the one that moves.\n\n(1) THE VETO OVERRIDDEN, AND THE DOJ REFUSES TO COMPLY. The Senate joined the House in overriding Trump's veto of the Epstein Files Transparency Act II. A Republican-led state sued the DOJ the same day; Epstein survivors filed their own suit; the attorney general says the department will fight the law in court. Leg g strains: the legislature supplied the licence over the principal's objection, and the executive answered by declining to execute. The question is now whether a court enforces a statute the principal vetoed and his department refuses.\n\n(2) FARM BILL PASSES WITH THE HEMP BAN. The Senate sent the bill to Trump without a rescue for hemp-derived THC. Florida businesses sued the state, a Texas judge weighed pausing enforcement, and a federal judge was asked to reconsider. Leg 3 strains: the prohibition has no single enforcer; states and courts are left to administer a federal rule.\n\n(3) MANGIONE SENTENCED, GUANTANAMO POLICY STRUCK DOWN, A SOLDIER CONVICTED OVER POLYMARKET. The courts are the day's busiest site: a 35-year sentence, an offshore-detention policy struck down, and a wire-fraud conviction for trading on an anticipated ouster. Leg 1 neutral: the contradiction between the grievance and the institutional response is being processed by the ordinary courts, not absorbed.\n\nOff-pods: Cory Mills referred for criminal probe; Rubio lays groundwork to deport Somali refugees; Hegseth at AmericaFest; Ukraine strikes the Crimean Bridge before the holiday ceasefire; India mine toll 42.",
+   "forward_signal": "Whether the DOJ complies with the Epstein files law or litigates over redactions, and whether more states join the first suit. Whether a judge pauses Texas hemp enforcement.",
+   "confidence_moves": null,
+   "basename": "2026-12-18-evening-override-veto-epstein-and-courts"
+  },
   {
    "date": "2026-12-15",
    "time_et": "20:29",
@@ -20426,7 +20441,7 @@
       "raw": 1,
       "per_100_journal": 25.0,
       "journal": 4,
-      "ledger": 7,
+      "ledger": 8,
       "days_covered": 18
      }
     ],
@@ -20545,7 +20560,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-19 06:08Z",
+  "generated": "2026-12-19 06:09Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
