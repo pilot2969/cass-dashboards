@@ -8,7 +8,7 @@
   {
    "table": "NCES Digest 2023, Table 318.10",
    "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
-   "state": "cache (fetch failed: TimeoutError)",
+   "state": "fetched",
    "used_for": "master's and doctor's totals, annual"
   },
   {
