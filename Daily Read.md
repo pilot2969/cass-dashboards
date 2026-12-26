@@ -1,6 +1,6 @@
-# The Daily Read — 2026-12-24
+# The Daily Read — 2026-12-25
 
-DATE: 2026-12-24
+DATE: 2026-12-25
 SUMMARY:
 WATCHING:
 
