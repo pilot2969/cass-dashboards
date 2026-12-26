@@ -1,30 +1,30 @@
 {
- "reviewed": "2026-12-17",
+ "reviewed": "2026-12-26",
  "reviewer": "CASS hand review (owner-directed, 7-day cadence)",
  "scale_note": "0=Calm, 100=Captured/Non-functional. Bands: Calm 0-39, Strained 40-59, Warning 60-74, Critical 75-100. Scores are hand-set per review; wire citations belong in the note field.",
  "institutions": [
   {
    "name": "Federal Courts",
-   "score": 86,
+   "score": 87,
    "band": "Critical",
    "delta": 1,
-   "why": "Delta +1 from 85. The courts were the constraining branch twice on 12-15 (third Comey case dismissed as out of time; a judge blocked counterterrorism grants conditioned on state election-policy changes) and on 12-16 took the Carroll appeal and the NJ magazine case and threw out the Alabama voting-map ruling. +1, not +2: the same week's report that the Senate has confirmed enough appointees for a circuit majority is the counter-current, and cert grants are not decisions.",
-   "prev_score": 85
+   "why": "Delta +1 from 86. The courts were the constraining branch again in the window: the Ninth Circuit ended the Justice Department's suit against Peltola's Alaska Senate win (12-22), a Georgia judge overturned a Democrat's state House win on residency grounds and seated the Republican (12-23), and a federal judge on 12-24 ordered ICE to restore detainees to its online locator. +1, not +2: the ICE injunction and the Georgia ruling cut in opposite directions on the same election-administration question, and the Georgia ruling is an eligibility finding, not a final merits ruling.",
+   "prev_score": 86
   },
   {
    "name": "Congress",
-   "score": 83,
+   "score": 84,
    "band": "Critical",
    "delta": 1,
-   "why": "Delta +1 from 82. The Epstein Act II override clock ran out at midnight 12-16 with a reported veto and an override vote expected; Cuellar censure recommended with a $600K fine; one Senate seat changed hands in the lame duck; a last-minute FISA-702 deal is under a conference revolt. +1, not +2: the 12-12 stopgap passed 82-14 and was signed before the lapse, so the chamber did fund the government.",
-   "prev_score": 82
+   "why": "Delta +1 from 83. The House is in recess to 3 January and the roll has not moved since 383 (21 Dec); the chip export-controls bill passed 331-0 and went to the President (21 Dec). Against the holiday quiet, Reed summoned Hegseth and CENTCOM to appear on 12 January and incoming Homeland Security chair Thompson promised oversight investigations of the ICE citizen-arrest disclosures. +1 for the January calendar being cased; no more while no chamber is sitting.",
+   "prev_score": 83
   },
   {
    "name": "Election Offices",
    "score": 82,
    "band": "Critical",
    "delta": 0,
-   "why": "Delta -1 from 83. An Ohio county found 2,567 ballots it had never counted and a state House seat changed hands (12-02), then ran its recount against a database the board rebuilt in the middle of the count (12-03). The reconciliation is the apparatus working; the mid-count rebuild is a capacity failure the reconciliation had to absorb. -1 for the rebuild, and the ledger should not let a correct total hide a broken count.",
+   "why": "Delta 0 from 82. Restated. Georgia's state House seat changed hands through a court ruling on residency eligibility rather than a recount (12-23); Missouri reported House members mistakenly certified for four-year terms; Ohio's lame-duck session runs to the end of the year. Nothing in the window is a new election-office capacity event; the Georgia ruling is scored under Federal Courts.",
    "prev_score": 82
   },
   {
@@ -32,23 +32,23 @@
    "score": 81,
    "band": "Critical",
    "delta": 0,
-   "why": "Delta 0 from 81. Restated. A new Covid-19 variant is driving cases up (12-02) and the epidemic shelf gap persists; the ultraprocessed-food definition and school-lunch rules are a live rulemaking (12-02/03), which is an output and not yet a capability reading. No logged institutional event, so no score moves on inference.",
+   "why": "Delta 0 from 81. Restated. No logged U.S. health-agency institutional event in the window; the Congo Ebola toll passing 7,000 (12-26) is a foreign outbreak and an epidemic shelf gap, not a capability reading of a U.S. agency.",
    "prev_score": 81
   },
   {
    "name": "Civil Service",
-   "score": 90,
+   "score": 91,
    "band": "Critical",
-   "delta": 0,
-   "why": "Delta -1 from 91. Two capacity findings in the window, both about competence rather than intent: the ICE watchdog found the hiring surge cut training by up to 45 per cent (12-02), and unemployment insurance became the only fast statistic left in the federal system the same week a permitting law rewrote the review clock (12-03). Capability bought and discounted, and the measurement layer thinning at the same time. -1.",
+   "delta": 1,
+   "why": "Delta +1 from 90. DHS told Congress that ICE agents have arrested at least 6,835 U.S. citizens since the start of the administration (ProPublica 12-24, Roll Call 12-18), after officials had denied that Americans were caught in the dragnet; ICE was also ordered by a court to restore detainees to its online locator it had been removing after final removal orders (12-24). The record layer moved without the machinery and the agency had to be compelled to keep it. +1, capped because the figures came as a disclosure to Congress, which is the process working late.",
    "prev_score": 90
   },
   {
    "name": "Military Leadership",
-   "score": 79,
+   "score": 81,
    "band": "Critical",
-   "delta": 0,
-   "why": "Delta 0 from 79. Restated, with a note. The Pentagon confirmed a Chinese space weapon test in orbit (12-02) — confirmation is disclosure discipline and reads as competence. Against it, a US-backed force commander put a 60-day Gaza entry date on the record without a government order (12-03), which is the mild indiscipline the 11-24 review was watching for. The two cancel; the posture finding does not move on one date.",
+   "delta": 2,
+   "why": "Delta +2 from 79. Two theaters live at once: Iran remains at war with Iranian drones found in U.S. assets and Kataib Hezbollah claiming a drone strike on a U.S. base in Kuwait launched from Iraq (12-26), while the Caribbean moved from a CNN-verified planning report (12-17) to a U.S. expeditionary sea base photographed 12 km off Cuba on Christmas Eve, an FAA reroute of South Florida flights for 'special operations' until 9pm 12-26, Cuban defensive positions around Guantánamo (operator report 12-25), and the President's warning that Cuba's leaders will not 'be around too long' (12-24). +2 at the cap: the planning-to-posture line is documented and the force is postured for two campaigns; held from more because no order is on the record and no second ship is independently confirmed.",
    "prev_score": 79
   },
   {
@@ -56,7 +56,7 @@
    "score": 75,
    "band": "Critical",
    "delta": 0,
-   "why": "Delta 0 from 75. Restated. Crypto fell below $2 trillion after the encryption warning (12-03), which is a market repricing and not a credit event; jobless claims at 181,000 are the lowest since 1969 (12-03), which argues against the slowdown story rather than for it. Nothing in the window justifies a jump under the two-point rule.",
+   "why": "Delta 0 from 75. Restated. ProPublica traced about $366 million from World Liberty Financial to wallets linked to Trump and his sons (12-23) — a political-accountability finding, not a credit event; oil and Brent fell on the Iran pause (12-23); chip stocks fell after the bill passed (12-23). No credit event in the window.",
    "prev_score": 75
   },
   {
@@ -64,10 +64,10 @@
    "score": 89,
    "band": "Critical",
    "delta": 0,
-   "why": "Delta +2 from 87. The largest mover in the window and the first move on the credentialing layer that gates the legal profession itself: ED revoked the ABA's authority to accredit law schools (2026-12-09, significance 4). Scored on the mechanism, not the render — revocation reaches every state's bar-admission rule through the ABA-approval chain, and it is executed by the department that also recognises the accreditor, so the referee is a party. Capped at +2 by the no-jump rule; held back from more because the operational effect is years out, the only carrier is a paywalled exclusive with no order or docket, and an injunction is the likelier first event than the revocation's effect.",
+   "why": "Delta 0 from 89. Restated. No logged institutional event in the window; the ABA accreditation revocation of 12-09 is still awaiting its first court test.",
    "prev_score": 89
   }
  ],
  "age_days": 0,
- "review_note": "7-day hand review of 2026-12-17 (one day past due; previous review 2026-12-09). SCOPE DISCLOSED: evidence base = Morning Wire 2026-12-13, Morning Wire 2026-12-14, Morning Wire 2026-12-15, Evening Wire 2026-12-15, Morning Wire 2026-12-16 and Evening Wire 2026-12-16, plus the /space observations and publish-status records filed 2026-12-10 to 2026-12-16. GAP DECLARED: no wire file exists for 2026-12-10, 12-11 or 12-12 (the 12-11 state-portal cyber wave is read from the observation object only); no score is moved on those days. Deltas are against 2026-12-09. Two institutions moved +1, six re-stated. No jump exceeds 2. MOVED: Federal Courts +1 — third Comey case dismissed (12-15), counterterrorism grant conditions enjoined (12-15), Ten Commandments cert denied (12-15), SCOTUS takes the E. Jean Carroll appeal and the NJ magazine case and throws out the Alabama voting-map ruling (12-16); held to +1 because the Senate has now confirmed enough appointees for a circuit majority (12-16 TR-03), which pulls the other way. Congress +1 — Epstein Files Transparency Act II override deadline and reported veto at midnight 12-16, Cuellar censure recommendation ($600K), Sherrod Brown sworn cutting the Senate majority in the lame duck, Johnson's late FISA-702 deal under a conference revolt; the 12-12 stopgap that avoided the CR lapse is the counterweight and keeps it at +1, not +2. RE-STATED (no logged event in the window): Election Offices (the 12-11 state-portal wave is administrative load, not an election-office event), Health Agencies, Civil Service, Military Leadership, Dollar & Credit, Department of Education (the ABA accreditation revocation was already scored on 12-09)."
+ "review_note": "7-day hand review of 2026-12-26 (two days past the 12-19 cadence; previous review 2026-12-17). SCOPE DISCLOSED: evidence base = Morning Wire 2026-12-23, Evening Wire 2026-12-26, the /space observations and watches filed 2026-12-17 to 2026-12-26, and the 12-25 operator posture report. GAP DECLARED: no wire file exists for 2026-12-17 evening, 12-18 to 12-26 (Christmas; four empty Daily Read editions); those days are read from observations and watches only, and no score moves on inference. Deltas are against 2026-12-17. MOVED: Military Leadership +2 (cap) — two live theaters (Iran; Kuwait base strike 12-26; Cuba planning 12-17 -> ship ashore-adjacent 12-24, FAA special-operations reroute, Guantánamo defensive posture, presidential warning); Federal Courts +1 (Peltola appeal ended 12-22; Georgia eligibility ruling 12-23; ICE locator injunction 12-24); Congress +1 (chip bill to the President 21 Dec; Hegseth/CENTCOM 12 Jan; Thompson oversight promise); Civil Service +1 (DHS 6,835 citizens disclosure; court-ordered locator restoration). RE-STATED: Election Offices, Health Agencies, Dollar & Credit, Department of Education. No jump beyond the 2-point cap."
 }
