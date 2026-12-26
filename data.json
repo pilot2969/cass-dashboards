@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-26",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-26T16:14 ET"
+  "generated_stamped": "2026-12-26T16:18 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -1596,7 +1596,8 @@
    "window_opens": "2026-10-23",
    "window_basis": "Duration chosen, start fixed.",
    "expiry_date": "2026-12-22",
-   "expiry_basis": "Expires at window close. Grace horizon was applied retroactively on 2026-11-02 and never pre-registered, so no grace is granted (grace_locked=false on all 70)."
+   "expiry_basis": "Expires at window close. Grace horizon was applied retroactively on 2026-11-02 and never pre-registered, so no grace is granted (grace_locked=false on all 70).",
+   "tracking_state": "\n\nPACING ENTRY 2026-12-26 (close-pass disposition, Evening Wire 12-26): window closed 2026-12-22 with the ladder's first rung not reported as taken in the filed wires (no filing 12-24 to 12-26). Per pacing-over-dates (owner ruling 2026-11-20) a crossed window on a DIRECTION card is a pacing measurement, not a MISS: the card stays open and unresolved. The actor has been slower than the 12-22 window implied; updated hypothesis: the frame is moving through legitimation events (12-09 ED/ABA; 12-16 Jeffries AI bill) before any Tier-1 designation, so the pacing is quarters, not weeks."
   },
   {
    "basename": "conservative-space-economic-defection",
@@ -19674,87 +19675,17 @@
  "watch": {
   "generated": "2026-12-26",
   "counts": {
-   "active": 66,
+   "active": 62,
    "fired": 36,
-   "expired": 50,
+   "expired": 54,
    "retired": 12,
    "active_no_expiry": 0,
-   "active_past_expiry": 7,
-   "high_open": 39
+   "active_past_expiry": 0,
+   "high_open": 38
   },
-  "next": "2026-12-21",
-  "next_days": -5,
+  "next": "2026-12-31",
+  "next_days": 5,
   "rows": [
-   {
-    "title": "De-referencing generalisable: is the ABA memo a one-off grievance or a doctrine applied across professional bodies?",
-    "added": "2026-11-23",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "medium",
-    "status": "active",
-    "check": "The 2026-11-20 McCotter memo tells DOJ staff to 'generally avoid citing' ABA materials because reliance 'risks legitimizing the ABA and its positions', ground given as the ABA's DEI policies. Stated as a practice, that doctrine names no body in particular. TEST: by 2026-12-21, does any executive-branch directive, memo, or official instruction de-reference a SECOND professional or standard-setting body (state bar association, AALS, ACGME or a medical board, FASB/GASB, a scientific academy, or a recognised accreditor)?\n\nSub-tests, in order of severity: (a) an instruction that reaches a standard the government itself enforces or a licence its own lawyers hold \u2014 that is the collision the first m",
-    "action": "On (a) or (b): escalate to Samuel same day as institutional-stress signal; the credential-delegitimation lane moves from rhetorical to structural and gets its own note. On a second body only: log as confirmation of the doctrine, do not open a specimen per body \u2014 merge into this item. On retraction: close the item as withdrawn and annotate the origin absorption object."
-   },
-   {
-    "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
-    "added": "2026-11-12",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "Houthis claimed 11-12 a drone strike on an East-West pipeline pumping station, a ballistic missile at Yanbu, and an Aramco building in Riyadh, after earlier claims against King Khalid airport and multiple pumping stations. Check each run: (1) any Saudi or Aramco statement acknowledging damage or publishing capacity; (2) East-West throughput, if any figure appears; (3) war-risk premiums for Red Sea and Gulf loading; (4) whether US escort or carrier posture in the strait changes; (5) whether the Houthi claim is dated and corroborated by a second source, since the group did not specify the day.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-gulf-bypass-saudi-ackn",
-    "action": "On confirmed damage to the bypass with capacity loss: open a card on dual-route closure and the price mechanism. On repeated unattributed claims with no Saudi acknowledgement: record the attribution gap as the finding \u2014 infrastructure attack below the threshold of response."
-   },
-   {
-    "title": "PENDING SOURCE: 'Citizens of the United States' (Facebook page) \u2014 armed-removal movement-building corpus",
-    "added": "2026-11-23",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "STATUS: DECLARED SOURCE, NO ARTIFACTS YET. Owner announced 2026-11-23 15:54 ET that he intends to submit a corpus of this page's work 'at some point'. This object exists so the expectation is on the record BEFORE the material arrives. Do not code a class from this description; class is assigned from the artifact on submission, per the standing order.\n\nSOURCE. Facebook page 'Citizens of the United States'. Owner is a follower of the page and states he is INTENTIONALLY NOT ENGAGING with it. Discovery channel: algorithmic feed (he is served it as a follower), not search, not referral. Not a member of any group; spectator position only.\n\nOWNER'S CHARACTERISATION, near-verbatim: rhetoric 'is inte",
-    "action": "On receipt: assign class from the artifact itself (expect 'new variant' given no shelf in 3,038 objects for armed-removal-of-Muslim-citizens advocacy; confirm, don't assume). Prompt for the four record fields. Then test H1/H2/H3 against timestamps before writing any finding. File under absorption with provenance grade per claim."
-   },
-   {
-    "title": "Violent Reddit rhetoric: step-change against a consistent baseline (habituated observer)",
-    "added": "2026-11-23",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "OWNER'S TARGET (2026-11-23 15:52 ET, near-verbatim): 'what I'm monitoring for now is a change in the violent Reddit rhetoric, the escalation... baseline-wise, it's been consistent the majority of my feed.'\n\nWHAT IS BEING MEASURED. Not the level of violent rhetoric - that level is the baseline and is already known to be high and steady across the majority of the feed. What is being measured is a DISCONTINUITY: a break in a baseline that has held for the observation window. This is a step-change watch, not a trend watch.\n\nWHY THIS IS THE RIGHT INSTRUMENT AND THE ONLY ONE AVAILABLE. From the same sitting: memes centred on guns and violent rhetoric no longer stand out to the owner - they have be",
-    "action": "Capture as a specimen with trigger coded as step-change-not-slope; cross-reference armed-formation-sponsorship-persistence, the armed-formation residue discriminator (/space/protocol/clandestine-mobilisation-residue-discriminator.json) and any 2027-01-06 / inauguration prediction carrying a mass-casualty or armed-presence node. Note explicitly that the pre-trigger baseline was habituated, so the delta is genre-only."
-   },
-   {
-    "title": "2026-12-18 \u2014 EO 13848 45-day deadline: COTUS-scripted betrayal gate",
-    "added": "2026-11-30",
-    "expire": "2026-12-22",
-    "days_left": -4,
-    "priority": "low",
-    "status": "active",
-    "check": "Was an EO 13848 assessment or interference declaration issued on or before 2026-12-18? Then: what does the COTUS page post in the 72h after, and does the page name a new date or convert to a mobilization call?",
-    "action": "Expected state is NO declaration. That is not a null: it is the scripted betrayal beat. On the page's posting after 18 Dec, log the successor date it names and whether 'law enforcement and military' is invoked again. Owner prior: nothing happens. Recording the non-event is the point; the page has pre-committed to reading it as proof of capture."
-   },
-   {
-    "title": "Bukele frames Haiti deployment in crusader register: 'Deus Vult', gangs 'satanic', Deut 28:7",
-    "added": "2026-10-23",
-    "expire": "2026-12-22",
-    "days_left": -4,
-    "priority": "medium",
-    "status": "active",
-    "check": "Sacralization migrating from fringe register into head-of-state official speech. TRIGGER: a second head of state or senior US official adopts religious-war framing for a security operation within 60 days (Hegseth chaplaincy-purge line adjacent). Watch: promised 'war on the prison' for captured gang members; whether US officials echo the register; Haiti force outcomes (mass-casualty vs. staged-show).\n\n[R3 AUDIT 2026-11-12 NO-CARD] Register migration across heads of state, codable only as rhetoric. Carried by the dehumanization and sacralization collections.",
-    "action": "File ledger entry; update color-revolution-target-ladder prediction if ladder-adjacent"
-   },
-   {
-    "title": "Case V-001 tender - Leg V blind round, dispatched to a sequestered rater",
-    "added": "2026-12-14",
-    "expire": "2026-12-22",
-    "days_left": -4,
-    "priority": "high",
-    "status": "active",
-    "check": "On the 2026-12-15 morning wire: state whether the Case V-001 tender has gone out, and to whom. The three artifacts are frozen and hashed: Leg V Codebook v1.0 (FROZEN), Case V-001 - Rater Sheet, Case V-001 - Rater Note, all under /rool-drive/docs/. If still undispatched, print that as the finding ('tender not sent, day 1') rather than leaving it unsaid - an absent check and a silent check look identical from outside, which is how the 2026-11-20 backlog happened. Also confirm the key is still sealed: /space/note/case-v001-constructor-key-SEALED.json, sha256 84c8289a...",
-    "action": "Rater sheets lodge -> open /space/note/case-v001-constructor-key-SEALED.json, record raw agreement on THROUGHPUT per vignette verbatim including every divergence, apply the three pre-registered failure conditions in /space/gauntlet/case-033-leg-v001-protocol-throughput-blind.json, then grade the case. V5 coding FORM-ONLY or NARROWING fails the instrument outright regardless of overall agreement. Shared-lineage raters recorded separately, never as independent. A rater reporting a case 'feels like a collapse' is reporting framing leakage in the sheet, not a coding error. The prosecution slot is briefed only after grading. This round is FALSIFICATION-ONLY; n=6 cannot validate anything and no di"
-   },
    {
     "title": "Belarus potash deal - leverage theater vs actual supply",
     "added": "2026-10-14",
@@ -20006,6 +19937,16 @@
     "action": "On (a) or (b): open a docking test against 1861 command-split and 1933 Reichstag, because a state process against its own security carrier is the transfer shape, and regrade the restoration read. On (c) or (d): record as friction, no docking test. Every outcome logged with delta, no window amended after the fact. Feed lane below runs daily regardless."
    },
    {
+    "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
+    "added": "2026-11-12",
+    "expire": "2027-01-31",
+    "days_left": 36,
+    "priority": "high",
+    "status": "active",
+    "check": "Houthis claimed 11-12 a drone strike on an East-West pipeline pumping station, a ballistic missile at Yanbu, and an Aramco building in Riyadh, after earlier claims against King Khalid airport and multiple pumping stations. Check each run: (1) any Saudi or Aramco statement acknowledging damage or publishing capacity; (2) East-West throughput, if any figure appears; (3) war-risk premiums for Red Sea and Gulf loading; (4) whether US escort or carrier posture in the strait changes; (5) whether the Houthi claim is dated and corroborated by a second source, since the group did not specify the day.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-gulf-bypass-saudi-ackn",
+    "action": "On confirmed damage to the bypass with capacity loss: open a card on dual-route closure and the price mechanism. On repeated unattributed claims with no Saudi acknowledgement: record the attribution gap as the finding \u2014 infrastructure attack below the threshold of response."
+   },
+   {
     "title": "Habeas suspension: does the float become an instrument?",
     "added": "2026-11-07",
     "expire": "2027-01-31",
@@ -20026,6 +19967,16 @@
     "action": "On post-election persistence, log as canonization-became-liturgy confirm; on candidate attachment, log martyr-as-electoral-weapon."
    },
    {
+    "title": "PENDING SOURCE: 'Citizens of the United States' (Facebook page) \u2014 armed-removal movement-building corpus",
+    "added": "2026-11-23",
+    "expire": "2027-01-31",
+    "days_left": 36,
+    "priority": "high",
+    "status": "active",
+    "check": "STATUS: DECLARED SOURCE, NO ARTIFACTS YET. Owner announced 2026-11-23 15:54 ET that he intends to submit a corpus of this page's work 'at some point'. This object exists so the expectation is on the record BEFORE the material arrives. Do not code a class from this description; class is assigned from the artifact on submission, per the standing order.\n\nSOURCE. Facebook page 'Citizens of the United States'. Owner is a follower of the page and states he is INTENTIONALLY NOT ENGAGING with it. Discovery channel: algorithmic feed (he is served it as a follower), not search, not referral. Not a member of any group; spectator position only.\n\nOWNER'S CHARACTERISATION, near-verbatim: rhetoric 'is inte",
+    "action": "On receipt: assign class from the artifact itself (expect 'new variant' given no shelf in 3,038 objects for armed-removal-of-Muslim-citizens advocacy; confirm, don't assume). Prompt for the four record fields. Then test H1/H2/H3 against timestamps before writing any finding. File under absorption with provenance grade per claim."
+   },
+   {
     "title": "Texas: procedural channels against the incoming Democratic executive \u2014 Senate rules strip, special-session statute, portfolio",
     "added": "2026-11-04",
     "expire": "2027-01-31",
@@ -20034,6 +19985,16 @@
     "status": "active",
     "check": "Quorum Report (Scott Braddock), Texas Tribune, Dallas Morning News, Texas Scorecard. Track: (1) whether the 11/4 caucus meeting yields a formal proposal or dies as discussion; (2) whether a majority-leader position is created with powers TRANSFERRED to it, or created as a shell while committee assignment stays with the LG; (3) whether the change is adopted by rule at session open in January 2027 or earlier in a called session; (4) whether Goodwin is denied committee referral, calendar control, or the Senate presidency's statutory duties; (5) whether any Republican senator breaks ranks publicly \u2014 the only observable constraint on a caucus vote. Also: whether other statewide winners lose funct",
     "action": "Log to mget_ledger with verdict; if a rule is adopted, it is a CONFIRMATION of the authoritarian-turn thesis and must score. Check whether national coverage frames it as procedure or as nullification \u2014 the framing IS the legitimacy tell."
+   },
+   {
+    "title": "Violent Reddit rhetoric: step-change against a consistent baseline (habituated observer)",
+    "added": "2026-11-23",
+    "expire": "2027-01-31",
+    "days_left": 36,
+    "priority": "high",
+    "status": "active",
+    "check": "OWNER'S TARGET (2026-11-23 15:52 ET, near-verbatim): 'what I'm monitoring for now is a change in the violent Reddit rhetoric, the escalation... baseline-wise, it's been consistent the majority of my feed.'\n\nWHAT IS BEING MEASURED. Not the level of violent rhetoric - that level is the baseline and is already known to be high and steady across the majority of the feed. What is being measured is a DISCONTINUITY: a break in a baseline that has held for the observation window. This is a step-change watch, not a trend watch.\n\nWHY THIS IS THE RIGHT INSTRUMENT AND THE ONLY ONE AVAILABLE. From the same sitting: memes centred on guns and violent rhetoric no longer stand out to the owner - they have be",
+    "action": "Capture as a specimen with trigger coded as step-change-not-slope; cross-reference armed-formation-sponsorship-persistence, the armed-formation residue discriminator (/space/protocol/clandestine-mobilisation-residue-discriminator.json) and any 2027-01-06 / inauguration prediction carrying a mass-casualty or armed-presence node. Note explicitly that the pre-trigger baseline was habituated, so the delta is genre-only."
    },
    {
     "title": "Fourth Turning vocabulary entering Christian-nationalist / armed-readiness lane (first render 2026-12-13)",
@@ -20348,46 +20309,6 @@
   ],
   "high": [
    {
-    "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
-    "added": "2026-11-12",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "Houthis claimed 11-12 a drone strike on an East-West pipeline pumping station, a ballistic missile at Yanbu, and an Aramco building in Riyadh, after earlier claims against King Khalid airport and multiple pumping stations. Check each run: (1) any Saudi or Aramco statement acknowledging damage or publishing capacity; (2) East-West throughput, if any figure appears; (3) war-risk premiums for Red Sea and Gulf loading; (4) whether US escort or carrier posture in the strait changes; (5) whether the Houthi claim is dated and corroborated by a second source, since the group did not specify the day.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-gulf-bypass-saudi-ackn",
-    "action": "On confirmed damage to the bypass with capacity loss: open a card on dual-route closure and the price mechanism. On repeated unattributed claims with no Saudi acknowledgement: record the attribution gap as the finding \u2014 infrastructure attack below the threshold of response."
-   },
-   {
-    "title": "PENDING SOURCE: 'Citizens of the United States' (Facebook page) \u2014 armed-removal movement-building corpus",
-    "added": "2026-11-23",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "STATUS: DECLARED SOURCE, NO ARTIFACTS YET. Owner announced 2026-11-23 15:54 ET that he intends to submit a corpus of this page's work 'at some point'. This object exists so the expectation is on the record BEFORE the material arrives. Do not code a class from this description; class is assigned from the artifact on submission, per the standing order.\n\nSOURCE. Facebook page 'Citizens of the United States'. Owner is a follower of the page and states he is INTENTIONALLY NOT ENGAGING with it. Discovery channel: algorithmic feed (he is served it as a follower), not search, not referral. Not a member of any group; spectator position only.\n\nOWNER'S CHARACTERISATION, near-verbatim: rhetoric 'is inte",
-    "action": "On receipt: assign class from the artifact itself (expect 'new variant' given no shelf in 3,038 objects for armed-removal-of-Muslim-citizens advocacy; confirm, don't assume). Prompt for the four record fields. Then test H1/H2/H3 against timestamps before writing any finding. File under absorption with provenance grade per claim."
-   },
-   {
-    "title": "Violent Reddit rhetoric: step-change against a consistent baseline (habituated observer)",
-    "added": "2026-11-23",
-    "expire": "2026-12-21",
-    "days_left": -5,
-    "priority": "high",
-    "status": "active",
-    "check": "OWNER'S TARGET (2026-11-23 15:52 ET, near-verbatim): 'what I'm monitoring for now is a change in the violent Reddit rhetoric, the escalation... baseline-wise, it's been consistent the majority of my feed.'\n\nWHAT IS BEING MEASURED. Not the level of violent rhetoric - that level is the baseline and is already known to be high and steady across the majority of the feed. What is being measured is a DISCONTINUITY: a break in a baseline that has held for the observation window. This is a step-change watch, not a trend watch.\n\nWHY THIS IS THE RIGHT INSTRUMENT AND THE ONLY ONE AVAILABLE. From the same sitting: memes centred on guns and violent rhetoric no longer stand out to the owner - they have be",
-    "action": "Capture as a specimen with trigger coded as step-change-not-slope; cross-reference armed-formation-sponsorship-persistence, the armed-formation residue discriminator (/space/protocol/clandestine-mobilisation-residue-discriminator.json) and any 2027-01-06 / inauguration prediction carrying a mass-casualty or armed-presence node. Note explicitly that the pre-trigger baseline was habituated, so the delta is genre-only."
-   },
-   {
-    "title": "Case V-001 tender - Leg V blind round, dispatched to a sequestered rater",
-    "added": "2026-12-14",
-    "expire": "2026-12-22",
-    "days_left": -4,
-    "priority": "high",
-    "status": "active",
-    "check": "On the 2026-12-15 morning wire: state whether the Case V-001 tender has gone out, and to whom. The three artifacts are frozen and hashed: Leg V Codebook v1.0 (FROZEN), Case V-001 - Rater Sheet, Case V-001 - Rater Note, all under /rool-drive/docs/. If still undispatched, print that as the finding ('tender not sent, day 1') rather than leaving it unsaid - an absent check and a silent check look identical from outside, which is how the 2026-11-20 backlog happened. Also confirm the key is still sealed: /space/note/case-v001-constructor-key-SEALED.json, sha256 84c8289a...",
-    "action": "Rater sheets lodge -> open /space/note/case-v001-constructor-key-SEALED.json, record raw agreement on THROUGHPUT per vignette verbatim including every divergence, apply the three pre-registered failure conditions in /space/gauntlet/case-033-leg-v001-protocol-throughput-blind.json, then grade the case. V5 coding FORM-ONLY or NARROWING fails the instrument outright regardless of overall agreement. Shared-lineage raters recorded separately, never as independent. A rater reporting a case 'feels like a collapse' is reporting framing leakage in the sheet, not a coding error. The prosecution slot is briefed only after grading. This round is FALSIFICATION-ONLY; n=6 cannot validate anything and no di"
-   },
-   {
     "title": "Black Sea drone strikes in NATO member waters (Bulgaria) - Article 5-adjacent escalation vs US silence",
     "added": "2026-10-14",
     "expire": "2026-12-31",
@@ -20426,6 +20347,46 @@
     "status": "active",
     "check": "Did Georgia reach Raffensperger's 1.4M? Did Maine break its midterm record as Bellows committed? Did national VEP clear 41.0% (the turnout-floor card threshold)? A Georgia miss >10% low is the first genuine turnout warning.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-midterm-turnout-floor.json] The 41.0% threshold asked here is the turnout-floor card.\n\n[EXTENDED 2026-11-17 RULE 1 REPAIR] Expiry moved 2026-11-14 -> 2026-12-31. This is alignment to the turnout-floor card's PRE-REGISTERED adjudication date (window_closes 2026-12-31), not a post-hoc amendment: the watch's own check asks for the certified national VEP rate, which cannot exist before certification, so the 11-14 date could",
     "action": "Resolve the turnout-floor card on the VEP rate; log each official's public projection against the actual and add the miss rate to the calibration ledger."
+   },
+   {
+    "title": "Yalta-2: summit acceptance as the alignment pivot",
+    "added": "2026-10-27",
+    "expire": "2026-12-31",
+    "days_left": 5,
+    "priority": "high",
+    "status": "active",
+    "check": "The 10-18 proposal is wire-confirmed (Reuters/CNBC 10-19) and Trump is publicly OPEN to a Trump-Putin-Xi meeting framed as denuclearization (Time 10-20). The card's escalator was 'Trump accepting the summit converts pre-legitimation into consolidation'. Checks: (1) a date and venue being set, and whether China confirms attendance; (2) whether Zelenskyy is invited, offered a side meeting, or excluded; (3) whether any sanctions relief or diesel-volume follow-through is attached before the meeting; (4) European response (does the EU treat it as a settlement framework or a sphere-of-influence fait accompli); (5) whether the 'Yalta' framing propagates organically into mainstream commentary (the w",
+    "action": "A confirmed date = log the alignment pivot and move the world-war-in-reverse thesis from framing to live process. Exclusion of Zelenskyy from a dated summit = the substrate-swap leg fires."
+   },
+   {
+    "title": "Hegseth referral \u2014 discharge arithmetic: does any member file on H RES 1655, and do four Republicans sign",
+    "added": "2026-11-11",
+    "expire": "2027-01-03",
+    "days_left": 8,
+    "priority": "high",
+    "status": "active",
+    "check": "The revival path is no longer theoretical. On 2026-11-11 the House passed a motion to discharge (roll 320, H RES 1247, 245-175, 34 Republicans crossing) \u2014 the first successful discharge in the record we hold. 214 Democrats plus 4 Republicans clears the 218 threshold for a discharge petition on H RES 1655, the resolution that parked the eight Hegseth articles at roll 317 on 11-10. What to check, in order: (1) whether any member files a discharge petition on H RES 1655, and at what signature count \u2014 the House Clerk's discharge-petition page is JavaScript-rendered and this instrument CANNOT READ IT, so the count must come from a press report, a member's statement, or the Congressional Record, n",
+    "action": "On a filed petition with named signatories: open a new successor card with the signature count and the committee answer as its anchors, and record the filing date as the opening of a new window. On a referral with a reporting deadline: record the deadline precisely and re-examine the disposal reading under Rule 1's no-amendment rule \u2014 but do not touch HEV-001's resolution. On nothing by 2027-01-03: retire as an untaken path and note that the discharge mechanism was demonstrated in this Congress and not used for this resolution, which is itself the finding about whether the disposal was accepted."
+   },
+   {
+    "title": "ICE after the 'too tough' concession: does any published volume or guidance change appear",
+    "added": "2026-11-09",
+    "expire": "2027-01-03",
+    "days_left": 8,
+    "priority": "high",
+    "status": "active",
+    "check": "Baseline conflict to resolve: 2,000/day before 2026-10-09; 3,000/day directive recorded 2026-10-09; ~2,700/day reported by CBS on 2026-11-09. Check through 2027-01-03: (1) does DHS/ICE publish ANY official daily or weekly arrest/removal target, which would settle the level; (2) any written prioritisation guidance narrowing removals (single violation, employed, taxpaying, family units); (3) whether the reported 19,000-a-week figure predates the election (which would mean the 'increase' changed nothing); (4) whether an immigration framework with Democrats acquires a vehicle \u2014 bill text, named negotiators, a floor slot.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 substance preceded registration: IC",
+    "action": "Published target at or below 2,000 that holds 30 days = the concession is policy; reopen the pair read. Published target at or above 2,700 = concession confirmed as cover; the level is the finding and the 3,000/2,700 discrepancy is recorded as a directive-vs-operational split. Prioritisation guidance narrowing removals = the substantive form of 'too tough'; score it as the real test, volume second. A bill with Democrats tabled = the concession was strategic and the enforcement level was leverage."
+   },
+   {
+    "title": "2027-01-03 to 01-06 \u2014 seating gate: COTUS mobilization window",
+    "added": "2026-11-30",
+    "expire": "2027-01-07",
+    "days_left": 12,
+    "priority": "high",
+    "status": "active",
+    "check": "Daily from 2026-12-18: (a) does the page name a physical place and time, not just a date; (b) do 'gas tank' conversion numbers move off 0.1%; (c) is any gathering called in DC or a state capitol with COTUS text or framing; (d) does page claim credit, deny credit, or stay silent if one occurs; (e) do the 110k email list and the self-defence/recruitment pipeline produce a stated turnout number.",
+    "action": "Owner's primary concern. The page has named 3 Jan 2027 as the date 'this country is going to explode' (21 Nov) and as the start of 'the installation of a fake Islamic Marxist communist' (23 Nov). A place-and-time call is the escalation tell; a date without a place stays rhetoric. Escalate to owner same day if (a) or (c) fires."
    }
   ]
  },
@@ -20620,7 +20581,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-26 21:14Z",
+  "generated": "2026-12-26 21:18Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
