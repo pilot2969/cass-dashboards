@@ -1,20 +1,21 @@
-# The Daily Read — 2026-12-27
+# The Daily Read — 2026-12-28
 
-DATE: 2026-12-27
+DATE: 2026-12-28
 SUMMARY:
-- Israel kills Hezbollah's military commander and pounds the Bekaa valley
-- Iraq goes to highest alert after a militia threat against the U.S. embassy
-- U.S. military posture around Cuba dominates the Sunday shows
-- Russia hits Kyiv after the ceasefire and Zelensky warns of a massive attack before New Year
-- Serbia votes for president in the shadow of the munitions-plant blasts
-- A Christmas crowd crush kills at least 20 in northern Nigeria
+- U.S. strikes Cuba's Port of Havana naval shipyard; Trump says the drone and missile programme is destroyed
+- Trump will let the China AI chip bill become law without signing, and calls Taiwan part of China
+- Israel denies its strikes caused a Beirut fire as Eisenkot vows a firm hand
+- Singapore prosecutors charge Megaspeed over Nvidia chips
+- Serbia's student-backed Saičić wins the presidential vote in a landslide
+- At least 21 dead in a crowd crush at a concert in Cameroon
+- Six wounded in a targeted shooting at a Sikh temple in California
 WATCHING:
-- Whether Hezbollah answers the killing of Abu Issa and whether Israel's Bekaa strikes widen
-- Whether the U.S. confirms the Kuwait base attack and whether Iraq's alert is followed by strikes
-- Whether the FAA notice is extended, a second ship moves in, or a demand on Havana is named
-- Whether the remaining 48-hour window holds and whether Kyiv's grid is hit again before New Year
-- Whether Serbia's RIK count confirms Saičić and whether Russia is linked to the blasts
-- Whether the Nigeria toll rises and whether the two crushes share a cause
+- Whether Cuba answers the strike, and whether the FAA airspace ban is extended past Monday afternoon
+- Whether Beijing does more than condemn the Cuba strike and the Taiwan post
+- Whether Hezbollah answers Abu Issa's killing and whether Israel's strikes widen past the Bekaa
+- Whether the count confirms Saičić and whether the outgoing government contests it
+- Whether hate-crime charges are filed in the Sikh temple shooting and how the wounded are doing
+- Whether the Cameroon and Nigeria crush tolls rise and whether they share a cause
 
 <!--parser markers above; collapsible cards below-->
 **CARD STACK** (newest first)
@@ -22,67 +23,92 @@ WATCHING:
 ---
 
 <details>
-<summary>[16:10] Israel Kills Hezbollah's Military Commander and Pounds the Bekaa Valley
+<summary>[08:32] U.S. Bombs Havana Shipyard, Says Cuba's Missile Programme Is Destroyed
 </summary>
-<p><b>What happened.</b> An Israeli air strike south of Beirut on Saturday night killed Mohammad Ali Sharaf, known as Abu Issa, Hezbollah's chief of staff, along with two others; Lebanon's health ministry said a child and his mother were wounded. Israel called him an "immediate threat". Hezbollah confirmed his death, saying he joined in the mid-1980s, commanded the elite Radwan Force from 2024 and was appointed its military commander in 2025. It is the first killing of a commander of that rank since Israel killed Abu Ali al-Tabatabai in 2025. On Sunday Israel struck eastern Lebanon's Bekaa valley, destroying a building in Nabi Chit with three missiles after issuing the first displacement warning in Lebanon in months, and shelled and raided towns in the south. Lebanese President Joseph Aoun called the attacks "a dangerous escalation and a flagrant violation of Lebanon's sovereignty".</p>
-<p><b>Why it matters.</b> Israel is taking apart Hezbollah's command while a new government in Jerusalem, led by Gadi Eisenkot, settles in. The killing is the first of a commander of this rank in a year, and the follow-on strikes hit a residential area rather than the empty highlands — the sign of a deliberate campaign to stop Hezbollah rebuilding, not a one-off reprisal.</p>
-<p><b>The pattern.</b> Decapitation strikes followed by a wider bombing wave are how the last two Israel-Hezbollah rounds escalated: take out the commander, then hit the infrastructure in the areas he came from, then wait for the answer. The answer is what determines whether this stays a strike exchange or becomes a war.</p>
-<p><b>What history says.</b> Israel and Hezbollah have traded strikes under a ceasefire since late 2024, and each side has killed the other's senior figures in that window. The 2024 campaign that killed Hezbollah's then-leader Hassan Nasrallah followed the same sequence: an escalating set of assassinations, a widening strike wave, and a ceasefire that both sides have accused the other of breaking ever since.</p>
-<p><b>What we're watching next.</b> Whether Hezbollah answers the killing and in what form; whether the Bekaa strikes widen; and whether Eisenkot's government calibrates differently from Netanyahu's.</p>
-<p>Sources: Reuters; Al Jazeera; NBC News; ABC News; Washington Times; wire sweep of 27 December.</p>
+<p><b>What happened.</b> Shortly after 2 a.m. ET on Monday, President Trump posted on Truth Social that U.S. Military and Southern Command forces had "launched a precision strike against Cuba to eliminate its offensive drone and missile program", and had destroyed the military facility and naval shipyard in the Port of Havana. He said all offensive weapons were "eliminated and destroyed" and warned that any Cuban move would bring "a much more powerful and severe attack" — "locked and loaded". Defense Secretary Hegseth said F-35s destroyed air and sea attack drones. Cuban President Miguel Díaz-Canel called it "a limited but completely unjustified attack", said one person was injured, and denied Cuba has offensive weapons. The FAA banned U.S. airlines from Cuban airspace until Monday afternoon.</p>
+<p><b>Why it matters.</b> This is the first U.S. bombing of Cuba since the Bay of Pigs in 1961. For a week the signals had been building — a U.S. warship off the island, tankers turning away, a threat card from Miami, an FAA reroute — and before dawn they became an attack. Cuba's response was to call the strike unjustified and say it wants to avoid escalation; China "strongly condemned" it and told Washington to stop military operations.</p>
+<p><b>The pattern.</b> The administration spent a week moving pieces into place and naming a justification — a drone and missile programme it said threatened the U.S. — before acting. When a threat is framed as imminent and its removal as "complete", the strike is presented as finished rather than as the opening of a campaign.</p>
+<p><b>What history says.</b> Posture that builds for days and then resolves in a single night strike usually ends as a one-off demonstration, unless the target answers. The last U.S. attack on Cuba, the Bay of Pigs, was a plan built on an assumption about Cuban response that proved wrong.</p>
+<p><b>What we're watching next.</b> Whether Havana retaliates or absorbs the strike, whether U.S. carriers stay out of Cuban airspace past Monday afternoon, whether the administration names a next demand on Havana, and whether Congress — out until 3 January — is called back or responds.</p>
+<p><b>Sources:</b> <a href="https://www.npr.org/sections/news/">NPR</a> · <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece">The Hindu (roundup)</a></p>
 </details>
 
-<details>
-<summary>[16:09] Iraq Goes to Highest Alert After a Militia Threat Against the U.S. Embassy
-</summary>
-<p><b>What happened.</b> On Saturday Iraq put its security and military forces on highest alert and deployed troops across Baghdad after Kataib Hezbollah, an Iran-backed militia, told residents living near the U.S. embassy in Baghdad to move away and threatened the business partners of Prime Minister Ali al-Zaidi. The alert follows the militia's claim that it attacked an unnamed U.S. base in Kuwait on Christmas Eve with drones it says were launched from Iraqi territory.</p>
-<p><b>Why it matters.</b> Iraqi security forces are now deployed across Baghdad around the American embassy because a militia is warning people to leave the area, and the same militia is claiming strikes on U.S. bases in the Gulf. Iraq's government is caught between a militia it does not fully control and the American presence it hosts.</p>
-<p><b>The pattern.</b> Militias aligned with Iran have long used threats to clear space around a target before an attack. Telling people near the embassy to move away is a warning before a strike, not a protest.</p>
-<p><b>What history says.</b> Kataib Hezbollah has attacked U.S. bases in Iraq and the Baghdad embassy compound for years, including rocket and drone attacks in 2020–24. The 2024 killing of three U.S. soldiers in Jordan by an Iran-aligned drone brought a broad U.S. bombing campaign; the embassy compound has been hit repeatedly, and Iraq's government has usually condemned both the militias and U.S. retaliation.</p>
-<p><b>What we're watching next.</b> Whether the embassy or a base in Iraq is attacked; whether the U.S. strikes Iraq in response; and whether Kuwait and the Gulf states move against Iraqi-origin drones.</p>
-<p>Sources: Reuters; CBC; Japan Times; Defense Post; Korea Herald; wire sweep of 27 December.</p>
-</details>
+---
 
 <details>
-<summary>[16:08] U.S. Military Posture Around Cuba Dominates the Sunday Shows
+<summary>[08:25] Trump Will Let the China AI Chip Bill Become Law, and Calls Taiwan Part of China
 </summary>
-<p><b>What happened.</b> U.S. military posture around Cuba stayed the centre of attention on Sunday: the Sunday talk shows were dominated by whether the Trump administration will intervene, as Congress prepares for its leadership change in January. The USS Hershel "Woody" Williams, an expeditionary sea base built to stage helicopters, special operations and command-and-control, was filmed about 12 km (7.5 miles) off Playa Covarrubias on Christmas Eve; the Federal Aviation Administration's "special operations" reroute of South Florida international arrivals ran until Saturday night. No announcement of an order, a target or a date has been made.</p>
-<p><b>Why it matters.</b> A warship built for special operations, a flight reroute, and a weekend of televised speculation shift the question from whether force is prepared to whether it will be used. Nothing official has said what the ship or the airspace are for; the talk is doing the signalling.</p>
-<p><b>The pattern.</b> This is the last stage before a strike: an economic squeeze (fuel imports cut), a public warning that the leadership's time is short, regional allies pulling out their diplomats, and military movement that citizens can photograph. Each step is deniable; the sequence is the argument.</p>
-<p><b>What history says.</b> After the U.S. cut off fuel to Cuba following the capture of Venezuela's Nicolás Maduro, the pressure has followed the Venezuela campaign template — economic strangulation, a warning to the leadership, then military movement. Expeditionary sea bases have carried special-operations raids before; they are also used for deterrence and disaster relief, and the FAA has rerouted Florida flights for VIP movements before.</p>
-<p><b>What we're watching next.</b> Whether the FAA notice is extended, a second U.S. ship moves in, or a demand is named; whether Havana's offer of talks is taken up; and whether more regional allies sever ties.</p>
-<p>Sources: Reuters; CNN; Al Jazeera; The Hill; Breitbart; wire sweep of 27 December.</p>
+<p><b>What happened.</b> President Trump said he will not sign the Export Controls Modernization Act — the sweeping chip-export bill the House passed 331–0 last week — but will let it become law without his signature, saying the "details" are up to him. In a separate post he said Taiwan is part of China. China's government "strongly condemned" the U.S. strike on Cuba and urged Washington to stop military operations.</p>
+<p><b>Why it matters.</b> Letting the bill lapse into law achieves the export curbs without his signature attaching to them, and keeps the implementation in his hands. The Taiwan remark lands in the same week Beijing is weighing how to answer the chip bill; the Cuba condemnation is the same government speaking in two registers.</p>
+<p><b>The pattern.</b> A veto-proof bill the President opposes becomes law unsigned, with a claim to control the details — the constraint stays, the authorship is contested. A remark on Taiwan then costs nothing at home and sets a marker abroad.</p>
+<p><b>What history says.</b> When a bill passes with enough votes to override a veto, presidents rarely veto it; they let it become law and then argue over how narrowly they must apply it. Ambiguity on Taiwan has been U.S. policy for decades, and each public break from it has been followed by a correction.</p>
+<p><b>What we're watching next.</b> Whether the bill's final text appears without change, what the administration's first enforcement guidance says about the "details", and whether Beijing answers the Taiwan post with more than words.</p>
+<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.aljazeera.com/">Al Jazeera</a></p>
 </details>
 
-<details>
-<summary>[16:07] Russia Hits Kyiv After the Ceasefire and Zelensky Warns of a Massive Attack Before New Year
-</summary>
-<p><b>What happened.</b> Hours after the first 48-hour Christmas pause ended on Friday night, Russian missiles and drones struck Kyiv, killing at least three people and cutting heating to more than 3,000 apartment blocks as temperatures hovered just above freezing. Ukraine's military reported 11 ballistic missiles, some of them North Korean. On Sunday President Volodymyr Zelensky said Ukraine has intelligence that Russia is preparing a "massive attack a few days before New Year's", ahead of the next scheduled 48-hour window.</p>
-<p><b>Why it matters.</b> Russia is striking energy infrastructure in winter, in the gap between two announced pauses. If the attack comes before New Year, it will land in the second truce window — the same sequence as last time, and the clearest statement that the holiday pauses change nothing.</p>
-<p><b>The pattern.</b> A ceasefire announced for a fixed holiday window is a gesture, not a negotiation. It is not attached to talks, monitors or conditions, so nothing carries it past its end date. The strike inside the hour of expiry is the proof.</p>
-<p><b>What history says.</b> Christmas and Easter truces in this war have followed the same script since 2022 — a unilateral announcement, breaches alleged by both sides, and heavy strikes at or just after the deadline. Ceasefires become real only when tied to a verification or aid arrangement.</p>
-<p><b>What we're watching next.</b> Whether the remaining 48-hour windows are observed and whether any is extended; whether the strikes on Kyiv's grid escalate toward the winter peak; and whether Ukraine answers with long-range strikes.</p>
-<p>Sources: Reuters; BBC; DW; The Guardian; Kyiv Independent; wire sweep of 27 December.</p>
-</details>
+---
 
 <details>
-<summary>[16:06] Serbia Votes for President in the Shadow of the Munitions-Plant Blasts
+<summary>[08:18] Israel Denies Its Strikes Caused a Beirut Fire as Eisenkot Vows a Firm Hand at Home
 </summary>
-<p><b>What happened.</b> Serbians voted for president on Sunday, two months after the student-led opposition ended Aleksandar Vučić's 14-year dominance, and days after blasts at the Prva Iskra munitions plant killed 20 people on 12 December. Turnout was expected to fall below October's record 69%. Early partial counts (about 14% of polling stations) put the student-backed frontrunner Radomir Saičić far ahead of Ivica Dačić; the official tally is not final.</p>
-<p><b>Why it matters.</b> The vote is the first presidential test of a Serbia governed by the opposition that took the streets two months ago, and it comes while the country is still counting its dead from a blast whose cause is unresolved and in which U.S. intelligence has been reported to suspect Russian involvement.</p>
-<p><b>The pattern.</b> A political transition is being asked to run a state investigation and a national election in the same month. The blast is the kind of event that turns an election about change into a question about security.</p>
-<p><b>What history says.</b> Serbia's 2023 and 2025 elections were marked by large opposition gains and repeated disputes over turnout and administration; Vučić's party dominated for a decade by controlling both the presidency and the state media. A student-backed candidate winning the presidency would complete the opposition's capture of the executive after the parliament.</p>
-<p><b>What we're watching next.</b> Whether the RIK count confirms Saičić and what the margin is; whether the turnout holds up the result; and whether the blast investigation names a cause or a culprit.</p>
-<p>Sources: Reuters; CNN; NPR; Kyiv Independent; DW; wire sweep of 27 December.</p>
+<p><b>What happened.</b> Israel struck Lebanon for a second day after Saturday's killing of Hezbollah's military chief, Mohammad Ali Sharaf (Abu Issa), and denied that its strikes caused the large fire near Beirut. Hezbollah supporters mourned the commander. In Israel, Prime Minister Gadi Eisenkot promised a "firm hand" after fresh violence broke out at anti-government protests. Israel's central bank chief said he will step down nearly two years early.</p>
+<p><b>Why it matters.</b> The killing of a commander of that rank is the first in about a year, and the follow-on strikes hit residential areas — a campaign against Hezbollah's rebuilding, not a reprisal. Domestically the new prime minister is being pressed from two directions at once: the Lebanon escalation and the protest movement.</p>
+<p><b>The pattern.</b> Decapitation, then a wider bombing wave, then wait for the answer. Eisenkot's promise of a firm hand is aimed at the streets; his Lebanon policy is aimed at Hezbollah; the two pressures tend to push a new government toward a visible show of force.</p>
+<p><b>What history says.</b> Israel and Hezbollah have traded strikes under a ceasefire since late 2024, and each escalation has been settled by a quiet understanding about range and targets. Each time the range has widened, the calm has been renegotiated on harsher terms.</p>
+<p><b>What we're watching next.</b> Whether Hezbollah answers the killing, whether the strikes widen past the Bekaa, and whether the protest violence forces Eisenkot into a choice between a coalition partner and the streets.</p>
+<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.cnn.com/">CNN</a></p>
 </details>
 
+---
+
 <details>
-<summary>[16:05] A Christmas Crowd Crush Kills at Least 20 in Northern Nigeria
+<summary>[08:12] Singapore Charges Megaspeed in a Case Tied to Nvidia Chips
 </summary>
-<p><b>What happened.</b> A crowd crush at a Christmas event in Bauchi state, in northern Nigeria, killed at least 20 people and injured several more on Saturday, the state governor said. Local reports described women pressed at a gate while waiting for relief handouts; the celebration was suspended. It was the second deadly Christmas crush in Nigeria in two days, after a crush in the south on 25 December tied to a false report of food handouts.</p>
-<p><b>Why it matters.</b> Two deadly crushes at Christmas charity events in one country in two days mark the cost of relief handouts gathered without crowd control. Nigeria is in the middle of a cost-of-living crisis, and a promise of food draws crowds that a gate cannot hold.</p>
-<p><b>The pattern.</b> A crowd surge at a handout is the administrative version of a failed event: no queue management, no capacity limit, and a gate that becomes a funnel. The second crush in two days points to something shared in how these events are run.</p>
-<p><b>What history says.</b> Nigeria has had repeated crowd deaths at religious and charity events — in 2024 at least 32 people were killed at a Christmas funfair in Oyo state, and similar crushes in 2023 and 2025. Poverty, a dense population and unregulated events make the hazard recurring rather than exceptional.</p>
-<p><b>What we're watching next.</b> Whether the toll rises; whether the state opens an inquiry; and whether the two crushes are found to share a cause.</p>
-<p>Sources: Reuters; Al Jazeera; CNN; DW; Breitbart; wire sweep of 27 December.</p>
+<p><b>What happened.</b> Singapore prosecutors brought charges against the AI cloud company Megaspeed in a case linked to Nvidia chips, according to reports carried by several wires.</p>
+<p><b>Why it matters.</b> Chip-export enforcement has so far been mostly American rules aimed at China. A prosecution in Singapore, a hub for transshipment, means the controls are being enforced by other governments as well — the difference between a rule on paper and a rule with a court attached.</p>
+<p><b>The pattern.</b> First export rules, then re-export rules, then criminal cases against the intermediaries that moved the chips. The enforcement case is where compliance actually gets defined.</p>
+<p><b>What history says.</b> Export-control regimes tighten the same way: licence requirements first, then entity lists, then prosecutions of brokers. Each step makes the next one easier to bring.</p>
+<p><b>What we're watching next.</b> The charges filed, whether Nvidia is named as a party or co-operating witness, and whether Singapore follows with more cases.</p>
+<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a></p>
 </details>
+
+---
+
+<details>
+<summary>[08:05] Serbia's Student-Backed Candidate Wins in a Landslide
+</summary>
+<p><b>What happened.</b> With polls closed in Serbia's presidential vote, the student-backed candidate Radomir Saičić was reported to have won in a landslide, in the shadow of the munitions-plant explosions of the past week.</p>
+<p><b>Why it matters.</b> The student movement ended Aleksandar Vučić's fourteen-year dominance in October. A presidential win would put the movement in control of the second institution, after the streets, and would be the first peaceful transfer of that office in more than a decade.</p>
+<p><b>The pattern.</b> A street movement becomes an electoral machine, and the first test is whether the count is allowed to confirm the result uncontested. The landslide margin is the strongest possible answer.</p>
+<p><b>What history says.</b> Mass protest movements in Serbia in 2000 and in several neighbours have cleared the barricades and then had to govern. The coalition built to win is rarely the one built to govern.</p>
+<p><b>What we're watching next.</b> Whether the RIK confirms the count and whether the outgoing government contests it, and the coalition Saičić forms.</p>
+<p><b>Sources:</b> <a href="https://www.cnn.com/">CNN</a> · <a href="https://www.reuters.com/">Reuters</a></p>
+</details>
+
+---
+
+<details>
+<summary>[07:55] At Least 21 Dead in a Crowd Crush at a Concert in Cameroon
+</summary>
+<p><b>What happened.</b> At least 21 people died in a crowd crush at a rapper's concert in Cameroon, reports said.</p>
+<p><b>Why it matters.</b> It is the second crowd crush in two days, after at least 20 died at a Christmas fair in northern Nigeria. The two events are in different countries and different kinds of venue, and the tolls are still moving.</p>
+<p><b>The pattern.</b> Large free-entry events with one gate and no crowd count end the same way. The deaths are usually reported before the official inquiry, and the inquiry usually changes only the number.</p>
+<p><b>What history says.</b> Crowd crushes at concert venues in Africa have killed dozens at a time in recent years; the common findings are over-capacity, a single entry or exit, and a stampede triggered by a rumour or sound near the front.</p>
+<p><b>What we're watching next.</b> Whether the death toll rises, whether the venue had a capacity licence, and whether the two crushes are found to share a cause.</p>
+<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a></p>
+</details>
+
+---
+
+<details>
+<summary>[07:45] Six Wounded in a Targeted Shooting at a California Sikh Temple
+</summary>
+<p><b>What happened.</b> Six people were shot and wounded at a Sikh temple in French Camp, California, on Sunday evening. The local sheriff said the attack was believed to be targeted, and one person was detained. The wounded were taken to hospital.</p>
+<p><b>Why it matters.</b> It is a mass shooting at a house of worship, in a Sikh community, with a suspect detained within hours. The sheriff's description of the attack as targeted shapes whether it is investigated as a hate crime.</p>
+<p><b>The pattern.</b> Attacks on minority houses of worship in the U.S. are followed by the same sequence: a swift arrest, a stated motive, then a debate about whether the label matters. The attribution of motive is the first place it can go wrong.</p>
+<p><b>What history says.</b> The 2012 Oak Creek Sikh temple shooting killed six, and it was preceded by years of attacks on Sikhs in the U.S. misidentified as Muslims. Tracking of anti-Sikh incidents has been thin.</p>
+<p><b>What we're watching next.</b> The suspect's identity and stated motive, whether hate-crime charges are filed, and the condition of the six wounded.</p>
+<p><b>Sources:</b> <a href="https://apnews.com/article/california-sikh-temple-shooting-french-camp-stockton-71cbc9fbebef8be8de76defcafc9a3f5">AP</a> · <a href="https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california">The Guardian</a> · <a href="https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/">Reuters</a></p>
+</details>
+
+---
