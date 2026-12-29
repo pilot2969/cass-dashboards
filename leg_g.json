@@ -50,8 +50,8 @@
    "withdrawals": 1,
    "grants": 1,
    "weighted": 4.0,
-   "journal": 10,
-   "per_100_journal": 10.0,
+   "journal": 11,
+   "per_100_journal": 9.1,
    "days_covered": 28
   }
  ],

@@ -2,26 +2,79 @@
 
 DATE: 2026-12-29
 SUMMARY:
-- Cuba severs diplomatic ties with Washington, orders every U.S. diplomat out and suspends repatriation flights
-- U.S. forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz
-- Democrats promise a House war-powers vote on Cuba the day the new Congress convenes
-- Russian strikes kill four and cut power in Kyiv days before a second 48-hour ceasefire window
-- Israel tells its Supreme Court that some settler attacks in the West Bank are terrorism
-- A winter storm kills several on the U.S. East Coast
+- UN Security Council holds an emergency session on the U.S. strike on Cuba as Britain and the EU break with Washington over it
+- Congress was briefed on the Cuba strike and came out saying no justification was given
+- A drone strike on a merchant ship kills an Indian sailor in the Strait of Hormuz
+- Russia and Ukraine agree a 700-for-700 prisoner swap for Wednesday as Kyiv braces for a major missile strike
+- Taiwan rejects Trump's statement that it is "part of China" as a chip export-controls bill becomes law without his signature
+- An East Coast storm kills at least three and cuts power to more than 600,000
 WATCHING:
-- Whether the FAA extends its ban on U.S. carriers in Cuban airspace past 9 a.m. ET Tuesday
-- Whether a second U.S. strike on Cuba comes before New Year, and whether Havana answers in any form
-- Whether the War Powers Resolution is filed on 3 January and whether any Republicans join it
-- Whether Iran responds to the Hormuz sea-drone destruction
-- Whether the second 48-hour Ukraine window is observed and whether Putin's Finland admission is acknowledged
-- Whether the settler-terrorism concession reaches a ruling or a prosecution
-- Whether the first poll on the Cuba strike appears and whether the Polymarket report draws a regulator
+- What the UN Security Council says and whether any member moves beyond condemnation
+- Whether the FAA and EU extend their Cuban airspace bans again, and whether U.S. carriers rebuild schedules for New Year
+- Whether a second U.S. strike on Cuba comes before New Year, and whether any state offers Havana material support
+- Whether the 700-prisoner exchange happens on Wednesday and whether the second 48-hour Ukraine pause holds
+- Whether Iran answers the destruction of its sea drone and the Hormuz casualty
+- Whether the first poll on the Cuba strike appears, and whether the pre-strike betting report draws a regulator
 
 <!--parser markers above; collapsible cards below-->
 **CARD STACK** (newest first)
 
 ---
 
+<details>
+<summary>[10:30] UN Security Council Meets in Emergency Session on Cuba as Washington's Allies Break With It</summary>
+<p><b>What happened.</b> The UN Security Council convened an emergency session at 10 a.m. ET on Tuesday, at the request of China and Russia, to discuss the U.S. strike on Cuba. Secretary-General António Guterres has called the strike a violation of international law. Britain's prime minister, Andy Burnham, said he had not "seen evidence to justify" the attack and "can't support it," and the government is reported to have asked its lawyers whether it broke international law. The European Union banned its airlines from Cuban airspace until 4 January, and the U.S. Federal Aviation Administration extended its own ban to 2 p.m. ET Tuesday, citing "ongoing military activity." President Putin phoned Cuba's President Díaz-Canel to express solidarity — the first such call since the strike — and protesters gathered outside U.S. embassies in Delhi, Seoul, Manila and Jakarta. Cuba's airspace remained closed to U.S. carriers.</p>
+<p><b>Why it matters.</b> The strike is no longer only a military act; it is now a legal one. In the Security Council the U.S. holds a veto, so no binding measure against it can pass — but the session puts every ally on the record. When a close ally like Britain says it cannot support the action and its lawyers are asked whether it was lawful, the cost moves from battlefield to diplomacy and from days to years.</p>
+<p><b>The pattern.</b> A strike launched without a Security Council mandate invites a procedural fight it cannot lose and cannot win: the veto protects the striker, but the debate isolates it. A weaker state that cannot shoot back does the next best thing — it asks the world to say the strike was illegal.</p>
+<p><b>What history says.</b> In 2003 the Security Council refused to authorize the Iraq war after the U.S. failed to win a vote it never held; France, Germany and Russia opposed it, and the U.S. went in outside the UN. That argument over legality shaped the war's legitimacy for a decade. In 2011 the council authorized force in Libya under a broad protection mandate that the intervening states then stretched — the opposite problem, and a reminder that neither a mandate nor its absence settles a war's legitimacy.</p>
+<p><b>What we're watching next.</b> What the council says and whether any member proposes a vote; whether the airspace bans are extended again; whether a second U.S. strike comes before New Year; and whether any country moves beyond words toward Cuba.</p>
+<p><b>Sources:</b> <a href="https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting">The Guardian</a> · <a href="https://www.bbc.com/news/live/c3y0xv8jlpgwt">BBC News</a> · <a href="https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885">UPI</a> · <a href="https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php">Security Council Report</a></p>
+</details>
+<details>
+<summary>[10:27] Congress Briefed on the Cuba Strike and Says No Justification Was Given</summary>
+<p><b>What happened.</b> Senior lawmakers were briefed by the administration on Monday, and the top Democrat on the Senate Intelligence Committee, Mark Warner, called it "totally unsatisfying," saying "there was really no justification given" for the strikes. Senator Chris Coons has asked Secretary of State Marco Rubio to testify on 27 January. Democrats say they will press a War Powers Resolution when the new Congress convenes on 3 January.</p>
+<p><b>Why it matters.</b> A justification that cannot be presented to the Gang of Eight — the leaders who are briefed on covert action — is one that cannot easily survive a floor debate. This is the constitutional question underneath the Cuba story: whether a president can order a strike on the strength of evidence neither Congress nor the public has seen, and what happens when Congress says the evidence is not enough.</p>
+<p><b>The pattern.</b> When a White House cannot or will not show its evidence, the argument shifts from whether the threat was real to whether the process was legitimate — and the briefing becomes the fact that lasts longer than the intelligence.</p>
+<p><b>What history says.</b> In 1964 the Gulf of Tonkin resolution was passed on an intelligence report of an attack that later proved to be contested; the vote became the legal foundation for the Vietnam war and took years to unwind. In 2019 and 2020 Congress voted on War Powers resolutions over Yemen and Iran, and in January 2020 it passed one limiting action against Iran — a rebuke, not a binding stop. The vote functions mainly as a record of who was willing to say no.</p>
+<p><b>What we're watching next.</b> Whether the 3 January resolution is filed and how many Republicans join it; whether Rubio appears on 27 January; and whether any member of the Gang of Eight describes what was shown to them.</p>
+<p><b>Sources:</b> <a href="https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress">CNN</a> · <a href="https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/">CBS News</a> · <a href="https://www.breitbart.com/news/democrats-say-trump-admin-failed-to-show-cuba-posed-imminent-threat/">Breitbart</a> · <a href="https://www.tampafp.com/un-calls-emergency-meeting-after-trumps-cuba-strikes-britain-refuses-to-back-military-action/">Tampa Free Press</a></p>
+</details>
+<details>
+<summary>[10:24] Drone Strike Kills an Indian Sailor on a Merchant Ship in the Strait of Hormuz</summary>
+<p><b>What happened.</b> A drone attack on the Antigua and Barbuda-flagged cargo ship MV Ocean Freedom killed one Indian seafarer, Tudar Bellarmine Fernando, and left the 16 other Indian crew members safe, India said on Tuesday. The vessel was attacked a day after U.S. forces destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz.</p>
+<p><b>Why it matters.</b> This is the first person killed in the Hormuz exchange, and it happened on a merchant ship, not a warship. A drone that can hit a commercial vessel changes the cost of the waterway without closing it: insurers reprice, crews refuse, and shipping slows. It also answers, at least in part, the question of how Iran responds to the destruction of its mine-laying drone.</p>
+<p><b>The pattern.</b> When a state cannot win a navy-to-navy fight, it attacks the traffic the navy protects. The target is rarely the ship itself; it is the risk premium that keeps other ships out.</p>
+<p><b>What history says.</b> In the "tanker war" of 1984–88, hundreds of ships were attacked in the Gulf and the U.S. reflagged Kuwaiti tankers to protect them; the U.S. destroyer Samuel B. Roberts was nearly sunk by an Iranian mine in 1988, leading to Operation Praying Mantis. Then, as now, the damage to ships mattered less than the insurance and freight costs that followed.</p>
+<p><b>What we're watching next.</b> Whether Iran claims the attack; whether shipping traffic and insurance rates move; whether a coalition escort is proposed; and whether a U.S. or allied warship is hit.</p>
+<p><b>Sources:</b> <a href="https://www.brecorder.com/news/40455840/india-says-sailor-killed-in-drone-attack-on-ship-in-hormuz">Business Recorder</a> · <a href="https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html">Onmanorama</a> · <a href="https://www.thehindubusinessline.com/news/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz/article71868137.ece">The Hindu BusinessLine</a> · <a href="https://www.indiatvnews.com/news/world/indian-sailor-killed-after-mv-ocean-freedom-vessel-carrying-17-indian-seafarers-attacked-by-drone-near-strait-of-hormuz-2026-12-29-1063098">India TV</a></p>
+</details>
+<details>
+<summary>[10:21] Russia and Ukraine Agree to Swap 700 Prisoners on Wednesday as Kyiv Braces for a Missile Barrage</summary>
+<p><b>What happened.</b> A Ukrainian negotiator, Davyd Arakhamia, said the two sides have agreed the lists for an exchange of 700 prisoners on Wednesday, 30 December. Russian officials said each side would release 700 prisoners over Wednesday and Thursday, in what is described as a U.S.-brokered arrangement. Kyiv is warning of a major missile strike before the second of three announced 48-hour holiday pauses.</p>
+<p><b>Why it matters.</b> A large prisoner exchange is the one form of cooperation that survives a war, and it is happening while the strikes continue. It is also the first concrete result inside the second ceasefire window: a humanitarian transaction between two sides that are still firing at each other, brokered by Washington.</p>
+<p><b>The pattern.</b> Prisoner swaps tend to cluster around holidays and around diplomatic contact; they are the most reliable sign that a channel is open even when the fighting has not stopped.</p>
+<p><b>What history says.</b> Exchanges have continued through the worst phases of this war, including the large swaps of 2022 and 2024, and through the prisoner exchanges of other conflicts, such as the Israeli–Hamas and U.S.–Russia swaps of recent years. The exchange is not a ceasefire; it is a transaction that keeps a line open.</p>
+<p><b>What we're watching next.</b> Whether the swap happens on Wednesday and Thursday; whether the second pause is observed; and whether the exchange leads to any wider arrangement.</p>
+<p><b>Sources:</b> <a href="https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173">AP News</a> · <a href="https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire">Fox News</a> · <a href="https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635">The Moscow Times</a></p>
+</details>
+<details>
+<summary>[10:18] Taiwan Rejects Trump's "Part of China" Post as a Chip-Export Bill Becomes Law Without His Signature</summary>
+<p><b>What happened.</b> Taiwan's foreign ministry rejected President Trump's social-media statement that Taiwan is part of China, saying "Taiwan is Taiwan." The post came as Trump allowed the Export Controls Modernization Act of 2026, passed unanimously by Congress, to become law without his signature; he had called the bill "misguided" and said the details should be up to him. Beijing had warned of retaliation if the bill became law.</p>
+<p><b>Why it matters.</b> The U.S. has for decades declined to take a formal position on Taiwan's sovereignty. A presidential statement that Taiwan is part of China, made in the same week that Washington tightens chip export controls, is a signal to Beijing that the price of the controls is a softer line on Taiwan's status — and Taipei has publicly refused the trade.</p>
+<p><b>The pattern.</b> When a patron trades a security commitment for cooperation on an economic file, the client state objects in public and seeks reassurance in private. The objection is itself the evidence that the commitment has become negotiable.</p>
+<p><b>What history says.</b> The U.S. "one China policy" has been deliberately ambiguous since 1979 — acknowledging the Chinese position without endorsing it. Past presidents have kept the ambiguity; China has tested it with military exercises, most notably around the 2022 visit of Nancy Pelosi to Taipei, when Beijing fired missiles near the island.</p>
+<p><b>What we're watching next.</b> Whether the administration walks the remark back; whether Beijing retaliates over the export-controls law; and whether Taiwan's chip industry or its government takes visible countermeasures.</p>
+<p><b>Sources:</b> <a href="https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/">Breitbart</a> · <a href="https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/">The Hill</a> · <a href="https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it">Al Jazeera</a></p>
+</details>
+<details>
+<summary>[10:15] East Coast Storm Kills at Least Three, Cuts Power to 600,000 and Cancels 1,750 Flights</summary>
+<p><b>What happened.</b> A powerful nor'easter hit the U.S. East Coast on Monday, killing at least three people with falling trees, cutting power to more than 600,000 homes and businesses, cancelling over 1,750 flights and stranding drivers in snow. New Jersey declared a state of emergency; coastal flooding and heavy snow stretched from the Carolinas to New England.</p>
+<p><b>Why it matters.</b> A holiday-week storm that shuts airports and power across the most densely populated corridor in the country is also an emergency-management test — and it arrives as the same week's federal attention is on Cuba.</p>
+<p><b>The pattern.</b> Winter storms in this corridor do their damage less through snowfall than through outages and travel disruption; the recovery time depends on utility crews and flight schedules, not the weather itself.</p>
+<p><b>What history says.</b> The 1993 "Storm of the Century" and the 2016 blizzard each closed East Coast airports for days; the 2012 Sandy storm showed how a late-season storm can combine with other failures (in that case, a seawall and a storm surge) to produce damage far beyond the snow totals.</p>
+<p><b>What we're watching next.</b> The death toll and outage numbers over the next 24 hours; whether flight schedules recover before New Year; and whether the storm turns toward New England or out to sea.</p>
+<p><b>Sources:</b> <a href="https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast">NPR</a> · <a href="https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow">The Guardian</a> · <a href="https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html">The Independent</a> · <a href="https://weather.com/2026/12/29/storms/winter/powerful-noreaster-leaves-at-least-3-dead-in-its-wake">Weather.com</a></p>
+</details>
 <details>
 <summary>[00:40] Cuba Severs Ties With Washington, Orders U.S. Diplomats Out, and Suspends Repatriation Flights
 </summary>
