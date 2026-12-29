@@ -1,5 +1,10 @@
 # Changelog
 
+### v5.8.1 — the Record tab now states the 20 November pacing rule
+- **What was wrong.** The note under the record table read "a card that expires unresolved is a MISS by rule" — the pre-amendment rule. The owner ruling of 20 November 2026 makes an unresolved direction card a pacing data point, not a MISS; dates still bind where the date is the mechanism.
+- **Change.** Text only in `preview.html` and `Internal Telemetry.html`. No dial, composite, leg input or score moved.
+- **Left as written.** 13 `/space/prediction` cards carry `expiry_basis` strings written before the ruling. They are pre-amendment commitments and are flagged for the owner, not rewritten.
+
 ### v5.8.0 — 6.1 gains a second axis: wire-sweep pressure under the lane map (staging only, awaiting approval)
 - **What was added.** A pressure strip on the same week grid as the lane map: weekly mean of the sum of the eight gauge shares (`share_pct`) from g4 wire sweeps, starting **10 Nov 2026** when g4 began — blank to the left of that date because no pressure reading exists. Days with several runs are averaged; a week is the mean of days present and is drawn hollow where fewer than 7 days exist.
 - **Source.** `wire-pressure.json`, built by `/rool-drive/Tools/lane-pressure-overlay/build.py` from `/rool-drive/Master Thesis/Wire Sweeps/`.
