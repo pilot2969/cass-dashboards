@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "generator": "build_flow_panel.py",
  "note": "Every number here is derived from /space at generate time. Nothing is hand-set. If a series is absent, the panel shows a blind spot, not a filler.",
  "panels": [
@@ -68,10 +68,10 @@
     {
      "month": "2026-12",
      "raw": 1,
-     "per_100_journal": 11.1,
-     "journal": 9,
-     "ledger": 12,
-     "days_covered": 27
+     "per_100_journal": 10.0,
+     "journal": 10,
+     "ledger": 13,
+     "days_covered": 28
     }
    ],
    "control": {
@@ -84,7 +84,7 @@
      "2026-09": 176,
      "2026-10": 189,
      "2026-11": 36,
-     "2026-12": 9
+     "2026-12": 10
     },
     "note": "journal volume is this machine's attention, which reacts to the events it records. The denominator is endogenous: neither number is the true one, the pair is the reading."
    },

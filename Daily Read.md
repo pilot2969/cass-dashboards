@@ -1,21 +1,21 @@
-# The Daily Read — 2026-12-28
+# The Daily Read — 2026-12-29
 
-DATE: 2026-12-28
+DATE: 2026-12-29
 SUMMARY:
-- U.S. strikes Cuba's Port of Havana naval shipyard; Trump says the drone and missile programme is destroyed
-- Trump will let the China AI chip bill become law without signing, and calls Taiwan part of China
-- Israel denies its strikes caused a Beirut fire as Eisenkot vows a firm hand
-- Singapore prosecutors charge Megaspeed over Nvidia chips
-- Serbia's student-backed Saičić wins the presidential vote in a landslide
-- At least 21 dead in a crowd crush at a concert in Cameroon
-- Six wounded in a targeted shooting at a Sikh temple in California
+- Cuba severs diplomatic ties with Washington, orders every U.S. diplomat out and suspends repatriation flights
+- U.S. forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz
+- Democrats promise a House war-powers vote on Cuba the day the new Congress convenes
+- Russian strikes kill four and cut power in Kyiv days before a second 48-hour ceasefire window
+- Israel tells its Supreme Court that some settler attacks in the West Bank are terrorism
+- A winter storm kills several on the U.S. East Coast
 WATCHING:
-- Whether Cuba answers the strike, and whether the FAA airspace ban is extended past Monday afternoon
-- Whether Beijing does more than condemn the Cuba strike and the Taiwan post
-- Whether Hezbollah answers Abu Issa's killing and whether Israel's strikes widen past the Bekaa
-- Whether the count confirms Saičić and whether the outgoing government contests it
-- Whether hate-crime charges are filed in the Sikh temple shooting and how the wounded are doing
-- Whether the Cameroon and Nigeria crush tolls rise and whether they share a cause
+- Whether the FAA extends its ban on U.S. carriers in Cuban airspace past 9 a.m. ET Tuesday
+- Whether a second U.S. strike on Cuba comes before New Year, and whether Havana answers in any form
+- Whether the War Powers Resolution is filed on 3 January and whether any Republicans join it
+- Whether Iran responds to the Hormuz sea-drone destruction
+- Whether the second 48-hour Ukraine window is observed and whether Putin's Finland admission is acknowledged
+- Whether the settler-terrorism concession reaches a ruling or a prosecution
+- Whether the first poll on the Cuba strike appears and whether the Polymarket report draws a regulator
 
 <!--parser markers above; collapsible cards below-->
 **CARD STACK** (newest first)
@@ -23,92 +23,62 @@ WATCHING:
 ---
 
 <details>
-<summary>[08:32] U.S. Bombs Havana Shipyard, Says Cuba's Missile Programme Is Destroyed
+<summary>[00:40] Cuba Severs Ties With Washington, Orders U.S. Diplomats Out, and Suspends Repatriation Flights
 </summary>
-<p><b>What happened.</b> Shortly after 2 a.m. ET on Monday, President Trump posted on Truth Social that U.S. Military and Southern Command forces had "launched a precision strike against Cuba to eliminate its offensive drone and missile program", and had destroyed the military facility and naval shipyard in the Port of Havana. He said all offensive weapons were "eliminated and destroyed" and warned that any Cuban move would bring "a much more powerful and severe attack" — "locked and loaded". Defense Secretary Hegseth said F-35s destroyed air and sea attack drones. Cuban President Miguel Díaz-Canel called it "a limited but completely unjustified attack", said one person was injured, and denied Cuba has offensive weapons. The FAA banned U.S. airlines from Cuban airspace until Monday afternoon.</p>
-<p><b>Why it matters.</b> This is the first U.S. bombing of Cuba since the Bay of Pigs in 1961. For a week the signals had been building — a U.S. warship off the island, tankers turning away, a threat card from Miami, an FAA reroute — and before dawn they became an attack. Cuba's response was to call the strike unjustified and say it wants to avoid escalation; China "strongly condemned" it and told Washington to stop military operations.</p>
-<p><b>The pattern.</b> The administration spent a week moving pieces into place and naming a justification — a drone and missile programme it said threatened the U.S. — before acting. When a threat is framed as imminent and its removal as "complete", the strike is presented as finished rather than as the opening of a campaign.</p>
-<p><b>What history says.</b> Posture that builds for days and then resolves in a single night strike usually ends as a one-off demonstration, unless the target answers. The last U.S. attack on Cuba, the Bay of Pigs, was a plan built on an assumption about Cuban response that proved wrong.</p>
-<p><b>What we're watching next.</b> Whether Havana retaliates or absorbs the strike, whether U.S. carriers stay out of Cuban airspace past Monday afternoon, whether the administration names a next demand on Havana, and whether Congress — out until 3 January — is called back or responds.</p>
-<p><b>Sources:</b> <a href="https://www.npr.org/sections/news/">NPR</a> · <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece">The Hindu (roundup)</a></p>
+<p><b>What happened.</b> Cuba's foreign minister, Bruno Rodríguez, said at a Havana press conference on Monday that Cuba is severing its remaining diplomatic ties with the United States, setting a firm deadline for every American diplomat to leave, and suspending the flights that return deportees from the United States. President Miguel Díaz-Canel said Washington is trying to "exterminate" Cuba and rejected talks "under coercion or intimidation." Thousands marched in Havana against the strike, while Little Havana in Miami celebrated it. President Trump said the U.S. may "go all the way." The FAA's notice closes Cuban airspace to U.S. airlines, crews and U.S.-registered aircraft until 9 a.m. ET Tuesday, and American Airlines has suspended Cuba flights until at least 2 January.</p>
+<p><b>Why it matters.</b> A strike that Washington described as finished has now been answered without a shot: Havana cut the last channel between the two governments, closed its airspace to American carriers and stopped accepting its own deported nationals. The deportation flights are the part with no substitute — they were one of the few working arrangements left between the countries.</p>
+<p><b>The pattern.</b> After a first strike, a weaker state that cannot hit back closes what it can: embassies, airspace, and the quiet administrative cooperation that costs the other side little to lose and much to replace. Breaking relations is the standard first move. Whether it is the last depends on whether a second strike comes.</p>
+<p><b>What history says.</b> The U.S. and Cuba broke relations in January 1961, three months before the Bay of Pigs, and did not restore them until 2015. In 1962 the missile crisis was settled through back channels in the middle of a total diplomatic break — the absence of embassies has never meant the absence of a way to talk, but it removes the routine, deniable contact.</p>
+<p><b>What we're watching next.</b> Whether the airspace ban is extended past Tuesday morning, whether a second strike comes before New Year, whether any channel survives the break, and whether Congress or a court tries to limit the campaign.</p>
+<p><b>Sources:</b> <a href="https://apnews.com/video/cuba-to-order-us-diplomats-out-suspend-flights-returning-cubans-from-the-us-36136e267ace49928a3b99199adbd5d3">AP</a> · <a href="https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251">Politico</a> · <a href="https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318758190.html">AP</a> · <a href="https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html">CNBC</a></p>
 </details>
-
----
-
 <details>
-<summary>[08:25] Trump Will Let the China AI Chip Bill Become Law, and Calls Taiwan Part of China
+<summary>[00:38] Democrats Vow a War-Powers Vote on Cuba as the New Congress Takes Over in Days
 </summary>
-<p><b>What happened.</b> President Trump said he will not sign the Export Controls Modernization Act — the sweeping chip-export bill the House passed 331–0 last week — but will let it become law without his signature, saying the "details" are up to him. In a separate post he said Taiwan is part of China. China's government "strongly condemned" the U.S. strike on Cuba and urged Washington to stop military operations.</p>
-<p><b>Why it matters.</b> Letting the bill lapse into law achieves the export curbs without his signature attaching to them, and keeps the implementation in his hands. The Taiwan remark lands in the same week Beijing is weighing how to answer the chip bill; the Cuba condemnation is the same government speaking in two registers.</p>
-<p><b>The pattern.</b> A veto-proof bill the President opposes becomes law unsigned, with a claim to control the details — the constraint stays, the authorship is contested. A remark on Taiwan then costs nothing at home and sets a marker abroad.</p>
-<p><b>What history says.</b> When a bill passes with enough votes to override a veto, presidents rarely veto it; they let it become law and then argue over how narrowly they must apply it. Ambiguity on Taiwan has been U.S. policy for decades, and each public break from it has been followed by a correction.</p>
-<p><b>What we're watching next.</b> Whether the bill's final text appears without change, what the administration's first enforcement guidance says about the "details", and whether Beijing answers the Taiwan post with more than words.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.aljazeera.com/">Al Jazeera</a></p>
+<p><b>What happened.</b> After a private conference call on Monday, Democratic leaders said House Democrats will move a War Powers Resolution to prohibit military hostilities against Cuba as soon as the new Congress convenes on 3 January. Jeffries called it the fastest and most consequential tool available. Most Republicans, though not all, sided with the President on the strike.</p>
+<p><b>Why it matters.</b> This is the first formal attempt to stop the Cuba campaign, and it is timed to the first day of a Congress where Democrats control the chamber. It is also the moment the strike becomes a constitutional fight: a war-powers resolution passes with a simple majority but faces a veto, so its real force is political and its second lever is the power of the purse.</p>
+<p><b>The pattern.</b> Whenever a president strikes without a prior authorization, the opposition files a war-powers resolution, the vote exposes which members of the president's own party will break, and the resolution usually fails or is vetoed — but the vote sets the record for the next one.</p>
+<p><b>What history says.</b> War Powers resolutions have been introduced over every major U.S. military action since the 1973 act, from Vietnam to Libya in 2011 and Yemen since 2017. Some passed one chamber; none has been enacted over a presidential veto. The 2019 and 2020 Yemen votes showed the mechanism's real use: forcing members to go on the record.</p>
+<p><b>What we're watching next.</b> Whether the resolution is filed on 3 January, how many Republicans vote for it, whether House leaders attach it to a spending bill, and whether a second strike makes the vote moot.</p>
+<p><b>Sources:</b> <a href="https://www.yahoo.com/news/politics/articles/cuba-strikes-spur-democrats-seek-182653329.html">Reuters</a> · <a href="https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/">CBS News</a> · <a href="https://www.ms.now/news/democrats-vow-action-cuba-strikes-private-conference-call">MS NOW</a></p>
 </details>
-
----
-
 <details>
-<summary>[08:18] Israel Denies Its Strikes Caused a Beirut Fire as Eisenkot Vows a Firm Hand at Home
+<summary>[00:36] U.S. Forces Destroy an Iranian Sea Drone Suspected of Laying Mines in the Strait of Hormuz
 </summary>
-<p><b>What happened.</b> Israel struck Lebanon for a second day after Saturday's killing of Hezbollah's military chief, Mohammad Ali Sharaf (Abu Issa), and denied that its strikes caused the large fire near Beirut. Hezbollah supporters mourned the commander. In Israel, Prime Minister Gadi Eisenkot promised a "firm hand" after fresh violence broke out at anti-government protests. Israel's central bank chief said he will step down nearly two years early.</p>
-<p><b>Why it matters.</b> The killing of a commander of that rank is the first in about a year, and the follow-on strikes hit residential areas — a campaign against Hezbollah's rebuilding, not a reprisal. Domestically the new prime minister is being pressed from two directions at once: the Lebanon escalation and the protest movement.</p>
-<p><b>The pattern.</b> Decapitation, then a wider bombing wave, then wait for the answer. Eisenkot's promise of a firm hand is aimed at the streets; his Lebanon policy is aimed at Hezbollah; the two pressures tend to push a new government toward a visible show of force.</p>
-<p><b>What history says.</b> Israel and Hezbollah have traded strikes under a ceasefire since late 2024, and each escalation has been settled by a quiet understanding about range and targets. Each time the range has widened, the calm has been renegotiated on harsher terms.</p>
-<p><b>What we're watching next.</b> Whether Hezbollah answers the killing, whether the strikes widen past the Bekaa, and whether the protest violence forces Eisenkot into a choice between a coalition partner and the streets.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a> · <a href="https://www.cnn.com/">CNN</a></p>
+<p><b>What happened.</b> U.S. Central Command said on Monday that its forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz on 28 December. Reports say it is at least the second such drone destroyed in recent days, and it comes four days after the Treasury publicly dismissed the Hormuz mine threat.</p>
+<p><b>Why it matters.</b> The Strait of Hormuz is the chokepoint for a fifth of the world's oil. A mine-laying drone there is not a gesture — mines close a waterway for months and take months to clear, and clearing them means ships and crews inside the range of the drones that laid them. That this is described as a second such strike, weeks into a lull, says the mine threat was not dismissed because it had gone away.</p>
+<p><b>The pattern.</b> When a belligerent cannot win a conventional exchange, it shifts to the cheap instrument that alters the other side's costs: mines laid by uncrewed boats. The mine destroys no ships and kills no one; it changes the insurance rate. That is how a strait closes without a battle.</p>
+<p><b>What history says.</b> In 1984 and 1988, mines damaged U.S. Navy ships in the Gulf — the USS Samuel B. Roberts was nearly sunk by an Iranian mine in 1988, which led to Operation Praying Mantis, the largest U.S. naval surface action since the Second World War. Iran has mined the Strait before, and the U.S. has answered with limited, proportional strikes.</p>
+<p><b>What we're watching next.</b> Whether Iran answers the destruction of the drone, whether shipping transits fall further, whether the administration names the threat it dismissed last week, and whether a tanker or a warship is hit.</p>
+<p><b>Sources:</b> <a href="https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway">Fox News</a> · <a href="https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/">The Hill</a> · <a href="https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/">gCaptain</a></p>
 </details>
-
----
-
 <details>
-<summary>[08:12] Singapore Charges Megaspeed in a Case Tied to Nvidia Chips
+<summary>[00:34] Russian Strikes Kill Four and Cut Power in Kyiv Days Before a Second Ceasefire Window
 </summary>
-<p><b>What happened.</b> Singapore prosecutors brought charges against the AI cloud company Megaspeed in a case linked to Nvidia chips, according to reports carried by several wires.</p>
-<p><b>Why it matters.</b> Chip-export enforcement has so far been mostly American rules aimed at China. A prosecution in Singapore, a hub for transshipment, means the controls are being enforced by other governments as well — the difference between a rule on paper and a rule with a court attached.</p>
-<p><b>The pattern.</b> First export rules, then re-export rules, then criminal cases against the intermediaries that moved the chips. The enforcement case is where compliance actually gets defined.</p>
-<p><b>What history says.</b> Export-control regimes tighten the same way: licence requirements first, then entity lists, then prosecutions of brokers. Each step makes the next one easier to bring.</p>
-<p><b>What we're watching next.</b> The charges filed, whether Nvidia is named as a party or co-operating witness, and whether Singapore follows with more cases.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a></p>
+<p><b>What happened.</b> Russian bombing killed four people in Ukraine and cut power in the capital Kyiv on Monday, officials said, warning that Moscow is preparing a larger missile barrage before the second of three announced 48-hour holiday pauses. Separately, President Putin admitted that a Russian missile crossed into Finnish airspace and blamed a technical fault.</p>
+<p><b>Why it matters.</b> This is the second strike in the gap between the first and second announced pauses, and it is again aimed at power and heat in winter. The second window is due to begin in the coming days; the pattern says it will be entered with the grid already damaged. Putin's admission about Finland is the first official acknowledgment of a NATO-border violation — an admission that keeps it a "fault" rather than an incident.</p>
+<p><b>The pattern.</b> A pause announced for a fixed holiday window is a gesture, not a negotiation: no monitors, no conditions, no extension. Both sides use the interval to move, and the strikes land just before and just after each window.</p>
+<p><b>What history says.</b> Christmas and Easter pauses in this war have followed the same script since 2022 — a unilateral announcement, breaches alleged by both sides, and heavy strikes at the deadlines. Ceasefires become real once tied to verification or aid.</p>
+<p><b>What we're watching next.</b> Whether the second window is observed or broken, whether the barrage Zelensky warned about comes before New Year, whether Finland answers the admission, and whether Ukraine strikes back at long range.</p>
+<p><b>Sources:</b> <a href="https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01">AP</a> · <a href="https://www.dw.com/en/top-stories/s-9097">DW</a></p>
 </details>
-
----
-
 <details>
-<summary>[08:05] Serbia's Student-Backed Candidate Wins in a Landslide
+<summary>[00:32] Israel Tells Its Supreme Court That Some Settler Attacks in the West Bank Are Terrorism
 </summary>
-<p><b>What happened.</b> With polls closed in Serbia's presidential vote, the student-backed candidate Radomir Saičić was reported to have won in a landslide, in the shadow of the munitions-plant explosions of the past week.</p>
-<p><b>Why it matters.</b> The student movement ended Aleksandar Vučić's fourteen-year dominance in October. A presidential win would put the movement in control of the second institution, after the streets, and would be the first peaceful transfer of that office in more than a decade.</p>
-<p><b>The pattern.</b> A street movement becomes an electoral machine, and the first test is whether the count is allowed to confirm the result uncontested. The landslide margin is the strongest possible answer.</p>
-<p><b>What history says.</b> Mass protest movements in Serbia in 2000 and in several neighbours have cleared the barricades and then had to govern. The coalition built to win is rarely the one built to govern.</p>
-<p><b>What we're watching next.</b> Whether the RIK confirms the count and whether the outgoing government contests it, and the coalition Saičić forms.</p>
-<p><b>Sources:</b> <a href="https://www.cnn.com/">CNN</a> · <a href="https://www.reuters.com/">Reuters</a></p>
+<p><b>What happened.</b> A senior official in Israel's State Attorney's Office told the Supreme Court on Monday that some incidents of settler violence in the West Bank meet the legal definition of acts of terrorism, Haaretz reported. Security data cited by the Times of Israel count about 1,200 settler attacks in the West Bank in 2026. In Washington, lawmakers are weighing sanctions on Prime Minister Netanyahu and three former ministers over the violence.</p>
+<p><b>Why it matters.</b> This is the Israeli state, in court, using the word terrorism for violence by its own settlers. That admission is what lets prosecutions proceed under terrorism statutes and it is the first crack in the exemption settlers have long enjoyed compared with the military courts Palestinians face. It lands in the same week that a new government is promising a firm hand against protest violence at home.</p>
+<p><b>The pattern.</b> When a state concedes the legal label for violence it has long treated as a policing nuisance, the concession usually comes from a court case forced by a petition, not a policy change. The label follows the ruling; the ruling follows the record.</p>
+<p><b>What history says.</b> For decades Israeli prosecutors have charged settler violence as assault or property crime and not as terrorism, and Israeli police have had to seek new legal categories for the groups involved. Terror designations have been applied to Jewish extremists only rarely — the 1994 Hebron massacre perpetrator was designated as such after the fact, and the Shin Bet has opened cases against settler networks intermittently.</p>
+<p><b>What we're watching next.</b> Whether the Supreme Court rules on the petition, whether prosecutions follow, whether the U.S. sanctions move, and whether a 1,200-attack year becomes the record that forces a policy.</p>
+<p><b>Sources:</b> <a href="https://www.haaretz.com/west-bank/2026-12-28/ty-article/.premium/israel-admits-to-court-that-settler-violence-in-west-bank-constitutes-terrorism/000001a2-be20-d7cf-afb3-fff143b90000">Haaretz</a> · <a href="https://www.timesofisrael.com/liveblog-december-29-2026">Times of Israel</a></p>
 </details>
-
----
-
 <details>
-<summary>[07:55] At Least 21 Dead in a Crowd Crush at a Concert in Cameroon
+<summary>[00:30] A Winter Storm Kills Several on the U.S. East Coast
 </summary>
-<p><b>What happened.</b> At least 21 people died in a crowd crush at a rapper's concert in Cameroon, reports said.</p>
-<p><b>Why it matters.</b> It is the second crowd crush in two days, after at least 20 died at a Christmas fair in northern Nigeria. The two events are in different countries and different kinds of venue, and the tolls are still moving.</p>
-<p><b>The pattern.</b> Large free-entry events with one gate and no crowd count end the same way. The deaths are usually reported before the official inquiry, and the inquiry usually changes only the number.</p>
-<p><b>What history says.</b> Crowd crushes at concert venues in Africa have killed dozens at a time in recent years; the common findings are over-capacity, a single entry or exit, and a stampede triggered by a rumour or sound near the front.</p>
-<p><b>What we're watching next.</b> Whether the death toll rises, whether the venue had a capacity licence, and whether the two crushes are found to share a cause.</p>
-<p><b>Sources:</b> <a href="https://www.reuters.com/">Reuters</a></p>
+<p><b>What happened.</b> A powerful storm brought heavy rain, snow and wind to the U.S. East Coast on Monday, killing several people and disrupting holiday travel, reports said.</p>
+<p><b>Why it matters.</b> The storm hit in the middle of the holiday travel week, closing roads and grounding flights in some of the country's busiest airports. It is a weather event, and the deaths are the measure by which it will be judged.</p>
+<p><b>The pattern.</b> Winter storms in the U.S. East Coast are counted in the days after: deaths that are reported from the first hours are usually revised upward as power is restored and roads reopen.</p>
+<p><b>What history says.</b> Winter storms on the East Coast routinely kill dozens, mostly in vehicle accidents and cold exposure, and the death counts lag the storm by days as power is restored and roads reopen.</p>
+<p><b>What we're watching next.</b> The final death toll, whether power outages last beyond the holiday, and whether the storm's path shifts the New Year's travel picture.</p>
+<p><b>Sources:</b> <a href="https://apnews.com/">AP</a> · <a href="https://www.aljazeera.com/">Al Jazeera</a> · <a href="https://www.cnn.com/">CNN</a></p>
 </details>
-
----
-
-<details>
-<summary>[07:45] Six Wounded in a Targeted Shooting at a California Sikh Temple
-</summary>
-<p><b>What happened.</b> Six people were shot and wounded at a Sikh temple in French Camp, California, on Sunday evening. The local sheriff said the attack was believed to be targeted, and one person was detained. The wounded were taken to hospital.</p>
-<p><b>Why it matters.</b> It is a mass shooting at a house of worship, in a Sikh community, with a suspect detained within hours. The sheriff's description of the attack as targeted shapes whether it is investigated as a hate crime.</p>
-<p><b>The pattern.</b> Attacks on minority houses of worship in the U.S. are followed by the same sequence: a swift arrest, a stated motive, then a debate about whether the label matters. The attribution of motive is the first place it can go wrong.</p>
-<p><b>What history says.</b> The 2012 Oak Creek Sikh temple shooting killed six, and it was preceded by years of attacks on Sikhs in the U.S. misidentified as Muslims. Tracking of anti-Sikh incidents has been thin.</p>
-<p><b>What we're watching next.</b> The suspect's identity and stated motive, whether hate-crime charges are filed, and the condition of the six wounded.</p>
-<p><b>Sources:</b> <a href="https://apnews.com/article/california-sikh-temple-shooting-french-camp-stockton-71cbc9fbebef8be8de76defcafc9a3f5">AP</a> · <a href="https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california">The Guardian</a> · <a href="https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/">Reuters</a></p>
-</details>
-
----
