@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "generator": "build_leg_g.py",
  "source": "/space/legitimation_event",
  "leg": "G",
@@ -7,8 +7,8 @@
  "reading": "dated institutional withdrawals of standing, counted from a closed taxonomy",
  "window": {
   "start": "2026-09-04",
-  "end": "2026-12-29",
-  "days": 117
+  "end": "2026-12-30",
+  "days": 118
  },
  "totals": {
   "withdrawals": 14,
@@ -50,9 +50,9 @@
    "withdrawals": 1,
    "grants": 1,
    "weighted": 4.0,
-   "journal": 15,
-   "per_100_journal": 6.7,
-   "days_covered": 28
+   "journal": 16,
+   "per_100_journal": 6.2,
+   "days_covered": 29
   }
  ],
  "composition": [

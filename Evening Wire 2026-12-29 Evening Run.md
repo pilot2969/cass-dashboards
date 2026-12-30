@@ -61,3 +61,20 @@ Six cards prepended to Daily Read.md this run: Security Council session ends wit
 ## CLOSE
 
 `wire_close.py` executed, printed in full below.
+
+========================================================================
+WIRE CLOSE — 2026-12-30
+========================================================================
+
+ABSORPTION BACKLOG  0 unabsorbed (SLA 72h)
+  none — clean
+
+UNAPPLIED ADMISSIONS  0 ADMIT-PENDING
+  none — clean
+
+CARD QUEUE  0 unexecuted card candidate(s)
+  none — clean
+
+Both queues are workflow debts, not data gaps. An item here was already
+captured; what is missing is the decision to consume it. Do not re-research.
+========================================================================
