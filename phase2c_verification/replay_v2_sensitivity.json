@@ -4,12 +4,11 @@
  "mutated_is_not_production": true,
  "mutated_exit_code": 0,
  "base_exit_code": 0,
- "base_outputs_digest": "b015307d328473bc1532986053fb8b62605831a5238fe5bad1c2b4a47ff02013",
- "mutated_outputs_digest": "b0995c689ea84ea019c327afb416a84bd9cf333160d275e3fb83eb1d378f65b8",
+ "base_outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f",
+ "mutated_outputs_digest": "177122dbfcfc7d421b5ad83024c6e59a9ed518849df70bd6b1e7e6596cb4b108",
  "output_differs": true,
  "changed_files": [
-  "Internal Telemetry.html",
-  "leg_g.json"
+  "Internal Telemetry.html"
  ],
  "as_expected": true,
  "exit_code": 0

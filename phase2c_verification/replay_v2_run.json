@@ -29,8 +29,8 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "13d3bbec749df61d1ca5cb5088faab2749b8a22e",
-  "git_status_clean": true,
+  "source_revision": "bd86b62cb2e78f22215db2d8e81bcffeeb345d50",
+  "git_status_clean": false,
   "python": "3.13.5",
   "builder_sha256": {
    "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
@@ -123,7 +123,13 @@
    {
     "gate": "verify_prod.js --mode=prepush",
     "rc": 1,
-    "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+    "fails": [
+     "[FAIL] record.rows                                             0 rows rendered vs 28 resolved cards \u2014 the record has drifted from the register",
+     "[FAIL] record.strip                                            count strip \"\" does not carry 11/17",
+     "[FAIL] record.close                                            close reasons sum to 17 but there are 17 misses; 0 rows are labelled EXPIRED/UNMEASURED vs 16 expected"
+    ],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
     "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
    }
   ],
@@ -198,8 +204,8 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "13d3bbec749df61d1ca5cb5088faab2749b8a22e",
-  "git_status_clean": true,
+  "source_revision": "bd86b62cb2e78f22215db2d8e81bcffeeb345d50",
+  "git_status_clean": false,
   "python": "3.13.5",
   "builder_sha256": {
    "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
@@ -292,7 +298,13 @@
    {
     "gate": "verify_prod.js --mode=prepush",
     "rc": 1,
-    "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+    "fails": [
+     "[FAIL] record.rows                                             0 rows rendered vs 28 resolved cards \u2014 the record has drifted from the register",
+     "[FAIL] record.strip                                            count strip \"\" does not carry 11/17",
+     "[FAIL] record.close                                            close reasons sum to 17 but there are 17 misses; 0 rows are labelled EXPIRED/UNMEASURED vs 16 expected"
+    ],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
     "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
    }
   ],
@@ -366,7 +378,13 @@
   {
    "gate": "verify_prod.js --mode=prepush",
    "rc": 1,
-   "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+   "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+   "fails": [
+    "[FAIL] record.rows                                             0 rows rendered vs 28 resolved cards \u2014 the record has drifted from the register",
+    "[FAIL] record.strip                                            count strip \"\" does not carry 11/17",
+    "[FAIL] record.close                                            close reasons sum to 17 but there are 17 misses; 0 rows are labelled EXPIRED/UNMEASURED vs 16 expected"
+   ],
+   "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
   }
  ],
@@ -424,7 +442,9 @@
  },
  "outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f",
  "gate_fail_lines": [
-  "prepush: 227 pass, 3 warn, 3 FAIL"
+  "[FAIL] record.rows                                             0 rows rendered vs 28 resolved cards \u2014 the record has drifted from the register",
+  "[FAIL] record.strip                                            count strip \"\" does not carry 11/17",
+  "[FAIL] record.close                                            close reasons sum to 17 but there are 17 misses; 0 rows are labelled EXPIRED/UNMEASURED vs 16 expected"
  ],
  "as_expected": true,
  "exit_code": 0

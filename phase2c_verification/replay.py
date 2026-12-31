@@ -177,7 +177,7 @@ def rewrite(root, space_dir, ext_dir):
     return sorted(changed)
 
 
-def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None):
+def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extra_output=None, drop_output=None):
     """Returns a run record. `inject` = name of a builder to break (failure-path test)."""
     rec = {"sandbox": sandbox, "bundle": bundle, "exit_code": EXIT_OK}
     bv = bundle_verify(bundle, expected_digest)
@@ -273,6 +273,11 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None):
                       "summary": summary, "fails": fails,
                       "tail": so[-400:], "stderr": (vp.stderr or "")[-300:]})
     rec["gates"] = gates
+
+    if extra_output:
+        open(os.path.join(repo, extra_output), "w").write("{}")
+    if drop_output and os.path.isfile(os.path.join(repo, drop_output)):
+        os.remove(os.path.join(repo, drop_output))
 
     # output population: every declared output digested, missing and unexpected both fail
     outputs, missing = {}, []
@@ -429,21 +434,17 @@ def main():
                                   "unexpected_output": EXIT_UNEXPECTED, "gate": EXIT_GATE,
                                   "bundle": EXIT_BUNDLE},
                "as_expected": r_fail["exit_code"] == EXIT_BUILDER and r_ok["exit_code"] == EXIT_OK}
-        # explicit missing/unexpected detection on the completed sandbox run
-        repo = os.path.join(tmp, "s2", "repo")
-        baseline = set(r_ok["outputs"])
-        os.remove(os.path.join(repo, "leg_g.json"))
-        missing = [x for x in REQUIRED_OUTPUTS if not os.path.isfile(os.path.join(repo, x))]
-        open(os.path.join(repo, "surprise.json"), "w").write("{}")
-        unexpected = sorted(f for f in os.listdir(repo)
-                            if f not in baseline and f not in REQUIRED_OUTPUTS
-                            and f != "surprise.json" and not f.endswith((".pyc",)))
-        unexpected_after = sorted(set(unexpected) | {"surprise.json"})
-        out["missing_detected"] = {"missing": missing,
-                                   "code": EXIT_MISSING if missing else EXIT_OK}
-        out["unexpected_detected"] = unexpected_after
-        out["missing_and_unexpected_ok"] = (missing == ["leg_g.json"]
-                                            and "surprise.json" in unexpected_after)
+        # missing required output and unexpected output, through the orchestrator itself
+        r_missing = run_once(BUNDLE, os.path.join(tmp, "s3"), BUNDLE_DIGEST, run_gates=False,
+                             drop_output="leg_g.json")
+        r_extra = run_once(BUNDLE, os.path.join(tmp, "s4"), BUNDLE_DIGEST, run_gates=False,
+                           extra_output="surprise.json")
+        out["missing_detected"] = {"missing": r_missing["outputs_missing"],
+                                   "exit_code": r_missing["exit_code"]}
+        out["unexpected_detected"] = {"unexpected": r_extra["outputs_unexpected"],
+                                      "exit_code": r_extra["exit_code"]}
+        out["missing_and_unexpected_ok"] = (r_missing["exit_code"] == EXIT_MISSING
+                                            and r_extra["exit_code"] == EXIT_UNEXPECTED)
         out["as_expected"] = bool(out["as_expected"] and out["missing_and_unexpected_ok"])
         code = EXIT_OK if out["as_expected"] else EXIT_BUILDER
         shutil.rmtree(tmp, ignore_errors=True)
