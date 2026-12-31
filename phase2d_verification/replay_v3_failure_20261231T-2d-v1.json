@@ -1,0 +1,31 @@
+{
+ "failed_builder": {
+  "exit_code": 4,
+  "failed": [
+   "pipeline/run_build.py"
+  ]
+ },
+ "clean_run_exit_code": 0,
+ "expected_codes": {
+  "failed_builder": 4,
+  "missing_output": 5,
+  "unexpected_output": 6,
+  "gate": 7,
+  "bundle": 3
+ },
+ "as_expected": true,
+ "missing_detected": {
+  "missing": [
+   "leg_g.json"
+  ],
+  "exit_code": 5
+ },
+ "unexpected_detected": {
+  "unexpected": [
+   "surprise.json"
+  ],
+  "exit_code": 6
+ },
+ "missing_and_unexpected_ok": true,
+ "exit_code": 0
+}

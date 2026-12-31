@@ -1,0 +1,15 @@
+{
+ "mutated_bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+ "production_pin": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+ "mutated_is_not_production": true,
+ "mutated_exit_code": 0,
+ "base_exit_code": 0,
+ "base_outputs_digest": "9d4b13fbb601940eaf1729d2a1f8d67c50eed14e6185bff611247b6817cf768d",
+ "mutated_outputs_digest": "a015768968dc2a4a8b4f1a6d3c7fb2e45abd09d8e347edcfefe0638d4291c905",
+ "output_differs": true,
+ "changed_files": [
+  "data.json"
+ ],
+ "as_expected": true,
+ "exit_code": 0
+}
