@@ -80,7 +80,7 @@ span_days = (end - datetime.date.fromisoformat(min(r["date"] for r in rows))).da
 payload = {
     "generated": _et_today().isoformat(),
     "generator": "build_leg_g.py",
-    "source": SRC,
+    "source": "space/legitimation_event",  # 2026-12-31 P2C-R06: relative, not the absolute path (it leaked the sandbox path into the output digest)
     "leg": "G",
     "label": "Legitimation flow",
     "reading": "dated institutional withdrawals of standing, counted from a closed taxonomy",

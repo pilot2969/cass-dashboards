@@ -1,0 +1,16 @@
+{
+ "tampered": {
+  "exit_code": 3,
+  "rejected": "bundle verification failed \u2014 no builder executed",
+  "builders_executed": 0,
+  "bundle_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+  "digest_matches_pin": true
+ },
+ "untampered": {
+  "exit_code": 0,
+  "builders_executed": 8,
+  "digest_matches_pin": true
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

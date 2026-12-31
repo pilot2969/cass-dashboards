@@ -1,0 +1,428 @@
+{
+ "as_of": "2026-12-31",
+ "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2c-v1",
+ "pinned_bundle_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+ "probe": {
+  "result": {
+   "network": "blocked: <urlopen error NETWORK DISABLED in offline replay>",
+   "socket": "blocked: NETWORK DISABLED in offline replay",
+   "read /space/prediction": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
+  },
+  "all_blocked": true
+ },
+ "run_a": {
+  "sandbox": "/tmp/cass-2c-sandbox-a",
+  "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2c-v1",
+  "exit_code": 7,
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1807,
+   "files_expected": 1807,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+   "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+   "digest_matches_pin": true
+  },
+  "source_revision": "88b4fc63a4df5b4f1036d61dc90eae30b090a60d",
+  "git_status_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "679dc1156e34650ca55e11d8d3a1b63679b3f2c9f23b52f87f99732983587d3a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "build_register.py": "9af3e7a490a387ea67e52f11171634d89d705b973f428259d50b8d414505c1da"
+  },
+  "scripts_rewritten": {
+   "count": 15,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "build_leg2.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg2_panel.json: 3 numerator channels, leg_status=unpopulated, law n=18, docs n=45, masters n=45\n"
+   },
+   {
+    "builder": "build_m_flow.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76 gas 3.642 diesel 5.695)\n"
+   },
+   {
+    "builder": "build_debt_service.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "debt_service: 1947-2026, latest 2026 = 4.11% of GDP (rank 80 of 80, 10y ago 2.28%)\n"
+   },
+   {
+    "builder": "build_housing.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "2 | payment/income 29.1% rank 28/42 (peak 1984 40.2%)\nhousing: renter rent/income 32.8% (2024) rank 9/14 | burden30 55.1% severe 31.1% | vacancy 7.6%\n"
+   },
+   {
+    "builder": "build_relief.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "relief.json: 13 rows (11 owned, 2 unclaimed), 5 negative ratchet, 6 monitors\n"
+   },
+   {
+    "builder": "build_leg_g.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg_g: 14 withdrawals / 2 grants over 119d from 16 events \u2192 leg_g.json\n"
+   },
+   {
+    "builder": "build_flow_panel.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "flow_panel: 32 dated events from 35 objects (2 merged, 1 undated) \u00b7 2 same-date review candidate(s) \u2192 flow_panel.json\n"
+   },
+   {
+    "builder": "build_register.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "gister rebuilt: {'scored': 185, 'tracked': 185, 'open': 157, 'closed': 28}\nwritten /tmp/cass-2c-sandbox-a/repo/Internal Telemetry.html (671727 bytes)\n"
+   }
+  ],
+  "builders_executed": 8,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 1,
+    "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "outputs": {
+   "data.json": {
+    "sha256": "85c7a54f741abe3520fc184af56c90134d3f97ccc18fd8987bd33e9a7819b0fd",
+    "bytes": 2562768,
+    "changed_from_head": false
+   },
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "e32351867c44a2e68dd40f0b0cefefd7b71a4340e3e802a56329c9d72f8cc20f",
+    "bytes": 3111,
+    "changed_from_head": true
+   },
+   "flow_panel.json": {
+    "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "bytes": 4894,
+    "changed_from_head": true
+   },
+   "Internal Telemetry.html": {
+    "sha256": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+    "bytes": 675884,
+    "changed_from_head": true
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "outputs_digest": "58e96a14276151c5f9ed672a56efe4dbac2ceaeb3c3be089583a75e2617fb535"
+ },
+ "run_b": {
+  "sandbox": "/tmp/cass-2c-sandbox-b",
+  "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2c-v1",
+  "exit_code": 7,
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1807,
+   "files_expected": 1807,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+   "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+   "digest_matches_pin": true
+  },
+  "source_revision": "88b4fc63a4df5b4f1036d61dc90eae30b090a60d",
+  "git_status_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "679dc1156e34650ca55e11d8d3a1b63679b3f2c9f23b52f87f99732983587d3a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "build_register.py": "9af3e7a490a387ea67e52f11171634d89d705b973f428259d50b8d414505c1da"
+  },
+  "scripts_rewritten": {
+   "count": 15,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "build_leg2.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg2_panel.json: 3 numerator channels, leg_status=unpopulated, law n=18, docs n=45, masters n=45\n"
+   },
+   {
+    "builder": "build_m_flow.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76 gas 3.642 diesel 5.695)\n"
+   },
+   {
+    "builder": "build_debt_service.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "debt_service: 1947-2026, latest 2026 = 4.11% of GDP (rank 80 of 80, 10y ago 2.28%)\n"
+   },
+   {
+    "builder": "build_housing.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "2 | payment/income 29.1% rank 28/42 (peak 1984 40.2%)\nhousing: renter rent/income 32.8% (2024) rank 9/14 | burden30 55.1% severe 31.1% | vacancy 7.6%\n"
+   },
+   {
+    "builder": "build_relief.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "relief.json: 13 rows (11 owned, 2 unclaimed), 5 negative ratchet, 6 monitors\n"
+   },
+   {
+    "builder": "build_leg_g.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg_g: 14 withdrawals / 2 grants over 119d from 16 events \u2192 leg_g.json\n"
+   },
+   {
+    "builder": "build_flow_panel.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "flow_panel: 32 dated events from 35 objects (2 merged, 1 undated) \u00b7 2 same-date review candidate(s) \u2192 flow_panel.json\n"
+   },
+   {
+    "builder": "build_register.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "gister rebuilt: {'scored': 185, 'tracked': 185, 'open': 157, 'closed': 28}\nwritten /tmp/cass-2c-sandbox-b/repo/Internal Telemetry.html (671727 bytes)\n"
+   }
+  ],
+  "builders_executed": 8,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 1,
+    "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "outputs": {
+   "data.json": {
+    "sha256": "85c7a54f741abe3520fc184af56c90134d3f97ccc18fd8987bd33e9a7819b0fd",
+    "bytes": 2562768,
+    "changed_from_head": false
+   },
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "35022e802370faeca008c261617e24c530504c980afe7dee3b1a99899a7678ad",
+    "bytes": 3111,
+    "changed_from_head": true
+   },
+   "flow_panel.json": {
+    "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "bytes": 4894,
+    "changed_from_head": true
+   },
+   "Internal Telemetry.html": {
+    "sha256": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+    "bytes": 675884,
+    "changed_from_head": true
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "outputs_digest": "827508de6dec28dd9faa8d351218d42a9518eb5d0b6c59fe98c79c034f1d65ac"
+ },
+ "same_digest_across_paths": false,
+ "exit_codes": [
+  7,
+  7
+ ],
+ "gates": [
+  {
+   "gate": "reconcile_predictions.py",
+   "rc": 0,
+   "stderr": ""
+  },
+  {
+   "gate": "verify_prod.js --mode=prepush",
+   "rc": 1,
+   "tail": "nclaimed pressure(s) printed in the matrix\n[PASS] relief.noleg                                            no forecast card reads the relief matrix\n[PASS] relief.nodial:preview.html                              panel states it carries no dial and moves no leg\n[PASS] relief.monitors:preview.html                            6 monitor cards = 6 exported\n[PASS] docs.changelog:preview.html                             footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+   "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+  }
+ ],
+ "outputs": {
+  "data.json": {
+   "sha256": "85c7a54f741abe3520fc184af56c90134d3f97ccc18fd8987bd33e9a7819b0fd",
+   "bytes": 2562768,
+   "changed_from_head": false
+  },
+  "leg2_panel.json": {
+   "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "bytes": 13130,
+   "changed_from_head": true
+  },
+  "leg2_law_series.json": {
+   "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "bytes": 1705,
+   "changed_from_head": false
+  },
+  "m_flow.json": {
+   "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "bytes": 6525,
+   "changed_from_head": true
+  },
+  "debt_service.json": {
+   "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "bytes": 3825,
+   "changed_from_head": false
+  },
+  "housing.json": {
+   "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "bytes": 39447,
+   "changed_from_head": false
+  },
+  "relief.json": {
+   "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "bytes": 12983,
+   "changed_from_head": false
+  },
+  "leg_g.json": {
+   "sha256": "e32351867c44a2e68dd40f0b0cefefd7b71a4340e3e802a56329c9d72f8cc20f",
+   "bytes": 3111,
+   "changed_from_head": true
+  },
+  "flow_panel.json": {
+   "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "bytes": 4894,
+   "changed_from_head": true
+  },
+  "Internal Telemetry.html": {
+   "sha256": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+   "bytes": 675884,
+   "changed_from_head": true
+  }
+ },
+ "outputs_digest": "58e96a14276151c5f9ed672a56efe4dbac2ceaeb3c3be089583a75e2617fb535",
+ "as_expected": false,
+ "exit_code": 8
+}

@@ -1,0 +1,13 @@
+{
+ "result": {
+  "network": "blocked: <urlopen error NETWORK DISABLED in offline replay>",
+  "socket": "blocked: NETWORK DISABLED in offline replay",
+  "read /space/prediction": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
+ },
+ "all_blocked": true,
+ "exit_code": 0
+}

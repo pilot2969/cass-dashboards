@@ -1,0 +1,16 @@
+{
+ "mutated_bundle_digest": "bd89778fcc02eeb9318c33c6680c28c677d2de4fd0536d6bfaeed22ad82a0ac5",
+ "production_pin": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
+ "mutated_is_not_production": true,
+ "mutated_exit_code": 0,
+ "base_exit_code": 0,
+ "base_outputs_digest": "b015307d328473bc1532986053fb8b62605831a5238fe5bad1c2b4a47ff02013",
+ "mutated_outputs_digest": "b0995c689ea84ea019c327afb416a84bd9cf333160d275e3fb83eb1d378f65b8",
+ "output_differs": true,
+ "changed_files": [
+  "Internal Telemetry.html",
+  "leg_g.json"
+ ],
+ "as_expected": true,
+ "exit_code": 0
+}
