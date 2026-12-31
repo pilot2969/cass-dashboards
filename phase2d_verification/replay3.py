@@ -35,13 +35,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 #  P02 the failure propagates through the real command entry point (tested by cli mode).
 #  P03 the run is bound to a pinned revision (PINNED_REVISION) and the RESTORED bundle
 #      is verified in the sandbox before any step runs.
-PINNED_REVISION = "0a29938f0f75a6021590b0c0e77ad48dd2cc11c6"
+PINNED_REVISION = "f68163e025a970d701d9ceda2ae953599f36c240"
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import input_bundle as IB  # same module, copied into phase2d_verification
 
-BUNDLE = "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2c-v1"
-BUNDLE_DIGEST = "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8"
+BUNDLE = "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2d-v1"
+BUNDLE_DIGEST = "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5"
 AS_OF = "2026-12-31"
 
 BUILD_ENTRY = "pipeline/run_build.py"   # Phase 2D: the build runs through one authorized writer
@@ -206,7 +206,7 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
     rv = bundle_verify(bdir, expected_digest)
     rec["restored_bundle_verification"] = {"ok": bool(rv.get("ok")),
                                            "bundle_digest": rv.get("bundle_digest"),
-                                           "files_checked": rv.get("files_checked"),
+                                           "files_ok": rv.get("files_ok"), "files_expected": rv.get("files_expected"),
                                            "digest_matches_pin": rv.get("digest_matches_pin")}
     if not rv.get("ok"):
         rec["exit_code"] = EXIT_BUNDLE
@@ -405,7 +405,12 @@ print(json.dumps(r))
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "run"
-    out_path = os.path.join(HERE, "replay_v3_%s%s.json" % (mode, "_nopromote" if "--no-promote" in sys.argv else ""))
+    btag = os.path.basename(BUNDLE.rstrip("/"))
+    for x in sys.argv:
+        if x.startswith("--tag="):
+            btag = x.split("=", 1)[1]
+    out_path = os.path.join(HERE, "replay_v3_%s%s_%s.json" % (
+        mode, "_nopromote" if "--no-promote" in sys.argv else "", btag))
     out, code = {}, EXIT_OK
 
     if mode == "verify":
@@ -502,6 +507,14 @@ def main():
         shutil.rmtree(tmp, ignore_errors=True)
 
     else:  # "run": two sandboxes at distinct paths + gates + probe
+        # P02: the run can be given an explicit bundle and its explicit pin, so a
+        # gate-failing input can be driven through the REAL command entry point. The pin is
+        # still verified against the bytes; nothing is bypassed.
+        for x in sys.argv:
+            if x.startswith("--bundle="):
+                globals()["BUNDLE"] = x.split("=", 1)[1]
+            if x.startswith("--pin="):
+                globals()["BUNDLE_DIGEST"] = x.split("=", 1)[1]
         no_promote = "--no-promote" in sys.argv
         p = probe("/tmp/cass-2d-probe")
         r1 = run_once(BUNDLE, "/tmp/cass-2d-sandbox-a", BUNDLE_DIGEST, no_promote=no_promote)

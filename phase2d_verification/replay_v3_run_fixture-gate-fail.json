@@ -1,0 +1,692 @@
+{
+ "as_of": "2026-12-31",
+ "bundle": "/tmp/cass-2d-cli-fixture",
+ "pinned_bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+ "pinned_revision": "f68163e025a970d701d9ceda2ae953599f36c240",
+ "probe": {
+  "result": {
+   "network": "blocked: <urlopen error NETWORK DISABLED in offline replay>",
+   "socket": "blocked: NETWORK DISABLED in offline replay",
+   "read /space/prediction": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /tmp/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /rool-drive/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
+  },
+  "all_blocked": true
+ },
+ "run_a": {
+  "sandbox": "/tmp/cass-2d-sandbox-a",
+  "bundle": "/tmp/cass-2d-cli-fixture",
+  "exit_code": 7,
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "pinned_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "digest_matches_pin": true
+  },
+  "restored_bundle_verification": {
+   "ok": true,
+   "bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "digest_matches_pin": true
+  },
+  "source_revision": "f68163e025a970d701d9ceda2ae953599f36c240",
+  "pinned_revision": "f68163e025a970d701d9ceda2ae953599f36c240",
+  "head_equals_pin": true,
+  "git_tracked_tree_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "pipeline/step_export_data.py": "d089cbd892e4be51533c5fa9884f21c3988aeab799ba1b2c5627e9d6e375eef1",
+   "pipeline/step_promote_page.py": "82602b262264c6fab3da87dc8f3f34b66a31b941589fa384600fa03c93280e49"
+  },
+  "scripts_rewritten": {
+   "count": 17,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "phase2d_verification/replay3.py",
+    "pipeline/step_export_data.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "pipeline/run_build.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": " 5 negative ratchet | 6 monitors\nleg_g: 14 withdrawals over 2026-09-04\nwatch: 68 active, next expiry 2026-12-31\nregenerated: 7 movers, history through 2026-12-31, stamped 2026-12-31T12:00 ET\npromoted: preview.html -> Internal Telemetry.html (397883 bytes, staging furniture: none)\n{\n \"run_id\": \"run-n81t38-10887\",\n \"exit_code\": 0,\n \"violations\": [],\n \"missing_declared\": [],\n \"fence_takeovers\": []\n}\n"
+   }
+  ],
+  "builders_executed": 1,
+  "build_record": {
+   "run_id": "run-n81t38-10887",
+   "root": "/tmp/cass-2d-sandbox-a/repo",
+   "steps": [
+    {
+     "step": "build_leg2.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg2_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b"
+     }
+    },
+    {
+     "step": "build_m_flow.py",
+     "rc": 0,
+     "owned_changed": [
+      "m_flow.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+     }
+    },
+    {
+     "step": "build_debt_service.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_housing.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_relief.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_leg_g.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg_g.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b"
+     }
+    },
+    {
+     "step": "build_flow_panel.py",
+     "rc": 0,
+     "owned_changed": [
+      "flow_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f"
+     }
+    },
+    {
+     "step": "step_export_data.py",
+     "rc": 0,
+     "owned_changed": [
+      "data.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "data.json": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56"
+     }
+    },
+    {
+     "step": "step_promote_page.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    }
+   ],
+   "violations": [],
+   "fence_takeovers": [],
+   "declared_outputs": [
+    "Internal Telemetry.html",
+    "data.json",
+    "debt_service.json",
+    "eligibility_exclusions.json",
+    "flow_panel.json",
+    "history.json",
+    "housing.json",
+    "leg2_law_series.json",
+    "leg2_panel.json",
+    "leg_g.json",
+    "m_flow.json",
+    "preview.html",
+    "reconcile_predictions.py",
+    "record.json",
+    "relief.json"
+   ],
+   "token": "c48971310908bfca603de444c225fa32fdc37087703f69425e0d705cb09c66de",
+   "exit_code": 0,
+   "missing_declared": [],
+   "final_digests": {
+    "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "data.json": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56",
+    "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "reconcile_predictions.py": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106",
+    "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743"
+   },
+   "gates": [],
+   "fenced_released": true
+  },
+  "ownership_violations": [],
+  "build_exit_code": 0,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 1,
+    "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+    "fails": [
+     "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 1 altered field(s) across 1 card(s) against 185 eligible cards",
+     "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register",
+     "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register"
+    ],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "outputs": {
+   "data.json": {
+    "sha256": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56",
+    "bytes": 2564258,
+    "changed_from_head": true
+   },
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "bytes": 3081,
+    "changed_from_head": true
+   },
+   "flow_panel.json": {
+    "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "bytes": 4894,
+    "changed_from_head": true
+   },
+   "Internal Telemetry.html": {
+    "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "bytes": 399543,
+    "changed_from_head": false
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "outputs_digest": "a015768968dc2a4a8b4f1a6d3c7fb2e45abd09d8e347edcfefe0638d4291c905"
+ },
+ "run_b": {
+  "sandbox": "/tmp/cass-2d-sandbox-b",
+  "bundle": "/tmp/cass-2d-cli-fixture",
+  "exit_code": 7,
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "pinned_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "digest_matches_pin": true
+  },
+  "restored_bundle_verification": {
+   "ok": true,
+   "bundle_digest": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "digest_matches_pin": true
+  },
+  "source_revision": "f68163e025a970d701d9ceda2ae953599f36c240",
+  "pinned_revision": "f68163e025a970d701d9ceda2ae953599f36c240",
+  "head_equals_pin": true,
+  "git_tracked_tree_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "pipeline/step_export_data.py": "d089cbd892e4be51533c5fa9884f21c3988aeab799ba1b2c5627e9d6e375eef1",
+   "pipeline/step_promote_page.py": "82602b262264c6fab3da87dc8f3f34b66a31b941589fa384600fa03c93280e49"
+  },
+  "scripts_rewritten": {
+   "count": 17,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "phase2d_verification/replay3.py",
+    "pipeline/step_export_data.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "pipeline/run_build.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": " 5 negative ratchet | 6 monitors\nleg_g: 14 withdrawals over 2026-09-04\nwatch: 68 active, next expiry 2026-12-31\nregenerated: 7 movers, history through 2026-12-31, stamped 2026-12-31T12:00 ET\npromoted: preview.html -> Internal Telemetry.html (397883 bytes, staging furniture: none)\n{\n \"run_id\": \"run-n81t38-10906\",\n \"exit_code\": 0,\n \"violations\": [],\n \"missing_declared\": [],\n \"fence_takeovers\": []\n}\n"
+   }
+  ],
+  "builders_executed": 1,
+  "build_record": {
+   "run_id": "run-n81t38-10906",
+   "root": "/tmp/cass-2d-sandbox-b/repo",
+   "steps": [
+    {
+     "step": "build_leg2.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg2_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b"
+     }
+    },
+    {
+     "step": "build_m_flow.py",
+     "rc": 0,
+     "owned_changed": [
+      "m_flow.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+     }
+    },
+    {
+     "step": "build_debt_service.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_housing.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_relief.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    },
+    {
+     "step": "build_leg_g.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg_g.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b"
+     }
+    },
+    {
+     "step": "build_flow_panel.py",
+     "rc": 0,
+     "owned_changed": [
+      "flow_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f"
+     }
+    },
+    {
+     "step": "step_export_data.py",
+     "rc": 0,
+     "owned_changed": [
+      "data.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {
+      "data.json": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56"
+     }
+    },
+    {
+     "step": "step_promote_page.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "digests": {}
+    }
+   ],
+   "violations": [],
+   "fence_takeovers": [],
+   "declared_outputs": [
+    "Internal Telemetry.html",
+    "data.json",
+    "debt_service.json",
+    "eligibility_exclusions.json",
+    "flow_panel.json",
+    "history.json",
+    "housing.json",
+    "leg2_law_series.json",
+    "leg2_panel.json",
+    "leg_g.json",
+    "m_flow.json",
+    "preview.html",
+    "reconcile_predictions.py",
+    "record.json",
+    "relief.json"
+   ],
+   "token": "8ff8e5137600cd92c5b9db73fb6ad3e9d438b8d8e84c3f7587a7f10d27dbecec",
+   "exit_code": 0,
+   "missing_declared": [],
+   "final_digests": {
+    "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "data.json": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56",
+    "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "reconcile_predictions.py": "b219a510463fbd6f67a36c32e1117c8577a180c738052da16ce98011f4069ba3",
+    "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743"
+   },
+   "gates": [],
+   "fenced_released": true
+  },
+  "ownership_violations": [],
+  "build_exit_code": 0,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 1,
+    "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+    "fails": [
+     "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 1 altered field(s) across 1 card(s) against 185 eligible cards",
+     "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register",
+     "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register"
+    ],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "outputs": {
+   "data.json": {
+    "sha256": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56",
+    "bytes": 2564258,
+    "changed_from_head": true
+   },
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "bytes": 3081,
+    "changed_from_head": true
+   },
+   "flow_panel.json": {
+    "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "bytes": 4894,
+    "changed_from_head": true
+   },
+   "Internal Telemetry.html": {
+    "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "bytes": 399543,
+    "changed_from_head": false
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "outputs_digest": "a015768968dc2a4a8b4f1a6d3c7fb2e45abd09d8e347edcfefe0638d4291c905"
+ },
+ "same_digest_across_paths": true,
+ "exit_codes": [
+  7,
+  7
+ ],
+ "gates": [
+  {
+   "gate": "reconcile_predictions.py",
+   "rc": 0,
+   "stderr": ""
+  },
+  {
+   "gate": "verify_prod.js --mode=prepush",
+   "rc": 1,
+   "summary": "prepush: 227 pass, 3 warn, 3 FAIL",
+   "fails": [
+    "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 1 altered field(s) across 1 card(s) against 185 eligible cards",
+    "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register",
+    "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register"
+   ],
+   "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 227 pass, 3 warn, 3 FAIL\n",
+   "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+  }
+ ],
+ "outputs": {
+  "data.json": {
+   "sha256": "463687392bf5fd5cee86a0bcea3bc0bb294cbfe1264de50e47752b219073ac56",
+   "bytes": 2564258,
+   "changed_from_head": true
+  },
+  "leg2_panel.json": {
+   "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "bytes": 13130,
+   "changed_from_head": true
+  },
+  "leg2_law_series.json": {
+   "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "bytes": 1705,
+   "changed_from_head": false
+  },
+  "m_flow.json": {
+   "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "bytes": 6525,
+   "changed_from_head": true
+  },
+  "debt_service.json": {
+   "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "bytes": 3825,
+   "changed_from_head": false
+  },
+  "housing.json": {
+   "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "bytes": 39447,
+   "changed_from_head": false
+  },
+  "relief.json": {
+   "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "bytes": 12983,
+   "changed_from_head": false
+  },
+  "leg_g.json": {
+   "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "bytes": 3081,
+   "changed_from_head": true
+  },
+  "flow_panel.json": {
+   "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "bytes": 4894,
+   "changed_from_head": true
+  },
+  "Internal Telemetry.html": {
+   "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "bytes": 399543,
+   "changed_from_head": false
+  }
+ },
+ "outputs_digest": "a015768968dc2a4a8b4f1a6d3c7fb2e45abd09d8e347edcfefe0638d4291c905",
+ "determinism_experiment": {
+  "status": "pass",
+  "same_outputs_digest": true,
+  "same_operational_exit_code": true,
+  "probe_all_blocked": true
+ },
+ "operational_build": {
+  "status": "fail",
+  "exit_code": 7,
+  "gate_fails": [
+   "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 1 altered field(s) across 1 card(s) against 185 eligible cards",
+   "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register",
+   "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register"
+  ],
+  "ownership_violations": []
+ },
+ "gate_fail_lines": [
+  "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 1 altered field(s) across 1 card(s) against 185 eligible cards",
+  "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register",
+  "[FAIL] record.rows                                             28 rows rendered vs 27 resolved cards \u2014 the record has drifted from the register"
+ ],
+ "as_expected": false,
+ "exit_code": 7
+}

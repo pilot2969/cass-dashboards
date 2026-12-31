@@ -1,0 +1,67 @@
+{
+ "phase": "CASS-PIPE-001 Phase 2D",
+ "source": "sync_data.sh @ f68163e0 (983 lines)",
+ "date": "2026-12-31",
+ "note": "Every derivation step embedded in sync_data.sh, whether or not it is integrated into the pipeline. Integration status is 'integrated' only where the step now runs as a named, owned step of pipeline/run_build.py.",
+ "steps": [
+  {
+   "id": "D-01",
+   "lines": "11-625",
+   "what": "inline heredoc `python3 - <<'PY'`: data-layer export \u2014 movers, history, reconcile of predictions[], mget_ledger rebuild, daily_read parse, counts, institutions import, mget_state import, meta stamp, terms import, merges the builder outputs into data.json",
+   "status": "integrated",
+   "as": "pipeline/step_export_data.py",
+   "changes": [
+    "reconcile of predictions[] runs in-process inside the step (was a subprocess)",
+    "the seven builder subprocess calls removed: each builder is its own declared step run before this one",
+    "the two write-backs to Internal Telemetry.html removed: that output has one owner, the promote step"
+   ],
+   "owner_of": [
+    "data.json",
+    "history.json"
+   ]
+  },
+  {
+   "id": "D-02",
+   "lines": "632",
+   "what": "python3 build_archive.py (archive of the rolling daily-read page)",
+   "status": "not-integrated",
+   "reason": "not an input to any declared output; writes archive.html from Daily Read editions"
+  },
+  {
+   "id": "D-03",
+   "lines": "713-760",
+   "what": "guards: data.json/history.json parse; daily_read rollover guard; wire-filed-but-not-carded guard",
+   "status": "not-integrated",
+   "reason": "checks, not derivations; they read live /space wire files"
+  },
+  {
+   "id": "D-04",
+   "lines": "773-810",
+   "what": "inline heredoc `python3 - <<'PY2'`: promotion \u2014 strip staging furniture from preview.html and write Internal Telemetry.html, with a self-check that aborts if any marker survives",
+   "status": "integrated",
+   "as": "pipeline/step_promote_page.py",
+   "note": "this step was missing from the Phase 2C replay; its absence is P2C-R10"
+  },
+  {
+   "id": "D-05",
+   "lines": "844-870",
+   "what": "verify_prod.js gate call and the generated-file snapshot/restore around a pull",
+   "status": "not-integrated",
+   "reason": "gate and git workflow; the gate is run by the harness after the build"
+  },
+  {
+   "id": "D-06",
+   "lines": "872-900",
+   "what": "_reassert(): restore generated files, reconcile, build_register.py, scrub_internal_keys.py",
+   "status": "partly-integrated",
+   "note": "build_register.py RETIRED in Phase 2D \u2014 its anchor matched the record heading and rewrote the record panel away (P2C-R10). sync_data.sh still calls it; not rewired on this branch."
+  },
+  {
+   "id": "D-07",
+   "lines": "908-983",
+   "what": "consolidated push block: staging/prod pushes, Pages deployment wait, post-deploy verify",
+   "status": "not-integrated",
+   "reason": "publication, not derivation; out of Phase 2D scope"
+  }
+ ]
+}

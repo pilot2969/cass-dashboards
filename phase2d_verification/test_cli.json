@@ -1,0 +1,14 @@
+{
+ "fixture_pin": "5569b8156ea791026ca40ad3e2eb975c2e93922915b3d343bc5a8c4c11cddf91",
+ "fixture_is_not_production": true,
+ "gate_failing_fixture": {
+  "process_exit_code": 7,
+  "stderr_tail": ""
+ },
+ "pinned_bundle": {
+  "process_exit_code": 0,
+  "stderr_tail": ""
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

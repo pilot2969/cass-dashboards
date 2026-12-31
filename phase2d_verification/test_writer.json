@@ -1,0 +1,58 @@
+{
+ "clean": {
+  "exit_code": 0,
+  "violations": []
+ },
+ "competing_writer": {
+  "exit_code": 10,
+  "refused": "fence held by other-run (token tttttttttttt\u2026)"
+ },
+ "stale_token": {
+  "exit_code": 0,
+  "takeovers": [
+   {
+    "previous_run_id": "dead-run",
+    "previous_token": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+    "reason": "stale (expired or process gone)"
+   }
+  ]
+ },
+ "unauthorized_write": {
+  "exit_code": 11,
+  "violations": [
+   {
+    "kind": "unauthorized-write",
+    "step": "step_a",
+    "path": "b.json",
+    "declared_owner": "step_b"
+   }
+  ]
+ },
+ "undeclared_modification": {
+  "exit_code": 12,
+  "violations": [
+   {
+    "kind": "undeclared-modification",
+    "step": "step_a",
+    "path": "surprise.json"
+   }
+  ]
+ },
+ "deletion": {
+  "exit_code": 13,
+  "missing": [
+   "b.json"
+  ],
+  "violations": []
+ },
+ "expected": {
+  "clean": 0,
+  "competing_writer": 10,
+  "stale_token": 0,
+  "unauthorized_write": 11,
+  "undeclared_modification": 12,
+  "deletion": 13
+ },
+ "as_expected": true,
+ "exit_code": 0
+}
