@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-30T10:07 ET"
+  "generated_stamped": "2026-12-30T22:10 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9859,6 +9859,102 @@
    "instrument": "Documentary only: a dated, attributable report or official confirmation of a foreign deployment to Cuba, transfer of a major system, or named government supply commitment, checked against the non-qualifying list (economic aid, POL, diplomacy, statements, exercises abroad). Each qualifying event logged with date and source in evidence_confirmed.",
    "basename": "2026-12-28-cuba-external-support-node1",
    "confidence": 14
+  },
+  {
+   "date_made": "2026-12-30",
+   "time_et": "11:56 ET",
+   "anchor_type": "third_party_social",
+   "anchor_grade": "C",
+   "public_status": "internal",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "card_class": "EVENT",
+   "status": "pending",
+   "resolution": "unresolved",
+   "quarantine_reason": "Third-party recorded claim, not a Rool forecast. Owner asked for it to be recorded for future check-in; skill_eligible=false so it does not enter the calibration ledger.",
+   "title": "Jan 3 2027: nationwide mass protests (third-party claim, recorded for check-in)",
+   "statement": "RECORDED THIRD-PARTY CLAIM (Karlyn Borysenko, 'Decode The Left With Karlyn Borysenko', Facebook video post, posted ~11:00 ET 2026-12-30, captured 11:56 ET). Limb recorded here: 'The next day of mass protest will be January 3. That's the anniversary of Trump going to war with Venezuela. We will see nationwide protests.' Resolution: YES if, on 2027-01-03, coordinated protests occur in three or more cities with at least one crowd reported by a tier-1/2 outlet at 1,000+ people, in response to the Cuba strike / Venezuela framing. NO otherwise. Note the forecaster dates the Venezuela war to 3 Jan 2026 \u2014 check that against our own record before scoring the anniversary logic.",
+   "window_opens": "2026-12-30",
+   "window_closes": "2027-01-04",
+   "expiry_date": "2027-01-04",
+   "expiry_basis": "A single dated protest day; one day of grace for reporting.",
+   "window_basis": "The claimant's own date. Anchor is the post itself (dated 2026-12-30) plus a conventional protest calendar date.",
+   "deadline_type": "conventional",
+   "anchor_source": "Facebook post by 'Decode The Left With Karlyn Borysenko', 2026-12-30, screenshot at /rool-drive/attachments/rwjw1g/5528.png. Claimant states: 'I'm posting today for the record, and to be able to say I told you so when I'm proven right.'",
+   "p_substance": 0.5,
+   "p_timing": 0.8,
+   "confidence_rationale": "Recorded claim, not our forecast. Our own read: a nationwide protest day in the first week of January at 1,000+ in 3+ cities is a live possibility given the Cuba strike and the anti-ICE mobilisation the claimant cites, but the specific date rests on an anniversary the claimant may have dated wrong. Scored on Borysenko's assertion only.",
+   "instrument": "Count of cities with a reported crowd of 1,000+ on 2027-01-03, via wire sweep and tier-1/2 reporting.",
+   "falsifier": "MISSES if by the end of 2027-01-04 fewer than three cities report a protest of 1,000+ people on 2027-01-03. A protest called for a different date (e.g. 3 Jan as a Congress-seating protest rather than a Venezuela-anniversary protest) is logged but flagged as a different trigger.",
+   "base_rate_numeric": 0.15,
+   "base_rate_source": "Jan 3 falls in the holiday week; large single-day national protest mobilisations at a week's notice are rare outside a triggering event. 2026 saw repeated large mobilisations (No Kings) but those were scheduled weeks ahead.",
+   "evidence_confirmed": [
+    "Post is on the record with a date and a self-declared test",
+    "Anti-ICE mobilisation is real and ongoing",
+    "Cuba strike has produced call-outs from UN experts and the Pope in the same week"
+   ],
+   "evidence_contradicted": [
+    "Any mass action organising for 3 Jan would already be visible in call-outs; check Bluesky/Indivisible/MoveOn listings on 12-31",
+    "The claimant's premise that 3 Jan is the Venezuela war anniversary needs checking \u2014 our own ledger dates the Cuba strike to 12-28"
+   ],
+   "forward_watchlist": [
+    "call-outs circulating for 2027-01-03 by permit applications, Indivisible/MoveOn/DSA listings",
+    "whether 3 Jan mobilisation is framed around the 120th Congress seating rather than Venezuela (conflates with the Miller watch)",
+    "the actual date of the Venezuela action in our own ledger"
+   ],
+   "leg_primary": "G",
+   "leg_basis": "Third-party claim, scored on its own terms.",
+   "review_cadence": "daily from 2027-01-01",
+   "basename": "2027-01-03-protests-thirdparty-borysenko",
+   "confidence": 40
+  },
+  {
+   "date_made": "2026-12-30",
+   "time_et": "11:56 ET",
+   "anchor_type": "third_party_social",
+   "anchor_grade": "C",
+   "public_status": "internal",
+   "skill_eligible": false,
+   "grace_locked": false,
+   "card_class": "EVENT",
+   "status": "pending",
+   "resolution": "unresolved",
+   "quarantine_reason": "Third-party recorded claim, not a Rool forecast. Owner asked for it to be recorded for future check-in; skill_eligible=false so it does not enter the calibration ledger.",
+   "title": "May 1 2027: mass general strike (third-party claim, recorded for check-in)",
+   "statement": "RECORDED THIRD-PARTY CLAIM (Karlyn Borysenko, 'Decode The Left', Facebook post, 2026-12-30). 'The left ... are planning a mass general strike, which they will probably try for May 1, 2027 (May Day) ... They want to shut down the economy. They may try to do this sooner, but May Day is a safe bet.' Resolution: YES if a general strike called for on or before 2027-05-01 produces work stoppages in three or more industries or regions with 100,000+ participants, per tier-1/2 reporting. NO otherwise. Claimant's own hedge ('may try sooner') is NOT part of the test; early action is logged as a different date and noted, never scored.",
+   "window_opens": "2026-12-30",
+   "window_closes": "2027-05-01",
+   "expiry_date": "2027-05-01",
+   "expiry_basis": "The claimant's own date. A general strike that has not happened by May Day has not happened on the predicted date.",
+   "window_basis": "Conventional May Day date, claimant-stated.",
+   "deadline_type": "conventional",
+   "anchor_source": "Facebook post, 'Decode The Left With Karlyn Borysenko', 2026-12-30; screenshot /rool-drive/attachments/rwjw1g/5528.png.",
+   "p_substance": 0.1,
+   "p_timing": 0.6,
+   "confidence_rationale": "Recorded claim only. A US general strike at 100,000+ across industries is without modern precedent (the 1946 wave is the nearest analogue and was a strike wave, not a called general strike). The claimant's own hedge shows the date is soft. Priced low.",
+   "instrument": "Tier-1/2 reporting and union press releases; count of industries with documented stoppages on or before 2027-05-01.",
+   "falsifier": "MISSES if by 2027-05-01 no date on or before May Day saw a called general strike with 100,000+ participants across three or more industries.",
+   "base_rate_numeric": 0.02,
+   "base_rate_source": "No general strike of that scale in US history since 1946; May Day actions in the US are typically small immigrant-rights marches, not work stoppages.",
+   "evidence_confirmed": [
+    "Labor militancy is elevated (2023-2026 strike activity)",
+    "Anti-ICE and Cuba-strike mobilisation supply a live protest base"
+   ],
+   "evidence_contradicted": [
+    "No named union or federation has called a general strike",
+    "US labour law makes a general strike near-unlawful; unions have not used the term on the record"
+   ],
+   "forward_watchlist": [
+    "any AFL-CIO, UAW, SEIU or national federation statement using 'general strike'",
+    "May Day 2027 permit applications and call-outs",
+    "whether the same claimant posts a revised date before May"
+   ],
+   "leg_primary": "G",
+   "leg_basis": "Third-party claim, scored on its own terms.",
+   "review_cadence": "monthly to 2027-03-01, then weekly",
+   "correlation_flag": "Same source post as the 2027-01-03 protest card; the two are not independent limbs of one forecast.",
+   "basename": "2027-05-01-general-strike-thirdparty-borysenko",
+   "confidence": 8
   }
  ],
  "mget_ledger": [
@@ -17983,6 +18079,18 @@
  ],
  "movers": [
   {
+   "time": "2026-12-30",
+   "ref": "Jan 3 2027: nationwide mass protests (third-party claim, recorded for check-in)",
+   "change": "confidence 40 \u2014 status pending",
+   "trigger": "Cuba strike has produced call-outs from UN experts and the Pope in the same week"
+  },
+  {
+   "time": "2026-12-30",
+   "ref": "May 1 2027: mass general strike (third-party claim, recorded for check-in)",
+   "change": "confidence 8 \u2014 status pending",
+   "trigger": "Anti-ICE and Cuba-strike mobilisation supply a live protest base"
+  },
+  {
    "time": "2026-12-28",
    "ref": "Node 2: China is the source of the material military support to Cuba",
    "change": "confidence 30 \u2014 status pending",
@@ -18015,25 +18123,59 @@
  ],
  "daily_read": {
   "summary": [
-   "Trump defends the Cuba strike at his Latin American summit and vows a \"free Cuba\" as he says Rubio is delivering terms to Havana",
-   "UN human-rights experts call the strike an act of aggression as Pope Leo XIV urges \"sincere and constructive\" US-Cuba talks",
-   "Russia and Ukraine begin the 1,400-prisoner swap after a massive barrage traps 223 miners underground",
-   "Two Arizona Air National Guard F-16s collide on the taxiway at Tucson; both pilots eject safely",
-   "Chinese banks reinstate manual payment checks after AI-assisted hacks on China's payment system",
-   "Google says a hacker stole the code of two Gemini models over Christmas",
-   "AI chiefs including Musk, Altman and Zuckerberg are set to testify before Congress on 9 February"
+   "Trump formally notifies Congress that the Cuba strikes were \"limited, measured, planned\" and involved no U.S. forces on the ground",
+   "A CIA assessment found Cuba's homemade drones could not reach the continental United States, CNN reports",
+   "Kim Jong Un calls the Cuba strike \"barbaric\" but says he keeps \"good feelings\" for Trump",
+   "A 48-hour New Year truce takes effect in Ukraine after 350 prisoners are exchanged each side and Trump speaks with Putin",
+   "The Justice Department sues California over six new laws that limit federal immigration agents",
+   "A New Mexico legislative report finds institutions missed repeated chances to investigate Epstein's abuse at Zorro Ranch",
+   "Snap agrees to pay $350 million to 39 states, and a judge lets California's youth social media law stand",
+   "Fed minutes show a solid majority favour further rate increases in 2027"
   ],
   "watching": [
-   "Whether a second U.S. strike on Cuba comes before New Year, and whether Rubio's \"terms\" produce any visible negotiation",
-   "Whether any state moves to convene the General Assembly under Uniting for Peace",
-   "Whether the 1,400-prisoner swap completes on 30-31 December and the New Year truce holds from midnight Moscow time",
-   "Whether the FAA preliminary report on the Tucson F-16 collision confirms a taxi-procedure failure",
-   "Whether China's central bank issues binding rules on bank-enterprise direct connections",
-   "Whether Google attributes the Gemini code theft, and whether other AI labs disclose similar attempts",
-   "Whether the 9 February AI hearing produces a bill, and whether the executives support a new agency"
+   "Whether a second U.S. strike on Cuba comes before New Year, and whether Trump's war powers letter draws a congressional challenge",
+   "Whether the administration releases the intelligence behind the strike, and whether Congress obtains the CIA assessment",
+   "Whether the 1,400-prisoner swap completes on 31 December and the New Year truce holds until 1 January",
+   "Whether the January U.S.-coordinated Ukraine talks take place, and whether the Orthodox Christmas pause holds",
+   "Whether a judge blocks California's six immigration laws before they take effect on 1 January",
+   "Whether the New Mexico attorney general's parallel Epstein investigation produces charges, and whether the legislature adopts the report's recommendations",
+   "Whether an appeals court or another state follows California on youth social media, and whether Snap's settlement becomes a template",
+   "Whether the Fed raises again in January, and whether officials open the door to a larger increase"
   ],
   "date": "2026-12-30",
   "cards": [
+   {
+    "title": "[22:05] Trump Formally Notifies Congress the Cuba Strikes Were 'Limited, Measured, Planned' and Says No U.S. Forces Were on the Ground",
+    "html": "<p><b>What happened.</b> President Trump on Wednesday sent Congress a formal notification under the War Powers Resolution about the strikes on Cuba. In a letter addressed to Senate President Pro Tempore Chuck Grassley (R-Iowa), he wrote that the strikes hit Cuban facilities used to develop and store drones, that the operation \"did not involve U.S. forces on the ground,\" and that the strikes were \"limited, measured, planned, and executed in a manner designed to minimize civilian casualties,\" calling the action necessary to protect Americans and U.S. interests at home and abroad. The letter arrived with Democrats due to take control of Congress on 3 January; they have criticised the use of force against Iran and Cuba without their input and promised investigations, and a war-powers resolution has been promised for 3 January.</p>\n<p><b>Why it matters.</b> The War Powers Resolution requires a president to report to Congress within 48 hours of introducing forces into hostilities and to end them within 60 days without authorisation. A letter that calls the strikes limited and limited in time is the administration's legal shield. The fight now is over whether the new Congress accepts that frame \u2014 and whether the notification becomes the vehicle for demanding the intelligence behind the strike.</p>\n<p><b>The pattern.</b> After a strike, the paper that describes it does the legal work. The same facts can be a brief campaign or a war depending on the scope the executive writes down, and the legislature's first move is usually to contest the description rather than the act.</p>\n<p><b>What history says.</b> The War Powers Resolution was passed in 1973 over President Nixon's veto. In 2011 the Obama administration told Congress that the Libya operation did not amount to \"hostilities\" under the resolution; in 2017 and 2018 the Trump administration told Congress that strikes on Syria were limited and did not require authorisation. In each case the scope of the letter was the argument.</p>\n<p><b>What we're watching next.</b> Whether the 3 January war-powers resolution gets a vote and whether any Republicans join it; whether the administration produces the evidence it says it has; whether a second strike on Cuba comes before New Year; whether any member reads the letter as an admission that hostilities are under way.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a\">AP News</a> \u00b7 <a href=\"https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/\">The Hill</a> \u00b7 <a href=\"https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663\">ABC News</a> \u00b7 <a href=\"https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175\">NBC News</a></p>"
+   },
+   {
+    "title": "[22:02] CIA Assessment Found Cuban Drones Could Not Reach the Continental United States, CNN Reports",
+    "html": "<p><b>What happened.</b> CNN reported Wednesday night that a recent CIA assessment found that Cuba's homemade drones could not reach the continental United States. The intelligence, produced in the last two months, calls into question the administration's justification for Monday's strikes. Director of National Intelligence Jay Clayton said on Monday that the threat landscape around Cuba had changed, without providing evidence. The report follows Reuters' Tuesday account from two U.S. officials that American intelligence did not show Cuba could mount a drone attack on the United States and suggested its drone technology was outdated.</p>\n<p><b>Why it matters.</b> The stated reason for the strike was a Cuban drone threat to the United States. If the written assessment says the drones could not reach the mainland, the question is no longer whether Cuba is hostile but whether the evidence supported the strike at all \u2014 and that is the question the 3 January war-powers fight is now certain to ask.</p>\n<p><b>The pattern.</b> A strike's justification rarely ends when the strike does. It is tested slowly, by officials and documents leaking out of the intelligence agencies, while the political fight moves on. The record accumulates after the decision has been made.</p>\n<p><b>What history says.</b> In 1964 the Gulf of Tonkin resolution was passed after a reported attack that was later disputed, and it became the legal basis for the Vietnam war. In 2003 the case for invading Iraq rested on weapons claims that inspectors could not confirm and that were never found. In both cases the intelligence record outlasted the operation it justified.</p>\n<p><b>What we're watching next.</b> Whether the administration releases any of the intelligence; whether Congress obtains the CIA assessment; whether Republicans break with the White House over it; whether the \"evidence\" thread reaches a public hearing.</p>\n<p><b>Sources:</b> <a href=\"https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump\">CNN</a> \u00b7 <a href=\"https://www.reuters.com/legal/government/us-lawmakers-experts-question-trumps-claim-deadly-threat-cuba-2026-12-28/\">Reuters</a> \u00b7 <a href=\"https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/\">Reuters</a></p>"
+   },
+   {
+    "title": "[21:58] Kim Calls the Cuba Strike 'Barbaric' but Says He Still Has 'Good Feelings' for Trump",
+    "html": "<p><b>What happened.</b> North Korean leader Kim Jong Un said the U.S. military strike on Cuba was \"barbaric\" but also said he retained \"good feelings\" toward President Trump, in a speech at the Supreme People's Assembly on Tuesday reported by KCNA on Wednesday. AP reported that Kim also said expanding North Korea's nuclear weapons protects his country. The story was carried by ten outlets, the widest of the evening.</p>\n<p><b>Why it matters.</b> North Korea is one of the few governments that has both condemned the strike and kept a personal channel to Trump open, and its statement separates the act from the man. The White House has not answered it. For a strike justified as protecting the hemisphere from hostile states, the reaction from the most armed of them matters: it criticises the attack without closing the door on Trump.</p>\n<p><b>The pattern.</b> Adversaries often condemn a strike and preserve the relationship in the same breath. The condemnation is for the record and for allies; the personal note is for the next negotiation.</p>\n<p><b>What history says.</b> North Korea and Cuba have maintained relations since 1960, and Pyongyang has long treated Cuba as a fellow sanctioned state. Trump and Kim exchanged threats in 2017 before meeting in Singapore in 2018; their Hanoi summit collapsed in 2019. The personal channel has survived both.</p>\n<p><b>What we're watching next.</b> Whether the White House responds to Kim; whether North Korea raises Cuba at the United Nations; whether the \"good feelings\" line is read in Havana as cover for talks; whether a second U.S. strike changes Kim's wording.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/north-korea-kim-us-nuclear-cuba-a9685f15332f37317ac92d8c564b2bd1\">AP News</a> \u00b7 <a href=\"https://www.aljazeera.com/news/2026/12/30/north-koreas-kim-condemns-us-strike-on-cuba\">Al Jazeera</a></p>"
+   },
+   {
+    "title": "[21:52] New Year Truce Takes Effect in Ukraine After a Prisoner Swap and a Trump-Putin Call",
+    "html": "<p><b>What happened.</b> A 48-hour New Year truce took effect at midnight Moscow time (5:00 p.m. ET Wednesday) and is due to run until 4:01 p.m. ET on 1 January; a third two-day ceasefire is set for Russian Orthodox Christmas on 7 January. In the hours before the pause, Russia and Ukraine exchanged 350 prisoners each in Belarus, and officials expect a total of 700 each this week after both sides released more than 1,000 POWs in an exchange brokered with U.S. and UAE help. Trump wrote on Truth Social that he had spoken with President Vladimir Putin about the swap, that Putin had released 1,000 prisoners and would swap 700 each on Thursday, and that \"I get the strong feeling that President Putin would like to end the War, and see PEACE!\" A Kremlin aide said a new round of U.S.-coordinated talks could resume next month.</p>\n<p><b>Why it matters.</b> This is the first time the prisoner exchange, a ceasefire and a direct Trump-Putin conversation have lined up on the same day. The truce is only 48 hours and does not settle anything, but a calendar of two-day pauses \u2014 New Year, then Orthodox Christmas \u2014 plus a returning channel is the first structure toward something longer in months. The alternative reading, that it is a pause to rearm and restock, is not excluded.</p>\n<p><b>The pattern.</b> Wars often slow down before they end, through short, separately agreed pauses, each one with its own terms. A truce that is announced and kept is a signal about intent; a truce that is broken is a signal too.</p>\n<p><b>What history says.</b> Putin ordered a 36-hour ceasefire for Orthodox Christmas in January 2023; both sides accused each other of violating it and fighting continued. Earlier attempts at holiday pauses in this war have not outlasted their dates.</p>\n<p><b>What we're watching next.</b> Whether the second tranche of the swap completes on 31 December; whether the truce holds until 1 January; whether the U.S.-coordinated talks actually convene in January; whether the 7 January pause is observed; whether Trump's \"strong feeling\" produces anything beyond a statement.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/europe/trump-says-he-speaks-putin-about-prisoner-swap-russia-pounds-ukraine-2026-12-30/\">Reuters</a> \u00b7 <a href=\"https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk\">CNN</a> \u00b7 <a href=\"https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground\">Al Jazeera</a> \u00b7 <a href=\"https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/\">Reuters</a></p>"
+   },
+   {
+    "title": "[21:46] Justice Department Sues California Over Six New Laws Limiting Federal Immigration Agents",
+    "html": "<p><b>What happened.</b> The Justice Department filed a federal lawsuit Wednesday against California, Gov. Gavin Newsom and Attorney General Rob Bonta, asking a court to strike down six new state laws that restrict federal immigration agents. They are AB 1650, requiring rental-car companies to put temporary agency-identifying decals on vehicles rented to immigration agents; AB 2760, barring agents from carrying electroshock devices; SB 747, allowing people to sue federal agents for constitutional violations; SB 873, barring civil immigration arrests at or on the way to state courthouses; SB 937, barring flash-bang grenades; and AB 1807, barring the use of state property for immigration enforcement. Most take effect 1 January. DOJ says the state has no authority to regulate federal officers; it previously won court blocks on two similar laws, SB 627 (mask ban) and SB 805 (ID requirement), and says it is challenging similar laws in at least nine states. Bonta said he will defend the laws; incoming Rep. Scott Wiener, who sponsored SB 747, called it a state's responsibility to protect residents.</p>\n<p><b>Why it matters.</b> The federal government and the largest state are fighting over who controls federal officers inside a state, with the laws set to begin operating in two days. The suit is the third in the series and part of a national campaign in at least nine states. If California's laws fall, it narrows what states can do to restrain federal enforcement; if they stand, other states have a template.</p>\n<p><b>The pattern.</b> When a national government expands enforcement, states write limits, and the fight over those limits moves to the courts, where each side asks how much authority the national government has over its own officers.</p>\n<p><b>What history says.</b> In 1997 the Supreme Court in Printz v. United States struck down part of a federal background-check law that required state officers to carry it out; in 2012 Arizona v. United States struck down parts of an Arizona immigration law, ruling that federal immigration policy is the national government's to make. State laws that directly regulate federal officers, the Justice Department argues, run into the same limits.</p>\n<p><b>What we're watching next.</b> Whether a judge blocks any of the six laws before 1 January; whether other states join the suit; whether an appeals court follows its earlier ruling on SB 805 and SB 627; whether enforcement numbers or court challenges in California change.</p>\n<p><b>Sources:</b> <a href=\"https://www.latimes.com/california/story/2026-12-30/justice-department-sues-to-block-more-california-laws-aimed-at-reining-in-federal-agents\">Los Angeles Times</a> \u00b7 <a href=\"https://news.bloomberglaw.com/litigation/doj-sues-california-over-group-of-laws-restricting-ice-agents\">Bloomberg Law</a> \u00b7 <a href=\"https://www.sacbee.com/news/politics-government/capitol-alert/article318801164.html\">Sacramento Bee</a></p>"
+   },
+   {
+    "title": "[21:40] New Mexico Report Finds Repeated Missed Chances to Investigate Epstein's Abuse at Zorro Ranch",
+    "html": "<p><b>What happened.</b> A special committee of the New Mexico legislature released a 328-page final report Wednesday after a nearly year-long study, finding that state and federal institutions missed repeated chances to investigate abuse at Jeffrey Epstein's Zorro Ranch and to hold him accountable. The investigation was paid for with $2 million from settlements with banks that handled Epstein's money. The report names Andrew Mountbatten-Windsor, who has denied wrongdoing, and Ghislaine Maxwell; it describes a \"verification\" visit in which officers suspected a young woman was under 18, a detective who called the FBI in Florida and got no follow-up, staff who saw young women and did not report, and near-universal employee NDAs. It also flags possible firearms violations, misuse of state land and mishandling of an archaeological artifact, and recommends an overhaul of sexual-assault laws and institutional practices. New Mexico's attorney general is running a parallel investigation.</p>\n<p><b>Why it matters.</b> The report's value is not the names \u2014 many were already known \u2014 but the detail of how many times officials were at the door and did nothing. It documents a system failing across agencies, not a single office. It is also a state report, and it puts specific recommendations in front of a legislature that can act.</p>\n<p><b>The pattern.</b> After a long scandal, a commission lays out the missed chances on the record, and the institutions that failed are named in the same document as the recommendations. Whether the report changes anything depends on whether any of its recommendations become law.</p>\n<p><b>What history says.</b> Pennsylvania's 2018 grand jury report on child abuse in six Roman Catholic dioceses similarly documented decades of complaints that had been received and not acted on. Florida's 2007 non-prosecution agreement with Epstein \u2014 struck in secret and later ruled a violation of the victims' rights \u2014 is the most direct precedent for an investigation that was halted by a decision made under political pressure.</p>\n<p><b>What we're watching next.</b> Whether the attorney general's parallel investigation produces charges; whether the legislature enacts the report's recommendations; whether any of the men named are investigated; whether further Justice Department files are released.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/legal/government/new-mexico-epstein-report-exposes-missed-chances-investigate-abuse-2026-12-30/\">Reuters</a> \u00b7 <a href=\"https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch\">NPR</a> \u00b7 <a href=\"https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch\">The Guardian</a> \u00b7 <a href=\"https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report\">CNN</a></p>"
+   },
+   {
+    "title": "[21:34] Snap to Pay $350 Million to 39 States, and a Judge Lets California's Youth Social Media Law Stand",
+    "html": "<p><b>What happened.</b> Snap agreed to pay about $350 million to settle claims by 39 state attorneys general that its features can harm children, and to strengthen teen safety protections on Snapchat. The same day, a federal judge rejected requests by Google, Meta and TikTok to block California from enforcing a new state law limiting features that can addict children under 16 to social media. In Europe, Greece's ban on social media for children under 15 takes effect on New Year's Day. The settlement, the ruling and the ban land in the same week.</p>\n<p><b>Why it matters.</b> Three different instruments are being used on the same industry at once: money from state attorneys general, a state law surviving a preliminary injunction in federal court, and a national age ban in Europe. The California ruling is the one to watch \u2014 it says the state can enforce its limits while the platforms' free-speech challenge continues, meaning the design of the feed itself is the subject of the law, not just what users say.</p>\n<p><b>The pattern.</b> Regulation of an industry usually arrives in pieces from different jurisdictions before anything national. Each settlement sets a price, each court ruling sets a boundary, and platforms change design to settle the cases rather than wait for legislation.</p>\n<p><b>What history says.</b> The 1998 Master Settlement Agreement between the states and the major tobacco companies ended years of state lawsuits and imposed marketing restrictions on the industry. More recently, state attorneys general have used similar suits against opioid manufacturers and distributors. The template \u2014 many states suing together, then a settlement with conduct rules \u2014 is the same one now being applied to social media.</p>\n<p><b>What we're watching next.</b> Whether other states join the Snap settlement or bring new suits; whether larger platforms face similar claims; whether an appeals court stays California's law; whether the California case reaches the Supreme Court; whether the Greek ban is enforced.</p>\n<p><b>Sources:</b> <a href=\"https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers\">PBS NewsHour</a> \u00b7 <a href=\"https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/\">Reuters</a> \u00b7 <a href=\"https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok\">The Guardian</a></p>"
+   },
+   {
+    "title": "[21:28] Fed Minutes Point to More Rate Hikes in 2027 as Officials Worry Inflation Is Persisting",
+    "html": "<p><b>What happened.</b> Minutes of the Federal Reserve's 8\u20139 December meeting, released Wednesday, showed that a solid majority of officials saw the need for further rate increases in 2027, with some open to larger increases, because inflation is proving more persistent than expected. The projections pencilled in two more rate hikes for 2027. The dollar held near a 22-month high after the release. Officials also debated longer-term changes in the economy that could keep inflation higher.</p>\n<p><b>Why it matters.</b> The Fed is signalling that the cost of borrowing will stay high into the new Congress, even as the political system turns toward the new session. Rate policy set by appointees will be the backdrop for the budget, housing and debt fights, and the Fed's independence will be tested if the new Congress disagrees.</p>\n<p><b>The pattern.</b> Central banks usually turn late, and once they turn they tend to stay longer than the public expects. Minutes give the market the word \"majority\" where it had only the decision.</p>\n<p><b>What history says.</b> In 1979\u201382 the Federal Reserve raised rates to near 20% to break an entrenched inflation, at the cost of a deep recession. In 2022\u201323 it raised rates at the fastest pace in four decades. In both cases, the belief that inflation would pass on its own proved wrong.</p>\n<p><b>What we're watching next.</b> Whether the Fed raises again at its next meeting; whether mortgage and borrowing costs rise; whether the two 2027 hikes are priced in by markets; whether Congress or the White House pushes back on the Fed.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/\">Reuters</a> \u00b7 <a href=\"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html\">CNBC</a> \u00b7 <a href=\"https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/\">The Hill</a></p>"
+   },
    {
     "title": "[10:10] Trump Defends the Cuba Strike at a Latin American Summit and Vows a 'Free Cuba'",
     "html": "<p><b>What happened.</b> President Trump defended the U.S. strike on Cuba on Tuesday evening at a meeting of the Shield of the Americas, a U.S.-led regional group, at his Mar-a-Lago club. He vowed to \"drive Communism out of our hemisphere,\" compared the operation favourably to John F. Kennedy's \"unsuccessful event\" at the Bay of Pigs in 1961 \u2014 \"but we had a very successful event\" \u2014 and promised to continue until there is \"a free Cuba.\" He said Cuba had \"very powerful\" weapons that could have come from Iran and could have been sold to cartels or used to \"knock out our sea lanes.\" Trump said Secretary of State Marco Rubio had been \"dispatched to deliver our terms\" and was speaking to Cuban officials \"on a daily basis, an hourly basis\"; Rubio said the U.S. does not want \"dominion\" or \"domination\" in Cuba but democracy. Argentina's President Javier Milei offered \"full support\"; Brazil, which condemned the strike, is not in the group. Vice-President JD Vance was absent and has not spoken publicly on the strike; Trump said Vance was \"not at all\" opposed.</p>\n<p><b>Why it matters.</b> A day after the Security Council put Washington on the defensive, the president found a friendlier room and used it to restate the objective in the language of regime change. Saying Rubio is delivering \"terms\" to Havana converts a military action into a negotiation with an unclear endpoint: it is not a ceasefire offer, and it is not a demand for a limited concession. The absence of the vice-president, and the president's need to deny a split, is the first visible sign of an argument inside the administration about how far this goes.</p>\n<p><b>The pattern.</b> When a strike is condemned by allies, the striking power builds its own coalition and speaks to its own audience. The message abroad is isolation; the message at home is momentum. The two can be true at once, and the gap between them is where the next decision is made.</p>\n<p><b>What history says.</b> In 1962 the Kennedy administration sought to remove Soviet missiles from Cuba through a blockade and a private bargain, not invasion, after the Bay of Pigs failure. In 1983 the Reagan administration justified the invasion of Grenada as rescuing American students and reversing a Cuban-backed takeover, and found a small regional coalition to endorse it. In both cases a hemispheric frame turned a contested military act into a claim about the region's future.</p>\n<p><b>What we're watching next.</b> Whether Rubio's talks with Havana produce anything visible; whether the administration publishes any evidence for the strike; whether any Republican joins the 3 January war-powers resolution; whether Vance's silence is read as dissent; whether a second strike comes before New Year.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/\">Reuters</a> \u00b7 <a href=\"https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies\">NPR</a> \u00b7 <a href=\"https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026\">AP News</a> \u00b7 <a href=\"https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter\">Al Jazeera</a></p>"
@@ -18066,7 +18208,7 @@
  },
  "counts": {
   "items_today": 0,
-  "tracked_predictions": 183,
+  "tracked_predictions": 185,
   "claims_tested": 29,
   "unscored_predictions": 0
  },
@@ -18140,7 +18282,7 @@
     "prev_score": 89
    }
   ],
-  "age_days": 4,
+  "age_days": 5,
   "review_note": "7-day hand review of 2026-12-26 (two days past the 12-19 cadence; previous review 2026-12-17). SCOPE DISCLOSED: evidence base = Morning Wire 2026-12-23, Evening Wire 2026-12-26, the /space observations and watches filed 2026-12-17 to 2026-12-26, and the 12-25 operator posture report. GAP DECLARED: no wire file exists for 2026-12-17 evening, 12-18 to 12-26 (Christmas; four empty Daily Read editions); those days are read from observations and watches only, and no score moves on inference. Deltas are against 2026-12-17. MOVED: Military Leadership +2 (cap) \u2014 two live theaters (Iran; Kuwait base strike 12-26; Cuba planning 12-17 -> ship ashore-adjacent 12-24, FAA special-operations reroute, Guant\u00e1namo defensive posture, presidential warning); Federal Courts +1 (Peltola appeal ended 12-22; Georgia eligibility ruling 12-23; ICE locator injunction 12-24); Congress +1 (chip bill to the President 21 Dec; Hegseth/CENTCOM 12 Jan; Thompson oversight promise); Civil Service +1 (DHS 6,835 citizens disclosure; court-ordered locator restoration). RE-STATED: Election Offices, Health Agencies, Dollar & Credit, Department of Education. No jump beyond the 2-point cap."
  },
  "mget": {
@@ -18240,16 +18382,16 @@
    }
   ],
   "register_load": {
-   "total": 158,
+   "total": 160,
    "by_leg": {
+    "G": 65,
     "M": 22,
-    "G": 63,
     "N": 8,
     "T": 49,
     "E": 16
    }
   },
-  "age_days": 56,
+  "age_days": 57,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -20024,7 +20166,7 @@
  "watch": {
   "generated": "2026-12-30",
   "counts": {
-   "active": 66,
+   "active": 68,
    "fired": 36,
    "expired": 54,
    "retired": 12,
@@ -20144,6 +20286,16 @@
     "status": "active",
     "check": "Daily sweep and wire: any announced or reported U.S. military action on Cuba; whether Rubio's talks with senior Cuban officials occur and what they produce; whether the FAA restriction around Santiago/Guant\u00e1namo is lifted or re-extended.",
     "action": "Log the event to /space/cuba_log; update the Cuba strike cards and gauges; check whether foreign support for Cuba moved."
+   },
+   {
+    "title": "Miller 'not seat Congress' claim \u2014 viral aggregator graphic, watch 3 Jan seating",
+    "added": "2026-12-30",
+    "expire": "2027-01-06",
+    "days_left": 7,
+    "priority": "medium",
+    "status": "active",
+    "check": "WATCH \u2014 claim that Stephen Miller is 'speaking in code' about refusing to seat the duly elected 120th Congress on 3 January 2027.\n\nWHAT ARRIVED (owner-supplied 2026-12-30 11:12 ET, single screenshot, off-feed):\n- Facebook post by 'Brian Strandberg', 'Follow', 12h old at capture: 'This weekend is going to be very interesting. Miller is already speaking in code about possibly blocking De... more' (truncated by the UI at 'De...' \u2014 Delegitimization, Democrats or delegates; not resolvable from the image).\n- Attached image: a red 'BREAKING' Hannity-style segment card, timestamped 12/27/2026, 'STEPHEN MILLER ON THE SOCIALIST TAKEOVER OF THE DEMOCRATIC PARTY', headline 'STEPHEN MILLER ILLEGALLY THRE",
+    "action": "If a verbatim quote or primary clip appears: log it to /space/mget_ledger/ the same day and re-read C-002 and the count-refusal card. If a seating challenge is attempted on 3 Jan: log to /space/legitimation_event/ and docket it against the gate_calendar 2027-01-03 entry. If the graphic dies without a quote or a move by 4 Jan: record the null and mark this watch expired."
    },
    {
     "title": "2027-01-03 to 01-06 \u2014 seating gate: COTUS mobilization window",
@@ -20534,6 +20686,16 @@
     "status": "active",
     "check": "NSPM-7 Sec. 2(c)(ii) reaches 'non-governmental organizations and American citizens residing abroad or with close ties to foreign governments, agents, citizens, foundations, or influence networks' that fund entities which 'support or encourage domestic terrorism'. Layer 2 has never produced a live act in our record. Watch for: (1) any FARA inquiry/registration demand aimed at a US advocacy org on the basis of a funder rather than its own conduct; (2) any JTTF referral, Treasury SAR-based action, or IRS tax-exempt referral citing NSPM-7 against a political or advocacy entity; (3) publication of the Sec. 3 'domestic terrorist organization' designation list, and its composition; (4) DOJ domestic",
     "action": "First act naming a political/advocacy organisation = rung 2 observed; raise the note from B to A- and start the designation-list watch. Act aimed only at violence-linked financing = falsifier fires; downgrade the capability read to 'generic instrument'. Designation list published containing only groups with documented violent acts = falsifier fires. List containing an advocacy group = rung 3 observed, A grade, escalate to a full ledger track."
+   },
+   {
+    "title": "Attribution flip: 'Democrats raised your gas tax' after the Ohio fuel-tax restoration (Jan 3)",
+    "added": "2026-12-30",
+    "expire": "2027-06-30",
+    "days_left": 182,
+    "priority": "medium",
+    "status": "active",
+    "check": "Recorded from Samuel's 12:47 ET prompt (Facebook post, 1.9h old, 2.6K reactions / 953 comments / 2.9K shares): 'OHIO'S FUEL TAX HOLIDAY ENDS JAN 2', Ohio avg $2.76 -> $3.14, diesel $4.61 -> $5.08, +38.5c / +47c, sourced AAA + Ohio Dept of Taxation, credit 'Meteorologist Chris Vickers'. Comment thread is the live test already: 'That's when the blue wave comes into power' (Ted Lau, 92 likes) met by 'I think a GOP governor made this decision' (Bob Grand Lubell, 35 likes).\n\nBASELINE FACTS (so the flip is measurable, not vibes): HB 519, sponsored in the House, passed both chambers bipartisan, signed by Gov. Mike DeWine (R) 1 Oct 2026, effective 4 Oct 2026, 90 days, expiring 11:59pm 2 Jan 2027; no",
+    "action": "Log the instance verbatim (speaker, date, wording, reach) as an observation; grade (a)/(b)/(c); compare to the Jan 3 Biden-attribution template and the 2019 DeWine fuel-tax increase, which is the counter-evidence a flip must survive."
    },
    {
     "title": "Draft / mobilization trigger ladder \u2014 does registration become induction?",
@@ -20970,7 +21132,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-30 15:07Z",
+  "generated": "2026-12-31 03:10Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -21321,7 +21483,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2026-12-30",
+   "generated": "2026-12-31",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
@@ -21676,7 +21838,7 @@
    "note": "Net interest outlays over nominal GDP, fiscal year. No dial, no composite, no leg score: this panel does not move M, and M does not read it."
   },
   "housing": {
-   "generated": "2026-12-30",
+   "generated": "2026-12-31",
    "leg": "M",
    "label": "what the base costs a household, by tenure",
    "status": "descriptive",
