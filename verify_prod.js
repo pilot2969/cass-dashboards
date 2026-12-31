@@ -62,6 +62,55 @@ async function main(){
   }
 
 
+
+  /* ---------- record-level reconciliation: data.json predictions[] vs /space/prediction (Phase 1B item 1).
+     Counts are not the test: every eligible card is keyed by basename and compared field by
+     field. The eligibility exclusion list is pinned at eligibility_exclusions.json and its
+     digest is verified first, so an eligibility change fails the gate before any record is
+     compared. NON-OVERRIDABLE INTEGRITY CHECK: there is no flag, env var or argument that
+     skips it, and a missing source, list or digest is a FAIL (fail closed), never a WARN.
+     No mtime, no network, no cache — /space and the pinned list only. */
+  {
+    const REC_FIELDS=['card_class','resolution','resolution_date','window_closes','grace_horizon','grace_locked','skill_eligible','public_status','status','anchor_grade','anchor_type','anchor_source','window_opens','window_basis','expiry_date','expiry_basis','tracking_state','title','statement','date_made'];
+    const SP='/space/prediction/';
+    const EFL=path.join(DIR,'eligibility_exclusions.json');
+    let OK=[]; let er=null;
+    try{
+      const e=JSON.parse(fs.readFileSync(EFL,'utf8'));
+      const canon=JSON.stringify((e.exclusions||[]).slice().sort());
+      const dig=require('crypto').createHash('sha256').update(canon,'utf8').digest('hex');
+      if(!Array.isArray(e.exclusions)) er='eligibility list has no exclusions array';
+      else if(dig!==e.exclusions_digest_sha256) er=`eligibility list digest ${dig.slice(0,12)} differs from the pinned digest — the list was altered outside its version`;
+      else OK=new Set(e.exclusions);
+    }catch(err){ er='eligibility_exclusions.json unreadable or missing: '+err.message.slice(0,80); }
+    if(er) fail('record.eligibility',er);
+    else{
+      pass('record.eligibility',`eligibility list pinned: ${OK.size} exclusions, digest ${JSON.parse(fs.readFileSync(EFL,'utf8')).exclusions_digest_sha256.slice(0,12)}`);
+      let exp={};
+      try{
+        for(const f of fs.readdirSync(SP).filter(x=>x.endsWith('.json')&&!x.startsWith('.'))){
+          const b=f.slice(0,-5); if(OK.has(b)) continue;
+          exp[b]=JSON.parse(fs.readFileSync(SP+f,'utf8'));
+        }
+      }catch(err){ er='source unreadable: '+err.message.slice(0,80); }
+      if(er) fail('record.reconcile',er);
+      else{
+        const preds=Array.isArray(data.predictions)?data.predictions:[];
+        const seen={},dups=[]; for(const p of preds){const b=p&&p.basename; if(b in seen) dups.push(b); seen[b]=p;}
+        const missing=Object.keys(exp).filter(b=>!(b in seen)).sort();
+        const unexpected=Object.keys(seen).filter(b=>!(b in exp)).sort();
+        const altered=[];
+        for(const b of Object.keys(exp).filter(b=>b in seen)){
+          for(const k of REC_FIELDS) if(k in exp[b] && JSON.stringify(seen[b][k])!==JSON.stringify(exp[b][k])) altered.push(b+'.'+k);
+        }
+        const total=missing.length+unexpected.length+dups.length+altered.length;
+        const which=missing.length?` missing: ${missing.slice(0,3).join(', ')}`:'';
+        total?fail('record.reconcile',`${missing.length} missing, ${unexpected.length} unexpected, ${dups.length} duplicate, ${altered.length} altered field(s) across ${new Set(altered.map(a=>a.split('.')[0])).size} card(s) against ${Object.keys(exp).length} eligible cards${which}`)
+             :pass('record.reconcile',`${preds.length} predictions reconcile to ${Object.keys(exp).length} eligible /space cards — 0 missing, 0 unexpected, 0 duplicate, 0 altered`);
+      }
+    }
+  }
+
   /* ---------- the data dictionary must survive as data ----------
      2026-12-01: six entries were appended to DICT with trailing double commas and one
      with no comma at all. Array elisions are legal JS, so nothing failed to parse; DICT

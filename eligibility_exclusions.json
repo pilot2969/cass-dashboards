@@ -1,0 +1,20 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "title": "Pinned eligibility exclusion list (CASS-PIPE-001 Phase 1B item 2)",
+ "rule": "Every /space/prediction card is eligible for the register except those named here. The rule is unchanged from reconcile_predictions.py; this file pins the list so a change to it is a visible, gated act.",
+ "rule_changed": false,
+ "exclusions": [
+  "fatigue-asymmetry-in-composites",
+  "phase4-branch-acute-crisis",
+  "phase4-branch-external-war-diversion",
+  "phase4-branch-regime-concedes",
+  "phase4-branch-regime-holds-contested"
+ ],
+ "exclusions_count": 5,
+ "exclusions_digest_sha256": "eab4da9ce7f5ed13746c519bcd72f339e4393c20bd76ebc35f8a1206673ac1a9",
+ "digest_canonicalisation": "sha256 of JSON.stringify(sorted(exclusions)) with separators ',' ':' and no whitespace, UTF-8",
+ "source_file": "internal_cards.txt",
+ "source_file_sha256": "77eb034cf69a6c22cabe9e683801b434dab7d2217de12b475dcf902fe4f4cedd",
+ "change_control": "Any change to exclusions is an eligibility change. The gate fails when exclusions or their digest differ from this file. A change requires a new version of this file, a PI decision, and a re-run of the eligibility negative tests."
+}
