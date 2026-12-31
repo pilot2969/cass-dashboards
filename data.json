@@ -4,7 +4,7 @@
   "version": "3.1.0-data-layer",
   "generated": "2026-12-30",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-30T22:10 ET"
+  "generated_stamped": "2026-12-30T22:11 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -9906,7 +9906,8 @@
    "leg_basis": "Third-party claim, scored on its own terms.",
    "review_cadence": "daily from 2027-01-01",
    "basename": "2027-01-03-protests-thirdparty-borysenko",
-   "confidence": 40
+   "confidence": 40,
+   "grace_horizon": "none"
   },
   {
    "date_made": "2026-12-30",
@@ -9954,7 +9955,8 @@
    "review_cadence": "monthly to 2027-03-01, then weekly",
    "correlation_flag": "Same source post as the 2027-01-03 protest card; the two are not independent limbs of one forecast.",
    "basename": "2027-05-01-general-strike-thirdparty-borysenko",
-   "confidence": 8
+   "confidence": 8,
+   "grace_horizon": "none"
   }
  ],
  "mget_ledger": [
@@ -21132,7 +21134,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2026-12-31 03:10Z",
+  "generated": "2026-12-31 03:11Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
