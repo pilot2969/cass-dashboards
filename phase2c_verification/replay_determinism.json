@@ -1,0 +1,143 @@
+{
+ "as_of": "2026-12-31",
+ "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2c-v1",
+ "sandbox": "/tmp/cass-2c-sandbox",
+ "alternate_sandbox_digest": "9d01f817edb6f35a49714b2393bdad473072a0ab60b6b0ee343f4323c07e04d7",
+ "path_dependent": true,
+ "path_dependent_files": [
+  "leg_g.json"
+ ],
+ "run1": {
+  "sandbox": "/tmp/cass-2c-sandbox",
+  "builders": [
+   {
+    "builder": "build_leg2.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg2_panel.json: 3 numerator channels, leg_status=unpopulated, law n=18, docs n=45, masters n=45\n"
+   },
+   {
+    "builder": "build_m_flow.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76 gas 3.642 diesel 5.695)\n"
+   },
+   {
+    "builder": "build_debt_service.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "debt_service: 1947-2026, latest 2026 = 4.11% of GDP (rank 80 of 80, 10y ago 2.28%)\n"
+   },
+   {
+    "builder": "build_housing.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "2 | payment/income 29.1% rank 28/42 (peak 1984 40.2%)\nhousing: renter rent/income 32.8% (2024) rank 9/14 | burden30 55.1% severe 31.1% | vacancy 7.6%\n"
+   },
+   {
+    "builder": "build_relief.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "relief.json: 13 rows (11 owned, 2 unclaimed), 5 negative ratchet, 6 monitors\n"
+   },
+   {
+    "builder": "build_leg_g.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg_g: 14 withdrawals / 2 grants over 119d from 16 events \u2192 leg_g.json\n"
+   },
+   {
+    "builder": "build_flow_panel.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "flow_panel: 32 dated events from 35 objects (2 merged, 1 undated) \u00b7 2 same-date review candidate(s) \u2192 flow_panel.json\n"
+   },
+   {
+    "builder": "build_register.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "register rebuilt: {'scored': 185, 'tracked': 185, 'open': 157, 'closed': 28}\nwritten /tmp/cass-2c-sandbox/repo/Internal Telemetry.html (671727 bytes)\n"
+   }
+  ],
+  "rewritten_scripts": 12,
+  "outputs_changed": {
+   "Internal Telemetry.html": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+   "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "leg_g.json": "921bacb48a9795d06bd8073ce3b25d4613ec55a97d9ff6cf637ed208b80db367",
+   "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+  },
+  "outputs_digest": "0a2369593d670adfe679962a04f09c72a30e8e46a3c99eaa50b2c764b0681ec6"
+ },
+ "run2": {
+  "sandbox": "/tmp/cass-2c-sandbox",
+  "builders": [
+   {
+    "builder": "build_leg2.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg2_panel.json: 3 numerator channels, leg_status=unpopulated, law n=18, docs n=45, masters n=45\n"
+   },
+   {
+    "builder": "build_m_flow.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "m_flow: 30 weeks, latest 2026-11-23 idx 96.6 (brent 92.76 gas 3.642 diesel 5.695)\n"
+   },
+   {
+    "builder": "build_debt_service.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "debt_service: 1947-2026, latest 2026 = 4.11% of GDP (rank 80 of 80, 10y ago 2.28%)\n"
+   },
+   {
+    "builder": "build_housing.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "2 | payment/income 29.1% rank 28/42 (peak 1984 40.2%)\nhousing: renter rent/income 32.8% (2024) rank 9/14 | burden30 55.1% severe 31.1% | vacancy 7.6%\n"
+   },
+   {
+    "builder": "build_relief.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "relief.json: 13 rows (11 owned, 2 unclaimed), 5 negative ratchet, 6 monitors\n"
+   },
+   {
+    "builder": "build_leg_g.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "leg_g: 14 withdrawals / 2 grants over 119d from 16 events \u2192 leg_g.json\n"
+   },
+   {
+    "builder": "build_flow_panel.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "flow_panel: 32 dated events from 35 objects (2 merged, 1 undated) \u00b7 2 same-date review candidate(s) \u2192 flow_panel.json\n"
+   },
+   {
+    "builder": "build_register.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "register rebuilt: {'scored': 185, 'tracked': 185, 'open': 157, 'closed': 28}\nwritten /tmp/cass-2c-sandbox/repo/Internal Telemetry.html (671727 bytes)\n"
+   }
+  ],
+  "rewritten_scripts": 12,
+  "outputs_changed": {
+   "Internal Telemetry.html": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+   "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "leg_g.json": "921bacb48a9795d06bd8073ce3b25d4613ec55a97d9ff6cf637ed208b80db367",
+   "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+  },
+  "outputs_digest": "0a2369593d670adfe679962a04f09c72a30e8e46a3c99eaa50b2c764b0681ec6"
+ },
+ "identical": true,
+ "outputs_changed": {
+  "Internal Telemetry.html": "fa21b5a40fa492b6aef9b5df67b7860e6ac41fdeeb9d051184ee610989738e7f",
+  "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+  "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+  "leg_g.json": "921bacb48a9795d06bd8073ce3b25d4613ec55a97d9ff6cf637ed208b80db367",
+  "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+ },
+ "all_builders_rc0": true
+}

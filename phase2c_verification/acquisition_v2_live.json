@@ -1,0 +1,10 @@
+{
+ "run": "20261231T-acq-v2-check",
+ "status": "captured-complete",
+ "exit_code": 0,
+ "reasons": [],
+ "files_checked": 1786,
+ "inconsistent_count": 0,
+ "membership_defects": 0,
+ "collections": 8
+}

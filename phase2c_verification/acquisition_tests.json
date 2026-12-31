@@ -1,0 +1,75 @@
+{
+ "baseline_complete": {
+  "status": "captured-complete",
+  "exit_code": 0,
+  "reasons": [],
+  "membership_defects": 0,
+  "inconsistent_count": 0,
+  "expected_status": "captured-complete",
+  "expected_exit_code": 0,
+  "as_expected": true
+ },
+ "absent_required_collections": {
+  "status": "MEMBERSHIP-DEFECT",
+  "exit_code": 2,
+  "reasons": [
+   "membership defects: 2 (absent collections: journal,prediction)"
+  ],
+  "membership_defects": 2,
+  "inconsistent_count": 0,
+  "expected_status": "MEMBERSHIP-DEFECT",
+  "expected_exit_code": 2,
+  "as_expected": true
+ },
+ "one_required_collection_absent": {
+  "status": "MEMBERSHIP-DEFECT",
+  "exit_code": 2,
+  "reasons": [
+   "membership defects: 1 (absent collections: prediction)"
+  ],
+  "membership_defects": 1,
+  "inconsistent_count": 0,
+  "expected_status": "MEMBERSHIP-DEFECT",
+  "expected_exit_code": 2,
+  "as_expected": true
+ },
+ "incomplete_membership": {
+  "status": "MEMBERSHIP-DEFECT",
+  "exit_code": 2,
+  "reasons": [
+   "membership defects: 2 (absent collections: none)"
+  ],
+  "membership_defects": 2,
+  "inconsistent_count": 0,
+  "expected_status": "MEMBERSHIP-DEFECT",
+  "expected_exit_code": 2,
+  "as_expected": true
+ },
+ "empty_required_collection": {
+  "status": "MEMBERSHIP-DEFECT",
+  "exit_code": 2,
+  "reasons": [
+   "membership defects: 1 (absent collections: none)"
+  ],
+  "membership_defects": 1,
+  "inconsistent_count": 0,
+  "expected_status": "MEMBERSHIP-DEFECT",
+  "expected_exit_code": 2,
+  "as_expected": true
+ },
+ "inconsistent_acquisition": {
+  "status": "INCONSISTENT",
+  "exit_code": 2,
+  "reasons": [
+   "acquisition inconsistent: 1 file(s) changed under the capture"
+  ],
+  "inconsistent_count": 1,
+  "expected_status": "INCONSISTENT",
+  "expected_exit_code": 2,
+  "as_expected": true
+ },
+ "_summary": {
+  "cases": 6,
+  "as_expected": 6
+ }
+}

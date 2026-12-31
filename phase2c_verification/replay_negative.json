@@ -1,0 +1,8 @@
+{
+ "mutated_input": "space/prediction/2026-11-03-house-democratic-control.json",
+ "rc0": true,
+ "base_digest": "0a2369593d670adfe679962a04f09c72a30e8e46a3c99eaa50b2c764b0681ec6",
+ "mutated_digest": "7562dc30cb959c5bf0c6c14e2db67f1d61b9e72bfb63fc7dcd23df4edfa26344",
+ "output_differs": true,
+ "changed_files": []
+}

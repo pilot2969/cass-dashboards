@@ -1,0 +1,980 @@
+{
+ "version": "2.0",
+ "date": "2026-12-31",
+ "producer": "phase2c_verification/input_coverage_v2.py",
+ "caveat": "No live source access was made in this correction (Phase 2C prohibits it). Attempt outcomes are those recorded by the 2026-12-31 coverage run.",
+ "counts": {
+  "enumerated": 87,
+  "attempted": 17,
+  "captured": 6,
+  "attempted_not_captured": 11,
+  "not_attempted": 70
+ },
+ "by_source": {
+  "FRED": {
+   "enumerated": 10,
+   "captured": 0,
+   "not_attempted": 0
+  },
+  "NCES": {
+   "enumerated": 2,
+   "captured": 2,
+   "not_attempted": 0
+  },
+  "Census ACS": {
+   "enumerated": 75,
+   "captured": 4,
+   "not_attempted": 70
+  }
+ },
+ "census_missing": {
+  "count": 71,
+  "years": [
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "tables": [
+   "B25003",
+   "B25064",
+   "B25070",
+   "B25071",
+   "B25119"
+  ],
+  "note": "v1 sampled 2023 only and did not list these in the blocked-build inventory"
+ },
+ "build_blocked": [
+  {
+   "builder": "build_debt_service.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 2,
+   "sources": [
+    "FRED"
+   ],
+   "by_source": {
+    "FRED": 2
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_m_flow.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 8,
+   "sources": [
+    "FRED"
+   ],
+   "by_source": {
+    "FRED": 8
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_housing.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 79,
+   "sources": [
+    "Census ACS",
+    "FRED"
+   ],
+   "by_source": {
+    "Census ACS": 71,
+    "FRED": 8
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_leg2.py",
+   "blocked_for_raw_response": false,
+   "uncaptured_inputs": 0,
+   "sources": [],
+   "effect": "raw path fully captured (NCES 2/2); cache-fed and raw-captured builds both available",
+   "cache_fed_build_blocked": false
+  }
+ ],
+ "collections": {
+  "absorption": {
+   "files": 290,
+   "rolled_sha256": "f596f2151fd6eb1df7978cecbf925d5dc46b57c652d60fc221569868cfea601a",
+   "in_2a_snapshot": true
+  },
+  "journal": {
+   "files": 710,
+   "rolled_sha256": "c1c16b48ac92bcfa9e3f1330c4f9d965c7c89edf8959b57d8fcfab624b13d1eb",
+   "in_2a_snapshot": true
+  },
+  "legitimation_event": {
+   "files": 16,
+   "rolled_sha256": "5cdd622cd4f078a17beb910b3ab260d4441c7e83a58d8ceff56fe2aead3c631c",
+   "in_2a_snapshot": true
+  },
+  "mget_ledger": {
+   "files": 526,
+   "rolled_sha256": "571d31000c0dc11a6b47d588168d9f2baea23256caebc3d3275a99908b5d8c56",
+   "in_2a_snapshot": true
+  },
+  "prediction": {
+   "files": 190,
+   "rolled_sha256": "35da447eb159f06653ee278e4cb5ef42b7557561a8e302e4322557bf15e8788a",
+   "in_2a_snapshot": true
+  },
+  "relief_capacity": {
+   "files": 13,
+   "rolled_sha256": "32c229613fe15e373986b37b0d548945d04e71342ee125c5d23a370357771e49",
+   "in_2a_snapshot": true
+  },
+  "repression_event": {
+   "files": 35,
+   "rolled_sha256": "462f557223bf651919483e4d4824beb3bdf15c8edb864dc9a4d759b40a8a873f",
+   "in_2a_snapshot": true
+  },
+  "turning_pressure": {
+   "files": 6,
+   "rolled_sha256": "70c2ad83f3f45cf6240a4ba3bf82edfbaae27b9a10d602e1fcdd4faef7ca198a",
+   "in_2a_snapshot": true
+  }
+ },
+ "external": {
+  "/rool-drive/data/chokepoints/portwatch_chokepoints.csv": {
+   "present": true,
+   "bytes": 5803997,
+   "sha256": "35f0795d4869721527e3d8bfdef490892d85cae98a1379cd6d4028911b3c36f4"
+  }
+ },
+ "caches": [
+  {
+   "file": "debt_service_cache.json",
+   "bytes": 10689,
+   "sha256": "c6546f39b2cccbd33d4c6b8d05fe6995dd652cac6a860320c1725d6148f8e52e",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "housing_cache.json",
+   "bytes": 127186,
+   "sha256": "15731af445ac064b2de7344ffa3d3f4f291935d4306c084e76e602b85bdbf774",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_0.json",
+   "bytes": 40553,
+   "sha256": "1b4a5972e309c921fa095f5e40dac703de68ee69c90b06ab1864df2dd09861b6",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_1.json",
+   "bytes": 40649,
+   "sha256": "540bb17fc0ffef6affd9d0f1471ca2b67d6f328d7207a6c1b340b0a71ef665ea",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_10.json",
+   "bytes": 40310,
+   "sha256": "f849a4895a9c89a604627fbe35e430a19db3859cb4dbbab19afe9256d14c3e92",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_2.json",
+   "bytes": 40555,
+   "sha256": "03b48b57423fba9e8e1343e409c157807a6891a41c7a39ae645c1cfab6679016",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_3.json",
+   "bytes": 40924,
+   "sha256": "a6091422035f6b9d7f35d07fc66247df8fc1294fdf10005a4631afa38e4b4b64",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_4.json",
+   "bytes": 42901,
+   "sha256": "92bd78384e63301879259c97eef40c4c8d6a2189528c2182f49cfb454c2622cd",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_5.json",
+   "bytes": 40781,
+   "sha256": "0ab5bcbbf723724f38bda60befdfa53d18531c0e57d30f7f1fc0e74a80a9720f",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_6.json",
+   "bytes": 40647,
+   "sha256": "a2b96d12f14e2de5ef1a98655001e93e20d589d7fb116a95663413a136d8c05c",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_7.json",
+   "bytes": 41893,
+   "sha256": "3b019ed52ded934d151506739b11b3b079652968be1a1ce327f552ce36289754",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_8.json",
+   "bytes": 40568,
+   "sha256": "29758b58391dc7ae02caf2b000d7af63bee559e14d123182d5ec94926a89845d",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "ledger_shard_9.json",
+   "bytes": 40198,
+   "sha256": "163f39a8609c597ecad0b4df84ebeefe029c1cf6bc51dbff536602b6b0754652",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "leg2_cache/nces_318_10.html",
+   "bytes": 128504,
+   "sha256": "a029b1043e19fe9e5d37cea4d246872364570281921bf15375bc5cd752d31b7a",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "leg2_cache/nces_324_10.html",
+   "bytes": 84943,
+   "sha256": "f197d262d3ac53da03898ae7e1d253c4d82a23e6d41149eee4a2193bda5d3b46",
+   "stored_in_snapshot_store": true
+  },
+  {
+   "file": "m_flow_cache.json",
+   "bytes": 292567,
+   "sha256": "5825af2d82f5a3f75d9a1bd9ad24c3e88bf196c7c2514a467bf2ed8262930bbd",
+   "stored_in_snapshot_store": true
+  }
+ ],
+ "config": {
+  "eligibility_exclusions.json": {
+   "bytes": 1197,
+   "sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98"
+  },
+  "internal_cards.txt": {
+   "bytes": 163,
+   "sha256": "77eb034cf69a6c22cabe9e683801b434dab7d2217de12b475dcf902fe4f4cedd"
+  },
+  "anchor_exceptions.json": {
+   "bytes": 868,
+   "sha256": "7739c466877f3113b3a16274c68ad38b2279f0c6c74308532a633d7d69a75b14"
+  },
+  "eligibility_authorization.json": {
+   "bytes": 1413,
+   "sha256": "92137ac53b73c54a010e9bd44515018982fdc1b67c5a4ac0c2ab6d0183d04feb"
+  }
+ },
+ "urls": [
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYOINT",
+   "builder": "build_debt_service.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: TimeoutError: The read operation timed out"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+   "builder": "build_debt_service.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MEHOINUSA646N",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRVRUSQ156N",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSHAM770A",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SEHA",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW",
+   "builder": "build_m_flow.py / build_housing.py",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: FRED fredgraph endpoint NOT CAPTURED: TimeoutError: The read operation timed out on the id=FYOINT probe; not retried per series"
+  },
+  {
+   "source": "NCES",
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+   "builder": "build_leg2.py",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 130063,
+   "sha256": "9e22e1f9d1f85fc70a5f06c02da59f9027148efa13095d588f0e404aaf2ab5c8"
+  },
+  {
+   "source": "NCES",
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
+   "builder": "build_leg2.py",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 83384,
+   "sha256": "c4d11e912dd07eb1a1c7ef2f706cad0adb87e34df6f4c116de2b2fcf9031519b"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2010.B25064",
+   "year": 2010,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2010.B25119",
+   "year": 2010,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2010.B25070",
+   "year": 2010,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2010.B25003",
+   "year": 2010,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2010.B25071",
+   "year": 2010,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2011.B25064",
+   "year": 2011,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2011.B25119",
+   "year": 2011,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2011.B25070",
+   "year": 2011,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2011.B25003",
+   "year": 2011,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2011.B25071",
+   "year": 2011,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2012.B25064",
+   "year": 2012,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2012.B25119",
+   "year": 2012,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2012.B25070",
+   "year": 2012,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2012.B25003",
+   "year": 2012,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2012.B25071",
+   "year": 2012,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2013.B25064",
+   "year": 2013,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2013.B25119",
+   "year": 2013,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2013.B25070",
+   "year": 2013,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2013.B25003",
+   "year": 2013,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2013.B25071",
+   "year": 2013,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2014.B25064",
+   "year": 2014,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2014.B25119",
+   "year": 2014,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2014.B25070",
+   "year": 2014,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2014.B25003",
+   "year": 2014,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2014.B25071",
+   "year": 2014,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2015.B25064",
+   "year": 2015,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2015.B25119",
+   "year": 2015,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2015.B25070",
+   "year": 2015,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2015.B25003",
+   "year": 2015,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2015.B25071",
+   "year": 2015,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2016.B25064",
+   "year": 2016,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2016.B25119",
+   "year": 2016,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2016.B25070",
+   "year": 2016,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2016.B25003",
+   "year": 2016,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2016.B25071",
+   "year": 2016,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2017.B25064",
+   "year": 2017,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2017.B25119",
+   "year": 2017,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2017.B25070",
+   "year": 2017,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2017.B25003",
+   "year": 2017,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2017.B25071",
+   "year": 2017,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2018.B25064",
+   "year": 2018,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2018.B25119",
+   "year": 2018,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2018.B25070",
+   "year": 2018,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2018.B25003",
+   "year": 2018,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2018.B25071",
+   "year": 2018,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2019.B25064",
+   "year": 2019,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2019.B25119",
+   "year": 2019,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2019.B25070",
+   "year": 2019,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2019.B25003",
+   "year": 2019,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2019.B25071",
+   "year": 2019,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2020.B25064",
+   "year": 2020,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2020.B25119",
+   "year": 2020,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2020.B25070",
+   "year": 2020,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2020.B25003",
+   "year": 2020,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2020.B25071",
+   "year": 2020,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2021.B25064",
+   "year": 2021,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2021.B25119",
+   "year": 2021,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2021.B25070",
+   "year": 2021,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2021.B25003",
+   "year": 2021,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2021.B25071",
+   "year": 2021,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2022.B25064",
+   "year": 2022,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2022.B25119",
+   "year": 2022,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2022.B25070",
+   "year": 2022,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2022.B25003",
+   "year": 2022,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2022.B25071",
+   "year": 2022,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25064",
+   "year": 2023,
+   "table": "B25064",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 355,
+   "sha256": "2810057a8e08daf3250549fa3b205fb31f1635112c6f9f56a18e2463fa473ca5"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25119",
+   "year": 2023,
+   "table": "B25119",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 522,
+   "sha256": "cbc4f165818a8010f03a026cef9f0f11661710aa814544fcaa646b4e3a32b067"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25070",
+   "year": 2023,
+   "table": "B25070",
+   "outcome": "attempted-not-captured",
+   "note": "NOT CAPTURED: TimeoutError: The read operation timed out"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25003",
+   "year": 2023,
+   "table": "B25003",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 541,
+   "sha256": "55a368867eae60123084766c21dc3d5ce444168ed33a58286c95ad491a910943"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25071",
+   "year": 2023,
+   "table": "B25071",
+   "outcome": "captured",
+   "http_status": 200,
+   "bytes": 357,
+   "sha256": "c38f6ed9e26bf42f33c76fc880887bd574a5cf9f7cf4de95d72557ca260f9882"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2024.B25064",
+   "year": 2024,
+   "table": "B25064",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2024.B25119",
+   "year": 2024,
+   "table": "B25119",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2024.B25070",
+   "year": 2024,
+   "table": "B25070",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2024.B25003",
+   "year": 2024,
+   "table": "B25003",
+   "outcome": "not-attempted"
+  },
+  {
+   "source": "Census ACS",
+   "builder": "build_housing.py",
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2024.B25071",
+   "year": 2024,
+   "table": "B25071",
+   "outcome": "not-attempted"
+  }
+ ]
+}
