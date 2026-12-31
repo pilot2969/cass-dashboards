@@ -10,6 +10,8 @@
    "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
    "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
    "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /tmp/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /rool-drive/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
    "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
   },
   "all_blocked": true
@@ -29,7 +31,7 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "bd86b62cb2e78f22215db2d8e81bcffeeb345d50",
+  "source_revision": "857fc674a8e6ee7b4c73c7311a5bb0832dd342fe",
   "git_status_clean": false,
   "python": "3.13.5",
   "builder_sha256": {
@@ -204,7 +206,7 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "bd86b62cb2e78f22215db2d8e81bcffeeb345d50",
+  "source_revision": "857fc674a8e6ee7b4c73c7311a5bb0832dd342fe",
   "git_status_clean": false,
   "python": "3.13.5",
   "builder_sha256": {

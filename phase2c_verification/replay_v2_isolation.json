@@ -6,6 +6,8 @@
   "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
   "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
   "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "write /tmp/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+  "write /rool-drive/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
   "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
  },
  "all_blocked": true,

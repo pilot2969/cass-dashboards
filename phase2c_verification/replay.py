@@ -196,7 +196,7 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
     repo = os.path.join(sandbox, "repo")
     rev = export_repo(repo)
     rec["source_revision"] = rev
-    rec["git_status_clean"] = git("status", "--porcelain").stdout.strip() == ""
+    rec["git_tracked_tree_clean"] = git("status", "--porcelain", "--untracked-files=no").stdout.strip() == ""
     rec["python"] = sys.version.split()[0]
     rec["builder_sha256"] = {b: sha(open(os.path.join(repo, b), "rb").read()) for b in BUILDERS}
 
