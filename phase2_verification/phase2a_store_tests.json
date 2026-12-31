@@ -1,0 +1,19 @@
+{
+ "baseline": {
+  "ok": true,
+  "objects": 1791
+ },
+ "same_size_corrupt": {
+  "detected": true,
+  "corrupt": 1,
+  "same_size": true
+ },
+ "object_deleted": {
+  "detected": true,
+  "missing": 1
+ },
+ "after_restore": {
+  "ok": true
+ },
+ "all_expected": true
+}

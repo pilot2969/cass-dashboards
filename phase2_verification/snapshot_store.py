@@ -75,18 +75,19 @@ def capture_external(store, paths):
             out[p] = {"present": False, "bytes": None, "sha256": None}
     return out
 
-def capture_caches(repo):
+def capture_caches(repo, store=None):
     out = {}
     for rel, p in walk(repo):
         if "cache" in rel.lower() and rel.endswith(".json"):
             b = open(p, "rb").read()
+            if store: put(store, sha(b), b)
             out[rel] = {"bytes": len(b), "sha256": sha(b)}
     return out
 
 NETWORK = [("FRED", "https://api.stlouisfed.org/"), ("Census ACS", "https://api.census.gov/"),
            ("NCES", "https://nces.ed.gov/")]
 
-def capture_network(timeout=8):
+def capture_network(timeout=8, store=None):
     """bounded, read-only GET of the named base URLs; body stored if served.
     A failure is recorded as NOT CAPTURED — never substituted."""
     import urllib.request
@@ -97,6 +98,7 @@ def capture_network(timeout=8):
             req = urllib.request.Request(url, headers={"User-Agent": "cass-pipeline-snapshot/1.0"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read(2_000_000)
+                if store: put(store, sha(body), body)
                 rec.update({"captured": True, "bytes": len(body), "sha256": sha(body),
                             "http_status": r.status})
         except Exception as e:
@@ -126,9 +128,10 @@ def take(store, space, repo, label):
            "limitations": [
              "Network responses captured only where the base URL answered a bounded GET; "
              "a failure is recorded NOT CAPTURED, never substituted.",
-             "The snapshot covers the six collections read through literal paths. Inputs "
-             "read through dynamic path constants (Phase 1B inventory v2) are named in the "
-             "Phase 2A report and are NOT all captured here.",
+             "The snapshot covers the six collections read through literal paths plus two "
+             "collections read through dynamic path constants (relief_capacity, "
+             "turning_pressure). The remaining dynamic-path inputs named by Phase 1B "
+             "inventory v2 are NOT captured here.",
              "Historical reconstruction remains unestablished (P0-F3)."]}
     for c in COLLECTIONS:
         root = os.path.join(space, c)
@@ -138,11 +141,40 @@ def take(store, space, repo, label):
             man["collections"][c] = {"files": 0, "members": [], "per_file_sha256": {},
                                      "rolled_sha256": None, "absent": True}
     man["external"] = capture_external(store, ["/rool-drive/data/chokepoints/portwatch_chokepoints.csv"])
-    man["caches"] = capture_caches(repo)
-    man["network"] = capture_network()
+    man["caches"] = capture_caches(repo, store)
+    man["network"] = capture_network(store=store)
     json.dump(man, open(os.path.join(runs, "manifest.json"), "w"), indent=1, sort_keys=True)
     open(os.path.join(runs, "MANIFEST.sha256"), "w").write(sha(open(os.path.join(runs, "manifest.json"), "rb").read()) + "  manifest.json\n")
     return runs, man
+
+def verify_store(manifest_path, store):
+    """Check the object store against the manifest: every recorded digest must exist as an
+    object whose bytes hash back to that digest. Independent of the live /space tree."""
+    man = json.load(open(manifest_path))
+    obj = os.path.join(store, "objects")
+    digs = collections.OrderedDict()
+    for c, rec in man["collections"].items():
+        for rel, d in rec.get("per_file_sha256", {}).items():
+            digs.setdefault(d, c + "/" + rel)
+    for p, rec in man.get("external", {}).items():
+        if rec.get("sha256"): digs.setdefault(rec["sha256"], p)
+    for rel, rec in (man.get("caches") or {}).items():
+        if isinstance(rec, dict) and rec.get("sha256"): digs.setdefault(rec["sha256"], "cache:" + rel)
+    for n, rec in man.get("network", {}).items():
+        if rec.get("sha256"): digs.setdefault(rec["sha256"], "network:" + n)
+    missing, corrupt, ok = [], [], 0
+    for d, src in digs.items():
+        q = os.path.join(obj, d[:2], d)
+        if not os.path.isfile(q): missing.append({"digest": d, "source": src}); continue
+        b = open(q, "rb").read()
+        if sha(b) != d or (os.path.getsize(q) != len(b)): corrupt.append({"digest": d, "source": src}); continue
+        ok += 1
+    return {"manifest": manifest_path, "store": obj, "distinct_objects": len(digs),
+            "ok_objects": ok, "missing": missing, "corrupt": corrupt,
+            "ok": not missing and not corrupt,
+            "bytes_unique": sum(os.path.getsize(os.path.join(obj, d[:2], d)) for d in digs
+                                if os.path.isfile(os.path.join(obj, d[:2], d)))}
+
 
 def verify(manifest_path, space):
     man = json.load(open(manifest_path))
@@ -163,6 +195,8 @@ def verify(manifest_path, space):
 
 def main():
     store, space, repo = arg("store"), arg("space", "/space"), arg("repo", os.getcwd())
+    if arg("verify-store"):
+        r = verify_store(arg("verify-store"), store); print(json.dumps(r, indent=1)[:4000]); return 0 if r["ok"] else 1
     if arg("verify"):
         r = verify(arg("verify"), space)
         print(json.dumps(r, indent=1)); return 0 if r["ok"] else 1
