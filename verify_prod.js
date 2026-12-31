@@ -82,6 +82,33 @@ async function main(){
       if(!Array.isArray(e.exclusions)) er='eligibility list has no exclusions array';
       else if(dig!==e.exclusions_digest_sha256) er=`eligibility list digest ${dig.slice(0,12)} differs from the pinned digest — the list was altered outside its version`;
       else OK=new Set(e.exclusions);
+      /* Phase 2B — authorization integrity. The eligibility list beside the data is a working
+         copy; its authority is the separately held authorization record outside the repo,
+         pinned here by digest. A self-consistent re-pin of the list (exclusions and digest
+         both rewritten) passes the digest check above but cannot pass this one.
+         NON-OVERRIDABLE, fail closed. */
+      const AUTH='/rool-drive/CASS-Pipeline-Authorizations/eligibility_authorization.json';
+      const AUTH_SHA='92137ac53b73c54a010e9bd44515018982fdc1b67c5a4ac0c2ab6d0183d04feb';
+      let araw=null, a=null, aerr=null;
+      try{ araw=fs.readFileSync(AUTH); }catch(e2){ aerr='authorization record unreadable or missing: '+e2.message.slice(0,70); }
+      if(!aerr){
+        const adig=require('crypto').createHash('sha256').update(araw).digest('hex');
+        if(adig!==AUTH_SHA) aerr=`authorization record digest ${adig.slice(0,12)} differs from the pinned ${AUTH_SHA.slice(0,12)} — the record was altered`;
+        else{
+          try{ a=JSON.parse(araw.toString('utf8')); }catch(e3){ aerr='authorization record is not valid JSON'; }
+          if(a){
+            const rdig=require('crypto').createHash('sha256').update(JSON.stringify((a.exclusions||[]).slice().sort()),'utf8').digest('hex');
+            if(a.status!=='active') aerr='authorization record is not active';
+            else if(!a.effective_date||!a.pi_approval||!a.pi_approval.reference) aerr='authorization record lacks effective date or PI approval reference';
+            else if(a.policy_version!==(e.version||a.policy_version)) aerr=`policy version ${e.version} differs from authorized ${a.policy_version}`;
+            else if(a.exclusions_digest_sha256!==rdig) aerr='authorized list digest does not match the authorized exclusions';
+            else if(rdig!==e.exclusions_digest_sha256) aerr='eligibility list differs from the authorized list (unauthorized change)';
+            else if(JSON.stringify((a.exclusions||[]).slice().sort())!==JSON.stringify((e.exclusions||[]).slice().sort())) aerr='eligibility exclusions differ from the authorized exclusions';
+          }
+        }
+      }
+      if(aerr){ er=aerr; }
+      else{ pass('record.authorization',`eligibility authorized: ${a.authorization_id}, policy v${a.policy_version}, effective ${a.effective_date}, ${a.exclusions_count} exclusions, authorization record ${AUTH_SHA.slice(0,12)}`); }
     }catch(err){ er='eligibility_exclusions.json unreadable or missing: '+err.message.slice(0,80); }
     if(er) fail('record.eligibility',er);
     else{
