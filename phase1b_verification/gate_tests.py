@@ -9,7 +9,11 @@ Cases:
   baseline                    unmutated copy
   eligibility_add             an excluded card dropped from the exclusion list (digest stale)
   eligibility_remove          an eligible card added to the exclusion list (digest stale)
-  eligibility_repin           list altered AND digest recomputed — a self-consistent re-pin
+  eligibility_repin           list altered AND digest recomputed — a self-consistent re-pin.
+                              Expected FAIL for a different reason: the digest check passes, then
+                              record.reconcile fails because the eligible set no longer matches data.json.
+                              A re-pin that also edits data.json is a repo-visible change; the gate
+                              cannot tell an authorized re-pin from an unauthorized one (recorded gap).
   eligibility_file_missing    the pinned list deleted
   missing_unresolved          delete 3 unresolved records from data.json
   duplicate_record            repeat one record
@@ -90,9 +94,11 @@ for name, fn in [("eligibility_add", elig_add), ("eligibility_remove", elig_remo
     cases[name] = fn
 
 out = {}
-expected_fail = {"eligibility_add", "eligibility_remove", "eligibility_file_missing", "missing_unresolved",
+expected_fail = {"eligibility_add", "eligibility_remove", "eligibility_file_missing", "eligibility_repin", "missing_unresolved",
                  "duplicate_record", "unexpected_record", "altered_value", "equal_count_substitution"}
+ONLY=[a for a in sys.argv[1:] if not a.startswith('--')]
 for name, fn in cases.items():
+    if ONLY and name not in ONLY: continue
     restore(); fn()
     rc, summary, rec = gate()
     ok = (rc != 0) if name in expected_fail else (rc == 0)
