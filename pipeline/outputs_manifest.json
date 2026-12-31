@@ -1,0 +1,24 @@
+{
+  "phase": "CASS-PIPE-001 Phase 2D",
+  "note": "Every declared output has exactly one owner. 'generated' outputs are written by their owning step; 'hand' outputs are authored outside the pipeline and are inputs it must not write.",
+  "outputs": [
+    {"path": "leg2_panel.json",       "owner": "build_leg2.py",        "generated": true, "required": true},
+    {"path": "leg2_law_series.json",  "owner": "build_leg2.py",        "generated": true, "required": true},
+    {"path": "m_flow.json",           "owner": "build_m_flow.py",      "generated": true, "required": true},
+    {"path": "debt_service.json",     "owner": "build_debt_service.py", "generated": true, "required": true},
+    {"path": "housing.json",          "owner": "build_housing.py",     "generated": true, "required": true},
+    {"path": "relief.json",           "owner": "build_relief.py",      "generated": true, "required": true},
+    {"path": "leg_g.json",            "owner": "build_leg_g.py",       "generated": true, "required": true},
+    {"path": "flow_panel.json",       "owner": "build_flow_panel.py",  "generated": true, "required": true},
+    {"path": "data.json",             "owner": "step_export_data.py",  "generated": true, "required": true},
+    {"path": "history.json",          "owner": "step_export_data.py",  "generated": true, "required": true},
+    {"path": "Internal Telemetry.html", "owner": "step_promote_page.py", "generated": true, "required": true},
+    {"path": "preview.html",          "owner": "hand",                 "generated": false, "required": true},
+    {"path": "record.json",           "owner": "hand",                 "generated": false, "required": true},
+    {"path": "eligibility_exclusions.json", "owner": "hand",           "generated": false, "required": true},
+    {"path": "reconcile_predictions.py", "owner": "hand",              "generated": false, "required": true}
+  ],
+  "not_owned": {
+    "build_register.py": "Step retired in Phase 2D: the forecast register it rewrote no longer exists on the tabbed board (the register renders from data.json). Its anchor regex matched the RECORD heading and rewrote the record panel away — the P2C-R10 cause. It refuses now and owns nothing."
+  }
+}

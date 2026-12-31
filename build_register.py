@@ -369,9 +369,16 @@ def build():
 
 def main():
     src = open(SHELL, encoding="utf-8").read()
-    m = re.search(r"<h2>(?:The record — how our forecasts have turned out|What we[^<]*tracking[^<]*)</h2>", src)
+    # Phase 2D (2026-12-31): the anchor used to accept EITHER the register heading or the
+    # RECORD heading ("The record — how our forecasts have turned out"). On the tabbed board
+    # the baked register section no longer exists, so the regex matched the record heading and
+    # rewrote the record panel away — the whole of P2C-R10. It now matches the register only,
+    # and refuses instead of guessing.
+    m = re.search(r"<h2>What we[^<]*tracking[^<]*</h2>", src)
     if not m:
-        sys.exit("FATAL: register header not found in Internal Telemetry.html")
+        sys.exit("FATAL: register section not found in Internal Telemetry.html — the baked "
+                 "register is gone from the tabbed board (it renders from data.json); this "
+                 "step is retired and owns no output")
     start = m.start()
     nxt = src.find("<h2>", m.end())
     if nxt < 0:
