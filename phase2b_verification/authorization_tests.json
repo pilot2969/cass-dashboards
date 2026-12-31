@@ -1,89 +1,82 @@
 {
  "baseline": {
-  "rc": 1,
-  "summary": "prepush: 230 pass, 2 warn, 1 FAIL",
+  "rc": 0,
+  "summary": "prepush: 231 pass, 2 warn, 0 FAIL",
   "eligibility_lines": [
    "[PASS] record.authorization                                    eligibility authorized: ELIG-AUTH-2026-12-31-01, policy v1.0, effective 2026-12-31, 5 exclusions, authorization record 92137ac53b73",
    "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
    "[PASS] record.reconcile                                        185 predictions reconcile to 185 eligible /space cards \u2014 0 missing, 0 unexpected, 0 duplicate, 0 altered"
   ],
-  "fail_count": 1,
-  "fails": [
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
-  ],
+  "fail_count": 0,
+  "fails": [],
   "expected": "PASS",
-  "as_expected": false
+  "as_expected": true
  },
  "self_consistent_repin": {
   "rc": 1,
-  "summary": "prepush: 227 pass, 2 warn, 2 FAIL",
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
   "eligibility_lines": [
    "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)"
   ],
-  "fail_count": 2,
+  "fail_count": 1,
   "fails": [
-   "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)",
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
+   "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)"
   ],
   "expected": "FAIL",
   "as_expected": true
  },
  "coordinated_repin_plus_data": {
   "rc": 1,
-  "summary": "prepush: 227 pass, 2 warn, 2 FAIL",
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
   "eligibility_lines": [
    "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)"
   ],
-  "fail_count": 2,
+  "fail_count": 1,
   "fails": [
-   "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)",
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
+   "[FAIL] record.eligibility                                      eligibility list differs from the authorized list (unauthorized change)"
   ],
   "expected": "FAIL",
   "as_expected": true
  },
  "auth_record_altered": {
   "rc": 1,
-  "summary": "prepush: 227 pass, 2 warn, 2 FAIL",
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
   "eligibility_lines": [
    "[FAIL] record.eligibility                                      authorization record digest 65516b727678 differs from the pinned 92137ac53b73 \u2014 the record was altered"
   ],
-  "fail_count": 2,
+  "fail_count": 1,
   "fails": [
-   "[FAIL] record.eligibility                                      authorization record digest 65516b727678 differs from the pinned 92137ac53b73 \u2014 the record was altered",
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
+   "[FAIL] record.eligibility                                      authorization record digest 65516b727678 differs from the pinned 92137ac53b73 \u2014 the record was altered"
   ],
   "expected": "FAIL",
   "as_expected": true
  },
  "auth_record_missing": {
   "rc": 1,
-  "summary": "prepush: 227 pass, 2 warn, 2 FAIL",
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
   "eligibility_lines": [
    "[FAIL] record.eligibility                                      authorization record unreadable or missing: ENOENT: no such file or directory, open '/rool-drive/CASS-Pipeline-Aut"
   ],
-  "fail_count": 2,
+  "fail_count": 1,
   "fails": [
-   "[FAIL] record.eligibility                                      authorization record unreadable or missing: ENOENT: no such file or directory, open '/rool-drive/CASS-Pipeline-Aut",
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
+   "[FAIL] record.eligibility                                      authorization record unreadable or missing: ENOENT: no such file or directory, open '/rool-drive/CASS-Pipeline-Aut"
   ],
   "expected": "FAIL",
   "as_expected": true
  },
  "exclusions_no_digest": {
   "rc": 1,
-  "summary": "prepush: 227 pass, 2 warn, 2 FAIL",
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
   "eligibility_lines": [
    "[FAIL] record.eligibility                                      eligibility exclusions differ from the authorized exclusions"
   ],
-  "fail_count": 2,
+  "fail_count": 1,
   "fails": [
-   "[FAIL] record.eligibility                                      eligibility exclusions differ from the authorized exclusions",
-   "[FAIL] source.committed                                        generator/source file(s) uncommitted \u2014 next rebuild reverts the fix:  M verify_prod.js"
+   "[FAIL] record.eligibility                                      eligibility exclusions differ from the authorized exclusions"
   ],
   "expected": "FAIL",
   "as_expected": true
  },
- "_all_as_expected": false,
+ "_all_as_expected": true,
  "_auth_record_restored": true
 }
