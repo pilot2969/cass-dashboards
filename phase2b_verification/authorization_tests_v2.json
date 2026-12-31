@@ -1,0 +1,259 @@
+{
+ "baseline": {
+  "rc": 0,
+  "fails": [],
+  "passes": [
+   "[PASS] record.authorization                                    eligibility authorized: ELIG-AUTH-2026-12-31-01, policy v1.0, effective 2026-12-31, 5 exclusions, authorization record 92137ac53b73",
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[PASS] record.reconcile                                        185 predictions reconcile to 185 eligible /space cards \u2014 0 missing, 0 unexpected, 0 duplicate, 0 altered",
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 0,
+   "fail_assertions": [],
+   "must_pass": [
+    "record.authorization"
+   ]
+  },
+  "checks": {
+   "rc": true,
+   "pass:record.authorization": true
+  },
+  "as_expected": true
+ },
+ "self_consistent_repin": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    eligibility list differs from the authorized list (unauthorized change)",
+   "[FAIL] record.eligibility                                      eligibility not established: eligibility list differs from the authorized list (unauthorized change)"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "differs from the authorized"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true
+  },
+  "as_expected": true
+ },
+ "coordinated_repin_plus_data": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    eligibility list differs from the authorized list (unauthorized change)",
+   "[FAIL] record.eligibility                                      eligibility not established: eligibility list differs from the authorized list (unauthorized change)"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "differs from the authorized",
+   "record_removed": "1859-orientation-confirmation-set"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true,
+   "record_removed": true
+  },
+  "as_expected": true
+ },
+ "auth_record_altered": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    authorization record digest 65516b727678 differs from the pinned 92137ac53b73 \u2014 the record was altered",
+   "[FAIL] record.eligibility                                      eligibility not established: authorization record digest 65516b727678 differs from the pinned 92137ac53b73 \u2014 the record was altered"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "differs from the pinned"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true
+  },
+  "as_expected": true
+ },
+ "auth_record_missing": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    authorization record unreadable or missing: ENOENT: no such file or directory, open '/scratch/u10000/tmp/authfixtu",
+   "[FAIL] record.eligibility                                      eligibility not established: authorization record unreadable or missing: ENOENT: no such file or directory, open '/scratch/u10000/tmp/authfixtu"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "unreadable or missing"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true
+  },
+  "as_expected": true
+ },
+ "forged_fixture_consistent": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    authorization record digest 1c07b5828dff differs from the pinned 92137ac53b73 \u2014 the record was altered",
+   "[FAIL] record.eligibility                                      eligibility not established: authorization record digest 1c07b5828dff differs from the pinned 92137ac53b73 \u2014 the record was altered"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "differs from the pinned"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true
+  },
+  "as_expected": true
+ },
+ "exclusions_no_digest": {
+  "rc": 1,
+  "fails": [
+   "[FAIL] record.authorization                                    eligibility exclusions differ from the authorized exclusions",
+   "[FAIL] record.eligibility                                      eligibility not established: eligibility exclusions differ from the authorized exclusions"
+  ],
+  "passes": [
+   "[PASS] record.rows:Internal Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:Internal Telemetry.html                    strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:Internal Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit",
+   "[PASS] record.rows:preview.html                                28 adjudicated rows = 28 resolved cards in the export",
+   "[PASS] record.mech                                             all 28 rows carry a mechanism state",
+   "[PASS] record.strip:preview.html                               strip shows 11 right / 17 wrong",
+   "[PASS] record.unique                                           28 rows, all distinct",
+   "[PASS] record.close:preview.html                               17 misses = 1 contradicted + 15 expired + 1 unmeasured",
+   "[PASS] record.close_consistent                                 every verdict label matches its close field",
+   "[PASS] record.expiry_not_promoted                              no expiry is scored as a hit"
+  ],
+  "expected": {
+   "rc": 1,
+   "fail_assertions": [
+    "record.authorization"
+   ],
+   "contains": "exclusions differ from the authorized"
+  },
+  "checks": {
+   "rc": true,
+   "assert:record.authorization": true,
+   "message": true
+  },
+  "as_expected": true
+ },
+ "_all_as_expected": true,
+ "_operational_record_unchanged": true,
+ "_operational_record_sha256": "92137ac53b73c54a010e9bd44515018982fdc1b67c5a4ac0c2ab6d0183d04feb",
+ "_real_eligible_unresolved_prediction": "1859-orientation-confirmation-set"
+}

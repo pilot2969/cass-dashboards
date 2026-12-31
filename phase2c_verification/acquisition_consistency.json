@@ -1,0 +1,16 @@
+{
+ "live_acquisition": {
+  "run": "20261231T-acq-check-1",
+  "status": "captured-complete",
+  "files_checked": 1786,
+  "inconsistent": [],
+  "inconsistent_count": 0,
+  "consistent": true,
+  "verify_ok": true
+ },
+ "negative_control": {
+  "status": "INCONSISTENT",
+  "inconsistent_count": 1,
+  "detected": true
+ }
+}
