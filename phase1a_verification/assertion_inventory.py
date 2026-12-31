@@ -36,7 +36,7 @@ src = open(os.path.join(REPO, "verify_prod.js"), encoding="utf-8").read()
 literal = sorted(set(re.findall(r"(?:pass|fail|warn)\(\s*['\"]([A-Za-z0-9_.]+)['\"]", src)))
 templ = sorted(set(re.findall(r"(?:pass|fail|warn)\(\s*`([A-Za-z0-9_.]+)\$\{", src)))
 doc = {"mode": mode, "url": url or None, "exit_code": r.returncode, "summary": summary,
-       "instances": sum(sum(c.values()) for c in counts.values()),
+       "instances": sum(c["PASS"] + c["WARN"] + c["FAIL"] for c in counts.values()),
        "unique_base_ids": len(counts),
        "counts": counts,
        "literal_ids_in_source": len(literal),
