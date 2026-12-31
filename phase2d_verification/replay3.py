@@ -49,9 +49,12 @@ BUILDERS = ["build_leg2.py", "build_m_flow.py", "build_debt_service.py", "build_
             "build_relief.py", "build_leg_g.py", "build_flow_panel.py", "pipeline/step_export_data.py",
             "pipeline/step_promote_page.py"]
 GATES_PY = ["reconcile_predictions.py"]
-REQUIRED_OUTPUTS = ["data.json", "leg2_panel.json", "leg2_law_series.json", "m_flow.json",
-                    "debt_service.json", "housing.json", "relief.json", "leg_g.json",
-                    "flow_panel.json", "Internal Telemetry.html"]
+def declared_outputs(repo):
+    """R04: the output population is read from the authoritative manifest, never from a
+    list kept in this harness. Phase 2D hardcoded ten names and omitted history.json."""
+    m = json.load(open(os.path.join(repo, "pipeline", "outputs_manifest.json"), encoding="utf-8"))
+    return [{"path": o["path"], "owner": o["owner"], "generated": o.get("generated", False),
+             "required": o.get("required", True)} for o in m["outputs"]]
 # files the harness itself rewrites in the sandbox copy (path literals), excluded from outputs
 HARNESS_FILES = ("sitecustomize.py",)
 
@@ -186,9 +189,9 @@ def rewrite(root, space_dir, ext_dir):
     return sorted(changed)
 
 
-def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extra_output=None, drop_output=None, no_promote=False):
+def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extra_output=None, drop_output=None, no_promote=False, as_of=None, seed_from=None):
     """Returns a run record. `inject` = name of a builder to break (failure-path test)."""
-    rec = {"sandbox": sandbox, "bundle": bundle, "exit_code": EXIT_OK}
+    rec = {"sandbox": sandbox, "bundle": bundle, "exit_code": EXIT_OK, "as_of": as_of or AS_OF}
     bv = bundle_verify(bundle, expected_digest)
     rec["bundle_verification"] = bv
     if not bv["ok"]:
@@ -245,9 +248,15 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
         s = open(p).read() + "\nimport sys as _s; _s.exit(1)\n"
         open(p, "w").write(s)
 
+    if seed_from:
+        # continue from an earlier run's committed outputs (same-day repeat test)
+        for o in declared_outputs(repo):
+            sp = os.path.join(seed_from, o["path"])
+            if o["generated"] and os.path.isfile(sp):
+                shutil.copy(sp, os.path.join(repo, o["path"]))
     open(os.path.join(repo, "sitecustomize.py"), "w").write(SITECUSTOMIZE)
     env = {"PATH": "/usr/local/bin:/usr/bin:/bin", "TZ": "UTC", "LC_ALL": "C", "LANG": "C",
-           "PYTHONHASHSEED": "0", "CASS_AS_OF": AS_OF, "CASS_SANDBOX": sandbox,
+           "PYTHONHASHSEED": "0", "CASS_AS_OF": as_of or AS_OF, "CASS_SANDBOX": sandbox,
            "SOURCE_DATE_EPOCH": "1798761600", "HOME": sandbox}
 
     def py_args(argv):
@@ -316,15 +325,24 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
     if drop_output and os.path.isfile(os.path.join(repo, drop_output)):
         os.remove(os.path.join(repo, drop_output))
 
-    # output population: every declared output digested, missing and unexpected both fail
+    # output population (R04): read from the authoritative manifest in the exported tree.
+    declared = declared_outputs(repo)
+    rec["declared_outputs"] = declared
     outputs, missing = {}, []
-    for rel in REQUIRED_OUTPUTS:
+    for o in declared:
+        rel = o["path"]
+        if not o["required"] and not os.path.isfile(os.path.join(repo, rel)):
+            outputs[rel] = {"sha256": None, "bytes": None, "required": False,
+                            "present": False, "owner": o["owner"]}
+            continue
         p = os.path.join(repo, rel)
         if not os.path.isfile(p):
             missing.append(rel)
         else:
             b = open(p, "rb").read()
-            outputs[rel] = {"sha256": sha(b), "bytes": len(b), "changed_from_head": before.get(rel) != sha(b)}
+            outputs[rel] = {"sha256": sha(b), "bytes": len(b), "owner": o["owner"],
+                            "generated": o["generated"],
+                            "changed_from_head": before.get(rel) != sha(b)}
     produced = set()
     for dp, dn, fn in os.walk(repo):
         for f in fn:
@@ -333,13 +351,33 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
                 continue
             produced.add(rel)
     copied_inputs = set(os.listdir(os.path.join(bdir, "config"))) | set(os.listdir(os.path.join(bdir, "repo"))) | {"leg2_cache"}
-    unexpected = sorted(p for p in produced - set(REQUIRED_OUTPUTS) - set(before)
+    unexpected = sorted(p for p in produced - {o["path"] for o in declared} - set(before)
                         if p not in copied_inputs and not p.startswith("leg2_cache/"))
     rec["outputs"] = outputs
     rec["outputs_missing"] = missing
     rec["outputs_unexpected"] = unexpected
-    rec["outputs_digest"] = sha(json.dumps({k: v["sha256"] for k, v in sorted(outputs.items())},
-                                           sort_keys=True).encode())
+    # P2E: two populations, reported separately but each complete over the manifest.
+    #  - generated outputs: what the pipeline produces. THIS is the deterministic digest.
+    #  - hand-authored inputs (generated=false): verified against the PINNED REVISION's
+    #    bytes, not the sandbox copy — the harness rewrites absolute path literals in
+    #    reconcile_predictions.py per sandbox, so a sandbox-copy digest of a hand file is
+    #    path-dependent and is not evidence about the pipeline.
+    gen = {k: v["sha256"] for k, v in outputs.items() if v.get("generated")}
+    hand = {}
+    for o in declared:
+        if o["generated"]:
+            continue
+        rel = o["path"]
+        pin_bytes = subprocess.run(["git", "show", "%s:%s" % (PINNED_REVISION, rel)], cwd=REPO,
+                                   capture_output=True).stdout
+        hand[rel] = {"owner": "hand", "pinned_revision_sha256": sha(pin_bytes),
+                     "bytes": len(pin_bytes),
+                     "harness_rewrote_path_literals": rel in rewritten,
+                     "sandbox_copy_sha256": outputs.get(rel, {}).get("sha256")}
+    rec["generated_outputs"] = sorted(gen)
+    rec["hand_inputs"] = hand
+    rec["outputs_digest"] = sha(json.dumps(gen, sort_keys=True).encode())
+    rec["outputs_covered"] = len(outputs)
 
     code = EXIT_OK
     brc = rec.get("build_exit_code")
@@ -401,6 +439,43 @@ print(json.dumps(r))
         r = {"probe_error": (p.stderr or "")[-300:]}
     all_blocked = bool(r) and all(str(v).startswith("blocked") for v in r.values())
     return {"result": r, "all_blocked": all_blocked}
+
+
+
+def outer_decision(probe_result, r1, r2):
+    """R03: the outer verdict. Success requires ALL of: isolation probe fully blocked,
+    run A clean, run B clean, every gate of both runs passing, and identical output
+    digests. Phase 2D returned the operational code of run A alone, so run A clean with
+    run B and the probe failing exited 0."""
+    def gates_ok(r):
+        return all(g.get("rc") == 0 for g in (r.get("gates") or []))
+    checks = {
+        "probe_all_blocked": bool(probe_result.get("all_blocked")),
+        "run_a_clean": r1.get("exit_code") == EXIT_OK,
+        "run_a_gates": gates_ok(r1),
+        "run_b_clean": r2.get("exit_code") == EXIT_OK,
+        "run_b_gates": gates_ok(r2),
+        "digests_equal": r1.get("outputs_digest") == r2.get("outputs_digest"),
+    }
+    checks["run_a_ok"] = checks["run_a_clean"] and checks["run_a_gates"]
+    checks["run_b_ok"] = checks["run_b_clean"] and checks["run_b_gates"]
+    determinism = (checks["probe_all_blocked"] and checks["run_a_clean"]
+                   and checks["run_b_clean"] and checks["digests_equal"])
+    operational = determinism and checks["run_a_gates"] and checks["run_b_gates"]
+    if operational:
+        code = EXIT_OK
+    elif not checks["probe_all_blocked"]:
+        code = EXIT_PROBE
+    elif not checks["run_b_clean"]:
+        code = r2.get("exit_code") or EXIT_BUILDER
+    elif not checks["run_a_clean"]:
+        code = r1.get("exit_code") or EXIT_BUILDER
+    elif not (checks["run_a_gates"] and checks["run_b_gates"]):
+        code = EXIT_GATE
+    else:
+        code = 9     # determinism failure: both runs clean, outputs differ
+    return {"checks": checks, "determinism": determinism, "operational": operational,
+            "exit_code": code, "failed_checks": sorted(k for k, v in checks.items() if not v)}
 
 
 def main():
@@ -510,44 +585,50 @@ def main():
         # P02: the run can be given an explicit bundle and its explicit pin, so a
         # gate-failing input can be driven through the REAL command entry point. The pin is
         # still verified against the bytes; nothing is bypassed.
+        inject_b = None
         for x in sys.argv:
             if x.startswith("--bundle="):
                 globals()["BUNDLE"] = x.split("=", 1)[1]
             if x.startswith("--pin="):
                 globals()["BUNDLE_DIGEST"] = x.split("=", 1)[1]
+            if x.startswith("--inject-b="):     # test fixture: break run B only (R03)
+                inject_b = x.split("=", 1)[1]
         no_promote = "--no-promote" in sys.argv
         p = probe("/tmp/cass-2d-probe")
         r1 = run_once(BUNDLE, "/tmp/cass-2d-sandbox-a", BUNDLE_DIGEST, no_promote=no_promote)
-        r2 = run_once(BUNDLE, "/tmp/cass-2d-sandbox-b", BUNDLE_DIGEST, no_promote=no_promote)
-        same = r1["outputs_digest"] == r2["outputs_digest"] and r1["exit_code"] == r2["exit_code"]
-        determinism = bool(p["all_blocked"] and same)
-        # P01: TWO separate results. The experiment asks whether the same inputs give the same
-        # outputs. The operational build asks whether the build passed its gates. They are
-        # reported separately and the process exit code is the OPERATIONAL one: a gate FAIL is
-        # never exit 0, however clean the determinism experiment was.
-        op_ok = (r1["exit_code"] == EXIT_OK and all(g["rc"] == 0 for g in r1["gates"]))
+        r2 = run_once(BUNDLE, "/tmp/cass-2d-sandbox-b", BUNDLE_DIGEST, no_promote=no_promote,
+                      inject=inject_b)
+        outer = outer_decision(p, r1, r2)
         out = {"as_of": AS_OF, "bundle": BUNDLE, "pinned_bundle_digest": BUNDLE_DIGEST,
                "pinned_revision": PINNED_REVISION,
                "probe": p,
                "run_a": r1, "run_b": r2,
                "same_digest_across_paths": r1["outputs_digest"] == r2["outputs_digest"],
                "exit_codes": [r1["exit_code"], r2["exit_code"]],
-               "gates": r1["gates"], "outputs": r1["outputs"],
+               "gates": r1["gates"], "gates_b": r2["gates"],
+               "outputs": r1["outputs"], "declared_outputs": r1.get("declared_outputs"),
                "outputs_digest": r1["outputs_digest"],
+               "outputs_digest_b": r2["outputs_digest"],
+               "outer": outer,
                "determinism_experiment": {
-                   "status": "pass" if determinism else "fail",
-                   "same_outputs_digest": r1["outputs_digest"] == r2["outputs_digest"],
+                   "status": "pass" if outer["determinism"] else "fail",
+                   "same_outputs_digest": outer["checks"]["digests_equal"],
                    "same_operational_exit_code": r1["exit_code"] == r2["exit_code"],
                    "probe_all_blocked": p["all_blocked"]},
                "operational_build": {
-                   "status": "pass" if op_ok else "fail",
-                   "exit_code": 0 if op_ok else (r1["exit_code"] or EXIT_GATE),
+                   "status": "pass" if outer["operational"] else "fail",
+                   "exit_code": outer["exit_code"],
+                   "run_a_ok": outer["checks"]["run_a_ok"],
+                   "run_b_ok": outer["checks"]["run_b_ok"],
                    "gate_fails": [f for g in r1["gates"] for f in (g.get("fails") or [])],
-                   "ownership_violations": r1.get("ownership_violations", [])},
+                   "gate_fails_b": [f for g in r2["gates"] for f in (g.get("fails") or [])],
+                   "ownership_violations": r1.get("ownership_violations", []),
+                   "ownership_violations_b": r2.get("ownership_violations", [])},
                "gate_fail_lines": r1["gates"][-1].get("fails", [])}
-        out["as_expected"] = determinism and (op_ok == (not no_promote))
-        # the PROCESS exit code is the operational one (P01/P02)
-        code = 0 if op_ok else (r1["exit_code"] or EXIT_GATE)
+        out["as_expected"] = bool(outer["determinism"]) and (outer["operational"] == (not no_promote))
+        # R03: the PROCESS exit code is the outer verdict — every one of run A, run B, the
+        # gates of both, the probe and digest equality must pass. Nothing but all-pass exits 0.
+        code = outer["exit_code"]
 
     out["exit_code"] = code
     json.dump(out, open(out_path, "w"), indent=1, default=str)

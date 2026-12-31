@@ -1,0 +1,105 @@
+{
+ "card": "2026-11-05-hegseth-out-before-120th-congress",
+ "card_before": {
+  "resolution": "unresolved",
+  "resolution_date": null,
+  "status": "emergent",
+  "confidence_score": 55
+ },
+ "card_after": {
+  "resolution": "HIT",
+  "resolution_date": "2026-12-31",
+  "status": "confirmed",
+  "confidence_score": 80
+ },
+ "production_pin": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+ "synthetic_bundle_digest": "8da1679ecddae00c79473c81a7ad23df45c5a0275e063a714f9a4018debd3df2",
+ "synthetic_is_not_production": true,
+ "P_data_json": {
+  "exit_code": 7,
+  "gate_summary": "prepush: 229 pass, 3 warn, 1 FAIL",
+  "gate_fails": [
+   "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 2 altered field(s) across 1 card(s) against 185 eligible cards"
+  ],
+  "before": {
+   "resolution": "unresolved",
+   "resolution_date": null,
+   "status": "emergent",
+   "confidence": 55
+  },
+  "after": {
+   "resolution": "HIT",
+   "resolution_date": "2026-12-31",
+   "status": "confirmed",
+   "confidence": 80
+  },
+  "counts_before": {
+   "items_today": 1,
+   "tracked_predictions": 185,
+   "claims_tested": 0,
+   "unscored_predictions": 0
+  },
+  "counts_after": {
+   "items_today": 1,
+   "tracked_predictions": 185,
+   "claims_tested": 0,
+   "unscored_predictions": 0
+  },
+  "rows_changed": 1
+ },
+ "P_history": {
+  "series_changed": 0,
+  "card_series_after": [
+   [
+    "2026-12-30",
+    55
+   ],
+   [
+    "2026-12-31",
+    55
+   ]
+  ],
+  "card_series_before": [
+   [
+    "2026-12-30",
+    55
+   ],
+   [
+    "2026-12-31",
+    55
+   ]
+  ],
+  "same_day_point_not_rewritten": true
+ },
+ "Q_new_day": {
+  "exit_code": 7,
+  "gate_summary": "prepush: 229 pass, 3 warn, 1 FAIL",
+  "gate_fails": [
+   "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 2 altered field(s) across 1 card(s) against 185 eligible cards"
+  ],
+  "card_last_point": [
+   "2027-01-01",
+   80
+  ],
+  "card_prior_point": [
+   "2026-12-31",
+   55
+  ],
+  "card_reassessed": true,
+  "series_total": 88,
+  "series_appended_on_new_day": 88,
+  "other_series_appended_carried_forward": 87,
+  "prior_points_preserved": true,
+  "series_len_before": 57,
+  "series_len_after": 58
+ },
+ "Q2_same_day_repeat": {
+  "exit_code": 7,
+  "history_identical": true,
+  "no_duplicate_same_day_point": true,
+  "outputs_digest_equal": true,
+  "history_series_len": 58
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

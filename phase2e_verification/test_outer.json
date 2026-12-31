@@ -1,0 +1,70 @@
+{
+ "decision_cases": {
+  "all_pass": {
+   "exit_code": 0,
+   "expected": 0,
+   "as_expected": true,
+   "failed_checks": []
+  },
+  "reported_r03_run_a_ok_run_b_and_probe_fail": {
+   "exit_code": 8,
+   "expected": 8,
+   "as_expected": true,
+   "failed_checks": [
+    "digests_equal",
+    "probe_all_blocked",
+    "run_b_clean",
+    "run_b_ok"
+   ]
+  },
+  "run_a_ok_run_b_fails": {
+   "exit_code": 4,
+   "expected": 4,
+   "as_expected": true,
+   "failed_checks": [
+    "digests_equal",
+    "run_b_clean",
+    "run_b_ok"
+   ]
+  },
+  "run_a_ok_run_b_ok_probe_fails": {
+   "exit_code": 8,
+   "expected": 8,
+   "as_expected": true,
+   "failed_checks": [
+    "probe_all_blocked"
+   ]
+  },
+  "gates_fail_in_run_b": {
+   "exit_code": 7,
+   "expected": 7,
+   "as_expected": true,
+   "failed_checks": [
+    "run_b_clean",
+    "run_b_gates",
+    "run_b_ok"
+   ]
+  },
+  "outputs_differ": {
+   "exit_code": 9,
+   "expected": 9,
+   "as_expected": true,
+   "failed_checks": [
+    "digests_equal"
+   ]
+  }
+ },
+ "process_fixture_run_b_fails": {
+  "process_exit_code": 4,
+  "run_a_exit": 0,
+  "run_b_exit": 4,
+  "failed_checks": [
+   "digests_equal",
+   "run_b_clean",
+   "run_b_ok"
+  ],
+  "as_expected": true
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

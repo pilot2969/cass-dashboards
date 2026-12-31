@@ -12,7 +12,9 @@ operational gate FAIL to propagate through the real command entry point).
 Exit codes: 0 clean · 10 fence held · 11 unauthorized write · 12 undeclared
 modification/deletion · 13 declared output missing · 4 a step failed · 7 a gate failed.
 """
-import importlib.util, json, os, runpy, sys
+import json, os, runpy, sys
+
+sys.dont_write_bytecode = True
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -25,6 +27,7 @@ PROMOTE = "pipeline/step_promote_page.py"
 
 
 def run_script(path, argv=None):
+    """Run a step script in the writer's STAGING tree (cwd = staging root)."""
     sys.argv = [path] + (argv or [])
     runpy.run_path(path, run_name="__main__")
     return 0
@@ -40,15 +43,24 @@ def build(root, promote=True, gates=False, record_path=None, writer=None, run_id
         return AW.EXIT_FENCE, {"fence_refused": str(e)}
 
     rc = 0
+    here = os.getcwd()
     try:
+        os.makedirs(w.work, exist_ok=True)
+        os.chdir(w.work)
         for b in BUILDERS:
-            w.run_step(b, lambda b=b: run_script(os.path.join(root, b)))
-        w.run_step("step_export_data.py", lambda: run_script(os.path.join(root, EXPORT)))
+            w.run_step(b, lambda b=b: run_script(os.path.join(w.work, b)))
+        w.run_step("step_export_data.py", lambda: run_script(os.path.join(w.work, EXPORT)))
         if promote:
-            w.run_step("step_promote_page.py", lambda: run_script(os.path.join(root, PROMOTE)))
+            w.run_step("step_promote_page.py", lambda: run_script(os.path.join(w.work, PROMOTE)))
+    except AW.TokenLost as e:
+        w.record["violations"].append({"kind": "token-lost", "error": str(e)[:200]})
+        w.lost = True
+        rc = AW.EXIT_TOKEN_LOST
     except BaseException as e:  # a failed step is recorded, not hidden
         w.record["violations"].append({"kind": "step-failed", "error": repr(e)[:300]})
         rc = 4
+    finally:
+        os.chdir(here)
     code = w.finalise(rc)
     w.record["gates"] = []
     if gates:

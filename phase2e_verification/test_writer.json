@@ -1,0 +1,126 @@
+{
+ "clean": {
+  "exit_code": 0,
+  "violations": [],
+  "as_expected": true
+ },
+ "nested_file_created": {
+  "exit_code": 12,
+  "violations": [
+   {
+    "kind": "undeclared-modification",
+    "step": "step_a",
+    "path": "notes/new-file.txt",
+    "change": "created",
+    "nested": true
+   }
+  ],
+  "as_expected": true
+ },
+ "existing_undeclared_modified": {
+  "exit_code": 12,
+  "violations": [
+   {
+    "kind": "undeclared-modification",
+    "step": "step_a",
+    "path": "notes/keep.txt",
+    "change": "modified",
+    "nested": true
+   }
+  ],
+  "as_expected": true
+ },
+ "existing_undeclared_deleted": {
+  "exit_code": 12,
+  "violations": [
+   {
+    "kind": "undeclared-modification",
+    "step": "step_a",
+    "path": "deep/nested/deep.txt",
+    "change": "deleted",
+    "nested": true
+   }
+  ],
+  "as_expected": true
+ },
+ "unauthorized_write": {
+  "exit_code": 11,
+  "violations": [
+   {
+    "kind": "unauthorized-write",
+    "step": "step_a",
+    "path": "b.json",
+    "declared_owner": "step_b"
+   }
+  ],
+  "as_expected": true
+ },
+ "undeclared_created_top_level": {
+  "exit_code": 12,
+  "violations": [
+   {
+    "kind": "undeclared-modification",
+    "step": "step_a",
+    "path": "surprise.json",
+    "change": "created",
+    "nested": false
+   }
+  ],
+  "as_expected": true
+ },
+ "declared_output_deleted": {
+  "exit_code": 13,
+  "missing": [
+   "b.json"
+  ],
+  "as_expected": true
+ },
+ "competing_writer": {
+  "exit_code": 10,
+  "refused": "fence held by other-run (token tttttttttttt\u2026)",
+  "as_expected": true
+ },
+ "stale_token_taken_over": {
+  "exit_code": 0,
+  "takeovers": [
+   {
+    "previous_run_id": "dead-run",
+    "previous_token": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+    "previous_epoch": 4,
+    "new_epoch": 5,
+    "reason": "stale (expired or process gone)"
+   }
+  ],
+  "epoch": 5,
+  "as_expected": true
+ },
+ "stale_writer_commit_refused": {
+  "stale_writer_exit_code": 14,
+  "successor_exit_code": 0,
+  "successor_output_intact": true,
+  "stale_output_not_committed": true,
+  "takeovers_recorded_by_successor": [
+   {
+    "previous_run_id": "writer-A",
+    "previous_token": "47fd0383141478f1c62a362dce4744dcdd4045d65473381e0aea69b3916fb000",
+    "previous_epoch": 1,
+    "new_epoch": 2,
+    "reason": "stale (expired or process gone)"
+   }
+  ],
+  "as_expected": true
+ },
+ "expected": {
+  "clean": 0,
+  "nested_file_created": 12,
+  "existing_undeclared_modified": 12,
+  "existing_undeclared_deleted": 12,
+  "unauthorized_write": 11,
+  "undeclared_created_top_level": 12,
+  "declared_output_deleted": 13,
+  "competing_writer": 10,
+  "stale_token_taken_over": 0
+ },
+ "as_expected": true,
+ "exit_code": 0
+}
