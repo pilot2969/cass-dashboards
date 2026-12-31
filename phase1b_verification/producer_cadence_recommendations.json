@@ -1,0 +1,104 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "status": "RECOMMENDATION ONLY \u2014 requires PI declaration. No bound in producer_declarations.json is changed by this file.",
+ "note": "A bound is an upper bound on legitimate inactivity, not a schedule. review: 'evidence_thin' means <5 observed intervals; the PI should set these explicitly rather than accept a number derived from one or two data points.",
+ "recommendations": [
+  {
+   "producer": "build_register.py",
+   "output": "data.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 4.4 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_flank.py",
+   "output": "flank.json",
+   "recommended_upper_bound_hours": null,
+   "basis": "observed_runs=3, intervals=2 \u2014 too few to derive a number",
+   "confidence": "evidence_insufficient",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_leg_g.py",
+   "output": "leg_g.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_flow_panel.py",
+   "output": "flow_panel.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_relief.py",
+   "output": "relief.json",
+   "recommended_upper_bound_hours": null,
+   "basis": "observed_runs=1, intervals=0 \u2014 too few to derive a number",
+   "confidence": "evidence_insufficient",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_housing.py",
+   "output": "housing.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_debt_service.py",
+   "output": "debt_service.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_m_flow.py",
+   "output": "m_flow.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_chokepoint.py",
+   "output": "chokepoint.json",
+   "recommended_upper_bound_hours": null,
+   "basis": "observed_runs=1, intervals=0 \u2014 too few to derive a number",
+   "confidence": "evidence_insufficient",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_leg2.py",
+   "output": "leg2_panel.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_archive.py",
+   "output": "archive/index.json",
+   "recommended_upper_bound_hours": 48,
+   "basis": "max observed gap 3.1 d rounded up, x2 margin, in whole days",
+   "confidence": "observed",
+   "declarer_required": "PI"
+  },
+  {
+   "producer": "build_outage.py",
+   "output": "outage.json",
+   "recommended_upper_bound_hours": null,
+   "basis": "observed_runs=0, intervals=0 \u2014 too few to derive a number",
+   "confidence": "evidence_insufficient",
+   "declarer_required": "PI"
+  }
+ ]
+}

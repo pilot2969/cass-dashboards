@@ -1,0 +1,310 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "producer": "phase1b_verification/panel_manifest.py",
+ "gate_exit": 0,
+ "gate_summary": "prepush: 230 pass, 2 warn, 0 FAIL",
+ "note": "Descriptive only. Lists what the gate asserts per panel today; an empty assertion_ids list means no assertion names that panel.",
+ "panels": [
+  {
+   "panel": "todays_movements",
+   "data_keys": [
+    "movers",
+    "counts"
+   ],
+   "assertion_ids": [
+    "data.generated",
+    "register.piles"
+   ],
+   "assertions": 2,
+   "covered": true
+  },
+  {
+   "panel": "register",
+   "data_keys": [
+    "predictions",
+    "counts"
+   ],
+   "assertion_ids": [
+    "data.predictions_unique",
+    "record.close",
+    "record.close_consistent",
+    "record.eligibility",
+    "record.expiry_not_promoted",
+    "record.mech",
+    "record.reconcile",
+    "record.rows",
+    "record.strip",
+    "record.unique",
+    "register.count",
+    "register.piles"
+   ],
+   "assertions": 12,
+   "covered": true
+  },
+  {
+   "panel": "daily_read",
+   "data_keys": [
+    "daily_read"
+   ],
+   "assertion_ids": [
+    "dailyread.cue",
+    "dailyread.edition",
+    "dailyread.fresh",
+    "dailyread.headerline",
+    "dailyread.live",
+    "dailyread.nostamp",
+    "dailyread.summary"
+   ],
+   "assertions": 7,
+   "covered": true
+  },
+  {
+   "panel": "mget_ledger",
+   "data_keys": [
+    "mget_ledger",
+    "mget"
+   ],
+   "assertion_ids": [
+    "ledger.dated",
+    "ledger.deduped",
+    "ledger.fresh",
+    "ledger.groups",
+    "ledger.lead",
+    "obs.breadth",
+    "obs.breadth_render",
+    "obs.composition",
+    "obs.duration_precision",
+    "obs.dwell",
+    "obs.dwell_render",
+    "obs.events_render",
+    "obs.floor_caveat",
+    "obs.floor_render",
+    "obs.frequency",
+    "obs.fresh",
+    "obs.independent",
+    "obs.ledger",
+    "obs.leg_count",
+    "obs.legibility",
+    "obs.no_buildprose",
+    "obs.nodial",
+    "obs.stale_render",
+    "obs.values"
+   ],
+   "assertions": 24,
+   "covered": true
+  },
+  {
+   "panel": "leg_g (legitimation flow)",
+   "data_keys": [
+    "leg_g"
+   ],
+   "assertion_ids": [
+    "macro.leg_g.anchor",
+    "macro.leg_g.present",
+    "macro.leg_g.rate",
+    "macro.leg_g.rate_def",
+    "macro.leg_g.series",
+    "macro.leg_g.split"
+   ],
+   "assertions": 6,
+   "covered": true
+  },
+  {
+   "panel": "flow_panel",
+   "data_keys": [
+    "flow_panel"
+   ],
+   "assertion_ids": [
+    "flow.gauges",
+    "flow.m.bars",
+    "flow_panel.dedupe",
+    "flow_panel.fresh",
+    "flow_panel.reconcile",
+    "flow_panel.review"
+   ],
+   "assertions": 6,
+   "covered": true
+  },
+  {
+   "panel": "m_flow",
+   "data_keys": [
+    "m_flow"
+   ],
+   "assertion_ids": [
+    "gauges.fresh",
+    "gauges.live",
+    "stock.mean"
+   ],
+   "assertions": 3,
+   "covered": true
+  },
+  {
+   "panel": "relief",
+   "data_keys": [
+    "relief"
+   ],
+   "assertion_ids": [
+    "relief.monitors",
+    "relief.nocomposite",
+    "relief.nodial",
+    "relief.noleg",
+    "relief.service",
+    "relief.unclaimed",
+    "relief.vector"
+   ],
+   "assertions": 7,
+   "covered": true
+  },
+  {
+   "panel": "housing",
+   "data_keys": [],
+   "assertion_ids": [
+    "housing.nodial",
+    "housing.noleg",
+    "housing.read",
+    "housing.series",
+    "housing.service",
+    "housing.split"
+   ],
+   "assertions": 6,
+   "covered": true
+  },
+  {
+   "panel": "debt_service",
+   "data_keys": [],
+   "assertion_ids": [
+    "debt.nodial",
+    "debt.noleg",
+    "debt.rank",
+    "debt.read",
+    "debt.series",
+    "debt.service"
+   ],
+   "assertions": 6,
+   "covered": true
+  },
+  {
+   "panel": "leg2",
+   "data_keys": [],
+   "assertion_ids": [
+    "leg2.channels",
+    "leg2.channels_series",
+    "leg2.independent",
+    "leg2.missing",
+    "leg2.missing_prose",
+    "leg2.missing_render",
+    "leg2.noband",
+    "leg2.noclaim",
+    "leg2.noclaim_render",
+    "leg2.nodial",
+    "leg2.render",
+    "leg2.series",
+    "leg2.table_render",
+    "leg2.trend"
+   ],
+   "assertions": 14,
+   "covered": true
+  },
+  {
+   "panel": "watch",
+   "data_keys": [
+    "watch"
+   ],
+   "assertion_ids": [
+    "watch.count",
+    "watch.dated",
+    "watch.next",
+    "watch.present",
+    "watch.rows"
+   ],
+   "assertions": 5,
+   "covered": true
+  },
+  {
+   "panel": "anchors",
+   "data_keys": [],
+   "assertion_ids": [
+    "anchors.g_identity",
+    "anchors.gap",
+    "anchors.gap_label",
+    "anchors.provenance"
+   ],
+   "assertions": 4,
+   "covered": true
+  },
+  {
+   "panel": "institutions",
+   "data_keys": [
+    "institutions"
+   ],
+   "assertion_ids": [],
+   "assertions": 0,
+   "covered": false
+  },
+  {
+   "panel": "macro_forecast",
+   "data_keys": [
+    "macro_forecast"
+   ],
+   "assertion_ids": [],
+   "assertions": 0,
+   "covered": false
+  },
+  {
+   "panel": "terms / dictionary",
+   "data_keys": [
+    "terms"
+   ],
+   "assertion_ids": [
+    "dict.entries",
+    "docs.hover_terms",
+    "docs.hover_terms_def"
+   ],
+   "assertions": 3,
+   "covered": true
+  },
+  {
+   "panel": "changelog",
+   "data_keys": [],
+   "assertion_ids": [
+    "docs.changelog",
+    "docs.changelog_fresh",
+    "docs.logcount"
+   ],
+   "assertions": 3,
+   "covered": true
+  },
+  {
+   "panel": "navigation / chrome",
+   "data_keys": [],
+   "assertion_ids": [
+    "deploy.no-staging-furniture",
+    "nav.integrity",
+    "promote.prose",
+    "source.committed"
+   ],
+   "assertions": 4,
+   "covered": true
+  }
+ ],
+ "data_keys_not_claimed_by_any_panel": [
+  "meta",
+  "notes_index",
+  "generated",
+  "flank"
+ ],
+ "assertion_ids_not_mapped_to_a_panel": [
+  "data.ledger_fresh",
+  "prose.no-class-tokens",
+  "prose.no-literal-escapes",
+  "prose.no-raw-markdown",
+  "prose.panel-direction",
+  "render.containers-filled",
+  "render.fallback-visible",
+  "render.note-text",
+  "schema.complete",
+  "schema.grace_lock",
+  "schema.resolution_dates"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "baseline": {
+  "gate_rc": 0,
+  "summary": "prepush: 230 pass, 2 warn, 0 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[PASS] record.reconcile                                        185 predictions reconcile to 185 eligible /space cards \u2014 0 missing, 0 unexpected, 0 duplicate, 0 altered"
+  ],
+  "expected": "PASS",
+  "as_expected": true
+ },
+ "eligibility_add": {
+  "gate_rc": 1,
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[FAIL] record.eligibility                                      eligibility list digest ff203ae1c183 differs from the pinned digest \u2014 the list was altered outside its version"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "eligibility_remove": {
+  "gate_rc": 1,
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[FAIL] record.eligibility                                      eligibility list digest 9d66379513da differs from the pinned digest \u2014 the list was altered outside its version"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "eligibility_repin": {
+  "gate_rc": 1,
+  "summary": "prepush: 229 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 4 exclusions, digest ff203ae1c183",
+   "[FAIL] record.reconcile                                        1 missing, 0 unexpected, 0 duplicate, 0 altered field(s) across 0 card(s) against 186 eligible cards missing: fatigue-asymmetry-in-composites"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "eligibility_file_missing": {
+  "gate_rc": 1,
+  "summary": "prepush: 228 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[FAIL] record.eligibility                                      eligibility_exclusions.json unreadable or missing: ENOENT: no such file or directory, open '/tmp/p1b_t/eligibility_exclusions.json'"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "missing_unresolved": {
+  "gate_rc": 1,
+  "summary": "prepush: 229 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[FAIL] record.reconcile                                        3 missing, 0 unexpected, 0 duplicate, 0 altered field(s) across 0 card(s) against 185 eligible cards missing: 2026-12-28-cuba-external-support-node1, 2027-01-03-protests-thirdparty-borysenko, 2027-05-01-general-strike-thirdparty-borysenko"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "duplicate_record": {
+  "gate_rc": 1,
+  "summary": "prepush: 227 pass, 2 warn, 3 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 1 duplicate, 0 altered field(s) across 0 card(s) against 185 eligible cards"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "unexpected_record": {
+  "gate_rc": 1,
+  "summary": "prepush: 229 pass, 2 warn, 1 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[FAIL] record.reconcile                                        0 missing, 1 unexpected, 0 duplicate, 0 altered field(s) across 0 card(s) against 185 eligible cards"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "altered_value": {
+  "gate_rc": 1,
+  "summary": "prepush: 227 pass, 2 warn, 3 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[FAIL] record.reconcile                                        0 missing, 0 unexpected, 0 duplicate, 2 altered field(s) across 1 card(s) against 185 eligible cards"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ },
+ "equal_count_substitution": {
+  "gate_rc": 1,
+  "summary": "prepush: 227 pass, 2 warn, 3 FAIL",
+  "record_lines": [
+   "[PASS] record.eligibility                                      eligibility list pinned: 5 exclusions, digest eab4da9ce7f5",
+   "[FAIL] record.reconcile                                        1 missing, 1 unexpected, 0 duplicate, 0 altered field(s) across 0 card(s) against 185 eligible cards missing: 2026-11-03-texas-talarico"
+  ],
+  "expected": "FAIL",
+  "as_expected": true
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "builders": 15,
+ "literal_inputs": 15,
+ "dynamic_path_constants": 12,
+ "builders_with_dynamic_paths": [
+  "build_archive.py",
+  "build_chokepoint.py",
+  "build_flank.py",
+  "build_flow_panel.py",
+  "build_leg_g.py",
+  "build_register.py",
+  "build_relief.py",
+  "reconcile_predictions.py"
+ ],
+ "external_files": 1,
+ "network_sources": 4,
+ "network_responses_captured": 0,
+ "caches_in_repo": 14,
+ "caches_absent_named_by_scripts": 1
+}

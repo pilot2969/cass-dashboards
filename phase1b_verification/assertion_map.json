@@ -1,0 +1,1094 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "mode": "prepush",
+ "stable_id_rule": "identifier printed by verify_prod.js: base id, plus ':file' suffix for per-page instances",
+ "ids": {
+  "schema.complete": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "schema.complete"
+   ]
+  },
+  "schema.resolution_dates": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "schema.resolution_dates"
+   ]
+  },
+  "schema.grace_lock": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "schema.grace_lock"
+   ]
+  },
+  "record.eligibility": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.eligibility"
+   ]
+  },
+  "record.reconcile": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.reconcile"
+   ]
+  },
+  "dict.entries": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dict.entries"
+   ]
+  },
+  "deploy.no-staging-furniture": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "deploy.no-staging-furniture"
+   ]
+  },
+  "promote.prose": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "promote.prose"
+   ]
+  },
+  "source.committed": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "source.committed"
+   ]
+  },
+  "data.generated": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "data.generated"
+   ]
+  },
+  "data.ledger_fresh": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "data.ledger_fresh"
+   ]
+  },
+  "flow_panel.fresh": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow_panel.fresh"
+   ]
+  },
+  "flow_panel.reconcile": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow_panel.reconcile"
+   ]
+  },
+  "flow_panel.dedupe": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow_panel.dedupe"
+   ]
+  },
+  "flow_panel.review": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow_panel.review"
+   ]
+  },
+  "dailyread.summary": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.summary"
+   ]
+  },
+  "dailyread.cue": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.cue"
+   ]
+  },
+  "dailyread.nostamp": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.nostamp"
+   ]
+  },
+  "dailyread.headerline": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.headerline"
+   ]
+  },
+  "macro.leg_g.split": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.split"
+   ]
+  },
+  "macro.leg_g.series": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.series"
+   ]
+  },
+  "macro.leg_g.rate": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.rate"
+   ]
+  },
+  "macro.leg_g.rate_def": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.rate_def"
+   ]
+  },
+  "macro.leg_g.present": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.present"
+   ]
+  },
+  "macro.leg_g.anchor": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "macro.leg_g.anchor"
+   ]
+  },
+  "anchors.provenance": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "anchors.provenance"
+   ]
+  },
+  "anchors.gap": {
+   "PASS": 1,
+   "WARN": 1,
+   "FAIL": 0,
+   "instances": [
+    "anchors.gap:T",
+    "anchors.gap"
+   ]
+  },
+  "anchors.g_identity": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "anchors.g_identity"
+   ]
+  },
+  "anchors.gap_label": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "anchors.gap_label"
+   ]
+  },
+  "obs.ledger": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.ledger"
+   ]
+  },
+  "obs.frequency": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.frequency"
+   ]
+  },
+  "obs.composition": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.composition:2025",
+    "obs.composition:2026"
+   ]
+  },
+  "obs.legibility": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.legibility"
+   ]
+  },
+  "obs.floor_caveat": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.floor_caveat"
+   ]
+  },
+  "obs.dwell": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.dwell"
+   ]
+  },
+  "obs.fresh": {
+   "PASS": 0,
+   "WARN": 1,
+   "FAIL": 0,
+   "instances": [
+    "obs.fresh"
+   ]
+  },
+  "obs.duration_precision": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.duration_precision"
+   ]
+  },
+  "obs.breadth": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.breadth"
+   ]
+  },
+  "obs.independent": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.independent"
+   ]
+  },
+  "obs.leg_count": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.leg_count"
+   ]
+  },
+  "leg2.channels": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.channels"
+   ]
+  },
+  "leg2.channels_series": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.channels_series"
+   ]
+  },
+  "leg2.series": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.series"
+   ]
+  },
+  "leg2.trend": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.trend"
+   ]
+  },
+  "leg2.noclaim": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.noclaim"
+   ]
+  },
+  "leg2.noband": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.noband"
+   ]
+  },
+  "leg2.missing": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.missing"
+   ]
+  },
+  "leg2.missing_prose": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.missing_prose"
+   ]
+  },
+  "leg2.independent": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.independent"
+   ]
+  },
+  "prose.no-class-tokens": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "prose.no-class-tokens:CASS",
+    "prose.no-class-tokens:CASS",
+    "prose.no-class-tokens:Flank",
+    "prose.no-class-tokens:Target",
+    "prose.no-class-tokens:archive.html",
+    "prose.no-class-tokens:command.html",
+    "prose.no-class-tokens:index.html"
+   ]
+  },
+  "prose.no-raw-markdown": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "prose.no-raw-markdown:CASS",
+    "prose.no-raw-markdown:CASS",
+    "prose.no-raw-markdown:Flank",
+    "prose.no-raw-markdown:Target",
+    "prose.no-raw-markdown:archive.html",
+    "prose.no-raw-markdown:command.html",
+    "prose.no-raw-markdown:index.html"
+   ]
+  },
+  "prose.no-literal-escapes": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "prose.no-literal-escapes:CASS",
+    "prose.no-literal-escapes:CASS",
+    "prose.no-literal-escapes:Flank",
+    "prose.no-literal-escapes:Target",
+    "prose.no-literal-escapes:archive.html",
+    "prose.no-literal-escapes:command.html",
+    "prose.no-literal-escapes:index.html"
+   ]
+  },
+  "prose.panel-direction": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "prose.panel-direction:CASS",
+    "prose.panel-direction:CASS",
+    "prose.panel-direction:Flank",
+    "prose.panel-direction:Target",
+    "prose.panel-direction:archive.html",
+    "prose.panel-direction:command.html",
+    "prose.panel-direction:index.html"
+   ]
+  },
+  "render.containers-filled": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "render.containers-filled:CASS",
+    "render.containers-filled:CASS",
+    "render.containers-filled:Flank",
+    "render.containers-filled:Target",
+    "render.containers-filled:archive.html",
+    "render.containers-filled:command.html",
+    "render.containers-filled:index.html"
+   ]
+  },
+  "render.note-text": {
+   "PASS": 9,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "render.note-text:CASS",
+    "render.note-text:CASS",
+    "render.note-text:Flank",
+    "render.note-text:Internal",
+    "render.note-text:Target",
+    "render.note-text:archive.html",
+    "render.note-text:command.html",
+    "render.note-text:index.html",
+    "render.note-text:preview.html"
+   ]
+  },
+  "render.fallback-visible": {
+   "PASS": 7,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "render.fallback-visible:CASS",
+    "render.fallback-visible:CASS",
+    "render.fallback-visible:Flank",
+    "render.fallback-visible:Target",
+    "render.fallback-visible:archive.html",
+    "render.fallback-visible:command.html",
+    "render.fallback-visible:index.html"
+   ]
+  },
+  "docs.hover_terms": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "docs.hover_terms:CASS"
+   ]
+  },
+  "docs.hover_terms_def": {
+   "PASS": 1,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "docs.hover_terms_def:CASS"
+   ]
+  },
+  "ledger.groups": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "ledger.groups:Internal",
+    "ledger.groups:preview.html"
+   ]
+  },
+  "ledger.dated": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "ledger.dated",
+    "ledger.dated"
+   ]
+  },
+  "ledger.lead": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "ledger.lead:Internal",
+    "ledger.lead:preview.html"
+   ]
+  },
+  "ledger.deduped": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "ledger.deduped",
+    "ledger.deduped"
+   ]
+  },
+  "ledger.fresh": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "ledger.fresh",
+    "ledger.fresh"
+   ]
+  },
+  "obs.floor_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.floor_render:Internal",
+    "obs.floor_render:preview.html"
+   ]
+  },
+  "obs.dwell_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.dwell_render:Internal",
+    "obs.dwell_render:preview.html"
+   ]
+  },
+  "obs.breadth_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.breadth_render:Internal",
+    "obs.breadth_render:preview.html"
+   ]
+  },
+  "obs.events_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.events_render:Internal",
+    "obs.events_render:preview.html"
+   ]
+  },
+  "obs.no_buildprose": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.no_buildprose:Internal",
+    "obs.no_buildprose:preview.html"
+   ]
+  },
+  "obs.nodial": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.nodial:Internal",
+    "obs.nodial:preview.html"
+   ]
+  },
+  "obs.stale_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.stale_render:Internal",
+    "obs.stale_render:preview.html"
+   ]
+  },
+  "obs.values": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "obs.values:Internal",
+    "obs.values:preview.html"
+   ]
+  },
+  "leg2.render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.render:Internal",
+    "leg2.render:preview.html"
+   ]
+  },
+  "leg2.noclaim_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.noclaim_render:Internal",
+    "leg2.noclaim_render:preview.html"
+   ]
+  },
+  "leg2.missing_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.missing_render:Internal",
+    "leg2.missing_render:preview.html"
+   ]
+  },
+  "leg2.table_render": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.table_render:Internal",
+    "leg2.table_render:preview.html"
+   ]
+  },
+  "leg2.nodial": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "leg2.nodial:Internal",
+    "leg2.nodial:preview.html"
+   ]
+  },
+  "dailyread.live": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.live:Internal",
+    "dailyread.live:preview.html"
+   ]
+  },
+  "dailyread.edition": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.edition:Internal",
+    "dailyread.edition:preview.html"
+   ]
+  },
+  "dailyread.fresh": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "dailyread.fresh",
+    "dailyread.fresh"
+   ]
+  },
+  "gauges.live": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "gauges.live:Internal",
+    "gauges.live:preview.html"
+   ]
+  },
+  "stock.mean": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "stock.mean:Internal",
+    "stock.mean:preview.html"
+   ]
+  },
+  "gauges.fresh": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "gauges.fresh",
+    "gauges.fresh"
+   ]
+  },
+  "register.piles": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "register.piles:Internal",
+    "register.piles:preview.html"
+   ]
+  },
+  "register.count": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "register.count:Internal",
+    "register.count:preview.html"
+   ]
+  },
+  "data.predictions_unique": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "data.predictions_unique",
+    "data.predictions_unique"
+   ]
+  },
+  "watch.present": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "watch.present:Internal",
+    "watch.present:preview.html"
+   ]
+  },
+  "watch.rows": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "watch.rows:Internal",
+    "watch.rows:preview.html"
+   ]
+  },
+  "watch.count": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "watch.count:Internal",
+    "watch.count:preview.html"
+   ]
+  },
+  "watch.dated": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "watch.dated",
+    "watch.dated"
+   ]
+  },
+  "watch.next": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "watch.next:Internal",
+    "watch.next:preview.html"
+   ]
+  },
+  "record.rows": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.rows:Internal",
+    "record.rows:preview.html"
+   ]
+  },
+  "record.mech": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.mech",
+    "record.mech"
+   ]
+  },
+  "record.strip": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.strip:Internal",
+    "record.strip:preview.html"
+   ]
+  },
+  "record.unique": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.unique",
+    "record.unique"
+   ]
+  },
+  "record.close": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.close:Internal",
+    "record.close:preview.html"
+   ]
+  },
+  "record.close_consistent": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.close_consistent",
+    "record.close_consistent"
+   ]
+  },
+  "record.expiry_not_promoted": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "record.expiry_not_promoted",
+    "record.expiry_not_promoted"
+   ]
+  },
+  "flow.m.bars": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow.m.bars:Internal",
+    "flow.m.bars:preview.html"
+   ]
+  },
+  "flow.gauges": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "flow.gauges:Internal",
+    "flow.gauges:preview.html"
+   ]
+  },
+  "debt.service": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.service:Internal",
+    "debt.service:preview.html"
+   ]
+  },
+  "debt.series": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.series:Internal",
+    "debt.series:preview.html"
+   ]
+  },
+  "debt.read": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.read:Internal",
+    "debt.read:preview.html"
+   ]
+  },
+  "debt.nodial": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.nodial:Internal",
+    "debt.nodial:preview.html"
+   ]
+  },
+  "debt.rank": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.rank",
+    "debt.rank"
+   ]
+  },
+  "debt.noleg": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "debt.noleg",
+    "debt.noleg"
+   ]
+  },
+  "housing.service": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.service:Internal",
+    "housing.service:preview.html"
+   ]
+  },
+  "housing.series": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.series:Internal",
+    "housing.series:preview.html"
+   ]
+  },
+  "housing.read": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.read:Internal",
+    "housing.read:preview.html"
+   ]
+  },
+  "housing.nodial": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.nodial:Internal",
+    "housing.nodial:preview.html"
+   ]
+  },
+  "housing.split": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.split",
+    "housing.split"
+   ]
+  },
+  "housing.noleg": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "housing.noleg",
+    "housing.noleg"
+   ]
+  },
+  "relief.service": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.service:Internal",
+    "relief.service:preview.html"
+   ]
+  },
+  "relief.vector": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.vector:Internal",
+    "relief.vector:preview.html"
+   ]
+  },
+  "relief.nocomposite": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.nocomposite",
+    "relief.nocomposite"
+   ]
+  },
+  "relief.unclaimed": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.unclaimed:Internal",
+    "relief.unclaimed:preview.html"
+   ]
+  },
+  "relief.noleg": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.noleg",
+    "relief.noleg"
+   ]
+  },
+  "relief.nodial": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.nodial:Internal",
+    "relief.nodial:preview.html"
+   ]
+  },
+  "relief.monitors": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "relief.monitors:Internal",
+    "relief.monitors:preview.html"
+   ]
+  },
+  "docs.changelog": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "docs.changelog:Internal",
+    "docs.changelog:preview.html"
+   ]
+  },
+  "docs.changelog_fresh": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "docs.changelog_fresh",
+    "docs.changelog_fresh"
+   ]
+  },
+  "docs.logcount": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "docs.logcount",
+    "docs.logcount"
+   ]
+  },
+  "nav.integrity": {
+   "PASS": 2,
+   "WARN": 0,
+   "FAIL": 0,
+   "instances": [
+    "nav.integrity",
+    "nav.integrity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "baseline_commit": "e5f05c2be24744ac327e885b4314a1f77948bd42",
+ "branch_head": "4889503a1ec6f273bfb3e016ea461a6f7069152e",
+ "baseline_files": 404,
+ "identical": 403,
+ "changed": [
+  "verify_prod.js"
+ ],
+ "removed": [],
+ "added": [
+  "eligibility_exclusions.json",
+  "phase1a_verification/README.md",
+  "phase1a_verification/assertion_inventory.py",
+  "phase1a_verification/inventory_inputs.py",
+  "phase1a_verification/make_baseline.py",
+  "phase1a_verification/neg_tests.py",
+  "phase1a_verification/producer_declarations.json",
+  "phase1a_verification/producer_update_check.py",
+  "phase1a_verification/producer_update_contract.json",
+  "phase1a_verification/reconcile_records.py",
+  "phase1b_verification/README.md",
+  "phase1b_verification/baseline_equivalence.py",
+  "phase1b_verification/gate_tests.py",
+  "phase1b_verification/inventory_inputs_v2.py",
+  "phase1b_verification/panel_manifest.py"
+ ],
+ "added_outside_verification": [],
+ "claim": "controlled baseline equivalence: every baseline file is present and byte-identical except the files listed under changed; changes confined to the gate and the added verification assets",
+ "not_claimed": [
+  "historical reconstruction",
+  "input reproducibility",
+  "byte-identical rebuilt output"
+ ]
+}

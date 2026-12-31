@@ -1,0 +1,139 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "method": "git log --format=%ct on the output path in pilot2969/cass-dashboards (branch rool/phase1a-verification-foundation). Commit timestamps, not file mtimes. Observed history is evidence for a RECOMMENDATION only; no bound is inferred or declared by this file.",
+ "producers": [
+  {
+   "producer": "build_register.py",
+   "output": "data.json",
+   "observed_runs": 3818,
+   "first_seen": "2026-09-14",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 0.0,
+   "max_gap_days": 4.35,
+   "intervals": 3817
+  },
+  {
+   "producer": "build_flank.py",
+   "output": "flank.json",
+   "observed_runs": 3,
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-14",
+   "days_since_last": 17,
+   "median_gap_days": 37.31,
+   "max_gap_days": 37.31,
+   "intervals": 2
+  },
+  {
+   "producer": "build_leg_g.py",
+   "output": "leg_g.json",
+   "observed_runs": 57,
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 0.97,
+   "max_gap_days": 3.07,
+   "intervals": 56
+  },
+  {
+   "producer": "build_flow_panel.py",
+   "output": "flow_panel.json",
+   "observed_runs": 74,
+   "first_seen": "2026-11-08",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 0.57,
+   "max_gap_days": 3.07,
+   "intervals": 73
+  },
+  {
+   "producer": "build_relief.py",
+   "output": "relief.json",
+   "observed_runs": 1,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "days_since_last": 17,
+   "median_gap_days": null,
+   "max_gap_days": null,
+   "intervals": 0
+  },
+  {
+   "producer": "build_housing.py",
+   "output": "housing.json",
+   "observed_runs": 14,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 1.05,
+   "max_gap_days": 3.07,
+   "intervals": 13
+  },
+  {
+   "producer": "build_debt_service.py",
+   "output": "debt_service.json",
+   "observed_runs": 26,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 1.05,
+   "max_gap_days": 3.07,
+   "intervals": 25
+  },
+  {
+   "producer": "build_m_flow.py",
+   "output": "m_flow.json",
+   "observed_runs": 180,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 0.03,
+   "max_gap_days": 3.07,
+   "intervals": 179
+  },
+  {
+   "producer": "build_chokepoint.py",
+   "output": "chokepoint.json",
+   "observed_runs": 1,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "days_since_last": 27,
+   "median_gap_days": null,
+   "max_gap_days": null,
+   "intervals": 0
+  },
+  {
+   "producer": "build_leg2.py",
+   "output": "leg2_panel.json",
+   "observed_runs": 27,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 1.05,
+   "max_gap_days": 3.07,
+   "intervals": 26
+  },
+  {
+   "producer": "build_archive.py",
+   "output": "archive/index.json",
+   "observed_runs": 501,
+   "first_seen": "2026-10-14",
+   "last_seen": "2026-12-31",
+   "days_since_last": 0,
+   "median_gap_days": 0.0,
+   "max_gap_days": 3.07,
+   "intervals": 500
+  },
+  {
+   "producer": "build_outage.py",
+   "output": "outage.json",
+   "observed_runs": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "days_since_last": null,
+   "median_gap_days": null,
+   "max_gap_days": null,
+   "intervals": 0
+  }
+ ]
+}

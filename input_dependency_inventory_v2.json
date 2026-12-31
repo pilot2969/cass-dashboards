@@ -1,0 +1,500 @@
+{
+ "version": "2.0",
+ "generated": "2026-12-31",
+ "producer": "phase1b_verification/inventory_inputs_v2.py",
+ "repo_commit": "4889503a1ec6f273bfb3e016ea461a6f7069152e",
+ "excluded_from_literal_scan": [
+  "phase1a_verification/*",
+  "phase1b_verification/*"
+ ],
+ "builders": [
+  {
+   "script": "build_archive.py",
+   "literal_inputs": [],
+   "dynamic_paths": [
+    {
+     "name": "ARCH",
+     "expr": "os.path.join(REPO, \"archive\")",
+     "resolved": "os.path.join(REPO, \"archive\")",
+     "class": "repo_path",
+     "exists": false
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_chokepoint.py",
+   "literal_inputs": [
+    {
+     "ref": "/rool-drive/data/chokepoints/portwatch_chokepoints.csv",
+     "class": "external_file",
+     "available": true,
+     "sha256": "35f0795d4869721527e3d8bfdef490892d85cae98a1379cd6d4028911b3c36f4",
+     "bytes": 5803997
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "CSV",
+     "expr": "/rool-drive/data/chokepoints/portwatch_chokepoints.csv",
+     "resolved": "/rool-drive/data/chokepoints/portwatch_chokepoints.csv",
+     "class": "repo_or_external_path",
+     "exists": true
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_debt_service.py",
+   "literal_inputs": [
+    {
+     "ref": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": [
+      "debt_service_cache.json"
+     ]
+    }
+   ],
+   "dynamic_paths": [],
+   "caches": [
+    {
+     "file": "debt_service_cache.json",
+     "exists": true,
+     "sha256": "c6546f39b2cccbd33d4c6b8d05fe6995dd652cac6a860320c1725d6148f8e52e",
+     "bytes": 10689
+    }
+   ]
+  },
+  {
+   "script": "build_flank.py",
+   "literal_inputs": [
+    {
+     "ref": "/space/absorption/*.json",
+     "class": "space_collection",
+     "available": true,
+     "files": 290,
+     "rolled_sha256": "0fa42c1fcc4d5f9f5814e21fea29b95fb1ab7089a8ba302f29be6d620e5aae39"
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "SRC",
+     "expr": "/space/absorption/*.json",
+     "resolved": "/space/absorption/*.json",
+     "class": "space_collection",
+     "exists": true,
+     "files": 290,
+     "rolled_sha256": "0fa42c1fcc4d5f9f5814e21fea29b95fb1ab7089a8ba302f29be6d620e5aae39"
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_flow_panel.py",
+   "literal_inputs": [
+    {
+     "ref": "/space/journal",
+     "class": "space_collection",
+     "available": true,
+     "files": 710,
+     "rolled_sha256": "bfc907eb90c7cfbe195c86f137f7798c60363003d2bd9729165b12f094d35d76"
+    },
+    {
+     "ref": "/space/mget_ledger",
+     "class": "space_collection",
+     "available": true,
+     "files": 526,
+     "rolled_sha256": "2c399a7b3a6ac0f5cba034173d932b4498bae17793587fef123903071580d1b5"
+    },
+    {
+     "ref": "/space/repression_event",
+     "class": "space_collection",
+     "available": true,
+     "files": 35,
+     "rolled_sha256": "c32bc83ec0bc6515ddcfdcdb1903cf5360021b510cb4d51ae036eafcd2a4f100"
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "SRC",
+     "expr": "/space/repression_event",
+     "resolved": "/space/repression_event",
+     "class": "space_collection",
+     "exists": true,
+     "files": 35,
+     "rolled_sha256": "c32bc83ec0bc6515ddcfdcdb1903cf5360021b510cb4d51ae036eafcd2a4f100"
+    },
+    {
+     "name": "OUT",
+     "expr": "flow_panel.json",
+     "resolved": "/tmp/p1a/flow_panel.json",
+     "class": "repo_or_external_path",
+     "exists": true
+    }
+   ],
+   "caches": [
+    {
+     "file": "/space/mget_ledger",
+     "exists": false
+    }
+   ]
+  },
+  {
+   "script": "build_housing.py",
+   "literal_inputs": [
+    {
+     "ref": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y%s.%s",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": [
+      "housing_cache.json"
+     ]
+    },
+    {
+     "ref": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": [
+      "housing_cache.json"
+     ]
+    }
+   ],
+   "dynamic_paths": [],
+   "caches": [
+    {
+     "file": "housing_cache.json",
+     "exists": true,
+     "sha256": "15731af445ac064b2de7344ffa3d3f4f291935d4306c084e76e602b85bdbf774",
+     "bytes": 127186
+    }
+   ]
+  },
+  {
+   "script": "build_leg2.py",
+   "literal_inputs": [
+    {
+     "ref": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": []
+    },
+    {
+     "ref": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": []
+    }
+   ],
+   "dynamic_paths": [],
+   "caches": []
+  },
+  {
+   "script": "build_leg_g.py",
+   "literal_inputs": [
+    {
+     "ref": "/space/journal",
+     "class": "space_collection",
+     "available": true,
+     "files": 710,
+     "rolled_sha256": "bfc907eb90c7cfbe195c86f137f7798c60363003d2bd9729165b12f094d35d76"
+    },
+    {
+     "ref": "/space/legitimation_event",
+     "class": "space_collection",
+     "available": true,
+     "files": 16,
+     "rolled_sha256": "7cf8cbf4e1461cc9aa635b892dc4669d6c1906f26bfb7401db2d907ef46a195f"
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "SRC",
+     "expr": "/space/legitimation_event",
+     "resolved": "/space/legitimation_event",
+     "class": "space_collection",
+     "exists": true,
+     "files": 16,
+     "rolled_sha256": "7cf8cbf4e1461cc9aa635b892dc4669d6c1906f26bfb7401db2d907ef46a195f"
+    },
+    {
+     "name": "JOURNAL",
+     "expr": "/space/journal",
+     "resolved": "/space/journal",
+     "class": "space_collection",
+     "exists": true,
+     "files": 710,
+     "rolled_sha256": "bfc907eb90c7cfbe195c86f137f7798c60363003d2bd9729165b12f094d35d76"
+    },
+    {
+     "name": "OUT",
+     "expr": "leg_g.json",
+     "resolved": "/tmp/p1a/leg_g.json",
+     "class": "repo_or_external_path",
+     "exists": true
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_m_flow.py",
+   "literal_inputs": [
+    {
+     "ref": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s",
+     "class": "network",
+     "available": false,
+     "finding": "fetched at build time; the response body is not captured",
+     "cache_files_named_by_script": [
+      "m_flow_cache.json"
+     ]
+    }
+   ],
+   "dynamic_paths": [],
+   "caches": [
+    {
+     "file": "m_flow_cache.json",
+     "exists": true,
+     "sha256": "5825af2d82f5a3f75d9a1bd9ad24c3e88bf196c7c2514a467bf2ed8262930bbd",
+     "bytes": 292567
+    }
+   ]
+  },
+  {
+   "script": "build_outage.py",
+   "literal_inputs": [],
+   "dynamic_paths": [],
+   "caches": [
+    {
+     "file": "outage_ledger.csv",
+     "exists": true,
+     "sha256": "263804e28b588845f0309453d8337f9819f1f309bec6f685a94ebe565499e419",
+     "bytes": 5040
+    }
+   ]
+  },
+  {
+   "script": "build_register.py",
+   "literal_inputs": [
+    {
+     "ref": "/space/prediction",
+     "class": "space_collection",
+     "available": true,
+     "files": 190,
+     "rolled_sha256": "aa3b023bd815de38e21382317fa7656eb814e8c4f9092a569d20b24b9cb965c7"
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "SHELL",
+     "expr": "os.path.join(HERE, \"Internal Telemetry.html\")",
+     "resolved": "os.path.join(HERE, \"Internal Telemetry.html\")",
+     "class": "repo_path",
+     "exists": false
+    },
+    {
+     "name": "SPACE",
+     "expr": "/space/prediction",
+     "resolved": "/space/prediction",
+     "class": "space_collection",
+     "exists": true,
+     "files": 190,
+     "rolled_sha256": "aa3b023bd815de38e21382317fa7656eb814e8c4f9092a569d20b24b9cb965c7"
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_relief.py",
+   "literal_inputs": [],
+   "dynamic_paths": [
+    {
+     "name": "SPACE",
+     "expr": "/space",
+     "resolved": "/space",
+     "class": "space_collection",
+     "exists": true,
+     "files": 0,
+     "rolled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "build_tabs.py",
+   "literal_inputs": [],
+   "dynamic_paths": [],
+   "caches": []
+  },
+  {
+   "script": "reconcile_predictions.py",
+   "literal_inputs": [
+    {
+     "ref": "/space/prediction/",
+     "class": "space_collection",
+     "available": true,
+     "files": 190,
+     "rolled_sha256": "aa3b023bd815de38e21382317fa7656eb814e8c4f9092a569d20b24b9cb965c7"
+    }
+   ],
+   "dynamic_paths": [
+    {
+     "name": "P",
+     "expr": "/space/prediction/",
+     "resolved": "/space/prediction/",
+     "class": "space_collection",
+     "exists": true,
+     "files": 190,
+     "rolled_sha256": "aa3b023bd815de38e21382317fa7656eb814e8c4f9092a569d20b24b9cb965c7"
+    }
+   ],
+   "caches": []
+  },
+  {
+   "script": "scrub_internal_keys.py",
+   "literal_inputs": [],
+   "dynamic_paths": [],
+   "caches": []
+  }
+ ],
+ "network_response_capture": "not built (Phase 2 candidate)",
+ "network_sources": [
+  {
+   "url": "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y%s.%s",
+   "builders": [
+    "build_housing.py"
+   ],
+   "response_captured": false,
+   "cache_present": true
+  },
+  {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s",
+   "builders": [
+    "build_debt_service.py",
+    "build_housing.py",
+    "build_m_flow.py"
+   ],
+   "response_captured": false,
+   "cache_present": true
+  },
+  {
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+   "builders": [
+    "build_leg2.py"
+   ],
+   "response_captured": false,
+   "cache_present": true
+  },
+  {
+   "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp",
+   "builders": [
+    "build_leg2.py"
+   ],
+   "response_captured": false,
+   "cache_present": true
+  }
+ ],
+ "caches_in_repo": [
+  {
+   "file": "/tmp/p1a/debt_service_cache.json",
+   "bytes": 10689,
+   "sha256": "c6546f39b2cccbd33d4c6b8d05fe6995dd652cac6a860320c1725d6148f8e52e"
+  },
+  {
+   "file": "/tmp/p1a/housing_cache.json",
+   "bytes": 127186,
+   "sha256": "15731af445ac064b2de7344ffa3d3f4f291935d4306c084e76e602b85bdbf774"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_0.json",
+   "bytes": 40553,
+   "sha256": "1b4a5972e309c921fa095f5e40dac703de68ee69c90b06ab1864df2dd09861b6"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_1.json",
+   "bytes": 40649,
+   "sha256": "540bb17fc0ffef6affd9d0f1471ca2b67d6f328d7207a6c1b340b0a71ef665ea"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_10.json",
+   "bytes": 40310,
+   "sha256": "f849a4895a9c89a604627fbe35e430a19db3859cb4dbbab19afe9256d14c3e92"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_2.json",
+   "bytes": 40555,
+   "sha256": "03b48b57423fba9e8e1343e409c157807a6891a41c7a39ae645c1cfab6679016"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_3.json",
+   "bytes": 40924,
+   "sha256": "a6091422035f6b9d7f35d07fc66247df8fc1294fdf10005a4631afa38e4b4b64"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_4.json",
+   "bytes": 42901,
+   "sha256": "92bd78384e63301879259c97eef40c4c8d6a2189528c2182f49cfb454c2622cd"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_5.json",
+   "bytes": 40781,
+   "sha256": "0ab5bcbbf723724f38bda60befdfa53d18531c0e57d30f7f1fc0e74a80a9720f"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_6.json",
+   "bytes": 40647,
+   "sha256": "a2b96d12f14e2de5ef1a98655001e93e20d589d7fb116a95663413a136d8c05c"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_7.json",
+   "bytes": 41893,
+   "sha256": "3b019ed52ded934d151506739b11b3b079652968be1a1ce327f552ce36289754"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_8.json",
+   "bytes": 40568,
+   "sha256": "29758b58391dc7ae02caf2b000d7af63bee559e14d123182d5ec94926a89845d"
+  },
+  {
+   "file": "/tmp/p1a/ledger_shard_9.json",
+   "bytes": 40198,
+   "sha256": "163f39a8609c597ecad0b4df84ebeefe029c1cf6bc51dbff536602b6b0754652"
+  },
+  {
+   "file": "/tmp/p1a/m_flow_cache.json",
+   "bytes": 292567,
+   "sha256": "5825af2d82f5a3f75d9a1bd9ad24c3e88bf196c7c2514a467bf2ed8262930bbd"
+  }
+ ],
+ "eligibility_configuration": {
+  "file": "eligibility_exclusions.json",
+  "sha256": "77eb034cf69a6c22cabe9e683801b434dab7d2217de12b475dcf902fe4f4cedd",
+  "bytes": 163,
+  "source_list": "internal_cards.txt",
+  "note": "pinned and versioned in Phase 1B item 2; the gate verifies the exclusions digest before reconciling"
+ },
+ "summary": {
+  "builders": 15,
+  "literal_inputs": 15,
+  "dynamic_path_constants": 12,
+  "builders_with_dynamic_paths": [
+   "build_archive.py",
+   "build_chokepoint.py",
+   "build_flank.py",
+   "build_flow_panel.py",
+   "build_leg_g.py",
+   "build_register.py",
+   "build_relief.py",
+   "reconcile_predictions.py"
+  ],
+  "external_files": 1,
+  "network_sources": 4,
+  "network_responses_captured": 0,
+  "caches_in_repo": 14,
+  "caches_absent_named_by_scripts": 1
+ }
+}
