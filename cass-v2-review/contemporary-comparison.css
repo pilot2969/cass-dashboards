@@ -4,3 +4,5 @@
 .cic-dim{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.15fr) minmax(0,1.15fr) minmax(0,1.2fr);gap:12px;align-items:start;padding:14px 0;border-top:1px solid #65717b55;overflow-wrap:anywhere}.cic-dim h3,.cic-dim p{margin:0}.cic-dim small{display:block;margin-bottom:5px}
 .cic-sub{border:1px solid #65717b55;border-radius:8px;padding:14px;min-width:0;overflow-wrap:anywhere}.cic-hypotheses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cic-condition{border-top:1px solid #65717b55;padding-top:10px;margin-top:10px}
 @media(max-width:760px){.cic-intro,.cic-decision{flex-direction:column}.cic-status{border-left:0;padding-left:0}.cic-dim{grid-template-columns:repeat(2,minmax(0,1fr))}.cic-dim h3,.cic-dim>.cic-note{grid-column:span 2}.cic-hypotheses{grid-template-columns:minmax(0,1fr)}}
+
+.cic-guide ol{margin:12px 0 14px;padding-left:1.4rem;display:grid;gap:10px}.cic-guide li{line-height:1.55}.cic-guide .cic-note{margin:0}.cic-guide strong{color:inherit}.cic-reading .legend{flex-wrap:wrap}

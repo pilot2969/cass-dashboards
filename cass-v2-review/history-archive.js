@@ -23,7 +23,7 @@ const Hhref=(view,params={})=>'#history?'+new URLSearchParams({view,...params}).
 const Hparams=()=>new URLSearchParams(location.hash.split('?')[1]||'');
 const Hview=()=>Hviews[Hparams().get('view')]?Hparams().get('view'):'overview';
 const Hlink=(view,label,params={})=>'<a class="lab-action" href="'+esc(Hhref(view,params))+'">'+esc(label)+'</a>';
-const Hfoot=()=>'<footer class="foot"><span>D07 v1.5 · Decision 029 · private review</span><span>Contract '+H.commit.slice(0,7)+' · 49 hashes verified · other sections retain earlier pins</span></footer>';
+const Hfoot=()=>'<footer class="foot"><span>Historical research archive v1.5 · Decision 029 · private review</span><span>Contract '+H.commit.slice(0,7)+' · 49 hashes verified · other sections retain earlier pins</span></footer>';
 const HmethodText={'leg-attribution':'Examine how one or more components of a proposed mechanism relate to a historical outcome. Attribution is not proof of causation.','blind-observer':'Assess a historical problem using a restricted source set; the label does not prove independent blinding or eliminate model hindsight.','prediction-grade':'Compare an assessment with an outcome under its recorded grading method. A lifecycle label is not validation of predictive skill.'};
 const HstatusText={'graded':'Source records a grade; this interface does not independently verify it.','blind-complete':'The source marks its exercise complete; independent blinding and grading are not established by the label.','in-progress':'An active investigation. Protect assessments before resolution.','queued':'An investigation awaiting work; no finding is inferred.'};
 const Hnegative=H.records.filter(r=>r.source_phrase);
@@ -37,7 +37,7 @@ const Hlimits=[
 ];
 function history(){
  let view=Hview();
- return headline('Research Laboratory','Historical Laboratory','Explore the complete research archive, methods, competing explanations and what remains unresolved.',tag('D07 · v1.5'))+
+ return headline('Research Laboratory','Historical Laboratory','Explore the complete research archive, methods, competing explanations and what remains unresolved.',tag('Historical archive · v1.5'))+
  '<div class="history-nav" role="navigation" aria-label="Historical Laboratory views">'+Object.entries(Hviews).map(([k,label])=>'<a href="'+esc(Hhref(k))+'" '+(view===k?'class="active" aria-current="page"':'')+'>'+label+'</a>').join('')+'</div>'+
  '<div class="lab-denom"><strong>37 archive records / 31 analytical inventory</strong><span>Six linked successor candidates excluded pending admission. These are record counts, not independent observations. Pinned fixture · '+esc(H.as_of)+'.</span></div>'+
  ({overview:Hoverview,archive:Harchive,compare:historicalComparison,studies:Hstudies,results:Hresults,pipeline:Hpipeline}[view]())+Hfoot();
