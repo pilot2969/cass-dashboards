@@ -29,8 +29,8 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "88b4fc63a4df5b4f1036d61dc90eae30b090a60d",
-  "git_status_clean": false,
+  "source_revision": "45c7a9bdf18c65b750d29d5e93f4b60a7e25e06e",
+  "git_status_clean": true,
   "python": "3.13.5",
   "builder_sha256": {
    "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
@@ -38,7 +38,7 @@
    "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
    "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
    "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
-   "build_leg_g.py": "679dc1156e34650ca55e11d8d3a1b63679b3f2c9f23b52f87f99732983587d3a",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
    "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
    "build_register.py": "9af3e7a490a387ea67e52f11171634d89d705b973f428259d50b8d414505c1da"
   },
@@ -164,8 +164,8 @@
     "changed_from_head": false
    },
    "leg_g.json": {
-    "sha256": "e32351867c44a2e68dd40f0b0cefefd7b71a4340e3e802a56329c9d72f8cc20f",
-    "bytes": 3111,
+    "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "bytes": 3081,
     "changed_from_head": true
    },
    "flow_panel.json": {
@@ -181,7 +181,7 @@
   },
   "outputs_missing": [],
   "outputs_unexpected": [],
-  "outputs_digest": "58e96a14276151c5f9ed672a56efe4dbac2ceaeb3c3be089583a75e2617fb535"
+  "outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f"
  },
  "run_b": {
   "sandbox": "/tmp/cass-2c-sandbox-b",
@@ -198,8 +198,8 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "88b4fc63a4df5b4f1036d61dc90eae30b090a60d",
-  "git_status_clean": false,
+  "source_revision": "45c7a9bdf18c65b750d29d5e93f4b60a7e25e06e",
+  "git_status_clean": true,
   "python": "3.13.5",
   "builder_sha256": {
    "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
@@ -207,7 +207,7 @@
    "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
    "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
    "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
-   "build_leg_g.py": "679dc1156e34650ca55e11d8d3a1b63679b3f2c9f23b52f87f99732983587d3a",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
    "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
    "build_register.py": "9af3e7a490a387ea67e52f11171634d89d705b973f428259d50b8d414505c1da"
   },
@@ -333,8 +333,8 @@
     "changed_from_head": false
    },
    "leg_g.json": {
-    "sha256": "35022e802370faeca008c261617e24c530504c980afe7dee3b1a99899a7678ad",
-    "bytes": 3111,
+    "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "bytes": 3081,
     "changed_from_head": true
    },
    "flow_panel.json": {
@@ -350,9 +350,9 @@
   },
   "outputs_missing": [],
   "outputs_unexpected": [],
-  "outputs_digest": "827508de6dec28dd9faa8d351218d42a9518eb5d0b6c59fe98c79c034f1d65ac"
+  "outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f"
  },
- "same_digest_across_paths": false,
+ "same_digest_across_paths": true,
  "exit_codes": [
   7,
   7
@@ -407,8 +407,8 @@
    "changed_from_head": false
   },
   "leg_g.json": {
-   "sha256": "e32351867c44a2e68dd40f0b0cefefd7b71a4340e3e802a56329c9d72f8cc20f",
-   "bytes": 3111,
+   "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "bytes": 3081,
    "changed_from_head": true
   },
   "flow_panel.json": {
@@ -422,7 +422,7 @@
    "changed_from_head": true
   }
  },
- "outputs_digest": "58e96a14276151c5f9ed672a56efe4dbac2ceaeb3c3be089583a75e2617fb535",
+ "outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f",
  "as_expected": false,
  "exit_code": 8
 }

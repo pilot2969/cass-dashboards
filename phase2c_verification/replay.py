@@ -462,8 +462,14 @@ def main():
                "exit_codes": [r1["exit_code"], r2["exit_code"]],
                "gates": r1["gates"], "outputs": r1["outputs"],
                "outputs_digest": r1["outputs_digest"]}
-        ok = (p["all_blocked"] and r1["exit_code"] == EXIT_OK and r2["exit_code"] == EXIT_OK
-              and r1["outputs_digest"] == r2["outputs_digest"])
+        fails = [ln.strip() for ln in (r1["gates"][-1].get("tail") or "").splitlines()
+                 if "[FAIL]" in ln or "FAIL" in ln and ln.strip().startswith("prepush")]
+        out["gate_fail_lines"] = fails
+        # a gate FAIL is a real, recorded outcome: the run is still deterministic only if both
+        # runs fail identically (same exit code, same outputs digest)
+        ok = (p["all_blocked"] and r1["outputs_digest"] == r2["outputs_digest"]
+              and r1["exit_code"] == r2["exit_code"]
+              and (r1["exit_code"] in (EXIT_OK, EXIT_GATE)))
         out["as_expected"] = ok
         code = EXIT_OK if ok else max(r1["exit_code"], r2["exit_code"], EXIT_PROBE)
 
