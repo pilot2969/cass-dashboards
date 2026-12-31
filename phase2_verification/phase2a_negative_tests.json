@@ -1,0 +1,61 @@
+{
+ "baseline_copy": {
+  "rc": 0,
+  "ok": true
+ },
+ "same_size_mtime_preserved": {
+  "rc": 1,
+  "detected": true,
+  "same_size": true,
+  "mtime_unchanged": true,
+  "finding": [
+   {
+    "collection": "prediction",
+    "check": "membership_and_content",
+    "added": [],
+    "removed": [],
+    "changed": [
+     "1859-orientation-confirmation-set.json"
+    ]
+   }
+  ]
+ },
+ "membership_added": {
+  "rc": 1,
+  "detected": true,
+  "finding": [
+   {
+    "collection": "legitimation_event",
+    "check": "membership_and_content",
+    "added": [
+     "2026-12-31-p2a-unregistered-probe.json"
+    ],
+    "removed": [],
+    "changed": []
+   }
+  ]
+ },
+ "membership_removed": {
+  "rc": 1,
+  "detected": true,
+  "finding": [
+   {
+    "collection": "repression_event",
+    "check": "membership_and_content",
+    "added": [],
+    "removed": [
+     "04l3ibikzs74.json"
+    ],
+    "changed": []
+   }
+  ]
+ },
+ "restore_from_store": {
+  "object_present": true,
+  "restored_identical": true
+ },
+ "after_restore": {
+  "rc": 0,
+  "ok": true
+ }
+}
