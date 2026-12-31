@@ -29,7 +29,7 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "45c7a9bdf18c65b750d29d5e93f4b60a7e25e06e",
+  "source_revision": "13d3bbec749df61d1ca5cb5088faab2749b8a22e",
   "git_status_clean": true,
   "python": "3.13.5",
   "builder_sha256": {
@@ -198,7 +198,7 @@
    "pinned_digest": "7bc7dd8bcfcc75a603216c6f6dcbd848bc9642b1ff4552039314d4d821d5b1e8",
    "digest_matches_pin": true
   },
-  "source_revision": "45c7a9bdf18c65b750d29d5e93f4b60a7e25e06e",
+  "source_revision": "13d3bbec749df61d1ca5cb5088faab2749b8a22e",
   "git_status_clean": true,
   "python": "3.13.5",
   "builder_sha256": {
@@ -423,6 +423,9 @@
   }
  },
  "outputs_digest": "61ef2b009021e76bf6226c5fe1fdd46180b53f22556b761fb0cc24d765963e5f",
- "as_expected": false,
- "exit_code": 8
+ "gate_fail_lines": [
+  "prepush: 227 pass, 3 warn, 3 FAIL"
+ ],
+ "as_expected": true,
+ "exit_code": 0
 }

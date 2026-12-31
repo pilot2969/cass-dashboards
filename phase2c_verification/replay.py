@@ -265,9 +265,13 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None):
                             cwd=repo, env=dict(enumerate(os.environ.items()) and os.environ,
                                                TZ="UTC", LC_ALL="C"),
                             capture_output=True, text=True, timeout=900)
-        tail = (vp.stdout or "")[-800:]
+        so = vp.stdout or ""
+        lines = so.splitlines()
+        fails = [ln.strip() for ln in lines if ln.strip().startswith("[FAIL]")]
+        summary = next((ln.strip() for ln in reversed(lines) if ln.strip().startswith("prepush:")), "")
         gates.append({"gate": "verify_prod.js --mode=prepush", "rc": vp.returncode,
-                      "tail": tail, "stderr": (vp.stderr or "")[-300:]})
+                      "summary": summary, "fails": fails,
+                      "tail": so[-400:], "stderr": (vp.stderr or "")[-300:]})
     rec["gates"] = gates
 
     # output population: every declared output digested, missing and unexpected both fail
@@ -462,9 +466,7 @@ def main():
                "exit_codes": [r1["exit_code"], r2["exit_code"]],
                "gates": r1["gates"], "outputs": r1["outputs"],
                "outputs_digest": r1["outputs_digest"]}
-        fails = [ln.strip() for ln in (r1["gates"][-1].get("tail") or "").splitlines()
-                 if "[FAIL]" in ln or "FAIL" in ln and ln.strip().startswith("prepush")]
-        out["gate_fail_lines"] = fails
+        out["gate_fail_lines"] = r1["gates"][-1].get("fails", [])
         # a gate FAIL is a real, recorded outcome: the run is still deterministic only if both
         # runs fail identically (same exit code, same outputs digest)
         ok = (p["all_blocked"] and r1["outputs_digest"] == r2["outputs_digest"]
