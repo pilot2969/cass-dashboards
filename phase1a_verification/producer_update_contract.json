@@ -1,0 +1,46 @@
+{
+ "version": "1.0",
+ "date": "2026-12-31",
+ "title": "Bounded expected-producer-update contract (Phase 1A item 6)",
+ "status": "design; not wired into the gate",
+ "purpose": "Distinguish a producer that is legitimately inactive from one that has failed to run. Absence is never read as decay and never inferred from silence.",
+ "bounded": {
+  "scope": "the 15 scripts named in input_dependency_inventory.json that write a panel into data.json or a panel file; each gets one record in producer_declarations.json",
+  "not_in_scope": "human-authored /space objects (journal, prediction, observation) — those are not produced by a scheduled job and have no cadence to assert"
+ },
+ "declaration_fields": {
+  "producer": "script basename",
+  "declared_by": "who set the cadence (PI)",
+  "active": "true | false",
+  "cadence_upper_bound_hours": "longest legitimate gap between two runs of this producer, or null when dormant",
+  "dormant_reason": "required when active is false",
+  "dormant_review_date": "required when active is false; after this date the producer is treated as active with no declared bound and the gate WARNs for a stale declaration",
+  "expected_outputs": ["panel file or data.json keys the producer writes"],
+  "last_verified_run": "date read from the output's own generated/stamp field, never from a hand note"
+ },
+ "states": {
+  "CURRENT": "age <= cadence_upper_bound_hours * 1.0 — no assertion fires",
+  "DUE": "age <= cadence_upper_bound_hours * 1.5 — no assertion fires",
+  "LATE": "age <= cadence_upper_bound_hours * 2.0 — WARN named producer.late:<producer>, message carries age and bound",
+  "FAILED": "age > cadence_upper_bound_hours * 2.0 — FAIL named producer.failed:<producer>",
+  "DORMANT": "active is false and dormant_review_date is in the future — no assertion fires; the panel may read as stale but the cause is declared, not inferred",
+  "DORMANT_EXPIRED": "active is false and dormant_review_date has passed — WARN producer.dormant_expired:<producer>",
+  "UNDECLARED": "no declaration exists for a producer that has written an output — WARN producer.undeclared:<producer>"
+ },
+ "rules": [
+  "A producer with no declaration is UNDECLARED, never assumed current.",
+  "A dormant declaration must expire; dormancy without a review date is not accepted.",
+  "The bound is an upper bound on legitimate inactivity, not a schedule; a producer may run more often.",
+  "The check reads the declared bound and the output's own timestamp. It never reads the file mtime (R04: mtime is not evidence of content).",
+  "The check is advisory (WARN) for the first two phases; FAIL only when the bound is exceeded twice over and the output is a named required panel.",
+  "No bound is inferred from observed history; every bound is a declared number with a named declarer."
+ ],
+ "example": {
+  "producer": "build_register.py",
+  "declared_by": "PI",
+  "active": true,
+  "cadence_upper_bound_hours": 24,
+  "expected_outputs": ["data.json#predictions", "Internal Telemetry.html"],
+  "last_verified_run": "2026-12-31"
+ }
+}

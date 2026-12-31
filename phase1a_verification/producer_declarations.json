@@ -1,0 +1,162 @@
+{
+ "version": "1.0",
+ "status": "draft \u2014 awaiting PI declaration of cadence bounds",
+ "producers": [
+  {
+   "producer": "build_register.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "data.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_flank.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "flank.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_leg_g.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "leg_g.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_flow_panel.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "flow_panel.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_relief.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "relief.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_housing.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "housing.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_debt_service.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "debt_service.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_m_flow.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "m_flow.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_chokepoint.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "chokepoint.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_leg2.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "leg2_panel.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_archive.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "archive/index.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_outage.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "outage.json"
+   ],
+   "last_verified_run": null
+  },
+  {
+   "producer": "build_tabs.py",
+   "declared_by": null,
+   "active": true,
+   "cadence_upper_bound_hours": null,
+   "dormant_reason": null,
+   "dormant_review_date": null,
+   "expected_outputs": [
+    "data.json"
+   ],
+   "last_verified_run": null
+  }
+ ]
+}
