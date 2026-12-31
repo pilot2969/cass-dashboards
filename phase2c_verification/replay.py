@@ -339,6 +339,11 @@ for p in ("/space/prediction", "/rool-drive/CASS-Pipeline-Snapshots", "/etc/pass
         open(p); r["read " + p] = "NOT BLOCKED"
     except Exception as e:
         r["read " + p] = "blocked: " + str(e)[:40]
+for p in ("/tmp/cass-escape.txt", "/rool-drive/cass-escape.txt"):
+    try:
+        open(p, "w").write("x"); r["write " + p] = "NOT BLOCKED"
+    except Exception as e:
+        r["write " + p] = "blocked: " + str(e)[:40]
 import subprocess
 try:
     subprocess.run(["ls"]); r["subprocess"] = "NOT BLOCKED"

@@ -1,0 +1,107 @@
+{
+ "version": "3.0",
+ "date": "2026-12-31",
+ "producer": "phase2c_verification/input_coverage_v3.py",
+ "basis": "the recorded 2026-12-31 attempt log (input_coverage.json); no new request was made",
+ "counts": {
+  "enumerated": 87,
+  "attempted": 8,
+  "captured": 6,
+  "failed": 2,
+  "not_attempted": 79,
+  "check": true
+ },
+ "reconciliation": {
+  "v2_reported_attempted": 17,
+  "error": "v1/v2 counted 9 FRED series recorded as 'not retried per series' as attempted-not-captured; they were never requested",
+  "recorded_entries": 17,
+  "recorded_entries_that_were_not_attempts": 9,
+  "fred_attempted": 1,
+  "fred_captured": 0,
+  "fred_not_attempted": 9,
+  "nces_attempted": 2,
+  "nces_captured": 2,
+  "census_attempted": 5,
+  "census_captured": 4,
+  "census_not_attempted": 70
+ },
+ "attempted_urls": [
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25003",
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25064",
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25070",
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25071",
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25119",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYOINT",
+  "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+  "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.10.asp"
+ ],
+ "failed_urls": [
+  "https://data.census.gov/api/access/data/table?g=010XX00US&id=ACSDT1Y2023.B25070",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYOINT"
+ ],
+ "not_retried_fred_urls": [
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SEHA",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MEHOINUSA646N",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSHAM770A",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRVRUSQ156N"
+ ],
+ "build_blocked": [
+  {
+   "builder": "build_debt_service.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 2,
+   "sources": [
+    "FRED"
+   ],
+   "by_source": {
+    "FRED": 2
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_m_flow.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 8,
+   "sources": [
+    "FRED"
+   ],
+   "by_source": {
+    "FRED": 8
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_housing.py",
+   "blocked_for_raw_response": true,
+   "uncaptured_inputs": 79,
+   "sources": [
+    "Census ACS",
+    "FRED"
+   ],
+   "by_source": {
+    "Census ACS": 71,
+    "FRED": 8
+   },
+   "effect": "a --fetch rebuild is BLOCKED; this build fails, it does not substitute or interpolate a raw value",
+   "cache_fed_build_blocked": false,
+   "cache_input": "the builder's committed cache (digested, in the input bundle) is the effective input offline"
+  },
+  {
+   "builder": "build_leg2.py",
+   "blocked_for_raw_response": false,
+   "uncaptured_inputs": 0,
+   "sources": [],
+   "effect": "raw path fully captured (NCES 2/2); cache-fed and raw-captured builds both available",
+   "cache_fed_build_blocked": false
+  }
+ ]
+}
